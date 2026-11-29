@@ -1,0 +1,152 @@
+% translation-of: charts-mean.de.tex @ 3c61019
+% Fact sheet: reading charts, mean and median. Years 5/6 (simple statistics). No pie chart
+% for now. Sports in the bar chart are the ones played at Tanzanian schools.
+% In the book (basics/book/) \imbuch is defined: then class, preamble and document
+% environment are left out, the book provides them.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\input{chili}
+\setlength{\parindent}{0pt}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{kastenton}{HTML}{EEF4F9}
+
+\setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
+
+\newcommand{\block}[2]{%
+  \vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2mm}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Charts and the Mean}\par\vspace{1mm}
+{\small First look at what is shown. Then read off.}\par
+
+\block{How to read a chart}{always first}
+
+\begin{itemize}
+  \item \textbf{Title:} what is it about?
+  \item \textbf{Axes:} what is on which axis, in which unit?
+  \item \textbf{Scale:} how much is one square worth? It does not always go up in ones.
+\end{itemize}
+
+\block{Table and bar chart}{compare values side by side}
+
+\begin{tabular}{@{}p{72mm}p{88mm}@{}}
+  Books borrowed in one week:\par\vspace{2mm}
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{|l|c|c|c|c|c|}
+    \hline Day & Mon & Tue & Wed & Thu & Fri \\ \hline
+    Books & 12 & 8 & 15 & 10 & 5 \\ \hline
+  \end{tabular}\par\vspace{2mm}
+  {\small\color{grauton}The tallest bar is the biggest value: on Wednesday 15 books. A
+  table\sw{jedwali}, a bar chart\sw{grafu ya mihimili}.}
+  &
+  \begin{tikzpicture}[baseline=(current bounding box.north)]
+    \foreach \y in {5,10,15}{
+      \draw[linie] (0,\y*0.13) -- (5.7,\y*0.13);
+      \node[font=\scriptsize,left] at (0,\y*0.13) {\y};}
+    \fill[akzent!55] (0.25,0) rectangle (0.95,1.56);
+    \node[font=\scriptsize,below] at (0.6,0) {Mon};
+    \fill[akzent!55] (1.35,0) rectangle (2.05,1.04);
+    \node[font=\scriptsize,below] at (1.7,0) {Tue};
+    \fill[akzent!55] (2.45,0) rectangle (3.15,1.95);
+    \node[font=\scriptsize,below] at (2.8,0) {Wed};
+    \fill[akzent!55] (3.55,0) rectangle (4.25,1.3);
+    \node[font=\scriptsize,below] at (3.9,0) {Thu};
+    \fill[akzent!55] (4.65,0) rectangle (5.35,0.65);
+    \node[font=\scriptsize,below] at (5.0,0) {Fri};
+    \draw[->] (0,0) -- (5.9,0);
+    \draw[->] (0,0) -- (0,2.3);
+    \node[font=\scriptsize,right] at (0,2.3) {books};
+  \end{tikzpicture}
+\end{tabular}
+
+\block{Horizontal bars and lines}{two more kinds}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{Horizontal bar chart:} like bars, only lying down. Good for long names.
+  \par\vspace{2mm}
+  \begin{tikzpicture}[baseline=(current bounding box.north),x=0.42cm,y=0.42cm]
+    \foreach \n/\w/\y in {Football/9/3,Netball/6/2,Running/5/1,Volleyball/4/0}{
+      \fill[akzent!55] (0,\y+0.15) rectangle (\w,\y+0.85);
+      \node[font=\scriptsize,left] at (0,\y+0.5) {\n};
+      \node[font=\scriptsize,right] at (\w,\y+0.5) {\w};}
+    \draw (0,0) -- (0,4);
+  \end{tikzpicture}
+  &
+  \textbf{Line graph\sw{grafu ya mstari}:} shows how something changes \textbf{over
+  time}.\par\vspace{2mm}
+  \begin{tikzpicture}[baseline=(current bounding box.north),x=0.11cm,y=0.13cm]
+    \foreach \y in {5,10}{\draw[linie] (0,\y) -- (44,\y);
+      \node[font=\scriptsize,left] at (0,\y) {\y\,°C};}
+    \draw[akzent,line width=1pt] (4,6) -- (14,8) -- (24,11) -- (34,13) -- (42,12);
+    \foreach \x/\y in {4/6,14/8,24/11,34/13,42/12}{\fill[akzent] (\x,\y) circle (0.7mm);}
+    \foreach \x/\l in {4/8,14/10,24/12,34/14,42/16}{\node[font=\scriptsize,below] at (\x,0) {\l};}
+    \draw[->] (0,0) -- (46,0);
+    \draw[->] (0,0) -- (0,15);
+    \node[font=\scriptsize,anchor=west] at (46,0) {o'clock};
+  \end{tikzpicture}
+\end{tabular}
+
+\block{The mean}{all values shared out evenly}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{1.} Add up all the values.\par
+  \textbf{2.} Divide by the \textbf{number} of values.\par\vspace{1mm}
+  {\small\color{grauton}The mean\sw{wastani} must lie between the smallest and the biggest
+  value. It need not be one of the values.}
+  &
+  Books from Mon to Fri:\par\vspace{1mm}
+  $12 + 8 + 15 + 10 + 5 = 50$\par
+  $50 \div 5 = 10$\par\vspace{1mm}
+  On average \textbf{10 books} were borrowed per day.
+\end{tabular}
+
+\block{The median}{the value in the middle}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{1.} Put all the values in order of size.\par
+  \textbf{2.} The value in the middle is the \textbf{median}.\par\vspace{1mm}
+  {\small\color{grauton}With an even number of values there are two in the middle: the
+  median is their mean.}
+  &
+  Books from Mon to Fri, in order:\par\vspace{1mm}
+  $5 \quad 8 \quad \mathbf{10} \quad 12 \quad 15$\par\vspace{1mm}
+  The median is \textbf{10 books}.
+\end{tabular}
+
+\vspace{3mm}
+\begin{tikzpicture}
+  \node[draw=akzent,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+        text width=\linewidth-6mm,align=left] (k) {%
+    {\color{akzent}\bfseries Extra hot: mean or median?}\par\vspace{1mm}
+    Five children's way to school, in minutes: $10 \quad 12 \quad \mathbf{15} \quad 18
+    \quad 95$.\par
+    Mean: $150 \div 5 = 30$\,min. But four out of five need 18 minutes at most!\par
+    Median: \textbf{15\,min}. One child lives far away. This one outlier pulls the mean up,
+    the median not.};
+  \node[anchor=north east,inner sep=0pt] at ([xshift=-1.5mm,yshift=-1.5mm]k.north east)
+    {\scalebox{0.4}{\chililogo}};
+\end{tikzpicture}
+
+\ifdefined\imbuch\else\end{document}\fi

@@ -1,0 +1,172 @@
+% translation-of: unit-conversion.de.tex @ d6aa60e
+% Fact sheet: converting units with 10, 100 and 1000 -- the decimal point moves.
+% Focus: the invisible point, filling in zeros, leaving zeros out. The money staircase
+% (euro, cent) is left out: the Tanzanian shilling is used without a smaller unit.
+% Fact sheet without exercises or answers: no fold line, no grid.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=12mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{neu}{HTML}{2E7D32}
+
+% Blocküberschrift.
+\newcommand{\block}[2]{%
+  \vspace{4mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2mm}}
+
+% Eine Treppe: Einheiten von groß nach klein, dazwischen die Umrechnungszahl.
+% Oben: nach rechts mal, unten: nach links durch.
+%   \treppe{Länge}{km,m,dm,cm,mm}{1000,10,10,10}
+\newcommand{\treppe}[3]{%
+  \begin{tikzpicture}[x=23mm,baseline=(e1.base)]
+    \foreach \e [count=\i] in {#2} {
+      \node[draw=akzent,rounded corners=1mm,minimum width=10mm,minimum height=7mm,
+            inner sep=1mm] (e\i) at (\i-1,0) {\strut\e};
+    }
+    \node[anchor=east,font=\small\bfseries,text=akzent] at ([xshift=-3mm]e1.west) {#1};
+    \foreach \f [count=\i] in {#3} {
+      \pgfmathtruncatemacro{\j}{\i+1}
+      \draw[-{Stealth[length=1.6mm]},akzent] ([yshift=1.3mm]e\i.east) --
+        node[above,font=\scriptsize,inner sep=1.5pt] {$\times\,\f$} ([yshift=1.3mm]e\j.west);
+      \draw[-{Stealth[length=1.6mm]},grauton] ([yshift=-1.3mm]e\j.west) --
+        node[below,font=\scriptsize,inner sep=1.5pt] {$\div\,\f$} ([yshift=-1.3mm]e\i.east);
+    }
+  \end{tikzpicture}}
+
+% Eine Zahl, deren Komma wandert. #1: Ziffern als Liste Ziffer/Farbe,
+% #2: Stelle des Kommas vorher (nach so vielen Ziffern), #3: Stelle nachher.
+\newcommand{\komma}[3]{%
+  \begin{tikzpicture}[x=4.8mm,baseline=0pt]
+    \foreach \z/\f [count=\i] in {#1} {
+      \node[anchor=base,text=\f,inner sep=0pt,font=\Large] at (\i,0) {\z};
+    }
+    \node[anchor=base,text=grauton!55,inner sep=0pt,font=\Large] at ({#2+0.5},-0.6mm) {.};
+    \node[anchor=base,text=akzent,inner sep=0pt,font=\Large\bfseries] at ({#3+0.5},-0.6mm) {.};
+    \ifnum#3>#2
+      \pgfmathtruncatemacro{\bis}{#3-1}
+      \foreach \k in {#2,...,\bis} {
+        \draw[-{Stealth[length=1.3mm]},akzent] ({\k+0.55},-1.2mm) to[bend right=70] ({\k+1.45},-1.2mm);
+      }
+    \else
+      \pgfmathtruncatemacro{\bis}{#2-1}
+      \foreach \k in {#3,...,\bis} {
+        \draw[-{Stealth[length=1.3mm]},akzent] ({\k+1.45},-1.2mm) to[bend left=70] ({\k+0.55},-1.2mm);
+      }
+    \fi
+  \end{tikzpicture}}
+
+% Ein Kasten am Rand, für das, was man leicht falsch macht.
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+\newcommand{\zneu}{neu}          % ergänzte Null
+\newcommand{\zalt}{black}        % Ziffer, die schon da war
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Converting Units}\par\vspace{1mm}
+{\small times or divided by 10, 100 and 1000 --- the decimal point moves}\par\vspace{2mm}
+
+\block{The conversion numbers}{to the right the unit gets smaller}
+
+\hspace*{18mm}\treppe{Length}{km,m,dm,cm,mm}{1000,10,10,10}\par\vspace{3.5mm}
+\hspace*{18mm}\treppe{Mass}{t,kg,g,mg}{1000,1000,1000}\par\vspace{3.5mm}
+\hspace*{18mm}\treppe{Volume}{l,ml}{1000}\par\vspace{1mm}
+
+\block{The rule}{one zero in the conversion number = one place}
+
+\begin{tabular}{@{}p{78mm}p{78mm}@{}}
+  \textbf{To the smaller unit} (to the right):\newline
+  \emph{multiply} --- the point moves \emph{to the right}. &
+  \textbf{To the bigger unit} (to the left):\newline
+  \emph{divide} --- the point moves \emph{to the left}. \\[1mm]
+  Smaller unit, \emph{bigger} number. &
+  Bigger unit, \emph{smaller} number. \\
+\end{tabular}
+
+\vspace{2mm}
+\begin{tabular}{@{}lll@{}}
+  $\times\,10$ or $\div\,10$     & one zero    & \textbf{1 place}  \\
+  $\times\,100$ or $\div\,100$   & two zeros   & \textbf{2 places} \\
+  $\times\,1000$ or $\div\,1000$ & three zeros & \textbf{3 places} \\
+\end{tabular}
+
+\block{The invisible point}{every whole number has one}
+
+Behind every whole number there is a decimal point --- you just do not write it. When
+converting\sw{badilisha}, think of it; then you know where the point \emph{starts}.\par
+\vspace{1mm}\hspace*{8mm}$25 = 25.0$ \qquad $3 = 3.0$ \qquad $1000 = 1000.0$
+
+\block{Filling in zeros}{if the point jumps over the edge, every empty place gets a 0}
+
+\begin{tabular}{@{}p{78mm}p{78mm}@{}}
+  $2.5$ km to m: \enspace $\times\,1000$, 3 places to the right\par\vspace{2.5mm}
+  \komma{2/\zalt,5/\zalt,0/\zneu,0/\zneu}{1}{4}
+  \quad $= 2500$ m &
+  $3$ g to kg: \enspace $\div\,1000$, 3 places to the left\par\vspace{2.5mm}
+  \komma{0/\zneu,0/\zneu,0/\zneu,3/\zalt}{4}{1}
+  \quad $= 0.003$ kg \\[2mm]
+  {\small The green zeros are the ones filled in.} &
+  {\small There is always something in front of the point: at least a 0.} \\
+\end{tabular}
+
+\block{Leaving zeros out}{some may go, some never}
+
+\begin{tabular}{@{}p{78mm}p{78mm}@{}}
+  \textbf{May go:}\par
+  zeros at the very end \emph{after} the point\par
+  \hspace*{4mm}$2.5\textcolor{grauton!55}{00}$ km $= 2.5$ km\par
+  a point at the very end\par
+  \hspace*{4mm}$2500\textcolor{grauton!55}{.}$ m $= 2500$ m\par
+  zeros at the very front, before the first digit\par
+  \hspace*{4mm}$\textcolor{grauton!55}{0}500$ m $= 500$ m &
+  \textbf{May never go:}\par
+  zeros \emph{between} digits, and zeros between the point and a digit. They keep the
+  places free.\par
+  \hspace*{4mm}$3.020$ kg $= 3.02$ kg, but \emph{not} $3.2$ kg\par
+  \hspace*{4mm}$0.05$ \emph{is not} $0.5$\par
+  \hspace*{4mm}$3020$ \emph{is not} $320$ \\
+\end{tabular}
+
+\block{Two units at once}{each unit has its places}
+
+\begin{tabular}{@{}p{40mm}p{116mm}@{}}
+  \renewcommand{\arraystretch}{1.3}%
+  \begin{tabular}[t]{@{}|c|c c c|@{}}
+    \hline
+    \textbf{kg} & \multicolumn{3}{c|}{\textbf{g}} \\
+    \hline
+    3 & \textcolor{neu}{0} & 2 & 0 \\
+    \hline
+  \end{tabular}
+  &
+  $3$ kg $20$ g: the grams have \emph{three} places, because $1\text{ kg} = 1000$ g.
+  $20$ g fill only two, so a $0$ goes in front.\par\vspace{1mm}
+  $3$ kg $20$ g $= 3020$ g $= 3.020$ kg $= 3.02$ kg \\
+\end{tabular}
+
+\vspace{3mm}
+\achtung{Time is different.}{Hours, minutes and seconds work with \textbf{60}, not with
+10, 100 or 1000. No point moves here.\newline
+$1\text{ h} = 60\text{ min}$, \enspace $1\text{ min} = 60\text{ s}$. \enspace
+$90\text{ min} = 60\text{ min} + 30\text{ min} = 1\text{ h}\ 30\text{ min} = 1.5\text{ h}$,
+because half an hour is $0.5$ h.}
+
+\ifdefined\imbuch\else\end{document}\fi

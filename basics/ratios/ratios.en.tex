@@ -1,0 +1,103 @@
+% translation-of: ratios.de.tex @ d6aa60e
+% Fact sheet: ratio and scale. Worked through parts, without the unitary method. The
+% hiking map 1 : 25,000 becomes a district map 1 : 50,000, the scale of Tanzanian survey
+% maps. In the book (basics/book/) \imbuch is defined: then class, preamble and document
+% environment are left out, the book provides them.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{kastenton}{HTML}{EEF4F9}
+
+\setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
+
+\newcommand{\block}[2]{%
+  \vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2mm}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+\definecolor{teila}{HTML}{1F5F8B}
+\definecolor{teilb}{HTML}{B45309}
+\newcommand{\teile}[2]{\begin{tikzpicture}[baseline=1mm]
+  \foreach \i in {1,...,#1}{\fill[teila!70,draw=white] ({(\i-1)*0.7},0) rectangle ++(0.7,0.7);}
+  \foreach \i in {1,...,#2}{\fill[teilb!70,draw=white] ({(#1+\i-1)*0.7},0) rectangle ++(0.7,0.7);}
+\end{tikzpicture}}
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Ratio and Scale}\par\vspace{1mm}
+{\small A ratio\sw{uwiano} says how many parts of one thing go with how many parts of the
+other.}\par
+
+\block{What 2 : 3 means}{read: ``two to three''}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \teile{2}{3}\par\vspace{2mm}
+  For \textcolor{teila}{\textbf{2 parts}} juice there are \textcolor{teilb}{\textbf{3 parts}}
+  water.
+  &
+  That is \textbf{5 parts altogether}.\par\vspace{1mm}
+  Juice: $\dfrac{2}{5}$ of the whole, \ water: $\dfrac{3}{5}$ of the whole.\par\vspace{1mm}
+  {\small\color{grauton}Not $\frac{2}{3}$: the denominator is the number of \emph{all}
+  parts.}
+\end{tabular}
+
+\block{Simplifying and equivalent ratios}{as with fractions}
+
+$6 : 9 = 2 : 3$ \ (both divided by 3) \qquad $1 : 4 = 2 : 8$ \ (both times 2)\par\vspace{1mm}
+{\small\color{grauton}Multiply or divide both numbers by the same number. The ratio stays
+the same.}
+
+\block{Sharing}{in three steps}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  20 sweets are shared in the ratio $2 : 3$.\par\vspace{1mm}
+  \teile{2}{3}
+  &
+  \textbf{1. Count all the parts:} \ $2 + 3 = 5$\par\vspace{1mm}
+  \textbf{2. One part:} \ $20 \div 5 = 4$\par\vspace{1mm}
+  \textbf{3. Multiply:} \ $2 \times 4 = \mathbf{8}$ \ and \ $3 \times 4 = \mathbf{12}$\par
+  \vspace{1mm}{\small\color{grauton}Check: $8 + 12 = 20$.}
+\end{tabular}
+
+\block{Mixing}{the ratio stays, the amount grows}
+
+Juice concentrate and water in the ratio $1 : 4$. For 2 cups of concentrate: \
+$1 : 4 = 2 : 8$, so \textbf{8 cups of water}.
+
+\block{Scale}{a ratio between the drawing and the real thing}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{1 : 100} means: \ 1 cm on the plan is 100 cm in reality, that is 1 m.
+  \par\vspace{2mm}
+  Plan 3 cm: \ $3 \times 100\text{ cm} = 300\text{ cm} = \mathbf{3\text{ m}}$\par\vspace{1mm}
+  Real 5 m: \ $500\text{ cm} \div 100 = \mathbf{5\text{ cm}}$ on the plan
+  &
+  \textbf{1 : 50{,}000} (map of a district):\par\vspace{2mm}
+  Map 4 cm: \ $4 \times 50{,}000\text{ cm} = 200{,}000\text{ cm}$\par
+  $= 2000\text{ m} = \mathbf{2\text{ km}}$
+\end{tabular}
+
+\vspace{3mm}
+\achtung{Mind the order!}{$2 : 3$ is not $3 : 2$. The first number belongs to the first
+word: ``juice to water'' means juice first, then water.}
+
+\ifdefined\imbuch\else\end{document}\fi

@@ -1,0 +1,108 @@
+% translation-of: percent-basics.de.tex @ d6aa60e
+% Fact sheet: simple percentages. Percent as a fraction, the percentage strip, working out
+% parts. No formula yet. Money in Tanzanian shillings (TZS) instead of euros, amounts x 100.
+% In the book (basics/book/) \imbuch is defined: then class, preamble and document
+% environment are left out, the book provides them.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{kastenton}{HTML}{EEF4F9}
+
+\setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
+
+\newcommand{\block}[2]{%
+  \vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2mm}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Simple Percentages}\par\vspace{1mm}
+{\small A percentage\sw{asilimia} is just another way of writing a fraction.}\par
+
+\block{What percent means}{``out of a hundred''}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  $1\,\% = \dfrac{1}{100} = 0.01$\par\vspace{2mm}
+  $25\,\% = \dfrac{25}{100} = \dfrac{1}{4} = 0.25$
+  &
+  The sign \% looks like a fraction: 0 on top, a line, 0 below, as in 100.
+  \par\vspace{1mm}
+  {\small\color{grauton}$25\,\%$ means: 25 of 100 parts. Not $\frac{1}{25}$!}
+\end{tabular}
+
+\block{The percentage strip}{the whole is always 100 \%}
+
+\begin{center}
+\begin{tikzpicture}
+  \fill[akzent!35] (0,0) rectangle (9,0.8);
+  \draw[akzent,line width=0.8pt] (0,0) rectangle (12,0.8);
+  \foreach \x/\p/\w in {0/0/0,3/25/{2,000},6/50/{4,000},9/75/{6,000},12/100/{8,000}}{
+    \draw[akzent,line width=0.8pt] (\x,0) -- (\x,0.8);
+    \node[font=\small,above] at (\x,0.8) {\p\,\%};
+    \node[font=\small,below] at (\x,0) {\w};}
+  \node[font=\small,anchor=west] at (12.3,-0.3) {TZS};
+\end{tikzpicture}
+\end{center}
+Percentages on top, the amount below. Here 100 \% is exactly TZS 8,000. Read off:
+\textbf{75~\% of TZS 8,000 is TZS 6,000.}
+
+\block{Learn these pairs by heart}{that saves most of the work}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|l|c|c|c|c|c|c|c|}
+  \hline
+  \textbf{Percent} & 100 \% & 75 \% & 50 \% & 25 \% & 20 \% & 10 \% & 1 \% \\ \hline
+  \rule[-3.8mm]{0pt}{10.4mm}\textbf{Fraction} & $1$ & $\dfrac{3}{4}$ & $\dfrac{1}{2}$ & $\dfrac{1}{4}$ &
+    $\dfrac{1}{5}$ & $\dfrac{1}{10}$ & $\dfrac{1}{100}$ \\ \hline
+  \textbf{Decimal} & $1$ & $0.75$ & $0.5$ & $0.25$ & $0.2$ & $0.1$ & $0.01$ \\ \hline
+\end{tabular}
+\end{center}
+
+\block{Percent of a number}{first into a fraction, then work it out}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{50 \% of 18:} a half: \ $18 \div 2 = 9$\par\vspace{1mm}
+  \textbf{25 \% of 80:} a quarter: \ $80 \div 4 = 20$\par\vspace{1mm}
+  \textbf{10 \% of 70:} a tenth: \ $70 \div 10 = 7$
+  &
+  \textbf{75 \% of 40:} three quarters:\par\vspace{1mm}
+  One quarter: \ $40 \div 4 = 10$\par\vspace{1mm}
+  Three quarters: \ $3 \times 10 = 30$
+\end{tabular}
+
+\block{What percentage is that?}{write it as a fraction, simplify or make it out of 100}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{6 out of 24:} \ $\dfrac{6}{24} = \dfrac{1}{4} = 25\,\%$
+  &
+  \textbf{3 out of 5:} \ $\dfrac{3}{5} = \dfrac{60}{100} = 60\,\%$
+\end{tabular}
+
+\vspace{3mm}
+\achtung{Percent of what?}{25 \% is not always the same amount: 25 \% of TZS 800 is
+TZS 200, 25 \% of TZS 8,000 is TZS 2,000. Always look at \textbf{what} the percentage is
+of.}
+
+\ifdefined\imbuch\else\end{document}\fi

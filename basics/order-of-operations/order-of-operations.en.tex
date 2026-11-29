@@ -1,0 +1,163 @@
+% translation-of: order-of-operations.de.tex @ d6aa60e
+% Fact sheet: in which order do we calculate? Upper half without powers (brackets,
+% times and divide, plus and minus, equal rank from left to right). Lower half with
+% powers (indices), which come in Form II in Tanzania. In English the rule is BODMAS, as
+% used in Tanzania; the sheet adds the common BODMAS trap (D is not before M).
+% Fact sheet without exercises or answers: no fold line, no grid.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=12mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{stufe1}{HTML}{0F766E}   % Klammer
+\definecolor{stufe2}{HTML}{7E3A8F}   % Potenz
+\definecolor{stufe3}{HTML}{1F5F8B}   % Punkt
+\definecolor{stufe4}{HTML}{B45309}   % Strich
+
+\setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
+
+% Blocküberschrift, wie in den übrigen Merkblättern.
+\newcommand{\block}[2]{%
+  \vspace{2.5mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2mm}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+% Eine Stufe der Reihenfolge: Nummer, Farbe, Name, Zeichen.
+\newcommand{\stufe}[4]{%
+  \tikz[baseline=(t.base)]{\node[fill=#2,text=white,font=\bfseries,circle,
+    inner sep=1.2pt,minimum size=5.5mm] (t) {#1};}%
+  \hspace{1.5mm}{\color{#2}\bfseries #3}\hspace{1.5mm}{\large #4}}
+\newcommand{\vor}{\hspace{3mm}{\color{grauton}before}\hspace{3mm}}
+
+% Rechenweg: je Zeile ein Schritt, das, was gerade dran ist, unterstrichen.
+\newcommand{\dran}[1]{\underline{#1}}
+\newcommand{\zeile}[1]{$#1$\par\vspace{1.6mm}}
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Order of Operations}\par\vspace{1mm}
+{\small What comes first? An agreement, so that everybody gets the same
+answer.}\sw{mpangilio wa kufanya hesabu}\par
+
+% ====================================================================================
+\begin{minipage}[t][136mm][t]{\linewidth}
+\block{Brackets before times and divide before plus and minus}{BODMAS without the O}
+
+\begin{center}
+  \stufe{1}{stufe1}{Brackets}{$(\;)$}\vor
+  \stufe{2}{stufe3}{times, divide}{$\times\ \ \div$}\vor
+  \stufe{3}{stufe4}{plus, minus}{$+\ \ -$}
+\end{center}
+\vspace{1mm}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{What is in the brackets\sw{mabano} comes first.} Brackets inside brackets: the
+  inner ones first.\par\vspace{1mm}
+  \zeile{2 \times (10 - \dran{(3 + 4)})}
+  \zeile{= 2 \times \dran{(10 - 7)}}
+  \zeile{= 2 \times 3 = 6}
+  &
+  \textbf{Then times and divide, then plus and minus.}\par\vspace{1mm}
+  \zeile{3 + \dran{4 \times 5}}
+  \zeile{= 3 + 20 = 23}
+  {\small\color{grauton} not $7 \times 5 = 35$ --- that would be $(3 + 4) \times 5$.}
+\end{tabular}
+
+\block{Equal rank: from left to right}{as when reading}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  With only $\times$ and $\div$, work \textbf{from left to right}:\par
+  \vspace{1mm}
+  $\dran{12 \div 4} \times 3 = 3 \times 3 = 9$\par
+  {\small\color{grauton} not $12 \div 12 = 1$. The D in BODMAS does \emph{not} come before
+  the M.}
+  &
+  The same with only $+$ and $-$:\par\vspace{1mm}
+  $\dran{20 - 8} + 2 = 12 + 2 = 14$\par
+  {\small\color{grauton} not $20 - 10 = 10$. A before S does not hold either.}
+\end{tabular}
+
+\block{Writing it down}{so that you find the mistake}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \begin{itemize}
+    \item \textbf{One step per line.} Underline what comes next.
+    \item \textbf{Copy everything else unchanged} --- also the brackets that are not yet
+      done.
+    \item \textbf{The equals sign} at the start of every new line.
+  \end{itemize}
+  &
+  \zeile{30 - \dran{(4 + 2)} \times 3}
+  \zeile{= 30 - \dran{6 \times 3}}
+  \zeile{= \dran{30 - 18}}
+  \zeile{= 12}
+\end{tabular}
+\end{minipage}
+
+% ====================================================================================
+\begin{tikzpicture}
+  \draw[stufe2,line width=1pt,dashed] (0,0) -- (\linewidth-1pt,0);
+  \node[fill=white,text=stufe2,font=\bfseries,inner sep=2mm] at (0.5\linewidth-0.5pt,0)
+    {later (Form II): with powers};
+\end{tikzpicture}
+
+\vspace{-1mm}
+\block{Brackets, Orders, Division and Multiplication, Addition and Subtraction}{BODMAS}
+
+\begin{center}
+  \stufe{1}{stufe1}{Brackets}{$(\;)$}\vor
+  \stufe{2}{stufe2}{Orders}{$a^n$}\vor
+  \stufe{3}{stufe3}{D, M}{$\div\ \ \times$}\vor
+  \stufe{4}{stufe4}{A, S}{$+\ \ -$}
+\end{center}
+\vspace{1mm}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{A power is short for multiplying:}\par\vspace{1mm}
+  $2^3 = 2 \times 2 \times 2 = 8$\par
+  {\small 2 is the \textbf{base}, 3 the \textbf{index} or exponent\sw{kipeo}: how many
+  times the base is multiplied by itself. “Orders” means powers.}
+  &
+  \textbf{Powers straight after the brackets:}\par\vspace{1mm}
+  \zeile{2 + \dran{3^2} \times 4}
+  \zeile{= 2 + \dran{9 \times 4}}
+  \zeile{= 2 + 36 = 38}
+\end{tabular}
+
+\vspace{2mm}
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{The index belongs only to what stands directly below it.}\par\vspace{1mm}
+  $2 \times \dran{3^2} = 2 \times 9 = 18$ \quad {\small\color{grauton}not $6^2 = 36$}\par
+  $(2 \times 3)^2 = 6^2 = 36$ \quad {\small\color{grauton}here with brackets}
+  &
+  \textbf{The minus does not stand below it either.}\par\vspace{1mm}
+  $-3^2 = -(3 \times 3) = -9$\par
+  $(-3)^2 = (-3) \times (-3) = 9$
+\end{tabular}
+
+\vspace{2mm}
+\achtung{Exception: the power tower.}{If there is another index on top of an index, work
+\textbf{from the top down} --- not from left to right:\enspace
+$2^{3^2} = 2^{9} = 512$, \ not $8^2 = 64$.\newline
+{\small\color{grauton}Rare. Otherwise the rule ``equal rank from left to right'' always
+holds.}}
+
+\ifdefined\imbuch\else\end{document}\fi

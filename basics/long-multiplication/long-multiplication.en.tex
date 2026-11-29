@@ -1,0 +1,186 @@
+% translation-of: long-multiplication.de.tex @ d6aa60e
+% ADAPTED, not translated word for word: long multiplication as taught in Tanzania. The
+% numbers stand under each other, the ones digit of the bottom number goes first, the
+% tens row starts with a placeholder 0. (The German sheet writes the task in one line and
+% starts with the left digit.) Decimals: ignore the points, count decimal places.
+%
+% Fact sheet without exercises or answers: no fold line, no page grid. The squares are only
+% under the examples, as the model for the exercise book.
+% In the book (basics/book/) \imbuch is defined: then class, preamble and document
+% environment are left out, the book provides them.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=12mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{decorations.pathreplacing}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{neu}{HTML}{2E7D32}
+\definecolor{erste}{HTML}{0F766E}    % ones digit of the bottom number and its row
+\definecolor{zweite}{HTML}{7E3A8F}   % tens (or hundreds) digit and its row
+
+\setlist[enumerate]{leftmargin=5mm,itemsep=1.2mm,topsep=0pt,parsep=0pt}
+\setlist[itemize]{leftmargin=5mm,itemsep=1.2mm,topsep=0pt,parsep=0pt}
+
+\newcommand{\block}[2]{%
+  \vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2.5mm}}
+
+\newcommand{\rechnung}[1]{{\large\color{black}#1}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+% One square is 7 mm; column and row are counted from bottom left.
+\newcommand{\kaestchen}[2]{\draw[linie,line width=0.4pt,step=7mm] (0,0) grid (#1,#2);}
+\newcommand{\ziffer}[3]{\node[font=\Large,inner sep=0pt,anchor=base] at ({#1+0.5},{#2+0.3}) {#3};}
+\newcommand{\klein}[3]{\node[font=\small\bfseries,text=akzent,inner sep=0pt]
+  at ({#1+0.5},{#2+0.5}) {#3};}
+% Carry from multiplying: small, in the colour of its row, in its own row just above.
+\newcommand{\uebertrag}[4]{\node[font=\footnotesize\bfseries,text=#3,inner sep=0pt]
+  at ({#1+0.5},{#2+0.45}) {#4};}
+% Several digits in a row from column #1: \zahl{column}{row}{colour}{4,8,6}
+\newcommand{\zahl}[4]{%
+  \foreach \z [count=\i from 0] in {#4} {\ziffer{#1+\i}{#2}{\textcolor{#3}{\z}}}}
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Long Multiplication}\par\vspace{1mm}
+{\small without and with a decimal point --- and stay in the squares:
+\textbf{one digit, the point or the sign per square}}\par
+
+% ------------------------------------------------------------------------------------
+\block{Without a decimal point}{\rechnung{$486 \times 35$}}
+
+\begin{tabular}{@{}p{58mm}p{110mm}@{}}
+  \vspace{0pt}
+  \begin{tikzpicture}[x=7mm,y=7mm]
+    \kaestchen{6}{8}
+    \zahl{3}{7}{black}{4,8,6}
+    \ziffer{0}{6}{$\times$}
+    \ziffer{4}{6}{\textcolor{zweite}{3}}\ziffer{5}{6}{\textcolor{erste}{5}}
+    \draw[black,line width=1pt] (0.15,6) -- (5.85,6);
+    \uebertrag{3}{5}{erste}{4}\uebertrag{4}{5}{erste}{3}
+    \zahl{2}{4}{erste}{2,4,3,0}
+    \uebertrag{2}{3}{zweite}{2}\uebertrag{3}{3}{zweite}{1}
+    \zahl{1}{2}{zweite}{1,4,5,8}\ziffer{5}{2}{\textcolor{neu}{0}}
+    \klein{2}{1}{1}\klein{3}{1}{1}
+    \draw[black,line width=1pt] (0.15,1) -- (5.85,1);
+    \zahl{1}{0}{black}{1,7,0,1,0}
+    \node[font=\scriptsize,text=erste,anchor=west] at (6.1,4.45) {$486 \times 5$};
+    \node[font=\scriptsize,text=zweite,anchor=west] at (6.1,2.45) {$486 \times 30$};
+  \end{tikzpicture}
+  &
+  \vspace{0pt}
+  \begin{enumerate}
+    \item \textbf{Numbers under each other,} ones under ones, the sign $\times$ on the
+      left. A line underneath.
+    \item \textbf{Start with the ones digit of the bottom number:}
+      $486 \times \textcolor{erste}{5}$, from right to left.\newline
+      $6 \times 5 = 30$: \ write 0, \textbf{carry} the
+      {\footnotesize\bfseries\color{erste}3} small over the next column.\newline
+      $8 \times 5 = 40$, plus the small {\footnotesize\bfseries\color{erste}3} $= 43$: \
+      write 3, carry {\footnotesize\bfseries\color{erste}4}.\newline
+      $4 \times 5 = 20$, plus {\footnotesize\bfseries\color{erste}4} $= 24$: \ done,
+      $\textcolor{erste}{2430}$.
+    \item \textbf{Then the tens digit:} the \textcolor{zweite}{3} means 30. So first write
+      a \textbf{placeholder} \textcolor{neu}{0} in the ones column, then
+      $486 \times \textcolor{zweite}{3} = \textcolor{zweite}{1458}$ to its left, again
+      with small carries.
+    \item \textbf{Add the rows} like a column addition\sw{kujumlisha}. The small numbers
+      from multiplying do not count! Only the blue ones above the line belong to the
+      addition.
+  \end{enumerate}
+\end{tabular}
+
+% ------------------------------------------------------------------------------------
+\block{With a decimal point}{\rechnung{$3.24 \times 1.05$}}
+
+\begin{tabular}{@{}p{66mm}p{102mm}@{}}
+  \vspace{0pt}
+  \begin{tikzpicture}[x=7mm,y=7mm]
+    \kaestchen{6}{7}
+    \zahl{3}{6}{black}{3,2,4}
+    \ziffer{0}{5}{$\times$}
+    \ziffer{3}{5}{\textcolor{zweite}{1}}\ziffer{4}{5}{\textcolor{grauton}{0}}
+    \ziffer{5}{5}{\textcolor{erste}{5}}
+    \draw[black,line width=1pt] (0.15,5) -- (5.85,5);
+    \uebertrag{3}{4}{erste}{1}\uebertrag{4}{4}{erste}{2}
+    \zahl{2}{3}{erste}{1,6,2,0}
+    \zahl{1}{2}{zweite}{3,2,4}\ziffer{4}{2}{\textcolor{neu}{0}}\ziffer{5}{2}{\textcolor{neu}{0}}
+    \klein{2}{1}{1}
+    \draw[black,line width=1pt] (0.15,1) -- (5.85,1);
+    \zahl{1}{0}{black}{3,4,0,2,0}
+  \end{tikzpicture}
+  \par\vspace{3mm}
+  \begin{tikzpicture}[x=7mm,y=7mm]
+    \kaestchen{6}{1}
+    \ziffer{0}{0}{3}\ziffer{1}{0}{\textcolor{akzent}{\bfseries .}}
+    \ziffer{2}{0}{4}\ziffer{3}{0}{0}\ziffer{4}{0}{2}\ziffer{5}{0}{\textcolor{grauton}{0}}
+    \draw[decorate,decoration={brace,amplitude=1.5mm,mirror},akzent,line width=0.6pt]
+      (2.1,-0.15) -- (5.9,-0.15) node[midway,below=1.8mm,font=\scriptsize] {4 places};
+    \node[anchor=west,font=\Large] at (6.15,0.42) {$= 3.402$};
+  \end{tikzpicture}
+  &
+  \vspace{0pt}
+  \begin{enumerate}
+    \item \textbf{Leave out the points first} and work as above: $324 \times 105$.
+      The \textcolor{grauton}{0} in the tens gives a row of zeros; you may skip that row.
+      The \textcolor{zweite}{1} stands for 100, so its row gets \textbf{two}
+      placeholders: \textcolor{zweite}{324}\textcolor{neu}{00}. Sum: $34{,}020$.
+    \item \textbf{Count the decimal places,} the digits after the point:
+      $3.\underline{24}$ has 2, \enspace $1.\underline{05}$ has 2. \enspace Together
+      \textbf{4}. The 0 after the point counts too.
+    \item \textbf{Count 4 places from the right in the answer} and put the point there,
+      in its own square: \enspace $3.4020$.
+    \item \textbf{Now the 0 at the very end may go:} \enspace $3.402$. The 0 between 4 and
+      2 stays. Only drop it after placing the point, or you count wrong.
+  \end{enumerate}
+  {\small\color{grauton} Not enough digits? Fill with 0 in front:
+  $0.3 \times 0.2$: \enspace $3 \times 2 = 6$, two places, so $0.06$.}
+\end{tabular}
+
+\vspace{3mm}
+\achtung{No point under point when multiplying.}{Point under point is only for adding and
+subtracting. When multiplying, leave the points out and count the decimal places at the
+end.}
+
+% ------------------------------------------------------------------------------------
+\block{Tips}{so that nothing slips}
+
+\begin{tabular}{@{}p{84mm}p{84mm}@{}}
+  \vspace{0pt}
+  \begin{itemize}
+    \item \textbf{Longer number on top.} $486 \times 35$ gives two rows,
+      $35 \times 486$ three.
+    \item \textbf{Never forget the placeholder 0.} Without it the tens row slips one
+      place and the answer is far too small.
+    \item \textbf{Times tables not sure?} Work it out quickly in the margin, do not guess.
+  \end{itemize}
+  &
+  \vspace{0pt}
+  \begin{itemize}
+    \item \textbf{Estimate first} (own sheet): $500 \times 40 = 20{,}000$. The answer
+      $17{,}010$ fits, $1701$ does not. With decimals too:
+      $3 \times 1 = 3$, so $3.402$ and not $34.02$.
+    \item \textbf{For experts:} once it runs smoothly you can keep the small numbers in
+      your head. Until then: \textbf{write them down!}
+  \end{itemize}
+\end{tabular}
+
+\ifdefined\imbuch\else\end{document}\fi
