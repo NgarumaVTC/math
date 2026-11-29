@@ -24,6 +24,12 @@ Aufgaben links, Lösungen rechts, senkrechte Knickkante. Die Makros dafür liege
 
 Noch nicht eingesetzt.
 
+* Englische Fassung
+
+Am 29.11.2026 übersetzt: =gcd-lcm.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+
+Bewusst abweichend vom Original: Daladala statt Bus; Stifte und Hefte statt Süßigkeiten; F(n) und M(n) statt T(n) und V(n).
+
 * Herkunft
 
 Chat „ggT und kgV ermitteln und anwenden", 27.09.2026. Das damals erzeugte

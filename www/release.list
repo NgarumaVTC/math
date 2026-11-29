@@ -6,7 +6,10 @@
 #
 # Aufbau:
 #   [Rubrik|Rubric] Beschreibung<TAB>Description   beginnt eine Rubrik der Übersichtsseite
-#   Quelle<TAB>Zielname<TAB>Titel<TAB>English title
+#   Quelle<TAB>Zielname<TAB>Titel<TAB>English title[<TAB>English file]
+#
+# English file: optional. Then the English PDF next to the source (….en.pdf) is published
+# under this name, and the English index links to it instead of the German one.
 #
 # Quelle: gebautes PDF in diesem Repo mit gleichnamiger .tex daneben; scripts/publish.sh
 # lehnt alles andere ab.
@@ -14,49 +17,49 @@
 # Er ist der öffentliche Link und bleibt deshalb stabil, auch wenn die Quelle umzieht.
 
 [Buch|Book] Alle Merkblätter der Grundlagen in einem Band, nach Lehrplan geordnet.	All fact sheets of the basics in one volume, in curriculum order.
-basics/book/basics-book.de.pdf	mathe-grundlagen.pdf	Mathe-Grundlagen – Merkblätter für die Klassen 5 und 6	Basic mathematics – fact sheets for years 5 and 6
+basics/book/basics-book.de.pdf	mathe-grundlagen.pdf	Mathe-Grundlagen – Merkblätter für die Klassen 5 und 6	Basic mathematics – fact sheets for years 5 and 6	basic-mathematics.pdf
 
 [Übungsblätter|Worksheets] Aufgaben links, Lösungen rechts hinter der Knickkante: erst umknicken, dann rechnen.	Exercises on the left, answers on the right behind the fold: fold first, then calculate.
-basics/place-value-decimals/exercise-place-value-a.de.pdf	uebung-stellenwerte-a.pdf	Stellenwerte und Dezimalzahlen (a)	Place value and decimals (a)
-basics/place-value-decimals/exercise-place-value-b.de.pdf	uebung-stellenwerte-b.pdf	Stellenwerte und Dezimalzahlen (b)	Place value and decimals (b)
-basics/column-addition-subtraction/exercise-addition-subtraction.de.pdf	uebung-schriftlich-plus-minus.pdf	Schriftlich plus und minus	Column addition and subtraction
-basics/long-multiplication/exercise-multiplication.de.pdf	uebung-schriftlich-mal.pdf	Schriftlich multiplizieren	Long multiplication
-basics/long-division/exercise-division.de.pdf	uebung-schriftlich-teilen.pdf	Schriftlich teilen	Long division
-basics/estimation/estimation.de.pdf	uebung-ueberschlagen.pdf	Überschlagen	Estimating
-basics/order-of-operations/exercise-order-of-operations-a.de.pdf	uebung-rechenreihenfolge-a.pdf	Reihenfolge beim Rechnen (a)	Order of operations (a)
-basics/order-of-operations/exercise-order-of-operations-b.de.pdf	uebung-rechenreihenfolge-b.pdf	Reihenfolge beim Rechnen (b)	Order of operations (b)
-basics/divisibility/exercise-divisibility-a.de.pdf	uebung-teilbarkeit-a.pdf	Teilbarkeit (a)	Divisibility (a)
-basics/divisibility/exercise-divisibility-b.de.pdf	uebung-teilbarkeit-b.pdf	Teilbarkeit: Primfaktoren, ggT und kgV (b)	Divisibility: prime factors, HCF and LCM (b)
-basics/gcd-lcm/gcd-lcm.de.pdf	uebung-ggt-kgv.pdf	ggT und kgV	HCF and LCM
-basics/fractions/exercise-fractions-a.de.pdf	uebung-brueche-a.pdf	Brüche (a)	Fractions (a)
-basics/fractions/exercise-fractions-b.de.pdf	uebung-brueche-b.pdf	Brüche (b)	Fractions (b)
-basics/fractions/exercise-fractions-c.de.pdf	uebung-brueche-c.pdf	Brüche (c)	Fractions (c)
-basics/fraction-decimal/exercise-fraction-decimal.de.pdf	uebung-bruch-dezimalzahl.pdf	Bruch und Dezimalzahl	Fractions and decimals
-basics/percent-basics/exercise-percent-basics.de.pdf	uebung-prozente-einfach.pdf	Einfache Prozente	Simple percentages
-basics/ratios/exercise-ratios.de.pdf	uebung-verhaeltnisse.pdf	Verhältnisse und Maßstab	Ratio and scale
-basics/unit-conversion/exercise-unit-conversion.de.pdf	uebung-einheiten-umwandeln.pdf	Einheiten umwandeln	Converting units
-basics/units-engineering-method/exercise-engineering-method.de.pdf	uebung-ingenieurmethode.pdf	Einheiten umwandeln: Ingenieurmethode	Converting units: the engineering method
-basics/area-volume/exercise-area-a.de.pdf	uebung-flaeche-volumen-a.pdf	Fläche und Volumen (a)	Area and volume (a)
-basics/area-volume/exercise-area-b.de.pdf	uebung-flaeche-volumen-b.pdf	Fläche und Volumen (b)	Area and volume (b)
-basics/charts-mean/exercise-charts.de.pdf	uebung-diagramme-mittelwert.pdf	Diagramme und Mittelwert	Charts and the mean
-basics/word-problems/exercise-word-problems.de.pdf	uebung-sachaufgaben.pdf	Sachaufgaben	Word problems
+basics/place-value-decimals/exercise-place-value-a.de.pdf	uebung-stellenwerte-a.pdf	Stellenwerte und Dezimalzahlen (a)	Place value and decimals (a)	exercise-place-value-a.pdf
+basics/place-value-decimals/exercise-place-value-b.de.pdf	uebung-stellenwerte-b.pdf	Stellenwerte und Dezimalzahlen (b)	Place value and decimals (b)	exercise-place-value-b.pdf
+basics/column-addition-subtraction/exercise-addition-subtraction.de.pdf	uebung-schriftlich-plus-minus.pdf	Schriftlich plus und minus	Column addition and subtraction	exercise-addition-subtraction.pdf
+basics/long-multiplication/exercise-multiplication.de.pdf	uebung-schriftlich-mal.pdf	Schriftlich multiplizieren	Long multiplication	exercise-multiplication.pdf
+basics/long-division/exercise-division.de.pdf	uebung-schriftlich-teilen.pdf	Schriftlich teilen	Long division	exercise-division.pdf
+basics/estimation/estimation.de.pdf	uebung-ueberschlagen.pdf	Überschlagen	Estimating	estimation.pdf
+basics/order-of-operations/exercise-order-of-operations-a.de.pdf	uebung-rechenreihenfolge-a.pdf	Reihenfolge beim Rechnen (a)	Order of operations (a)	exercise-order-of-operations-a.pdf
+basics/order-of-operations/exercise-order-of-operations-b.de.pdf	uebung-rechenreihenfolge-b.pdf	Reihenfolge beim Rechnen (b)	Order of operations (b)	exercise-order-of-operations-b.pdf
+basics/divisibility/exercise-divisibility-a.de.pdf	uebung-teilbarkeit-a.pdf	Teilbarkeit (a)	Divisibility (a)	exercise-divisibility-a.pdf
+basics/divisibility/exercise-divisibility-b.de.pdf	uebung-teilbarkeit-b.pdf	Teilbarkeit: Primfaktoren, ggT und kgV (b)	Divisibility: prime factors, HCF and LCM (b)	exercise-divisibility-b.pdf
+basics/gcd-lcm/gcd-lcm.de.pdf	uebung-ggt-kgv.pdf	ggT und kgV	HCF and LCM	gcd-lcm.pdf
+basics/fractions/exercise-fractions-a.de.pdf	uebung-brueche-a.pdf	Brüche (a)	Fractions (a)	exercise-fractions-a.pdf
+basics/fractions/exercise-fractions-b.de.pdf	uebung-brueche-b.pdf	Brüche (b)	Fractions (b)	exercise-fractions-b.pdf
+basics/fractions/exercise-fractions-c.de.pdf	uebung-brueche-c.pdf	Brüche (c)	Fractions (c)	exercise-fractions-c.pdf
+basics/fraction-decimal/exercise-fraction-decimal.de.pdf	uebung-bruch-dezimalzahl.pdf	Bruch und Dezimalzahl	Fractions and decimals	exercise-fraction-decimal.pdf
+basics/percent-basics/exercise-percent-basics.de.pdf	uebung-prozente-einfach.pdf	Einfache Prozente	Simple percentages	exercise-percent-basics.pdf
+basics/ratios/exercise-ratios.de.pdf	uebung-verhaeltnisse.pdf	Verhältnisse und Maßstab	Ratio and scale	exercise-ratios.pdf
+basics/unit-conversion/exercise-unit-conversion.de.pdf	uebung-einheiten-umwandeln.pdf	Einheiten umwandeln	Converting units	exercise-unit-conversion.pdf
+basics/units-engineering-method/exercise-engineering-method.de.pdf	uebung-ingenieurmethode.pdf	Einheiten umwandeln: Ingenieurmethode	Converting units: the engineering method	exercise-engineering-method.pdf
+basics/area-volume/exercise-area-a.de.pdf	uebung-flaeche-volumen-a.pdf	Fläche und Volumen (a)	Area and volume (a)	exercise-area-a.pdf
+basics/area-volume/exercise-area-b.de.pdf	uebung-flaeche-volumen-b.pdf	Fläche und Volumen (b)	Area and volume (b)	exercise-area-b.pdf
+basics/charts-mean/exercise-charts.de.pdf	uebung-diagramme-mittelwert.pdf	Diagramme und Mittelwert	Charts and the mean	exercise-charts.pdf
+basics/word-problems/exercise-word-problems.de.pdf	uebung-sachaufgaben.pdf	Sachaufgaben	Word problems	exercise-word-problems.pdf
 
 [Lernkarten|Flashcards] Fragen vorn, Antworten hinten. Die Bögen zum Ausschneiden beidseitig drucken (lange Kante); die Faltblätter fassen die Karten eines Themas auf einer Seite zusammen.	Questions on the front, answers on the back. Print the cut-out sheets double-sided (long edge); the folding sheets put all cards of one topic on one page.
-flashcards/cut-out/flashcards-cut-out.de.pdf	lernkarten-zum-ausschneiden.pdf	Alle Lernkarten zum Ausschneiden, DIN A7	All flashcards to cut out, A7
-basics/flashcards-basics/flashcards-basics.de.pdf	lernkarten-grundlagen.pdf	Grundlagen: Einheiten und schriftliches Rechnen	Basics: units and written arithmetic
-basics/place-value-decimals/flashcards-place-value.de.pdf	lernkarten-stellenwerte.pdf	Stellenwerte und Dezimalzahlen	Place value and decimals
-basics/order-of-operations/flashcards-order-of-operations.de.pdf	lernkarten-rechenreihenfolge.pdf	Reihenfolge beim Rechnen	Order of operations
-basics/order-of-operations/flashcards-terms.de.pdf	lernkarten-begriffe.pdf	Begriffe und die Null	Terms and zero
-basics/divisibility/flashcards-divisibility.de.pdf	lernkarten-teilbarkeit.pdf	Teilbarkeit, ggT und kgV	Divisibility, HCF and LCM
-basics/fractions/flashcards-fractions.de.pdf	lernkarten-brueche.pdf	Brüche	Fractions
-basics/fraction-decimal/flashcards-fraction-decimal.de.pdf	lernkarten-bruch-dezimalzahl.pdf	Bruch und Dezimalzahl	Fractions and decimals
-basics/percent-basics/flashcards-percent-basics.de.pdf	lernkarten-prozente-einfach.pdf	Einfache Prozente	Simple percentages
-basics/ratios/flashcards-ratios.de.pdf	lernkarten-verhaeltnisse.pdf	Verhältnisse und Maßstab	Ratio and scale
-basics/units-engineering-method/flashcards-engineering-method.de.pdf	lernkarten-ingenieurmethode.pdf	Einheiten umwandeln: Ingenieurmethode	Converting units: the engineering method
-basics/area-volume/flashcards-area-volume.de.pdf	lernkarten-flaeche-volumen.pdf	Fläche und Volumen	Area and volume
-basics/charts-mean/flashcards-charts.de.pdf	lernkarten-diagramme-mittelwert.pdf	Diagramme und Mittelwert	Charts and the mean
-basics/word-problems/flashcards-word-problems.de.pdf	lernkarten-sachaufgaben.pdf	Sachaufgaben	Word problems
-basics/learning/flashcards-learning.de.pdf	lernkarten-wie-lernen-funktioniert.pdf	Wie Lernen funktioniert (nach Make It Stick), mit Lehrerkarten	How learning works (after Make It Stick), with teacher cards
+flashcards/cut-out/flashcards-cut-out.de.pdf	lernkarten-zum-ausschneiden.pdf	Alle Lernkarten zum Ausschneiden, DIN A7	All flashcards to cut out, A7	flashcards-cut-out.pdf
+basics/flashcards-basics/flashcards-basics.de.pdf	lernkarten-grundlagen.pdf	Grundlagen: Einheiten und schriftliches Rechnen	Basics: units and written arithmetic	flashcards-basics.pdf
+basics/place-value-decimals/flashcards-place-value.de.pdf	lernkarten-stellenwerte.pdf	Stellenwerte und Dezimalzahlen	Place value and decimals	flashcards-place-value.pdf
+basics/order-of-operations/flashcards-order-of-operations.de.pdf	lernkarten-rechenreihenfolge.pdf	Reihenfolge beim Rechnen	Order of operations	flashcards-order-of-operations.pdf
+basics/order-of-operations/flashcards-terms.de.pdf	lernkarten-begriffe.pdf	Begriffe und die Null	Terms and zero	flashcards-terms.pdf
+basics/divisibility/flashcards-divisibility.de.pdf	lernkarten-teilbarkeit.pdf	Teilbarkeit, ggT und kgV	Divisibility, HCF and LCM	flashcards-divisibility.pdf
+basics/fractions/flashcards-fractions.de.pdf	lernkarten-brueche.pdf	Brüche	Fractions	flashcards-fractions.pdf
+basics/fraction-decimal/flashcards-fraction-decimal.de.pdf	lernkarten-bruch-dezimalzahl.pdf	Bruch und Dezimalzahl	Fractions and decimals	flashcards-fraction-decimal.pdf
+basics/percent-basics/flashcards-percent-basics.de.pdf	lernkarten-prozente-einfach.pdf	Einfache Prozente	Simple percentages	flashcards-percent-basics.pdf
+basics/ratios/flashcards-ratios.de.pdf	lernkarten-verhaeltnisse.pdf	Verhältnisse und Maßstab	Ratio and scale	flashcards-ratios.pdf
+basics/units-engineering-method/flashcards-engineering-method.de.pdf	lernkarten-ingenieurmethode.pdf	Einheiten umwandeln: Ingenieurmethode	Converting units: the engineering method	flashcards-engineering-method.pdf
+basics/area-volume/flashcards-area-volume.de.pdf	lernkarten-flaeche-volumen.pdf	Fläche und Volumen	Area and volume	flashcards-area-volume.pdf
+basics/charts-mean/flashcards-charts.de.pdf	lernkarten-diagramme-mittelwert.pdf	Diagramme und Mittelwert	Charts and the mean	flashcards-charts.pdf
+basics/word-problems/flashcards-word-problems.de.pdf	lernkarten-sachaufgaben.pdf	Sachaufgaben	Word problems	flashcards-word-problems.pdf
+basics/learning/flashcards-learning.de.pdf	lernkarten-wie-lernen-funktioniert.pdf	Wie Lernen funktioniert (nach Make It Stick), mit Lehrerkarten	How learning works (after Make It Stick), with teacher cards	flashcards-learning.pdf
 
 [Für Eltern|For parents and guardians] Wie Kinder lernen und wie Eltern zu Hause helfen können.	How children learn, and how parents and guardians can help at home.
 teaching/parents-learning/parents-learning.de.pdf	merkblatt-eltern-wie-kinder-lernen.pdf	Wie Kinder am besten lernen – Merkblatt für Eltern	How children learn best – a guide for parents

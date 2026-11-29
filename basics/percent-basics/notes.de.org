@@ -24,6 +24,12 @@ wird über den Bruch.
 
 Noch nicht eingesetzt.
 
+* Englische Fassung
+
+Am 29.11.2026 übersetzt: =exercise-percent-basics.en.tex=, =flashcards-percent-basics.en.tex=, =percent-basics.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+
+Bewusst abweichend vom Original: Geld in TZS statt Euro (Beträge mal 100).
+
 * Herkunft
 
 Angelegt am 22.11.2026 auf Axels Wunsch, nachdem sich im schulinternen Fachcurriculum gezeigt hat,

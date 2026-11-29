@@ -35,6 +35,10 @@ Lehrerkarten nicht.
 
 Noch nicht eingesetzt.
 
+* Englische Fassung
+
+Am 29.11.2026 übersetzt: =flashcards-learning.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+
 * Herkunft
 
 Angelegt am 28.11.2026 auf Axels Wunsch. Inhalt aus Kapitel 8 des Buchs (S. 200–210 für

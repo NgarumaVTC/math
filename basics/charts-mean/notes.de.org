@@ -22,6 +22,12 @@ und Zuordnungen in Tabellen und Diagrammen). Kein Name auf den Blättern.
 
 Noch nicht eingesetzt.
 
+* Englische Fassung
+
+Am 29.11.2026 übersetzt: =charts-mean.en.tex=, =exercise-charts.en.tex=, =flashcards-charts.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+
+Bewusst abweichend vom Original: Sportarten im Balkendiagramm: Fußball, Netball, Laufen, Volleyball. Mandazi statt Brezeln; Tagestemperaturen wie in der Region Kilimanjaro.
+
 * Herkunft
 
 Angelegt am 22.11.2026 auf Axels Wunsch als Teil der weiteren Grundlagen-Merkblätter für

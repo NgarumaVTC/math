@@ -92,6 +92,12 @@ stehen. Dann laufen die Linien quer durch die Ziffern. Deshalb =step=7mm= in
 
 Noch nicht eingesetzt.
 
+* Englische Fassung
+
+Am 29.11.2026 übersetzt: =column-addition-subtraction.en.tex=, =exercise-addition-subtraction.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+
+Bewusst abweichend vom Original: Subtraktion durch Borgen (decomposition) statt Ergänzen, wie in Tanzania gelehrt; neues Hauptbeispiel 7352 − 2816, das Borgen über die Null in einem eigenen Kasten. Übung B mit Platz über jeder Rechnung für die geborgten Werte.
+
 * Herkunft
 
 Angelegt am 19.11.2026 auf Axels Wunsch: ein Merkzettel mit Tipps, etwa im Raster

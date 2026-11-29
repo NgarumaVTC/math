@@ -40,6 +40,10 @@ die alte Einheit kürzt sich weg. Es ergänzt das Kommaschieben aus
 
 Noch nicht eingesetzt.
 
+* Englische Fassung
+
+Am 29.11.2026 übersetzt: =exercise-engineering-method.en.tex=, =flashcards-engineering-method.en.tex=, =units-engineering-method.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+
 * Herkunft
 
 Angelegt am 22.11.2026 auf Axels Wunsch: Einheiten umwandeln mit der Ingenieurmethode, mit

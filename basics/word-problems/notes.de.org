@@ -22,6 +22,12 @@ erfunden.
 
 Noch nicht eingesetzt.
 
+* Englische Fassung
+
+Am 29.11.2026 übersetzt: =exercise-word-problems.en.tex=, =flashcards-word-problems.en.tex=, =word-problems.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+
+Bewusst abweichend vom Original: Schule kauft Fußbälle in TZS statt Verein in Euro; Kleinbus statt Bus; tanzanische Namen.
+
 * Herkunft
 
 Angelegt am 22.11.2026 auf Axels Wunsch als Teil der weiteren Grundlagen-Merkblätter für

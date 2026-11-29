@@ -11,13 +11,20 @@ Vorbehalte: [[file:curricula/tanzania/notes.de.org][curricula/tanzania/notes.de.
 offenen Punkte stehen dort unter „Offen“.
 
 * Englische Fassung
-** TODO Makro für Swahili inline in =lib/=
-Etwa =\sw{sehemu}= hinter dem englischen Fachwort, klein und grau. Feste Zeichenketten
-(„Aufgabe“, „Lösung“, „hier nach hinten knicken“) je Sprache an einer Stelle halten; babel
-liefert für Swahili keine Beschriftungen und keine Silbentrennung.
+** DONE Grundlagen übersetzt (29.11.2026)
+Merkblätter, Buch, Übungsblätter und Lernkarten in =basics/= als =….en.tex=, mit Swahili
+inline (=\sw{…}=, Glossar in =teaching/glossary/=). Schriftliche Verfahren, Geld und Alltag
+an Tanzania angepasst; was abweicht, steht je Ordner in =notes.de.org= unter „Englische
+Fassung“. =ids.py= prüft, dass englische Karten die deutschen IDs tragen.
+** TODO Swahili von einer Muttersprachlerin oder einem Muttersprachler prüfen lassen
+Alle =\sw{…}= und das Glossar, am besten jemand, der in Tanzania Mathematik unterrichtet.
+Besonders die Einträge mit Quelle „Vorschlag“.
+** TODO Englisch gegenlesen
+Die englischen Titel und Texte stammen von mir (Claude), britisches Englisch.
 ** TODO =make check-translations=
 Meldet jede =….en.tex=, deren =translation-of=-Commit älter ist als der letzte Commit der
-deutschen Vorlage.
+deutschen Vorlage. Bewusst abweichende Fassungen (siehe =notes.de.org=) brauchen eine
+Ausnahme oder einen Vermerk im Kopf.
 ** TODO Eltern-Merkblatt als Bearbeitung, nicht als Übersetzung
 =teaching/parents-learning/=: Englisch für „Eltern“ durchgehend „parents and guardians“
 (Swahili „wazazi na walezi“), weil viele Lernende in Ngaruma Waisen sind und bei
@@ -25,9 +32,6 @@ Verwandten oder Betreuern leben. Für VTC-Auszubildende im Text auch „anyone w
 learner at home“ (Sponsor, Mentor). Die deutsche Fassung bleibt bei „Eltern“. Im
 =translation-of=-Kopf und in =notes.de.org= vermerken, dass die Fassung bewusst abweicht.
 (Entschieden 29.11.2026.)
-** TODO Erstes Blatt übersetzen
-Vorschlag: =basics/fractions/fractions.de.tex=, weil Brüche in VETA Level I die Wochen 4–7
-füllen.
 
 * Umzug vom 29.11.2026
 ** DONE GitHub-Repo und Pages

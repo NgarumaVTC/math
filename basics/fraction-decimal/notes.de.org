@@ -22,6 +22,10 @@ Blättern.
 
 Noch nicht eingesetzt.
 
+* Englische Fassung
+
+Am 29.11.2026 übersetzt: =exercise-fraction-decimal.en.tex=, =flashcards-fraction-decimal.en.tex=, =fraction-decimal.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+
 * Herkunft
 
 Angelegt am 22.11.2026 auf Axels Wunsch als Teil der weiteren Grundlagen-Merkblätter für

@@ -46,6 +46,12 @@ ergibt für 1..500 die Zahl. Ohne Installation geht es auf =live.lean-lang.org=.
 
 Noch nicht eingesetzt.
 
+* Englische Fassung
+
+Am 29.11.2026 übersetzt: =divisibility-lean.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+
+Bewusst abweichend vom Original: Bezeichner übersetzt (ggT → hcf, kgV → lcm, primfaktoren → primeFactors …); nach dem Übersetzen nicht erneut in Lean geprüft.
+
 * Herkunft
 
 Angelegt am 29.11.2026 auf Axels Wunsch, zuerst als Haskell-Blatt (Commit =b8b4c92=). Am

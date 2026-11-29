@@ -21,7 +21,7 @@ primary school and the O-level syllabus is set out in
   translation that has fallen behind can be found. Kiswahili terms count as unchecked until
   a native speaker has read them.
 
-No English versions exist yet. The notes next to each sheet (`notes.de.org`) are German.
+All sheets in `basics/` exist in English (….en.tex), with the key terms in Kiswahili. The written methods, money (TZS) and everyday examples are adapted to Tanzania; each folder's `notes.de.org` says where. The notes themselves are German.
 
 ## Folders
 

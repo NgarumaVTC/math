@@ -56,6 +56,12 @@ Tanzania benutzt und dafür übersetzt werden soll: jeder darf es kopieren, bear
 übersetzen, muss den Namen nennen und Bearbeitungen unter derselben Lizenz weitergeben.
 Die Lizenz gilt für das Buch, nicht für das Repo — das bleibt privat.
 
+* Englische Fassung
+
+Am 29.11.2026 übersetzt: =basics-book.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+
+Bewusst abweichend vom Original: Titel „Basic Mathematics“, Swahili-Untertitel „Hisabati ya Msingi“; Impressum nennt die Anpassungen.
+
 * Herkunft
 
 Am 26.11.2026 aus den vorhandenen Merkblättern zusammengestellt, mit Claude Code. Die

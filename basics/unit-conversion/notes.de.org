@@ -55,6 +55,12 @@ nimmt die Ziffern als Liste =Ziffer/Farbe= und die Kommastelle als Anzahl Ziffer
 
 Noch nicht eingesetzt.
 
+* Englische Fassung
+
+Am 29.11.2026 übersetzt: =exercise-unit-conversion.en.tex=, =unit-conversion.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+
+Bewusst abweichend vom Original: Ohne Geld-Treppe (Euro, Cent): Die Shilling wird ohne kleinere Einheit benutzt. In der Übung ersetzen Meter und Liter die Cent-Aufgaben.
+
 * Herkunft
 
 Angelegt am 19.11.2026 auf Axels Wunsch für die Orientierungsstufe: ein Merkblatt mit

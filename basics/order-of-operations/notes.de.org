@@ -84,6 +84,12 @@ IDs sortieren lassen. Im Stapel kommt es vor K0017.
 
 Noch nicht eingesetzt.
 
+* Englische Fassung
+
+Am 29.11.2026 übersetzt: =exercise-order-of-operations-a.en.tex=, =exercise-order-of-operations-b.en.tex=, =flashcards-order-of-operations.en.tex=, =flashcards-terms.en.tex=, =order-of-operations.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+
+Bewusst abweichend vom Original: BODMAS statt KlaPuStri, mit dem Hinweis, dass D nicht vor M kommt. Potenzen „später (Form II)“ statt „ab Klasse 10“.
+
 * Herkunft
 
 Angelegt am 20.11.2026 auf Axels Wunsch: ein Merkblatt Klammer, Potenz, Punkt, Strich,

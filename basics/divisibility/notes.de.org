@@ -28,6 +28,12 @@ Euklid und Primfaktorzerlegung als Programm in Lean.
 
 Noch nicht eingesetzt.
 
+* Englische Fassung
+
+Am 29.11.2026 übersetzt: =divisibility.en.tex=, =exercise-divisibility-a.en.tex=, =exercise-divisibility-b.en.tex=, =flashcards-divisibility.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+
+Bewusst abweichend vom Original: Daladala statt Bus, Ketten aus Perlen bleiben.
+
 * Herkunft
 
 Angelegt am 22.11.2026 auf Axels Wunsch als Teil der weiteren Grundlagen-Merkblätter für
