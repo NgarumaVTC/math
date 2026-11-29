@@ -28,8 +28,10 @@ Angelegt am 22.11.2026 auf Axels Wunsch als Teil der weiteren Grundlagen-Merkbl�
 Klasse 6. Fußzeile über =lib/fusszeile.tex=.
 
 Median am 29.11.2026 ergänzt, auf Axels Wunsch, mit einem Kasten „Extra scharf“:
-Taschengeld mit einem Ausreißer (5, 6, 8, 11, 95 €; Mittelwert 25 €, Median 8 €), weil
-Einkommen für Elfjährige zu weit weg sind; als Ausblick ein Satz zu Mittelwert und Median der Bruttojahresverdienste 2025 von Vollzeitbeschäftigten
-(64 441 € und 54 066 €), aus der Pressemitteilung Nr. 113 des Statistischen Bundesamts
-vom 1. April 2026. Im Lehrplan steht der Median erst in Klasse 7–8
+Schulweg in Minuten mit einem Ausreißer (10, 12, 15, 18, 95; Mittelwert 30, Median 15).
+Die erste Fassung nahm Taschengeld (5, 6, 8, 11, 95 €) und dazu als Ausblick die
+Einkommen in Deutschland (Mittelwert und Median der Bruttojahresverdienste 2025). Am
+29.11.2026 auf Axels Wunsch ersetzt: Das Merkblatt soll auch in Tanzania taugen, wo
+Taschengeld deutscher Kinder leicht über dem Verdienst der Eltern liegt; der Schulweg
+ist dort wie hier vertraut und braucht kein Geld. Die Einkommen sind ganz entfallen. Im Lehrplan steht der Median erst in Klasse 7–8
 (=curricula/overview-grade1-abitur/=), darum die Chili nur am Kasten.
