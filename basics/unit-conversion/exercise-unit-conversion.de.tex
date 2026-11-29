@@ -1,0 +1,102 @@
+% Übungsblatt zum Merkblatt einheiten-umwandeln: das Komma wandert.
+%
+% Drei Aufgaben: A nach rechts (in die kleinere Einheit), B nach links (in die größere),
+% C als Zugabe „richtig oder falsch“ zu Nullen weglassen, zwei Einheiten und Zeit.
+% A und B mischen absichtlich ganze Zahlen (unsichtbares Komma) und Zahlen, bei denen
+% Nullen ergänzt werden müssen. Andere Zahlen als auf dem Merkblatt, damit nichts
+% abgeschrieben wird.
+%
+% Aufgaben links, Lösungen rechts hinter der senkrechten Knickkante (arbeitsblatt.tex),
+% mit 5-mm-Raster. Kein Name auf dem Blatt.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+
+% Lücke zum Hineinschreiben.
+\newcommand{\luecke}{\rule[-0.6ex]{20mm}{0.4pt}}
+
+% Kästchen zum Ankreuzen.
+\newcommand{\kreuz}{\raisebox{-0.8mm}{\tikz\draw[akzent,line width=0.7pt,rounded corners=0.4mm] (0,0) rectangle (4mm,4mm);}}
+
+% Vier Zeilen zu je zwei Umwandlungen. Spaltenbreiten: 2 · 50 mm + 2\tabcolsep
+% (≈ 4,2 mm) passen in die 107 mm hinter dem Einzug der Aufgabe.
+\newcommand{\umwandeln}[8]{%
+  \renewcommand{\arraystretch}{2.4}%
+  \begin{tabular}{@{}p{50mm}p{50mm}@{}}
+    a) \enspace #1 & b) \enspace #2 \\
+    c) \enspace #3 & d) \enspace #4 \\
+    e) \enspace #5 & f) \enspace #6 \\
+    g) \enspace #7 & h) \enspace #8 \\
+  \end{tabular}}
+
+\begin{document}
+
+\blattkopf{Einheiten umwandeln}{Übung --- das Komma wandert}
+\zeitplan{nach rechts/10 min, nach links/10 min, richtig oder falsch/Zugabe}
+
+\merkkasten{%
+  \textbf{In die kleinere Einheit:} mal --- das Komma rückt nach \textbf{rechts}.\\[1mm]
+  \textbf{In die größere Einheit:} durch --- das Komma rückt nach \textbf{links}.\\[1mm]
+  So viele Stellen, wie die Umrechnungszahl Nullen hat. Fehlt ein Platz: eine \textbf{0}
+  ergänzen. Ganze Zahlen haben ein \textbf{unsichtbares Komma} am Ende.}
+
+\aufgabe{A}{\textbf{Nach rechts.} Wandle in die Einheit hinter der Lücke um.\par
+  \umwandeln{$3{,}5$ km $=$ \luecke\ m}{$4$ m $=$ \luecke\ cm}
+            {$0{,}7$ kg $=$ \luecke\ g}{$2{,}05$ m $=$ \luecke\ cm}
+            {$1{,}2$ t $=$ \luecke\ kg}{$6$ € $=$ \luecke\ ct}
+            {$0{,}25$ l $=$ \luecke\ ml}{$3{,}4$ cm $=$ \luecke\ mm}}{0}{%
+  \textbf{A)}\\
+  a) $3500$ m \quad b) $400$ cm\\
+  c) $700$ g \quad d) $205$ cm\\
+  e) $1200$ kg \quad f) $600$ ct\\
+  g) $250$ ml \quad h) $34$ mm\\[1mm]
+  {\color{grauton}b) und f): unsichtbares Komma. a), c), e), g): Nullen ergänzt.}}
+
+\vspace{4mm}
+\aufgabe{B}{\textbf{Nach links.} Wandle in die Einheit hinter der Lücke um.\par
+  \umwandeln{$750$ m $=$ \luecke\ km}{$45$ g $=$ \luecke\ kg}
+            {$8$ g $=$ \luecke\ kg}{$1500$ kg $=$ \luecke\ t}
+            {$305$ ct $=$ \luecke\ €}{$60$ cm $=$ \luecke\ m}
+            {$2500$ ml $=$ \luecke\ l}{$9$ mm $=$ \luecke\ cm}}{0}{%
+  \textbf{B)}\\
+  a) $0{,}75$ km \quad b) $0{,}045$ kg\\
+  c) $0{,}008$ kg \quad d) $1{,}5$ t\\
+  e) $3{,}05$ € \quad f) $0{,}6$ m\\
+  g) $2{,}5$ l \quad h) $0{,}9$ cm\\[1mm]
+  {\color{grauton}Vor dem Komma steht immer etwas, mindestens eine $0$.}}
+
+\vspace{2mm}
+\sollbruchstelle
+\vspace{2mm}
+
+\aufgabe{C}{\textbf{Richtig oder falsch?} Kreuze an. Wenn es falsch ist, schreib es
+  richtig daneben.\par\vspace{1mm}
+  \renewcommand{\arraystretch}{2.4}%
+  \begin{tabular}{@{}p{44mm}p{11mm}p{11mm}p{28mm}@{}}
+    & \small richtig & \small falsch & \\
+    a) \enspace $4{,}500$ kg $= 4{,}5$ kg  & \kreuz & \kreuz & \\
+    b) \enspace $3{,}060$ m $= 3{,}6$ m    & \kreuz & \kreuz & \\
+    c) \enspace $2$ kg $50$ g $= 2050$ g   & \kreuz & \kreuz & \\
+    d) \enspace $1$ km $5$ m $= 1{,}5$ km  & \kreuz & \kreuz & \\
+    e) \enspace $0{,}08$ € $= 8$ ct        & \kreuz & \kreuz & \\
+    f) \enspace $120$ min $= 1{,}2$ h      & \kreuz & \kreuz & \\
+  \end{tabular}}{0}{%
+  \textbf{C)}\\
+  a) richtig: Nullen hinten hinter dem Komma dürfen weg.\\
+  b) falsch: $3{,}06$ m. Die $0$ zwischen Komma und $6$ hält den Platz.\\
+  c) richtig: $50$ g sind $050$ g.\\
+  d) falsch: $1{,}005$ km, denn $5$ m sind $0{,}005$ km.\\
+  e) richtig.\\
+  f) falsch: $120$ min $= 2$ h. Zeit rechnet mit $60$.}
+
+\end{document}

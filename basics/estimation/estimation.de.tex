@@ -1,0 +1,85 @@
+% Stundenblatt: der Überschlag als eigenes Thema, für sich eingeführt.
+%
+% Drei Aufgaben in der Reihenfolge der Teilschritte: A nur runden, B mit runden Zahlen
+% malnehmen, C ein Ergebnis mit dem Überschlag prüfen, ohne genau zu rechnen. Nur
+% Malaufgaben, weil das Blatt an schriftlich-mal anschließt. Die Rundungsregel ist
+% bewusst eine einzige: auf die vorderste Stelle.
+%
+% Aufgaben links, Lösungen rechts hinter der senkrechten Knickkante (arbeitsblatt.tex),
+% mit 5-mm-Raster. Kein Name auf dem Blatt. Hintergrund in notes.de.org.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+
+% Eine Schreiblücke der Breite #1.
+\newcommand{\luecke}[1]{\rule[-0.5ex]{#1}{0.4pt}}
+% Eine Zeile aus Aufgabe B: Marke, Aufgabe, vorbereiteter Überschlag.
+\newcommand{\ueberschlagzeile}[2]{%
+  \makebox[6mm][l]{#1}\makebox[24mm][l]{$#2$}%
+  Ü \ \luecke{15mm} $\cdot$ \luecke{15mm} $=$ \luecke{24mm}\par\vspace{6mm}}
+% Eine Zeile aus Aufgabe C: Marke, Aufgabe, drei Ergebnisse zur Wahl.
+\newcommand{\wahlzeile}[5]{%
+  \makebox[6mm][l]{#1}\makebox[28mm][l]{$#2$}%
+  \makebox[20mm][c]{$#3$}\makebox[20mm][c]{$#4$}\makebox[20mm][c]{$#5$}\par
+  \vspace{2mm}\hspace*{6mm}Ü \ \luecke{50mm}\par\vspace{5mm}}
+
+\begin{document}
+
+\blattkopf{Überschlagen}{ungefähr rechnen --- damit du merkst, ob dein Ergebnis stimmen kann}
+\zeitplan{Runden/5 min, Überschlagen/10 min, Kann das stimmen?/5 min}
+
+\merkkasten{%
+  Ein \textbf{Überschlag} ist eine grobe Rechnung mit runden Zahlen. Man schreibt ein
+  \textbf{Ü} davor.\\[1.5mm]
+  \textbf{1. Runden, auf die vorderste Stelle.} Schau auf die Ziffer dahinter: Bei
+  \textbf{5 oder mehr} wird aufgerundet, sonst abgerundet.\quad
+  $486 \to 500$, \enspace $35 \to 40$\\[1.5mm]
+  \textbf{2. Vordere Ziffern malnehmen, Nullen anhängen.}\\
+  Ü~$500 \cdot 40$: \enspace $5 \cdot 4 = 20$, dazu die \textbf{drei} Nullen: \enspace $20000$\\[1.5mm]
+  \textbf{3. Vergleichen.} Das genaue Ergebnis muss in der Nähe liegen:
+  $486 \cdot 35 = 17010$ passt.}
+
+\aufgabe{A}{\textbf{Runden.} Runde auf die vorderste Stelle.\par\vspace{5mm}
+  \begin{tabular}{@{}l@{\ }l@{\hspace{7mm}}l@{\ }l@{\hspace{7mm}}l@{\ }l@{}}
+    a) $47 \to$ & \luecke{13mm} & b) $82 \to$ & \luecke{13mm} & c) $315 \to$ & \luecke{13mm}\\[6mm]
+    d) $768 \to$ & \luecke{13mm} & e) $4260 \to$ & \luecke{13mm} & f) $1950 \to$ & \luecke{13mm}
+  \end{tabular}\par\vspace{3mm}}{0}{\raggedright
+  \textbf{A)}\\
+  a) $50$ \quad b) $80$ \quad c) $300$\\
+  d) $800$ \quad e) $4000$ \quad f) $2000$\\
+  {\color{grauton}Bei f) entscheidet die 9: aus $1950$ wird $2000$.}}
+
+\aufgabe{B}{\textbf{Überschlagen.} Runde beide Zahlen und rechne mit den runden
+  Zahlen.\par\vspace{5mm}
+  \ueberschlagzeile{a)}{312 \cdot 48}
+  \ueberschlagzeile{b)}{689 \cdot 21}
+  \ueberschlagzeile{c)}{58 \cdot 73}
+  \ueberschlagzeile{d)}{4120 \cdot 19}}{0}{\raggedright
+  \textbf{B)}\\
+  a) Ü $300 \cdot 50 = 15000$\\
+  b) Ü $700 \cdot 20 = 14000$\\
+  c) Ü $60 \cdot 70 = 4200$\\
+  d) Ü $4000 \cdot 20 = 80000$}
+
+\aufgabe{C}{\textbf{Kann das stimmen?} Nur eines der drei Ergebnisse ist richtig. Rechne
+  nicht genau: Mach den Überschlag und kreise das passende Ergebnis ein.\par\vspace{5mm}
+  \wahlzeile{a)}{392 \cdot 51}{1999}{19992}{199920}
+  \wahlzeile{b)}{618 \cdot 29}{1792}{17922}{179220}
+  \wahlzeile{c)}{4{,}9 \cdot 2{,}1}{1{,}029}{10{,}29}{102{,}9}}{0}{\raggedright
+  \textbf{C)}\\
+  a) Ü $400 \cdot 50 = 20000$,\\ also $19992$\\[1mm]
+  b) Ü $600 \cdot 30 = 18000$,\\ also $17922$\\[1mm]
+  c) Ü $5 \cdot 2 = 10$,\\ also $10{,}29$\\
+  {\color{grauton}Der Überschlag findet auch ein falsches Komma.}}
+
+\end{document}

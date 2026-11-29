@@ -1,0 +1,86 @@
+% Lernkarten zu den Brüchen. Faltblatt: Fragen links, Antworten rechts, zwei Abhakspalten
+% „Schüler 1“ und „Schüler 2“, kein Name. Jede Frage trägt ihren Kontext.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\kartenluft
+\renewcommand{\arraystretch}{1.7}
+
+\begin{document}
+
+{\color{akzent}\LARGE\bfseries Lernkarten: Brüche}\par\vspace{1mm}
+{\small Vorlage zum Abschreiben: Frage auf die Vorderseite, Antwort auf die Rückseite,
+ID und Klasse klein in eine Ecke der Vorderseite.
+Was hinter \textbf{\color{akzent}Zusatz} steht, kann mit auf die Karte, muss aber
+nicht.}\par\vspace{3mm}
+
+\begin{karten}
+
+\thema{Grundbegriffe und Umformen}
+
+\karte{K0109}{6}{Bruch: Was sagen Zähler und Nenner?}{%
+  \textbf{Nenner}: in wie viele gleiche Teile das Ganze geteilt ist.\newline \textbf{Zähler}: wie viele Teile ich nehme.\zusatz{Zaunkönig über Nest: Zähler oben, Nenner unten.}}
+
+\karte{K0110}{6}{Bruch: Was bedeutet \textbf{Erweitern}?}{%
+  Zähler und Nenner mit \textbf{derselben} Zahl malnehmen.\newline $\dfrac{2}{3} = \dfrac{8}{12}$\zusatz{Der Wert bleibt gleich.}}
+
+\karte{K0111}{6}{Bruch: Was bedeutet \textbf{Kürzen}?}{%
+  Zähler und Nenner durch \textbf{dieselbe} Zahl teilen.\newline $\dfrac{18}{24} = \dfrac{3}{4}$\zusatz{Mit dem ggT geht es in einem Schritt.}}
+
+\karte{K0112}{6}{Bruch kürzen: Darf ich in $\dfrac{2 + 5}{2}$ die 2 wegkürzen?}{%
+  \textbf{Nein.} Kürzen geht nur bei Mal: $\dfrac{2 + 5}{2} = \dfrac{7}{2}$.\zusatz{Bei $\dfrac{2 \cdot 5}{2} = 5$ darf die 2 weg, sie ist Faktor.}}
+
+\karte{K0113}{6}{Was ist eine \textbf{gemischte Zahl}?}{%
+  Ganze und ein Bruch: $2\dfrac{3}{4} = 2 + \dfrac{3}{4}$}
+
+\karte{K0114}{6}{Wie wird aus einer gemischten Zahl ein Bruch?}{%
+  \textbf{Ganze mal Nenner, plus Zähler}; der Nenner bleibt.\newline $2\dfrac{3}{4} = \dfrac{2 \cdot 4 + 3}{4} = \dfrac{11}{4}$}
+
+\karte{K0115}{6}{Wie wird aus einem Bruch wie $\dfrac{17}{5}$ eine gemischte Zahl?}{%
+  Zähler durch Nenner; der Rest wird der neue Zähler.\newline $17 : 5 = 3$ Rest $2$, also $3\dfrac{2}{5}$}
+
+\karte{K0116}{6}{Wie vergleiche ich zwei Brüche?}{%
+  Auf \textbf{denselben Nenner} bringen, dann die Zähler vergleichen.\newline $\dfrac{3}{4} = \dfrac{9}{12} < \dfrac{10}{12} = \dfrac{5}{6}$}
+
+\karte{K0117}{6}{Was ist der \textbf{Hauptnenner} zweier Brüche?}{%
+  Das \textbf{kgV} der Nenner.\newline $\dfrac{1}{4}$ und $\dfrac{1}{6}$: Hauptnenner 12}
+
+\thema{Rechnen}
+
+\karte{K0118}{6}{Brüche plus und minus mit \textbf{gleichem} Nenner?}{%
+  Zähler rechnen, \textbf{Nenner bleibt}.\newline $\dfrac{2}{7} + \dfrac{3}{7} = \dfrac{5}{7}$}
+
+\karte{K0119}{6}{Brüche plus und minus mit \textbf{verschiedenen} Nennern?}{%
+  Erst auf den \textbf{Hauptnenner} erweitern, dann Zähler rechnen.\newline $\dfrac{1}{4} + \dfrac{1}{6} = \dfrac{3}{12} + \dfrac{2}{12} = \dfrac{5}{12}$}
+
+\karte{K0120}{6}{Brüche: $\dfrac{1}{2} + \dfrac{1}{3} = \;?$}{%
+  $\dfrac{3}{6} + \dfrac{2}{6} = \mathbf{\dfrac{5}{6}}$ \quad nicht $\dfrac{2}{5}$\zusatz{Nenner werden nie zusammengezählt.}}
+
+\karte{K0121}{6}{Wie nehme ich zwei Brüche mal?}{%
+  \textbf{Zähler mal Zähler, Nenner mal Nenner.}\newline $\dfrac{2}{3} \cdot \dfrac{3}{4} = \dfrac{6}{12} = \dfrac{1}{2}$\zusatz{Kein Hauptnenner nötig. Vorher kürzen spart Arbeit.}}
+
+\karte{K0122}{6}{Ganze Zahl mal Bruch: $3 \cdot \dfrac{1}{5} = \;?$}{%
+  $\mathbf{\dfrac{3}{5}}$ \quad nicht $\dfrac{3}{15}$\zusatz{Die 3 ist $\dfrac{3}{1}$, sie geht nur in den Zähler.}}
+
+\karte{K0123}{6}{Bruch: Was ist der \textbf{Kehrwert}?}{%
+  Zähler und Nenner getauscht.\newline Kehrwert von $\dfrac{2}{5}$ ist $\dfrac{5}{2}$, von $4$ ist $\dfrac{1}{4}$.}
+
+\karte{K0124}{6}{Wie teile ich durch einen Bruch?}{%
+  \textbf{Mal dem Kehrwert.}\newline $\dfrac{3}{4} : \dfrac{2}{5} = \dfrac{3}{4} \cdot \dfrac{5}{2} = \dfrac{15}{8} = 1\dfrac{7}{8}$}
+
+\karte{K0125}{6}{Wie teile ich einen Bruch durch eine ganze Zahl?}{%
+  Die Zahl als Kehrwert malnehmen.\newline $\dfrac{2}{3} : 4 = \dfrac{2}{3} \cdot \dfrac{1}{4} = \dfrac{1}{6}$}
+
+\karte{K0126}{6}{Gemischte Zahlen plus und minus --- wie?}{%
+  \textbf{Ganze und Brüche getrennt} rechnen.\newline $2\dfrac{1}{2} + 1\dfrac{1}{3} = 3\dfrac{5}{6}$\zusatz{Reicht der Bruch beim Minus nicht, erst in einen Bruch umwandeln.}}
+
+\karte{K0127}{6}{Gemischte Zahlen mal und geteilt --- wie?}{%
+  Erst in einen \textbf{Bruch umwandeln}.\newline $1\dfrac{1}{2} \cdot \dfrac{2}{3} = \dfrac{3}{2} \cdot \dfrac{2}{3} = 1$}
+
+\karte{K0128}{6}{Brüche: Bei welchen Rechenarten brauche ich einen Hauptnenner?}{%
+  Nur bei \textbf{Plus und Minus}. Bei Mal und Geteilt nicht.}
+
+\end{karten}
+
+\end{document}

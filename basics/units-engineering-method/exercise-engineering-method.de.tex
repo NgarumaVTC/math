@@ -1,0 +1,88 @@
+% Übungsblatt zur Ingenieurmethode: die passende 1 wählen, mit ihr umrechnen, als Zugabe
+% Prozent. Andere Zahlen als auf dem Merkblatt. Aufgaben links, Lösungen
+% hinter der Knickkante, 5-mm-Raster. Kein Name auf dem Blatt.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{eins}{HTML}{2E7D32}
+
+\input{arbeitsblatt}
+
+% Einheit, weggekürzte Einheit (Strich mit TikZ, das Paket cancel zieht line10 herein).
+\newcommand{\e}[1]{\,\text{#1}}
+\newcommand{\streich}[1]{\tikz[baseline=(s.base)]{\node[inner sep=0.3pt] (s) {#1};
+  \draw[warnung,line width=0.7pt] (s.south west) -- (s.north east);}}
+\newcommand{\weg}[1]{\,\streich{#1}}
+\newcommand{\eins}[2]{\textcolor{eins}{\dfrac{#1}{#2}}}
+\newcommand{\paar}[4]{%
+  \makebox[52mm][l]{\textbf{\color{akzent}#1}\enspace #2}%
+  \makebox[52mm][l]{\textbf{\color{akzent}#3}\enspace #4}\par\vspace{3mm}}
+
+\begin{document}
+
+\blattkopf{Einheiten umwandeln: Ingenieurmethode}{Übung --- mit der verkleideten 1}
+\zeitplan{die passende 1/10 min, umrechnen/20 min, Prozent/Zugabe}
+
+\merkkasten{%
+  \textbf{Mit 1 malnehmen ändert nichts.} Die 1 darf verkleidet sein:
+  $\eins{1000\e{g}}{1\e{kg}}$\\[1mm]
+  Die \textbf{alte} Einheit kommt nach \textbf{unten}, die \textbf{neue} nach
+  \textbf{oben}. Dann fällt die alte weg.}
+
+\aufgabe{A}{\textbf{Welche 1 brauchst du?} Schreib nur den Bruch hin, noch nicht
+  rechnen.\par\vspace{3mm}
+  \paar{a)}{3 kg in g}{b)}{2000 m in km}
+  \vspace{6mm}
+  \paar{c)}{5 m in cm}{d)}{120 min in h}
+  \vspace{6mm}
+  \paar{e)}{4 t in kg}{f)}{250 g in kg}
+  \vspace{6mm}}{0}{\raggedright
+  \textbf{A)}\\[1mm]
+  a) $\dfrac{1000\e{g}}{1\e{kg}}$ \quad b) $\dfrac{1\e{km}}{1000\e{m}}$\\[2mm]
+  c) $\dfrac{100\e{cm}}{1\e{m}}$ \quad d) $\dfrac{1\e{h}}{60\e{min}}$\\[2mm]
+  e) $\dfrac{1000\e{kg}}{1\e{t}}$ \quad f) $\dfrac{1\e{kg}}{1000\e{g}}$}
+
+\vspace{2mm}
+\aufgabe{B}{\textbf{Rechne um.} Schreib die 1 hin und streich die alte Einheit oben und
+  unten durch. Bei e) und f) brauchst du zwei Einsen.\par\vspace{3mm}
+  \paar{a)}{3,5 kg in g}{b)}{450 cm in m}
+  \vspace{15mm}
+  \paar{c)}{2,4 t in kg}{d)}{150 min in h}
+  \vspace{15mm}
+  \paar{e)}{6 km in cm}{f)}{2 h in s}
+  \vspace{13mm}}{0}{\raggedright
+  \textbf{B)}\\[1mm]
+  a) $3{,}5\weg{kg} \cdot \dfrac{1000\e{g}}{1\weg{kg}} = 3500\e{g}$\\[2mm]
+  b) $450\weg{cm} \cdot \dfrac{1\e{m}}{100\weg{cm}} = 4{,}5\e{m}$\\[2mm]
+  c) $2{,}4\weg{t} \cdot \dfrac{1000\e{kg}}{1\weg{t}} = 2400\e{kg}$\\[2mm]
+  d) $150\weg{min} \cdot \dfrac{1\e{h}}{60\weg{min}} = 2{,}5\e{h}$\\[2mm]
+  e) $6\weg{km} \cdot \dfrac{1000\weg{m}}{1\weg{km}} \cdot \dfrac{100\e{cm}}{1\weg{m}}$\\
+  $= 600\,000\e{cm}$\\[2mm]
+  f) $2\weg{h} \cdot \dfrac{60\weg{min}}{1\weg{h}} \cdot \dfrac{60\e{s}}{1\weg{min}}$\\
+  $= 7200\e{s}$}
+
+\sollbruchstelle
+\vspace{2mm}
+
+\aufgabe{C}{\textbf{Mit Prozent.} Auch $1 = 100\,\%$ ist eine verkleidete 1.
+  \par\vspace{3mm}
+  \paar{a)}{$\dfrac{1}{2}$ in Prozent}{b)}{$0{,}35$ in Prozent}
+  \vspace{7mm}
+  \paar{c)}{$\dfrac{3}{5}$ in Prozent}{d)}{$60\,\%$ als Dezimalzahl}
+  \vspace{7mm}}{0}{\raggedright
+  \textbf{C)}\\[1mm]
+  a) $\dfrac{1}{2} \cdot 100\,\% = 50\,\%$\\[1mm]
+  b) $0{,}35 \cdot 100\,\% = 35\,\%$\\[1mm]
+  c) $\dfrac{3}{5} \cdot 100\,\% = 60\,\%$\\[1mm]
+  d) $60\,\streich{\%} \cdot \dfrac{1}{100\,\streich{\%}} = 0{,}6$}
+
+\end{document}

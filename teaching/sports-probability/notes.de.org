@@ -1,0 +1,77 @@
+#+title: Stochastik im Sport — Forschungslage
+#+author: Axel Ramge
+
+Lesespuren, kein Bestand: Was es an Forschung zu Wahrscheinlichkeit im Sport gibt, und wo
+sie für die Nachhilfe brauchbar ist. Entstanden aus der Frage, ob Mannschaften mit
+Verzweiflungswürfen zu spät anfangen.
+
+* Zu konservativ — ein gemessenes Phänomen
+
+Die Vermutung, Mannschaften gingen zu spät ins Risiko, ist keine Stammtischweisheit,
+sondern mehrfach quantifiziert.
+
+- *Asness & Brown (2018)*, /Pulling the Goalie/. Im Eishockey wäre es bei einem Tor
+  Rückstand optimal, den Torwart bei *5:40* vor Schluss herauszunehmen, bei zwei Toren bei
+  *11:40*. Tatsächlich tun Trainer es bei 1:00 bis 1:30 — also rund vier beziehungsweise
+  zehn Minuten zu spät.
+- *Beaudoin & Swartz (2010)*, /Strategies for Pulling the Goalie/, The American
+  Statistician 64(3). Unabhängig davon: Unter allen untersuchten Strategien ist die
+  gängige Praxis *die schlechteste*. Fazit wörtlich: „NHL coaches are too conservative."
+- *Romer (2006)*, /Do Firms Maximize?/, Journal of Political Economy 114(2). American
+  Football, vierter Versuch: In 1068 Fällen, in denen Weiterspielen besser gewesen wäre,
+  kickten die Teams *959 Mal*.
+- *Skinner (2012)*, /The Problem of Shot Selection in Basketball/, PLoS ONE 7(1). Die
+  Wurfwahl ausdrücklich als Optimal-Stopping-Problem, mit sinkender Schwelle bei
+  ablaufender Wurfuhr. Spieler werfen früh in der Wurfuhr nur *halb so oft wie optimal* —
+  „overly reluctant to shoot".
+
+Gegenstimme, damit es nicht einseitig steht: *Goldman & Rao (2011)*, MIT Sloan Sports
+Analytics Conference, finden die Spieler ungefähr richtig kalibriert. Einig ist sich die
+Literatur also nicht.
+
+* Für Handball gibt es das nicht
+
+Keine Arbeit gefunden, die den letzten Angriff als Optimal-Stopping-Problem behandelt.
+Vorhanden ist Deskriptives: zum 7-gegen-6 mit leerem Tor etwa, dass über 73 % der Einsätze
+in der zweiten Halbzeit liegen, konzentriert auf die letzten fünf Minuten und meist erst
+bei vier Toren Rückstand — und dass *55,6 % der befragten Trainer die Option selten oder
+nie nutzen, 33,3 % sie nie trainieren*.
+
+Das ist starkes Indiz für dieselbe Zurückhaltung wie oben, aber niemand hat den optimalen
+Zeitpunkt ausgerechnet. Eine echte Lücke, und damit ein Promotionsthema.
+
+* Abschlussarbeiten
+
+- *Jan Kaucic (2018)*, /Torerfolg im Spitzenhandball/, Masterarbeit, Karl-Franzens-Universität
+  Graz. Die Quelle für die Toranteile nach Position, Champions League gegen Handball Liga
+  Austria. Direkt einschlägig für
+  handball-spielzug (nicht öffentlich).
+- *Sandra Senner (2009)*, /Modellierung und Simulation des Abwehrverhaltens im
+  Hallenhandball/, Dissertation, Universität Augsburg.
+- *Fabian Wunderlich*, /Sports forecasting/, Dissertation, Deutsche Sporthochschule Köln.
+
+Die deutsche Adresse für Sportstatistik ist die Gruppe von *Andreas Groll* an der TU
+Dortmund; von dort kommt unter anderem eine Vorhersage der Handball-WM 2019. Als
+Fachgemeinschaft die dvs-Sektion Sportinformatik, Tagung alle zwei Jahre.
+
+* Direkt für die Nachhilfe brauchbar
+
+*Christmann & Christmann (2020)*, /Stochastische Methoden im Basketball/, in
+[[https://www.stochastik-in-der-schule.de/][Stochastik in der Schule]] 40(3), S. 10–21.
+Frei, deutsch, ausdrücklich als Anwendungsfeld für den Schulunterricht geschrieben — mit
+dem Satz, um den es hier geht: dass bei knappem Spielstand kurz vor Schluss die richtige
+Taktik besonders zählt.
+
+Die Zeitschrift insgesamt ist das richtige Register für dieses Repo.
+
+* Was daraus im Repo steckt
+
+Der Gedanke, dass ein Pass etwas kostet und dass sich Werfen gegen Weiterspielen rechnen
+lässt, ist in handball-spielzug (nicht öffentlich)
+eingebaut — dort als Zugabe D, mit dem Ergebnis, dass der Rückpass die Torchance senkt.
+
+* Herkunft
+
+Eigene Recherche, 03.10.2026, aus der Frage nach Verzweiflungswürfen in den letzten
+Spielminuten. Alle genannten Arbeiten wurden an der Quelle geprüft, soweit sie frei
+zugänglich waren; was nur über Suchtreffer belegt war, steht hier nicht.

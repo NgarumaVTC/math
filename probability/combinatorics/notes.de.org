@@ -1,0 +1,364 @@
+#+title: Kombinatorik — Herleitung und Lehreraufgaben
+#+author: Axel Ramge
+# \cdots in einer Überschrift bricht hyperrefs Lesezeichen ab („Improper alphabetic
+# constant“); im Lesezeichen stehen darum drei Punkte. Gebaut wird mit lualatex (Makefile):
+# ohne inputenc/fontenc nimmt es Latin Modern als OpenType, mit —, „ und …; die Formeln in
+# Latin Modern Math.
+#+LATEX_COMPILER: lualatex
+#+LATEX_HEADER: \usepackage{unicode-math}
+#+LATEX_HEADER: \setmathfont{Latin Modern Math}
+#+LATEX_HEADER: \pdfstringdefDisableCommands{\def\cdots{...}}
+
+Material für mich, nicht für die Schülerin. Das
+[[file:../lehrerheft/notiz.org][Lehrerheft]] führt im Abschnitt /Woher der
+Binomialkoeffizient kommt/ die Pfadzählung \(1, 3, 3, 1\) vor und schreibt dann
+\(\binom{n}{k} = \frac{n!}{k!\,(n-k)!}\) hin — ohne diese Formel herzuleiten. Genau
+dort fehlt die Kombinatorik. Diese Notiz schließt die Lücke und endet an der Stelle, an
+der das Heft anfängt.
+
+Die Herleitung ist durchgerechnet, die Aufgaben am Ende sind es *nicht*: sie stehen hier
+ohne Lösungen, damit sie sich rechnen lassen und nicht nur lesen.
+
+* Ein Prinzip, zwei Fragen
+
+Der Fehler fast aller Schulbücher ist, drei Begriffe als drei Arten vorzustellen —
+Permutation, Variation, Kombination. Dann merkt man sich drei Formeln, und die
+eigentliche Aufgabe wird „welche von dreien?". Tatsächlich gibt es *ein* Prinzip und
+*eine* neue Idee.
+
+Das Prinzip ist die *Produktregel*: wird in \(k\) Stufen gewählt und hat Stufe \(i\)
+genau \(n_i\) Möglichkeiten, so gibt es \(n_1 \cdot n_2 \cdots n_k\) Ergebnisse. Das ist
+die Zahl der Blätter eines Baumdiagramms — also etwas, das die Schülerin aus der
+Wahrscheinlichkeitsrechnung schon kennt. Mehr wird nicht vorausgesetzt.
+
+Die eine neue Idee ist *Dividieren durch das Mehrfachzählen*. Alles Ungeordnete entsteht
+daraus, dass zuerst geordnet gezählt und dann herausgeteilt wird, was dabei zu oft
+erwischt wurde.
+
+Und die zwei Fragen an jede Aufgabe:
+
+1. *Kommt es auf die Reihenfolge an?* Probe: zwei Elemente tauschen — neues Ergebnis
+   oder dasselbe?
+2. *Darf sich etwas wiederholen?* Gleichbedeutend mit: wird zurückgelegt?
+
+Die Vierfeldertabelle, die sich aus diesen zwei Fragen ergibt, steht weiter unten und
+*absichtlich erst dort*. Vier Zellen am Anfang erzeugen genau die Frage „in welche Zelle
+gehört das?", und das ist die Frage, bei der man sich verrechnet. Erst herleiten, dann
+ordnen.
+
+* Die Herleitung in fünf Stufen
+
+Durchgehend dasselbe Beispiel, damit sichtbar bleibt, dass es eine Kette ist und keine
+Sammlung: fünf Spielerinnen \(A, B, C, D, E\).
+
+** Stufe 1 — mit Zurücklegen, geordnet: \(n^k\)
+
+Dreimal hintereinander wird eine Werferin bestimmt, Mehrfachnennung erlaubt. Jede der
+drei Stufen hat dieselben fünf Möglichkeiten:
+\(5 \cdot 5 \cdot 5 = 5^3 = 125\).
+
+Reine Produktregel, kein neuer Gedanke. Allgemein \(n^k\) — und man beachte, welche Zahl
+oben steht: \(k\) *Stufen* mit je \(n\) *Möglichkeiten*. Die Verwechslung von \(n^k\) und
+\(k^n\) ist der häufigste Fehler dieser Stufe; dagegen hilft nur, die Stufen zu zählen
+und nicht die Formel zu erinnern.
+
+** Stufe 2 — ohne Zurücklegen, geordnet: \(\frac{n!}{(n-k)!}\)
+
+Dieselbe Frage, aber jede Spielerin wirft höchstens einmal. Der Vorrat schrumpft:
+\(5 \cdot 4 \cdot 3 = 60\).
+
+Hier kommt die Fakultät ins Spiel, und zwar *nur als Schreibabkürzung*. Um das Produkt
+mit Fakultäten zu schreiben, ergänzt man die fehlenden Faktoren und teilt sie wieder weg:
+\[
+  5 \cdot 4 \cdot 3 \;=\; \frac{5 \cdot 4 \cdot 3 \cdot 2 \cdot 1}{2 \cdot 1}
+  \;=\; \frac{5!}{2!} \;=\; \frac{5!}{(5-3)!}.
+\]
+Allgemein \(\frac{n!}{(n-k)!}\). Das ist keine neue Formel, sondern dieselbe Zeile
+zweimal geschrieben. Wer das Produkt ausschreibt, braucht sich nichts zu merken.
+
+** Stufe 3 — Permutation: \(n!\)
+
+Alle fünf werfen, die Reihenfolge wird festgelegt: \(5! = 120\).
+
+Das ist der Randfall \(k = n\) von Stufe 2 und *keine eigene Art*. Hier liegt mein
+einziger bewusster Bruch mit den üblichen Darstellungen: Permutationen gehören nicht an
+den Anfang, sondern hierhin. Wer mit \(n!\) beginnt, hat anschließend eine Spezies und
+einen Trick; wer bei Stufe 2 beginnt, macht hier bloß eine Beobachtung — es bleibt nichts
+liegen, also \((n-n)! = 0! = 1\).
+
+Nebenbei fällt dabei \(0! = 1\) als Notwendigkeit an und nicht als Willkür. Aus
+\(n! = n \cdot (n-1)!\) folgt für \(n = 1\) zwingend \(0! = 1\), und inhaltlich: es gibt
+genau *eine* Art, nichts anzuordnen.
+
+** Stufe 4 — ohne Zurücklegen, ungeordnet: der Binomialkoeffizient
+
+Jetzt die einzige neue Idee der ganzen Kette. Aus den fünf Spielerinnen werden drei für
+eine Übungsgruppe gewählt; die Reihenfolge ist bedeutungslos.
+
+Geordnet waren es 60 (Stufe 2). Aber die Gruppe \(\{A, B, C\}\) ist dabei sechsmal
+aufgetreten:
+\[
+  ABC,\; ACB,\; BAC,\; BCA,\; CAB,\; CBA
+\]
+— das sind \(3!\) Reihenfolgen *derselben* Gruppe. Und das gilt für jede Gruppe
+gleichermaßen: jede ungeordnete Auswahl wurde genau \(3!\)-mal gezählt. Also
+
+\[
+  3! \cdot \binom{5}{3} \;=\; \frac{5!}{2!}
+  \qquad\Longrightarrow\qquad
+  \binom{5}{3} \;=\; \frac{5!}{3!\,2!} \;=\; \frac{60}{6} \;=\; 10.
+\]
+
+Allgemein \(\binom{n}{k} = \frac{n!}{k!\,(n-k)!}\) — die Formel, die das Lehrerheft
+behauptet.
+
+Zwei Dinge daran sind wichtiger als das Ergebnis:
+
+- Die Form des Arguments ist eine *Doppelzählung*: dieselbe Menge auf zwei Wege gezählt,
+  gleichgesetzt, nach dem Unbekannten aufgelöst. Das lohnt es ausdrücklich zu benennen,
+  denn diese Beweisform kommt in der Stochastik wieder.
+- Die versteckte Voraussetzung ist, dass *jede* Auswahl gleich oft gezählt wurde, nämlich
+  immer \(k!\)-mal. Nur deshalb darf man durch eine einzige Zahl teilen. Sobald das nicht
+  gilt, geht es so nicht — in Stufe 5 ist der Divisor deshalb ein anderer, und in der
+  vierten Zelle gibt es gar keinen. Was statt des Teilens *immer* funktioniert, steht
+  unten unter /Filtern statt teilen/.
+
+** Stufe 5 — Permutation mit Wiederholung: \(\frac{n!}{n_1!\,n_2!\cdots}\)
+
+Dieselbe Idee ein zweites Mal, nun mit ungleichen Gruppen. Material dafür liegt schon im
+Repo: [[file:../../hilfsmittel/buchstabensteine/notiz.org][Buchstabensteine]], 3×A, 2×N,
+1×B.
+
+Wären die sechs Steine unterscheidbar, gäbe es \(6! = 720\) Anordnungen. Die drei A sind
+aber nicht unterscheidbar, also ist jedes Wort \(3!\)-mal dabei; ebenso \(2!\)-mal für
+die beiden N:
+\[
+  \frac{6!}{3!\,2!\,1!} \;=\; \frac{720}{12} \;=\; 60.
+\]
+Geteilt wird jetzt durch ein *Produkt* von Fakultäten, eine je Sorte — weil die
+Mehrfachzählung sortenweise entsteht.
+
+Und damit schließt sich der Kreis zum Lehrerheft: *der Binomialkoeffizient ist der Fall
+mit genau zwei Sorten.* Die Anzahl der Pfade mit \(k\) Treffern und \(n-k\) Nieten ist
+die Anzahl unterscheidbarer Wörter aus \(k\) mal T und \(n-k\) mal N, also
+\(\frac{n!}{k!\,(n-k)!}\). Die Tabelle \(1, 3, 3, 1\) im Heft ist dieser Fall für
+\(n = 3\). Dasselbe Material, zwei Kapitel: der
+[[file:../ereignisbaum-banana/notiz.org][Ereignisbaum BANANA]] rechnet mit denselben
+Steinen Wahrscheinlichkeiten, hier zählen sie Anordnungen.
+
+* Die vierte Zelle, bewusst zurückgestellt
+
+Ungeordnet *mit* Zurücklegen — \(\binom{n+k-1}{k}\), bekannt als „Sterne und Striche" —
+fehlt oben. Das ist Absicht, aber die Zelle soll benannt sein, weil sie beim
+Tabellenmalen auffällt:
+
+- Sie steht nicht in den Fachanforderungen 2024.
+- Sie ist die einzige der vier, die *nicht* aus der Produktregel folgt. Sie braucht einen
+  Kodierungstrick, und der ist schwerer als alles andere auf dieser Seite.
+
+Wer sie trotzdem braucht, holt sie sich einzeln. In die Kette gehört sie nicht.
+
+** Filtern statt teilen
+
+Warum sie herausfällt, lässt sich aber genau sagen, und das ist der Mühe wert, weil es
+rückwärts auch die anderen drei Zellen erklärt.
+
+Der Weg von „geordnet" nach „ungeordnet" lässt sich auf zwei Weisen gehen. Entweder man
+*filtert*: jedes geordnete Tupel sortieren, dann Duplikate wegwerfen. Oder man *teilt*
+durch die Zahl der Reihenfolgen. Das Filtern ist der allgemeine Weg, das Teilen die
+Abkürzung — und die Abkürzung gilt nicht immer.
+
+Drei Elemente \(A, B, C\), zwei davon ziehen:
+
+| Fall                | geordnet      | sortiert und entdoppelt | geteilt durch \(2!\) |
+|---------------------+---------------+-------------------------+----------------------|
+| *ohne* Zurücklegen  | \(6\)         | \(3\)                   | \(3\) — stimmt       |
+| *mit* Zurücklegen   | \(3^2 = 9\)   | \(6\)                   | \(4{,}5\) — unmöglich |
+
+Die neun geordneten Paare mit Zurücklegen sind
+\[
+  AA,\; AB,\; AC,\; BA,\; BB,\; BC,\; CA,\; CB,\; CC,
+\]
+entdoppelt bleiben \(AA, AB, AC, BB, BC, CC\), also sechs — was
+\(\binom{3+2-1}{2} = \binom{4}{2} = 6\) bestätigt. Die Division dagegen liefert keine
+ganze Zahl, und das ist kein Rechenfehler, sondern der Beweis, dass sie hier falsch ist:
+\(AB\) hat zwei Urbilder (\(AB\) und \(BA\)), \(AA\) hat nur eines. *Ungleich große
+Klassen, also kein einzelner Divisor.*
+
+Damit steht der Satz, an dem die ganze Kette hängt:
+
+#+begin_quote
+Durch die Klassengröße teilen darf man nur, wenn alle Klassen gleich groß sind.
+#+end_quote
+
+- *Stufe 4* teilt durch \(k!\), weil alle \(k\) gezogenen Elemente verschieden sind und
+  damit alle \(k!\) Reihenfolgen verschiedene Tupel ergeben — Klassen der Größe \(k!\),
+  ausnahmslos.
+- *Stufe 5* teilt durch \(n_1!\,n_2!\cdots\): die Klassen sind wieder gleich groß, nur
+  anders groß als \(k!\).
+- *Die vierte Zelle* hat Klassen verschiedener Größe. Deshalb braucht sie einen eigenen
+  Gedanken und bekommt keinen Divisor.
+
+Wer im Zweifel ist, welche Zelle vorliegt, hat mit dem Filtern also immer ein Verfahren,
+das trägt — und bei kleinem \(n\) ist es nicht nur ein Gedanke, sondern ausführbar. Das
+ist dieselbe Rückversicherung wie unten in der Tabelle: hinschreiben und abzählen.
+
+* Die Tabelle — als Rückblick
+
+|                     | Reihenfolge zählt       | Reihenfolge zählt nicht        |
+|---------------------+-------------------------+--------------------------------|
+| *mit* Zurücklegen   | \(n^k\)                 | \(\binom{n+k-1}{k}\), s. o.    |
+| *ohne* Zurücklegen  | \(\frac{n!}{(n-k)!}\)   | \(\frac{n!}{k!\,(n-k)!}\)      |
+
+Die verlässliche Rückversicherung im Zweifelsfall ist nicht diese Tabelle, sondern
+*kleines \(n\) vollständig hinschreiben und abzählen*. Bei \(n = 3\) oder \(4\) geht das
+auf eine halbe Seite, und man sieht, ob die Formel das Richtige tut. Dieselbe Probe macht
+das Lehrerheft bei der Pfadzählung, und sie ist dort nicht Zierde, sondern der Grund,
+warum man der Formel glauben darf.
+
+* Wo es klemmt
+
+- *Die Namen sind das Problem, nicht die Mathematik.* „Variation" und „Kombination" sind
+  beliebig gewählte Wörter für „geordnet" und „ungeordnet". Bestes Gegenmittel: ein
+  /Kombinationsschloss/ ist kombinatorisch eine *Variation* — 2-1-7 öffnet, 7-1-2 nicht.
+  Der eingebürgerte Name ist falsch. Wer sich an den Widerspruch erinnert, braucht die
+  Vokabel nicht.
+- *„Mit Wiederholung" und „mit Zurücklegen" sind dasselbe* mit zwei Namen. Nicht als zwei
+  Unterscheidungen führen, sonst entstehen acht Fälle, wo vier sind.
+- *Und gegen oder.* Nacheinander, also Stufen: multiplizieren. Nebeneinander, also Fälle:
+  addieren. Die meisten echten Aufgaben sind eine Mischung, und „mindestens ein …" läuft
+  fast immer übers Gegenereignis.
+- *Taschenrechner.* Der Casio fx-991DE X kennt beide Funktionen unter den Namen =nPr=
+  und =nCr=; die englischen Namen sind hier der bessere Merkhaken als die deutschen
+  Begriffe — P wie /Permutation/, geordnet, C wie /Combination/, ungeordnet. Wo genau sie
+  im Menü liegen, steht in der
+  [[file:../../literatur/casio-fx-87de-x-991de-x-bedienungsanleitung.pdf][Bedienungsanleitung]]
+  und wird dort nachgesehen, nicht aus dem Gedächtnis aufgeschrieben: beim Lehrerheft sind
+  die Menüpunkte aus dem Gedächtnis schon einmal falsch gewesen.
+
+* Aufgaben
+
+*Ohne Lösungen, und das ist so gewollt.* Hier steht kein Ergebnis, keine Probe, kein
+Zwischenschritt. Was nicht aufgeht, wird nachgefragt; was nur ein Begriff ist, auch. Zu
+jeder Aufgabe ist die Stufe genannt, die sie prüft — das ist die einzige Hilfe, die hier
+steht, und sie lässt sich mit der Hand abdecken.
+
+Die Zahlen der Aufgaben kommen in der Herleitung oben nicht vor. Wer eine Aufgabe mit
+einem Beispiel von dort verwechselt, hat die falsche Aufgabe gerechnet.
+
+** A1 — Zahlenschloss (Stufe 1)
+
+Das Schloss am Sportbeutel hat vier Ringe mit je zehn Ziffern.
+
+a) Wie viele Einstellungen gibt es?
+b) Begründe, warum die Bezeichnung „Kombinationsschloss" fachlich falsch ist.
+c) Wie viele Einstellungen haben vier verschiedene Ziffern?
+
+** A2 — Siebenmeterwerfen (Stufe 3)
+
+Sieben Werferinnen treten alle an, die Reihenfolge wird vorher festgelegt. Wie viele
+Reihenfolgen sind möglich?
+
+** A3 — Kader, drei Lesarten (Stufe 2 gegen Stufe 4)
+
+Ein Kader von 14 Spielerinnen.
+
+a) Die ersten drei Werferinnen werden in Reihenfolge benannt. Wie viele Möglichkeiten?
+b) Sieben Spielerinnen bilden die Startaufstellung, die Positionen sind noch offen.
+   Wie viele Möglichkeiten?
+c) Sieben Spielerinnen werden aufgestellt, *und* jede bekommt eine der sieben
+   Positionen zugewiesen. Wie viele Möglichkeiten?
+d) Setze die Ergebnisse von b) und c) in Beziehung. Welche Zahl verbindet sie, und
+   warum gerade diese?
+
+Teil d) ist der Kern der Aufgabe. a) bis c) sind die Vorarbeit.
+
+** A4 — Rundenturnier (Stufe 4)
+
+Eine B-Jugend-Liga hat zwölf Mannschaften, gespielt wird Hin- und Rückrunde.
+
+a) Wie viele Spiele hat die Hinrunde?
+b) Wie viele Spiele hat die ganze Saison?
+c) Wie viele Spiele bestreitet eine einzelne Mannschaft?
+d) Vergleiche dein Ergebnis aus c) mit der Spielzahl, mit der
+   handball-meisterschaft (nicht öffentlich) rechnet.
+
+Zu a): Überlege zuerst, ob ein Spiel ein geordnetes oder ein ungeordnetes Paar ist, und
+woran man das im Aufgabentext erkennt.
+
+** A5 — Ein Stein mehr (Stufe 5)
+
+Der Satz [[file:../../hilfsmittel/buchstabensteine/notiz.org][Buchstabensteine]] wird um
+einen zweiten B ergänzt: 3×A, 2×N, 2×B, zusammen sieben Steine.
+
+a) Wie viele unterscheidbare Wörter lassen sich aus allen sieben legen?
+b) Wie viele davon beginnen mit A?
+c) Wie viele davon haben die beiden N unmittelbar nebeneinander?
+
+Zu c): Es gibt einen Kunstgriff, mit dem die Aufgabe auf a) zurückfällt.
+
+** A6 — Die Brücke zum Lehrerheft (Stufe 4 und Stufe 5)
+
+Fünf Würfe, gefragt ist die Zahl der Pfade im Baumdiagramm mit genau zwei Treffern.
+
+a) Rechne es als Auswahl von zwei Trefferpositionen aus fünf.
+b) Rechne es als Zahl unterscheidbarer Wörter aus zwei T und drei N.
+c) Dass beide Wege dasselbe liefern, ist keine Rechenprobe, sondern eine Aussage.
+   Welche?
+
+** A7 — Lotto (Stufe 4)
+
+Sechs aus 49.
+
+a) Wie viele Ziehungsergebnisse gibt es?
+b) Die eigentliche Frage: *warum* wird dabei durch \(6!\) geteilt? Beantworte es mit
+   einem Satz über den Lottoschein, nicht mit einem über die Formel.
+
+** A8 — Dreimal würfeln (und/oder, Gegenereignis)
+
+a) Wie viele Wurffolgen gibt es?
+b) Wie viele davon zeigen drei verschiedene Augenzahlen?
+c) Wie viele zeigen mindestens eine Sechs?
+d) In welchem der drei Teile hast du addiert, in welchem multipliziert, und warum?
+
+** A9 — Ohne Rechnung (Begründungsaufgabe)
+
+Begründe \(\binom{12}{5} = \binom{12}{7}\), ohne beide Seiten auszurechnen. Ein Satz
+über Einwechslungen genügt.
+
+** A10 — Selbstprüfung (die Gewohnheit, um die es geht)
+
+Rechne A3 b) für einen Kader von vier Spielerinnen und eine Aufstellung von zwei nach —
+und schreibe zusätzlich *alle* Fälle vollständig hin.
+
+Wenn Formel und Liste auseinanderfallen, ist die Formel falsch gewählt und nicht die
+Liste. Diese Probe ist der einzige Teil der Kombinatorik, der nie versagt.
+
+* Wohin das später gehört
+
+Der Platz dieser Herleitung ist eigentlich das Lehrerheft, als Abschnitt *vor* der
+Binomialverteilung — dessen [[file:../lehrerheft/notiz.org][Notiz]] argumentiert
+ausdrücklich dagegen, eine einzige Argumentationskette in mehrere Dateien zu zerlegen,
+und Kombinatorik ist das erste Glied genau dieser Kette.
+
+Dagegen steht vorläufig, dass die Aufgaben hier ein anderes Genre sind als das Heft: das
+Heft ist Nachschlagetext und „so geschrieben, dass die Schülerin es nachlesen kann", diese
+Aufgaben sind ein Selbsttest ohne Lösungen. Entschieden ist das noch nicht.
+=lehrerheft.tex= ist bei der Anlage dieser Notiz nicht angefasst worden.
+
+Für die Schülerin liegt hier *kein* Material. Die Schülerseite der Kombinatorik fehlt weiterhin,
+siehe todo.org (nicht öffentlich).
+
+* Herkunft
+
+Eigene Arbeit, 06.10.2026, unter dem Motto „Lehrer lernt". Anlass war die Feststellung,
+dass das Lehrerheft den Binomialkoeffizienten benutzt, ohne ihn herzuleiten — die
+Kombinatorik darunter war ungedeckt. Die Aufgaben sind neu gestellt und stammen nicht aus
+einer Sammlung; ihre Gegenstände — Kader, Liga, Buchstabensteine — kommen aus dem
+vorhandenen Material dieses Repos.
+
+Der Abschnitt /Filtern statt teilen/ ist am selben Tag nachgetragen worden, aus der
+eigenen Frage, ob sich „ungeordnet" nicht einfach als „geordnet, nach /unique/ gefiltert"
+beschreiben lässt. Lässt sich — und zwar besser als über die Division, weil die
+Formulierung auch dort noch gilt, wo die Division versagt. Das Gegenbeispiel mit der
+\(4{,}5\) ist beim Nachrechnen dieser Frage entstanden.

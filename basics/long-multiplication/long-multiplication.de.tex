@@ -1,0 +1,195 @@
+% Merkblatt: schriftlich multiplizieren, ohne und mit Komma.
+% Schwerpunkt: jedes Teilprodukt endet genau unter seiner Ziffer; beim Komma nicht
+% Komma unter Komma, sondern Kommastellen zählen.
+%
+% Kein Aufgabenblatt und ohne Lösungen: weder arbeitsblatt.tex noch loesung-unten.tex,
+% also weder Knickkante noch Seitenraster. Die Kästchen stehen nur unter den Beispielen,
+% als Vorbild fürs Heft. Goldene Regel: je Kästchen eine Ziffer, das Komma oder der
+% Malpunkt. Kein Name auf dem Blatt. Hintergrund in notes.de.org.
+% Im Buch (basics/book/) ist \imbuch definiert: dann fehlen Klasse,
+% Präambel und document-Umgebung, die das Buch selbst stellt.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=12mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{decorations.pathreplacing}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{neu}{HTML}{2E7D32}
+\definecolor{erste}{HTML}{0F766E}    % erste Ziffer des zweiten Faktors und ihre Zeile
+\definecolor{zweite}{HTML}{7E3A8F}   % zweite Ziffer und ihre Zeile
+
+\setlist[enumerate]{leftmargin=5mm,itemsep=1.2mm,topsep=0pt,parsep=0pt}
+\setlist[itemize]{leftmargin=5mm,itemsep=1.2mm,topsep=0pt,parsep=0pt}
+
+% Blocküberschrift.
+\newcommand{\block}[2]{%
+  \vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2.5mm}}
+
+% Die Rechnung eines Beispiels in der Überschrift: so groß wie der Titel, satt schwarz.
+% Der graue Zusatz in \block bleibt für Kommentare.
+\newcommand{\rechnung}[1]{{\large\color{black}#1}}
+
+% Ein Kasten für das, was man leicht falsch macht.
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+% Bausteine für die Rechnungen im Kästchenpapier, wie im Merkzettel
+% schriftlich-plus-minus. Eine Einheit ist ein Kästchen (7 mm), gezählt wird mit Spalte
+% und Zeile von links unten. step=7mm muss zu x und y passen.
+\newcommand{\kaestchen}[2]{\draw[linie,line width=0.4pt,step=7mm] (0,0) grid (#1,#2);}
+\newcommand{\ziffer}[3]{\node[font=\Large,inner sep=0pt,anchor=base] at ({#1+0.5},{#2+0.3}) {#3};}
+\newcommand{\klein}[3]{\node[font=\small\bfseries,text=akzent,inner sep=0pt]
+  at ({#1+0.5},{#2+0.5}) {#3};}
+% Übertrag vom Malnehmen: deutlich klein, in der Farbe seines Teilprodukts, in der
+% eigenen Zeile direkt darüber. \uebertrag{Spalte}{Zeile}{Farbe}{Ziffer}
+\newcommand{\uebertrag}[4]{\node[font=\footnotesize\bfseries,text=#3,inner sep=0pt]
+  at ({#1+0.5},{#2+0.45}) {#4};}
+% Mehrere Ziffern in einer Zeile ab Spalte #1: \zahl{Spalte}{Zeile}{Farbe}{4,8,6}
+\newcommand{\zahl}[4]{%
+  \foreach \z [count=\i from 0] in {#4} {\ziffer{#1+\i}{#2}{\textcolor{#3}{\z}}}}
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Schriftlich multiplizieren}\par\vspace{1mm}
+{\small ohne und mit Komma --- und im Raster bleiben:
+\textbf{je Kästchen eine Ziffer, das Komma oder der Malpunkt}}\par
+
+% ------------------------------------------------------------------------------------
+\block{Ohne Komma}{\rechnung{$486 \cdot 35$}}
+
+\begin{tabular}{@{}p{58mm}p{110mm}@{}}
+  \vspace{0pt}
+  \begin{tikzpicture}[x=7mm,y=7mm]
+    \kaestchen{7}{7}
+    \zahl{1}{6}{black}{4,8,6}\ziffer{4}{6}{$\cdot$}
+    \ziffer{5}{6}{\textcolor{erste}{3}}\ziffer{6}{6}{\textcolor{zweite}{5}}
+    \draw[black,line width=1pt] (0.15,6) -- (6.85,6);
+    \uebertrag{3}{5}{erste}{2}\uebertrag{4}{5}{erste}{1}
+    \zahl{2}{4}{erste}{1,4,5,8}
+    \uebertrag{4}{3}{zweite}{4}\uebertrag{5}{3}{zweite}{3}
+    \zahl{3}{2}{zweite}{2,4,3,0}
+    \klein{3}{1}{1}\klein{4}{1}{1}
+    \draw[black,line width=1pt] (0.15,1) -- (6.85,1);
+    \zahl{2}{0}{black}{1,7,0,1,0}
+    % die letzte Ziffer jeder Zeile steht unter ihrer Ziffer
+    \draw[erste,line width=0.6pt,rounded corners=0.8mm] (5.06,4.06) rectangle (5.94,6.94);
+    \draw[zweite,line width=0.6pt,rounded corners=0.8mm] (6.06,2.06) rectangle (6.94,6.94);
+  \end{tikzpicture}
+  &
+  \vspace{0pt}
+  \begin{enumerate}
+    \item \textbf{Die Aufgabe in eine Zeile,} jede Ziffer und der Malpunkt in ein
+      eigenes Kästchen. Darunter ein Strich.
+    \item \textbf{Mit der ersten Ziffer des zweiten Faktors anfangen:}
+      $486 \cdot \textcolor{erste}{3}$, von rechts nach links, also bei den Einern. Auch
+      das Ergebnis entsteht \textbf{von hinten}: Die erste Ziffer, die du schreibst, ist
+      seine letzte und kommt \emph{genau unter die \textcolor{erste}{3}}.
+    \item \textbf{Überträge klein aufschreiben,} in die Zeile direkt darüber:\newline
+      $6 \cdot 3 = 18$: \ \textbf{„8 hin, 1 im Sinn“}. Die 8 hinschreiben, die
+      {\footnotesize\bfseries\color{erste}1} klein über die nächste Spalte.\newline
+      $8 \cdot 3 = 24$, plus die kleine {\footnotesize\bfseries\color{erste}1} $= 25$: \
+      die 5 hin, die {\footnotesize\bfseries\color{erste}2} klein weiter.\newline
+      $4 \cdot 3 = 12$, plus die kleine {\footnotesize\bfseries\color{erste}2} $= 14$: \
+      fertig, $\textcolor{erste}{1458}$.
+    \item \textbf{Dann die nächste:} $486 \cdot \textcolor{zweite}{5} =
+      \textcolor{zweite}{2430}$, wieder mit kleinen Überträgen, und \emph{genau unter
+      der \textcolor{zweite}{5}} beginnen. So rückt jede Zeile eine Stelle nach rechts.
+    \item \textbf{Zusammenzählen wie beim Plus.} Die kleinen Zahlen vom Malnehmen
+      zählen nicht mit! Nur die blauen über dem Strich gehören zum Plus.
+  \end{enumerate}
+\end{tabular}
+
+% ------------------------------------------------------------------------------------
+\block{Mit Komma}{\rechnung{$3{,}24 \cdot 1{,}05$}}
+
+\begin{tabular}{@{}p{66mm}p{102mm}@{}}
+  \vspace{0pt}
+  \begin{tikzpicture}[x=7mm,y=7mm]
+    \kaestchen{8}{7}
+    \zahl{1}{6}{black}{3,2,4}\ziffer{4}{6}{$\cdot$}
+    \ziffer{5}{6}{\textcolor{erste}{1}}\ziffer{6}{6}{\textcolor{grauton}{0}}
+    \ziffer{7}{6}{\textcolor{zweite}{5}}
+    \draw[black,line width=1pt] (0.15,6) -- (7.85,6);
+    \zahl{3}{5}{erste}{3,2,4}
+    \zahl{4}{4}{grauton}{0,0,0}
+    \uebertrag{5}{3}{zweite}{1}\uebertrag{6}{3}{zweite}{2}
+    \zahl{4}{2}{zweite}{1,6,2,0}
+    \klein{4}{1}{1}
+    \draw[black,line width=1pt] (0.15,1) -- (7.85,1);
+    \zahl{3}{0}{black}{3,4,0,2,0}
+    \draw[erste,line width=0.6pt,rounded corners=0.8mm] (5.06,5.06) rectangle (5.94,6.94);
+    \draw[grauton,line width=0.6pt,rounded corners=0.8mm] (6.06,4.06) rectangle (6.94,6.94);
+    \draw[zweite,line width=0.6pt,rounded corners=0.8mm] (7.06,2.06) rectangle (7.94,6.94);
+  \end{tikzpicture}
+  \par\vspace{3mm}
+  \begin{tikzpicture}[x=7mm,y=7mm]
+    \kaestchen{6}{1}
+    \ziffer{0}{0}{3}\ziffer{1}{0}{\textcolor{akzent}{\bfseries ,}}
+    \ziffer{2}{0}{4}\ziffer{3}{0}{0}\ziffer{4}{0}{2}\ziffer{5}{0}{\textcolor{grauton}{0}}
+    \draw[decorate,decoration={brace,amplitude=1.5mm,mirror},akzent,line width=0.6pt]
+      (2.1,-0.15) -- (5.9,-0.15) node[midway,below=1.8mm,font=\scriptsize] {4 Stellen};
+    \node[anchor=west,font=\Large] at (6.15,0.42) {$= 3{,}402$};
+  \end{tikzpicture}
+  &
+  \vspace{0pt}
+  \begin{enumerate}
+    \item \textbf{Die Kommas erst weglassen} und rechnen wie oben:
+      ${324 \cdot 105 = 34020}$. Für die \textcolor{grauton}{0} im zweiten Faktor eine
+      Zeile aus Nullen, dann rückt die \textcolor{zweite}{5} richtig.
+    \item \textbf{Kommastellen zählen,} also Ziffern hinter dem Komma:
+      $3{,}\underline{24}$ hat 2, \enspace $1{,}\underline{05}$ hat 2. \enspace
+      Zusammen \textbf{4}. Die 0 hinter dem Komma zählt mit.
+    \item \textbf{Im Ergebnis von rechts 4 Stellen abzählen} und dort das Komma setzen,
+      in ein eigenes Kästchen: \enspace $3{,}4020$.
+    \item \textbf{Die 0 ganz hinten darf jetzt weg:} \enspace $3{,}402$. Die 0 zwischen
+      4 und 2 bleibt. Erst nach dem Komma-Setzen streichen, sonst zählt man falsch.
+  \end{enumerate}
+  {\small\color{grauton} Reichen die Ziffern nicht, vorne mit 0 auffüllen:
+  $0{,}3 \cdot 0{,}2$: \enspace $3 \cdot 2 = 6$, zwei Stellen, also $0{,}06$.}
+\end{tabular}
+
+\vspace{3mm}
+\achtung{Beim Mal nicht Komma unter Komma.}{Komma unter Komma gilt nur beim Plus und
+Minus. Beim Mal werden die Kommas weggelassen und am Ende die Kommastellen gezählt.}
+
+% ------------------------------------------------------------------------------------
+\block{Tipps}{damit nichts verrutscht}
+
+\begin{tabular}{@{}p{84mm}p{84mm}@{}}
+  \vspace{0pt}
+  \begin{itemize}
+    \item \textbf{Die längere Zahl nach vorn.} $486 \cdot 35$ gibt zwei Zeilen,
+      $35 \cdot 486$ drei.
+    \item \textbf{Eine 0 im zweiten Faktor:} die Zeile aus Nullen hinschreiben, wie oben
+      bei $1{,}05$. Dann rückt die nächste Zeile nicht falsch.
+    \item \textbf{Einmaleins unsicher?} Kurz am Rand ausrechnen, nicht raten.
+  \end{itemize}
+  &
+  \vspace{0pt}
+  \begin{itemize}
+    \item \textbf{Überschlag schon geübt?} (eigenes Blatt) Ü~$500 \cdot 40 = 20000$.
+      Das Ergebnis $17010$ passt, $1701$ nicht. Auch beim Komma:
+      Ü~$3 \cdot 1 = 3$, also $3{,}402$ und nicht $34{,}02$.
+    \item \textbf{Für Profis:} Wenn es richtig flüssig läuft, kannst du dir die kleinen
+      Zahlen auch merken. Bis dahin: \textbf{aufschreiben!}
+  \end{itemize}
+\end{tabular}
+
+\ifdefined\imbuch\else\end{document}\fi

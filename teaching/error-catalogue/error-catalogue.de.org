@@ -1,0 +1,189 @@
+#+title: Fehlerkatalog: die zehn teuersten Schülerfehler
+#+author: Axel Ramge
+
+Zehn Fehler, die ein Mathematiklehrer nach zehn Jahren Oberstufe jedes Jahr in jeder
+Jahrgangsstufe wiedersieht. Alle zehn liegen auf ihrer Stufe oder darunter. F1 deckt
+=grundlagen/rechenreihenfolge= ab.
+
+Quelle: [[https://youtu.be/_E6VEU491eA][„Math Teacher Shows TOP 10 MISTAKES students make"]] (YouTube).
+Die Fassung hier ist eine eigene deutsche Bearbeitung, keine Übersetzung — Reihenfolge
+wie im Video, von Platz 10 aufwärts zum häufigsten Fehler.
+
+* Übersicht
+
+Das *Kürzel* ist der Name des Fehlers und ändert sich nie. Der *Platz* ist die
+Rangfolge der Quelle und darf sich ändern, sobald eine weitere Liste dazukommt —
+deshalb verweisen Lernkarten, Könnensliste und Notizen auf das Kürzel, nicht auf den
+Platz.
+
+| Kürzel  | #   | Fehler                                            | Gebiet                        | Material              |
+|---------+-----+---------------------------------------------------+-------------------------------+-----------------------|
+| F1      | 10  | Basis der Potenz falsch gelesen                   | grundlagen/rechenreihenfolge  | Karte K0076           |
+| F2      | 9   | Nur einen Summanden geteilt                       | grundlagen/bruchrechnung      | Merkblatt Brüche      |
+| F3      | 8   | Minus nicht mitverteilt                           | grundlagen                    | —                     |
+| F4      | 7   | Faktor in die Basis einer Potenz gezogen          | algebra/terme-und-potenzen    | —                     |
+| F5      | 6   | Ganze Zahl in Zähler und Nenner multipliziert     | grundlagen/bruchrechnung      | Merkblatt Brüche      |
+| F6      | 5   | Falsche Gegenoperation beim Umstellen             | grundlagen                    | —                     |
+| F7      | 4   | Funktion wie einen Faktor ausmultipliziert        | analysis/funktionen           | —                     |
+| F8      | 3   | Potenzgesetze verwechselt                         | algebra/terme-und-potenzen    | —                     |
+| F9      | 2   | Zweite Lösung der Quadratwurzel vergessen         | algebra/terme-und-potenzen    | —                     |
+| F10     | 1   | Exponent auf jeden Summanden verteilt             | algebra/terme-und-potenzen    | Portugal 2, B         |
+
+* F1 — Basis der Potenz falsch gelesen (Platz 10)
+
+- Falsch :: \(-3^2 = 9\)
+- Richtig :: \(-3^2 = -9\), aber \((-3)^2 = 9\)
+- Warum :: Ohne Klammer gehört das Minus nicht zur Basis. \(-3^2\) heißt
+  \(-1 \cdot 3^2 = -1 \cdot 3 \cdot 3 = -9\). Die Basis ist die 3, das Minus steht
+  davor. Erst die Klammer macht \(-3\) zur Basis.
+
+Die Merkregel „gerader Exponent, negative Basis, also positiv" ist richtig — sie wird
+nur auf etwas angewandt, das gar keine negative Basis hat.
+
+* F2 — nur einen Summanden geteilt (Platz 9)
+
+- Falsch :: \(\frac{2x+8}{2} = x + 8\)
+- Richtig :: \(\frac{2x+8}{2} = x + 4\)
+- Warum :: Der Bruchstrich teilt den *ganzen* Zähler. Zwei Wege, das sichtbar zu machen:
+  aufspalten in \(\frac{2x}{2} + \frac{8}{2}\), oder im Zähler ausklammern,
+  \(\frac{2(x+4)}{2}\), und dann kürzen. Gekürzt wird nur, was als Faktor dasteht,
+  nie ein einzelner Summand.
+
+Das Gegenstück dazu ist \(\frac{3+x}{x}\): hier lässt sich gar nichts kürzen. Erst das
+Paar macht die Bedingung sichtbar statt nur das Verbot — bei \(\frac{2x+8}{2}\) hilft
+Ausklammern, bei \(\frac{3+x}{x}\) nicht. Merksatz: /Durch Summen kürzen nur die Dummen./
+
+* F3 — Minus nicht mitverteilt (Platz 8)
+
+- Falsch :: \(9 - 5(x-8) = -5x - 31\)
+- Richtig :: \(9 - 5(x-8) = -5x + 49\)
+- Warum :: Verteilt wird \(-5\), nicht \(5\): \(-5 \cdot x = -5x\) und
+  \(-5 \cdot (-8) = +40\), also \(9 + 40 - 5x\).
+
+Zweite Falle derselben Aufgabe: erst \(9-5\) rechnen und dann die 4 verteilen. Das
+verletzt Punkt vor Strich — die \(-5\) gehört zum Produkt, nicht zur Subtraktion.
+
+* F4 — Faktor in die Basis einer Potenz gezogen (Platz 7)
+
+- Falsch :: \(3 \cdot 2^x = 36 \Rightarrow 6^x = 36 \Rightarrow x = 2\)
+- Richtig :: \(2^x = 12\), also \(x = \log_2 12 \approx 3{,}58\)
+- Warum :: Ein Faktor vor der Potenz lässt sich nicht mit der Basis verrechnen. Erst
+  beide Seiten durch 3 teilen, dann bleibt eine reine Exponentialgleichung.
+
+Probe als Gegengift: \(x=2\) eingesetzt ergibt \(3 \cdot 2^2 = 12 \neq 36\). Bei
+Gleichungen lässt sich die Lösung immer einsetzen und prüfen.
+
+* F5 — ganze Zahl in Zähler und Nenner multipliziert (Platz 6)
+
+- Falsch :: \(3 \cdot \frac{1}{5} = \frac{3}{15}\) und \(\frac{3}{5} + \frac{1}{2} = \frac{4}{7}\)
+- Richtig :: \(3 \cdot \frac{1}{5} = \frac{3}{5}\) und \(\frac{3}{5} + \frac{1}{2} = \frac{11}{10}\)
+- Warum :: Eine ganze Zahl ist \(\frac{3}{1}\). Beim Multiplizieren Zähler mal Zähler,
+  Nenner mal Nenner — der Nenner 5 bleibt also stehen. Beim Addieren erst den
+  Hauptnenner bilden (\(\frac{6}{10} + \frac{5}{10}\)), dann nur die Zähler addieren.
+  Nenner werden nie addiert.
+
+* F6 — falsche Gegenoperation beim Umstellen (Platz 5)
+
+- Falsch :: \(\frac{3}{x} = 6 \Rightarrow x = 2\) \quad und \quad \(-2x = 8 \Rightarrow x = 4\)
+- Richtig :: \(x = \frac{1}{2}\) \quad und \quad \(x = -4\)
+- Warum :: Steht die Variable im Nenner, hilft kein Teilen, sondern Multiplizieren mit
+  \(x\): aus \(3 = 6x\) folgt \(x = \frac{1}{2}\). Und die Gegenoperation zu „mal
+  \(-2\)" ist „durch \(-2\)", nicht „durch \(+2\)" — das Vorzeichen gehört zum Faktor.
+
+Besser als die Regel „rüberbringen" ist das Waagemodell: was ich auf einer Seite tue,
+tue ich auf der anderen auch.
+
+* F7 — Funktion wie einen Faktor ausmultipliziert (Platz 4)
+
+- Falsch :: \(\sin(x+y) = \sin x + \sin y\) und \(\log(x+4) = \log x + \log 4\)
+- Richtig :: \(\sin(x+y) = \sin x \cos y + \cos x \sin y\); \(\log(x+4)\) lässt sich
+  nicht zerlegen
+- Warum :: \(\sin\) und \(\log\) sind keine Zahlen, die vor einer Klammer stehen,
+  sondern Funktionen, und die Klammer ist ihr Argument. Das Distributivgesetz gilt für
+  Produkte, nicht für Funktionsargumente.
+
+Dieser Fehler ist für die Schülerin der aktuellste: Funktionen stehen im 11. Jahrgang an.
+
+* F8 — Potenzgesetze verwechselt (Platz 3)
+
+- Falsch :: \(x^5 \cdot x^3 = x^{15}\); \(\frac{x^8}{x^4} = x^2\); \(4^3 \cdot 4^2 = 16^5\)
+- Richtig :: \(x^5 \cdot x^3 = x^8\); \(\frac{x^8}{x^4} = x^4\); \(4^3 \cdot 4^2 = 4^5\)
+- Warum :: Beim Multiplizieren gleicher Basen werden die Exponenten *addiert*, beim
+  Dividieren *subtrahiert*, und die Basis bleibt in beiden Fällen stehen.
+
+Wer unsicher ist, schreibt es aus: \(x^5 \cdot x^3\) sind fünf plus drei Faktoren \(x\),
+also acht. Bei \(\frac{x^8}{x^4}\) kürzen sich vier Paare weg, vier bleiben.
+
+* F9 — zweite Lösung der Quadratwurzel vergessen (Platz 2)
+
+- Falsch :: \(x^2 = 9 \Rightarrow x = 3\)
+- Richtig :: \(x = \pm 3\)
+- Warum :: Die Umkehrung des Quadrierens ist \(\pm\sqrt{\;}\). Auch \((-3)^2 = 9\).
+  Die Probe schlägt hier nicht an — \(x=3\) *ist* eine Lösung, nur eben nicht die
+  einzige. Deshalb: bei einer Gleichung immer fragen, ob es weitere Lösungen gibt.
+
+* F10 — Exponent auf jeden Summanden verteilt (Platz 1)
+
+- Falsch :: \((x+3)^2 = x^2 + 9\)
+- Richtig :: \((x+3)^2 = x^2 + 6x + 9\)
+- Warum :: Laut der Quelle der häufigste Fehler in der gesamten Oberstufe. Ein Exponent
+  darf auf die Faktoren eines Produkts verteilt werden — \((3x)^2 = 9x^2\) ist erlaubt —
+  aber niemals auf die Summanden einer Summe. Hilft gegen den Reflex:
+  \((x+3)^2\) als \((x+3)(x+3)\) ausschreiben und ausmultiplizieren.
+
+* Deckung mit anderen Fehlerlisten
+
+Eine unabhängige Recherche (Nachhilfe-Blogs, Fachportale, YouTube, zusammengestellt über
+Gemini, 03.10.2026) nennt sieben Rechenfehler — und *alle sieben* stehen bereits hier:
+
+| Fremde Liste                        | Hier                |
+|-------------------------------------+---------------------|
+| Minuszeichen vor der Klammer        | F3                  |
+| Binomische Formeln \((a+b)^2\)      | F10                 |
+| Bruchaddition Zähler + Zähler       | F5                  |
+| Kürzen aus Summen                   | F2                  |
+| \(-x^2\) gegen \((-x)^2\)           | F1                  |
+| Vergessene zweite Lösung            | F9                  |
+| Punkt vor Strich missachtet         | F3, zweite Falle    |
+
+Zwei unabhängige Praktikerlisten, sieben Deckungen, kein Widerspruch. Umgekehrt fehlen
+der fremden Liste genau die vier oberstufenspezifischen Fehler: F7 (Funktion wie Faktor
+ausmultipliziert), F4 (Exponentialgleichungen), F8 (Potenzgesetze) und F6 (falsche
+Gegenoperation). Sie ist auf Mittelstufe und Prüfungsstrategie gewichtet, dieser Katalog
+auf Oberstufe.
+
+*Was das für die Priorität heißt:* beide Listen setzen \((a+b)^2\) ganz oben — hier
+F10 auf Platz 1, dort Platz 2 von sieben. Das Arbeitsblatt zu
+[[file:../../algebra/terme-und-potenzen/notiz.org][Termen und Potenzen]] ist damit
+mindestens so dringend wie das zur Bruchrechnung, obwohl das Curriculum die Brüche
+zuerst vorsieht.
+
+*Belastbarkeit:* beides ist Erfahrungswissen, keine Empirie. Weder der Lehrer im Video
+noch die Blogs hinter der fremden Liste haben Häufigkeiten gemessen. Dass zwei
+unabhängige Quellen bei sieben Punkten übereinstimmen, ist ein Argument über
+Praktikerkonsens — nicht über Häufigkeiten.
+
+Die drei „strategischen Fehler" derselben Liste sind keine Rechenfehler und stehen
+deshalb nicht hier, sondern in
+[[file:../lernmethoden/notiz.org][didaktik/lernmethoden]].
+
+* Für den Unterricht
+
+F1 steht auf Lernkarte K0076. F3 und F6 haben seit dem 22.11.2026 keine Karte mehr.
+F2 und F5 (Brüche) sowie F4, F8 und F9 (Terme und Potenzen) haben noch kein
+Material — daraus ergeben sich die nächsten beiden Arbeitsblätter. F10 hat seit dem
+04.10.2026 ein erstes Stück: Aufgabe B auf
+Portugal 2 (nicht öffentlich) zeigt am Kachelbild,
+dass das angehängte L aus \(2n+1\) Kacheln besteht. Das ist ein Bild und ein Argument,
+noch keine Übungsstrecke — das Blatt zu =algebra/terme-und-potenzen= bleibt fällig. F7 (Funktion wie
+Faktor ausmultipliziert) wartet auf das Blatt zu =analysis/funktionen=.
+
+Diese Spalte „Material" ist die *einzige* Stelle im Repo, die führt, was noch fehlt.
+=README.org= und =curriculum.org= verweisen hierher, statt eigene Listen zu halten.
+
+Das Arbeitsblatt =error-catalogue.de.tex= in diesem Ordner prüft alle zehn als
+Richtig-oder-falsch-Aufgaben ab.
+
+* Erprobt
+
+Das Prüfblatt ist noch nicht eingesetzt.

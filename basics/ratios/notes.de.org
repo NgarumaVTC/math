@@ -1,0 +1,26 @@
+#+title: Verhältnisse und Maßstab
+#+author: Axel Ramge
+
+Ein Merkblatt, ein Übungsblatt und ein Faltblatt mit Lernkarten: was ein Verhältnis ist,
+kürzen, aufteilen, mischen und der Maßstab. Kein Name auf den Blättern.
+
+* Einordnung
+
+Das schulinterne Fachcurriculum nennt „Verhältnisse“ und „Maßstäbe“ in Klasse 6 (Thema 1.2) und den Maßstab schon
+bei den Längen in Klasse 5 (1.4.1). Die Maßstabskarten tragen deshalb Klasse 5, die übrigen
+Klasse 6. Der Dreisatz kommt in Klasse 7 und fehlt hier absichtlich: Gerechnet wird über Teile.
+
+* Blätter
+
+- =ratios.de.tex= :: Merkblatt, eine Seite.
+- =exercise-ratios.de.tex= :: kürzen, aufteilen, als Zugabe Maßstab.
+- =flashcards-ratios.de.tex= :: 12 Karten.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 22.11.2026 auf Axels Wunsch, nachdem sich im schulinternen Fachcurriculum gezeigt hat,
+dass Verhältnisse zu Klasse 6 gehören.

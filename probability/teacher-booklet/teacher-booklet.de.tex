@@ -1,0 +1,805 @@
+% Lehrerheft Stochastik: der Stoff, den die Schülerin im 11. Jahrgang hat, für den, der ihn
+% ihr erklären soll.
+%
+% Kein Arbeitsblatt — es gibt keine Aufgaben und keine Lösungen zu verstecken, also
+% weder arbeitsblatt.tex noch loesung-unten.tex und keine Knickkante. Satzspiegel
+% zum Lesen, nicht zum Hineinschreiben.
+%
+% Zwei Leser: geschrieben für mich, aber so, dass die Schülerin es nachlesen kann. Deshalb
+% sachlich, mit Herleitung statt Rezept, und ohne Bemerkungen über meine eigenen
+% Lücken — die stehen in notes.de.org.
+%
+% Der Umfang stammt nicht aus dem Bauch, sondern aus den Fachanforderungen
+% Mathematik Sek II Schleswig-Holstein, 2. überarbeitete Auflage, Juni 2024, literatur/.
+%
+% Vorsicht bei Altbeständen: die Fassung von 2014 schloss Dichtefunktion und stetige
+% Verteilungen ausdrücklich aus. Seit 2024 ist genau das verbindlich. Wer hier etwas
+% ändert, prüft die Quelle, nicht das Gedächtnis.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=24mm,bottom=24mm,left=30mm,right=32mm]{geometry}
+\usepackage{titlesec}
+\usepackage{booktabs}
+\usepackage{tikz}   % nur für die Glockenkurve in Abschnitt Normalverteilung
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.2ex}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{kastenton}{HTML}{EEF4F9}
+
+\titleformat{\section}{\color{akzent}\Large\bfseries}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\color{akzent}\large\bfseries}{\thesubsection}{0.8em}{}
+\titlespacing*{\section}{0pt}{3.2ex plus 1ex}{1.4ex}
+
+% Wörtliches Zitat aus den Fachanforderungen, abgesetzt.
+\newcommand{\vorgabe}[1]{%
+  \par\vspace{0.6ex}
+  \begingroup\small\color{grauton}
+  \begin{list}{}{\setlength{\leftmargin}{8mm}\setlength{\rightmargin}{8mm}%
+                 \setlength{\topsep}{0pt}\setlength{\parsep}{0pt}}
+    \item[] #1
+  \end{list}
+  \endgroup\par\vspace{0.6ex}}
+
+\begin{document}
+
+\begin{center}
+  {\color{akzent}\Huge\bfseries Stochastik}\\[3mm]
+  {\large für den, der sie erklären soll}\\[6mm]
+  {\color{grauton}\small Axel Ramge \quad\textperiodcentered\quad 3.~Oktober 2026}
+\end{center}
+
+\vspace{6mm}
+
+\section*{Wozu dieses Heft}
+\addcontentsline{toc}{section}{Wozu dieses Heft}
+
+Im 11.~Jahrgang steht Stochastik an. Wer das begleiten will, muss es selbst können —
+nicht auf Schülerniveau, sondern eine Stufe darüber: eine Formel anwenden kann man
+nachmachen, erklären kann man sie erst, wenn man weiß, woher sie kommt.
+
+Der Umfang ist nicht geschätzt. Er steht in den \emph{Fachanforderungen Mathematik
+Sekundarstufe~II} für Schleswig-Holstein, 2.~überarbeitete Auflage vom Juni 2024, gültig
+ab dem Schuljahr 2024/25 aufwachsend --- also für ihren Jahrgang. Als verbindliche
+Themen der Leitidee »Daten und Zufall« nennen sie: Bernoulli-Experiment,
+Bernoulli-Kette, Fakultät und Binomialkoeffizient, Binomialverteilung mit Erwartungswert
+und Standardabweichung, Sigma-Regeln, Ziehen mit und ohne Zurücklegen, hypergeometrische
+Verteilung, Normalverteilung. Genau diese Begriffe bekommen hier je einen Abschnitt.
+
+\textbf{Ein Hinweis für alle, die ältere Zusammenfassungen kennen.} Die Fassung von 2014
+schloss einiges ausdrücklich aus: normalverteilte Zufallsgrößen müssten »nicht betrachtet
+werden«, der Aspekt der Dichtefunktion »nicht thematisiert werden«, die Normalverteilung
+solle »lediglich der Approximation von Binomialverteilungen dienen«. \emph{Alle drei
+Einschränkungen sind gestrichen.} Seit 2024 sind die Unterscheidung diskreter und
+stetiger Verteilungen, das Angeben der Dichtefunktion und das Skizzieren der Glockenkurve
+verbindlich. Wer mit der alten Abgrenzung im Kopf unterrichtet, lässt Prüfungsstoff weg.
+
+Was weiterhin nicht verlangt wird: die Formel von Bayes und das Integrieren der
+Dichtefunktion von Hand.
+
+\textbf{Wann das dran ist.} Die Fachanforderungen verteilen den Stoff über drei Jahre:
+im Einführungsjahr nur Grundbegriffe und bedingte Wahrscheinlichkeit, im ersten Jahr der
+Qualifikationsphase der Kern dieses Hefts --- Zufallsgröße, Binomialverteilung,
+hypergeometrische Verteilung, Normalverteilung ---, im zweiten Jahr Signifikanztest und
+Schätzen.
+
+Im Einführungsjahr ist derzeit nur Abschnitt~\ref{sec:invers}
+unmittelbar dran; alles Weitere beschreibt das nächste Jahr. Das ist Absicht und kein
+Versehen --- wer begleiten will, sollte vorne liegen. Für das übernächste Jahr fehlt dem
+Heft ein Kapitel.
+
+% \parskip bläht das Inhaltsverzeichnis um je eine Leerzeile pro Eintrag auf und
+% schiebt es auf eine zweite, fast leere Seite. In der Gruppe abgeschaltet.
+{\setlength{\parskip}{0pt}\tableofcontents}
+
+\clearpage
+
+\section{Bedingte Wahrscheinlichkeit und das inverse Baumdiagramm}
+\label{sec:invers}
+
+Dieser Abschnitt ist der einzige im Heft, der den \emph{aktuellen} Stoff des Einführungsjahrs behandelt.
+Alles Weitere gehört in die Qualifikationsphase.
+
+Ein Baumdiagramm legt eine Reihenfolge fest: erst die Entscheidung, dann das Ergebnis.
+Entlang eines Pfades wird multipliziert, über Pfade hinweg addiert. Das ist bekannt. Die
+Frage, die weniger geläufig ist: Was macht man, wenn das \emph{Ergebnis} schon feststeht
+und die \emph{Ursache} gesucht ist?
+
+\subsection{Ein Spielzug, zweimal gelesen}
+
+Die Rückraumspielerin hat den Ball. Sie wirft selbst ($0{,}2$, trifft zu $0{,}4$), passt nach
+außen ($0{,}6$; der Pass kommt zu $0{,}8$ an, dann trifft sie zu $0{,}5$) oder spielt die
+Kreisläuferin an ($0{,}2$; Pass kommt zu $0{,}6$ an, trifft zu $0{,}6$). Vorwärts
+gerechnet:
+\[
+  P(\text{Tor}) = \underbrace{0{,}2 \cdot 0{,}4}_{0{,}080}
+                + \underbrace{0{,}6 \cdot 0{,}8 \cdot 0{,}5}_{0{,}240}
+                + \underbrace{0{,}2 \cdot 0{,}6 \cdot 0{,}6}_{0{,}072} = 0{,}392.
+\]
+
+Die mittlere Stufe --- kommt der Pass überhaupt an? --- ist nicht Beiwerk. Sie ist der
+Preis fürs Abspielen, und ohne sie wird das Modell unbrauchbar; davon weiter unten.
+
+Jetzt die Umkehrung: \emph{Das Tor ist gefallen. Wer hat es geworfen?} Gesucht ist
+$P(\text{Außen} \mid \text{Tor})$ --- und die Rechnung ist einfacher, als der Name
+vermuten lässt. Von den $0{,}392$ Toren stammen $0{,}240$ von der Außenspielerin, also
+\[
+  P(\text{Außen} \mid \text{Tor}) = \frac{0{,}240}{0{,}392} = \frac{30}{49} \approx 61{,}2\,\%,
+\]
+und ebenso $\tfrac{10}{49} \approx 20{,}4\,\%$ für die Rückraumspielerin und $\tfrac{9}{49} \approx
+18{,}4\,\%$ für die Kreisläuferin. Zusammen $1$ --- die Probe.
+
+\textbf{Das ist das inverse Baumdiagramm:} derselbe Baum, nur mit vertauschten Stufen. Auf
+der ersten Stufe steht jetzt Tor ($0{,}392$) oder kein Tor ($0{,}608$), auf der zweiten,
+wer am Ball war. Die Wahrscheinlichkeiten an den \emph{Enden} ändern sich nicht ---
+$0{,}240$ bleibt $0{,}240$. Was sich ändert, ist, wie sie unterwegs aufgeteilt werden.
+
+\subsection{Warum das mehr ist als eine Rechenübung}
+
+Die Zahlen sagen zweierlei, das der Vorwärtsbaum verschweigt.
+
+\textbf{Erstens: die beste Werferin ist die schlechteste Option.} Multipliziert man
+Ankunft mal Trefferquote, ist die Rückraumspielerin $1{,}0 \cdot 0{,}4 = 0{,}40$ wert, die Außenspielerin
+$0{,}8 \cdot 0{,}5 = 0{,}40$ --- und die Kreisläuferin trotz ihrer $60\,\%$ nur
+$0{,}6 \cdot 0{,}6 = 0{,}36$. Je näher am Tor, desto besser der Wurf und desto enger der
+Raum für den Pass dorthin. Der Vorteil wird vom Risiko aufgefressen.
+
+\textbf{Zweitens: die häufigste Torschützin ist keine von beiden Besten.} Die
+Außenspielerin wirft $61\,\%$ der Tore, obwohl sie weder am sichersten trifft noch die
+beste Option ist. Der Grund ist nicht Können, sondern Gelegenheit: sie bekommt den Ball am
+häufigsten.
+
+Der zweite Punkt ist dieselbe Struktur, an der die Deutung medizinischer Tests scheitert.
+Ein Test mit $99\,\%$ Trefferquote liefert bei einer seltenen Krankheit überwiegend
+falsche Alarme, weil die Grundrate die Trefferquote schlägt. Wer das einmal am Handball
+gerechnet hat, sieht es dort wieder.
+
+Eine Warnung gehört dazu: Die Entscheidungswahrscheinlichkeiten oben beschreiben
+\emph{einen} Spielzug, keinen Saisondurchschnitt. In Wirklichkeit wirft der Rückraum rund
+zwei Drittel aller Bälle, und Außenspielerinnen erzielen etwa $30\,\%$ der Tore, nicht
+$61\,\%$. Dass Modell und Wirklichkeit hier auseinandergehen, liegt nicht an den
+Trefferquoten --- die stimmen ungefähr ---, sondern daran, wer den Ball bekommt. Genau das
+ist eine gute Übung im Modellieren.
+
+\subsection{Tafel oder Baum}
+
+Beide Darstellungen stehen im Lehrplan, und das hat einen Grund: \textbf{die
+Vierfeldertafel ist symmetrisch, der Baum ist es nicht.} Die Tafel beantwortet „Tor,
+gegeben Außen" und „Außen, gegeben Tor" aus demselben Bild --- einmal über die Zeile,
+einmal über die Spalte. Der Baum legt eine Richtung fest und muss für die Gegenrichtung
+neu gezeichnet werden. Genau deshalb gibt es das inverse Baumdiagramm als eigenen
+benannten Inhalt.
+
+Die Tafel hat dafür eine harte Grenze: zwei Merkmale, vier Felder. Drei Merkmale bräuchten
+acht Felder und damit eine dritte Dimension. Der Baum wächst dagegen beliebig weiter ---
+er ist das allgemeine Werkzeug, die Tafel der bequeme Sonderfall.
+
+Bemerkenswert ist, was die Fachanforderungen dazu \emph{nicht} verlangen:
+
+\vorgabe{»Ziel soll das sichere Modellieren mit den genannten Darstellungen sein, nicht
+unbedingt die Formel von Bayes.«}
+
+Die Formel von Bayes ist nichts anderes als die obige Division, allgemein hingeschrieben.
+Der Lehrplan zieht das Bild der Formel ausdrücklich vor --- und das ist didaktisch gut
+begründet, weil die Formel auswendig gelernt und falsch angewandt wird, während der Baum
+zum Nachdenken zwingt.
+
+\subsection{Wenn der Baum nicht endet}
+
+Eine Frage, die naheliegt, sobald der Ball zurückgespielt werden kann: Was, wenn ein Pfad
+dorthin zurückführt, wo er angefangen hat?
+
+Angenommen, die Außenspielerin zieht nur zu $0{,}7$ ab und passt zu $0{,}3$ zur Rückraumspielerin
+zurück (der Rückpass kommt zu $0{,}9$ an) --- dann steht sie wieder vor derselben
+Entscheidung, und der Baum hat kein Ende. Gezeichnet werden kann er nicht. Gerechnet
+schon.
+
+Der Trick ist die Selbstbezüglichkeit. Nenne $G$ die gesuchte Torwahrscheinlichkeit.
+Direkt zum Tor führen
+\[
+  0{,}2 \cdot 0{,}4 \;+\; 0{,}6 \cdot 0{,}8 \cdot 0{,}7 \cdot 0{,}5
+  \;+\; 0{,}2 \cdot 0{,}6 \cdot 0{,}6 \;=\; 0{,}320,
+\]
+und mit Wahrscheinlichkeit $0{,}6 \cdot 0{,}8 \cdot 0{,}3 \cdot 0{,}9 = 0{,}1296$ steht
+man wieder am Anfang --- wo die Chance erneut $G$ beträgt. Also
+\[
+  G = 0{,}320 + 0{,}1296\,G
+  \qquad\Longrightarrow\qquad
+  G = \frac{0{,}320}{0{,}8704} = \frac{25}{68} \approx 36{,}8\,\%.
+\]
+
+Wer lieber summiert, bekommt dasselbe über die geometrische Reihe $0{,}320 \cdot (1 +
+0{,}1296 + 0{,}1296^2 + \dots)$. Die Gleichung ist nur die Abkürzung dafür.
+
+\textbf{Und jetzt das Ergebnis, auf das es ankommt: der Rückpass lohnt sich nicht.} Würde
+die Außenspielerin immer selbst werfen, wären es $0{,}392$; mit dem Rückpass nur $0{,}368$.
+Auch aus ihrer eigenen Sicht: Werfen bringt $0{,}50$, Zurückpassen nur
+$0{,}9 \cdot 0{,}368 = 0{,}33$.
+
+Das ist dieselbe Logik wie bei zehn Sekunden Restspielzeit. Wenn für einen weiteren
+Angriff keine Zeit mehr ist, schlägt der schlechtere Wurf den besseren Pass --- und wer
+zurückliegt, für den ist ein Ballverlust ohnehin nicht schlimmer als ein Fehlwurf. Beides
+endet gleich.
+
+\textbf{Warum die mittlere Stufe unverzichtbar war.} Eine frühere Fassung dieses Modells
+hatte keine Passquote; Abspielen kostete nichts. Dann kommt heraus, dass Zurückpassen
+immer besser ist als Werfen --- das Modell empfiehlt, ewig zu passen. Ein Modell, das
+weder Ball noch Zeit berechnet, lobt das Abspielen, bis die Sirene ertönt. Genau diesen
+Fehler misst die Sportstatistik auch bei echten Mannschaften: Sie gehen zu spät ins
+Risiko, weil sie den Preis des Wartens nicht verrechnen. Siehe
+\texttt{didaktik/sportstochastik}.
+
+Der Fachbegriff für solche Modelle ist \emph{Markow-Kette}, und Grinstead \& Snell hat
+dazu ein eigenes Kapitel.
+
+\section{Zufallsgröße und Erwartungswert}
+\label{sec:zufallsgroesse}
+
+Eine \textbf{Zufallsgröße} ordnet jedem Ergebnis eines Zufallsversuchs eine Zahl zu —
+formal eine Abbildung von der Ergebnismenge in die reellen Zahlen. Das klingt
+abstrakter, als es ist: man hört auf, über \emph{Ereignisse} zu reden, und fängt an,
+über \emph{Zahlen} zu rechnen. Erst dadurch lassen sich Mittelwert und Streuung bilden.
+
+Die Fachanforderungen legen den Einstieg ausdrücklich fest:
+
+\vorgabe{»Es sollte mit einfachen Zufallsgrößen begonnen werden, die nicht binomial-
+oder hypergeometrisch verteilt sind.«}
+
+Genau so eine liegt im Material schon vor. Aus den sechs Buchstabensteinen
+\textbf{A\,A\,A\,N\,N\,B} werden zwei gezogen; die Punktwerte sind $A=1$, $N=1$ und
+$B=3$. Sei $X$ die Punktsumme der beiden Steine. Dann nimmt $X$ nur zwei Werte an:
+$X=4$, wenn das B dabei ist, sonst $X=2$.
+
+Hier zeigt sich eine Sache, auf die die Fachanforderungen eigens hinweisen:
+
+\vorgabe{»Es muss erkannt werden, dass $X = k$ eine Teilmenge der Ergebnismenge ist.«}
+
+$X=4$ ist keine Gleichung, die man löst, sondern ein Name für eine Menge von
+Ergebnissen — nämlich für alle Ziehungen, die das B enthalten. Deshalb darf man dafür
+eine Wahrscheinlichkeit hinschreiben.
+
+Von den $\binom{6}{2} = 15$ möglichen Ziehungen enthalten fünf das B (es kann mit
+jedem der fünf anderen Steine zusammenkommen):
+\[
+  P(X=4) = \frac{5}{15} = \frac{1}{3}, \qquad
+  P(X=2) = \frac{10}{15} = \frac{2}{3}.
+\]
+Die beiden Wahrscheinlichkeiten ergeben zusammen 1 — das ist die Probe. Die Zuordnung
+»jeder Wert von $X$ mit seiner Wahrscheinlichkeit« heißt
+\textbf{Wahrscheinlichkeitsverteilung} von $X$.
+
+\subsection{Erwartungswert}
+
+Der \textbf{Erwartungswert} ist der Mittelwert, den $X$ auf lange Sicht annimmt — jeder
+Wert gewichtet mit seiner Wahrscheinlichkeit:
+\[
+  E(X) \;=\; \sum_i x_i \cdot P(X = x_i)
+  \;=\; 2 \cdot \frac{2}{3} \;+\; 4 \cdot \frac{1}{3}
+  \;=\; \frac{8}{3} \;\approx\; 2{,}67.
+\]
+
+Der wichtigste Satz dazu: \emph{$X$ nimmt den Wert $2{,}67$ nie an.} Der Erwartungswert
+ist kein Ergebnis, sondern der Schwerpunkt der Verteilung. Wer das einmal ausgesprochen
+hat, muss später nicht erklären, warum eine Familie 1,4 Kinder hat.
+
+\subsection{Varianz und Standardabweichung}
+
+Der Erwartungswert sagt, wo die Verteilung liegt, aber nicht, wie breit sie ist. Dafür
+die mittlere quadratische Abweichung vom Erwartungswert:
+\[
+  \operatorname{Var}(X) = \sum_i (x_i - \mu)^2 \cdot P(X = x_i)
+  = \left(-\frac{2}{3}\right)^2 \cdot \frac{2}{3} + \left(\frac{4}{3}\right)^2 \cdot \frac{1}{3}
+  = \frac{8}{27} + \frac{16}{27} = \frac{8}{9},
+\]
+und daraus die \textbf{Standardabweichung} $\sigma = \sqrt{8/9} \approx 0{,}94$.
+
+Quadriert wird, damit sich Abweichungen nach oben und unten nicht gegenseitig
+auslöschen; die Wurzel am Ende bringt das Ergebnis zurück in die Einheit von $X$.
+$\sigma$ ist also eine Punktzahl, $\operatorname{Var}(X)$ nicht.
+
+\section{Bernoulli-Experiment und Bernoulli-Kette}
+\label{sec:bernoulli}
+
+Ein \textbf{Bernoulli-Experiment} hat genau zwei Ausgänge: Treffer mit
+Wahrscheinlichkeit $p$, Niete mit $1-p$. Mehr steckt nicht dahinter. Jeder Versuch
+lässt sich dazu machen, indem man alles, was einen interessiert, »Treffer« nennt — beim
+Würfeln etwa »Sechs« gegen »keine Sechs«, also $p = \tfrac{1}{6}$.
+
+Eine \textbf{Bernoulli-Kette} der Länge $n$ ist dasselbe Experiment $n$-mal
+hintereinander, unter zwei Bedingungen:
+
+\begin{enumerate}
+\item $p$ bleibt bei jedem Versuch gleich,
+\item die Versuche beeinflussen sich nicht.
+\end{enumerate}
+
+Beide Bedingungen sind der eigentliche Inhalt des Begriffs, und beide werden in
+Aufgaben gern stillschweigend verletzt. Zwei Fälle, die \emph{keine} Bernoulli-Kette
+sind:
+
+\begin{itemize}
+\item \textbf{Ziehen ohne Zurücklegen.} Nach dem ersten Zug ist die Urne anders
+  zusammengesetzt, $p$ ändert sich. Dafür gibt es eine eigene Verteilung,
+  Abschnitt~\ref{sec:hyper}.
+\item \textbf{Eine Handballsaison.} 22 Spiele sehen nach einer Kette aus, aber die
+  Gegner sind verschieden stark, $p$ ist also nicht konstant. Streng genommen ist die
+  Zahl der Siege dann poisson-binomialverteilt. Wer mit gleicher Siegchance rechnet,
+  trifft eine Annahme — und sollte sie aussprechen.
+\end{itemize}
+
+\section{Binomialverteilung}
+\label{sec:binomial}
+
+Die Frage ist jetzt: In einer Bernoulli-Kette der Länge $n$ mit Trefferwahrschein\-%
+lichkeit $p$ — wie wahrscheinlich sind \emph{genau} $k$ Treffer? Die Zufallsgröße $X$
+zählt dabei die Treffer; sie heißt binomialverteilt.
+
+\subsection{Woher der Binomialkoeffizient kommt}
+
+Der Binomialkoeffizient ist keine Formel, die man glauben muss, sondern eine Zählung.
+Die Herleitung geht in zwei Schritten, und der erste wird meist übersprungen, obwohl er
+der leichtere ist.
+
+\textbf{Schritt 1: Jeder passende Pfad ist gleich wahrscheinlich.} Im Baumdiagramm
+gehört zu jedem Versuch eine Verzweigung. Ein Pfad mit $k$ Treffern und $n-k$ Nieten
+hat nach der Pfadmultiplikationsregel die Wahrscheinlichkeit
+\[
+  \underbrace{p \cdot p \cdots p}_{k\ \text{Faktoren}} \;\cdot\;
+  \underbrace{(1-p) \cdots (1-p)}_{n-k\ \text{Faktoren}}
+  \;=\; p^k (1-p)^{n-k}.
+\]
+Entscheidend ist, dass die \emph{Reihenfolge} dabei herausfällt: ob die Treffer am
+Anfang oder am Ende kommen, ändert nichts am Produkt. Alle passenden Pfade haben
+denselben Wert.
+
+\textbf{Schritt 2: Wie viele solche Pfade gibt es?} Nach der Pfadadditionsregel werden
+sie addiert — es bleibt also nur zu zählen. Für $n=3$ lässt sich das vollständig
+hinschreiben ($T$ = Treffer, $N$ = Niete):
+
+\begin{center}
+\begin{tabular}{llc}
+\toprule
+Treffer $k$ & Pfade & Anzahl \\
+\midrule
+0 & $NNN$ & 1 \\
+1 & $TNN$, $NTN$, $NNT$ & 3 \\
+2 & $TTN$, $TNT$, $NTT$ & 3 \\
+3 & $TTT$ & 1 \\
+\midrule
+  & zusammen & 8 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Die Zählung $1, 3, 3, 1$ ist bekannt: es ist die Zeile des Pascalschen Dreiecks, und
+die Summe $8 = 2^3$ sind alle Pfade des Baums. Allgemein fragt man: von den $n$
+Positionen sollen $k$ Treffer sein — auf wie viele Arten lassen sich $k$ aus $n$
+Positionen auswählen? Das ist der \textbf{Binomialkoeffizient}
+\[
+  \binom{n}{k} = \frac{n!}{k! \, (n-k)!},
+  \qquad\text{Probe: } \binom{3}{1} = \frac{6}{1 \cdot 2} = 3. \checkmark
+\]
+
+Wer das einmal so gesehen hat, versteht auch, warum $\binom{n}{k} = \binom{n}{n-k}$
+gilt: $k$ Treffer auswählen heißt dasselbe wie $n-k$ Nieten auswählen.
+
+\subsection{Die Formel}
+
+Beide Schritte zusammen:
+\[
+  \boxed{\;P(X = k) \;=\; \binom{n}{k} \, p^k \, (1-p)^{\,n-k}\;}
+\]
+
+Jeder Faktor hat eine Bedeutung, und wer sie benennen kann, verwechselt sie nicht:
+$\binom{n}{k}$ zählt die Pfade, $p^k$ sind die Treffer auf einem Pfad, $(1-p)^{n-k}$
+die Nieten. Der häufigste Fehler ist, den Exponenten $n$ statt $n-k$ zu schreiben —
+dagegen hilft die Probe, dass die Exponenten zusammen immer $n$ ergeben müssen.
+
+\subsection{Durchgerechnet: fünf Würfe, genau zwei Sechsen}
+
+Kleine Zahlen, von Hand nachprüfbar. $n=5$, $k=2$, $p=\tfrac{1}{6}$:
+\[
+  P(X=2) = \binom{5}{2} \left(\frac{1}{6}\right)^{2} \left(\frac{5}{6}\right)^{3}
+         = 10 \cdot \frac{1}{36} \cdot \frac{125}{216}
+         = \frac{1250}{7776}
+         = \frac{625}{3888}
+         \approx 0{,}161.
+\]
+Also rund \textbf{16\,\%}. Dass $\binom{5}{2} = 10$ ist, lässt sich im Zweifel von Hand
+prüfen: $\tfrac{5 \cdot 4}{1 \cdot 2} = 10$.
+
+\subsection{Durchgerechnet: 22 Spiele, genau elf Siege}
+\label{sub:handball}
+
+Eine Saison in der B-Jugend hat 22 Spiele. Nimmt man gleiche Siegchance an,
+$p = \tfrac{1}{2}$ — eine Annahme, siehe Abschnitt~\ref{sec:bernoulli} —, dann ist
+\[
+  P(X = 11) = \binom{22}{11} \left(\tfrac{1}{2}\right)^{22}
+            = \frac{705\,432}{4\,194\,304}
+            \approx 0{,}168.
+\]
+Rund \textbf{17\,\%}. Das ist der \emph{wahrscheinlichste} Einzelwert überhaupt, und
+trotzdem tritt er in fünf von sechs Saisons nicht ein. Diese Beobachtung ist mehr wert
+als die Rechnung: eine Binomialverteilung ist breit, und der Erwartungswert ist der
+Schwerpunkt, nicht die Prognose.
+
+\section{Erwartungswert und Standardabweichung}
+\label{sec:kenngroessen}
+
+Für die Binomialverteilung muss man die Summe aus Abschnitt~\ref{sec:zufallsgroesse} nicht ausrechnen, es gibt
+geschlossene Formeln:
+\[
+  E(X) = n \cdot p, \qquad \sigma = \sqrt{n \, p \, (1-p)}.
+\]
+
+$E(X) = np$ ist einleuchtend: jeder einzelne Versuch steuert im Mittel $p$ Treffer bei,
+und Erwartungswerte addieren sich. Bei 22 Spielen mit $p = \tfrac{1}{2}$ also
+$E(X) = 11$ Siege.
+
+Für die Streuung:
+\[
+  \sigma = \sqrt{22 \cdot \tfrac{1}{2} \cdot \tfrac{1}{2}} = \sqrt{5{,}5} \approx 2{,}35.
+\]
+Lesart: Das Übliche liegt etwa zwischen $11 - 2{,}35$ und $11 + 2{,}35$, also grob
+zwischen neun und dreizehn Siegen. Eine Saison mit 14 Siegen ist bereits auffällig, eine
+mit 18 wäre es sehr.
+
+\section{Die Sigma-Regeln}
+\label{sec:sigma}
+
+Erwartungswert und Standardabweichung sagen, wo die Verteilung liegt und wie breit sie
+ist. Die Sigma-Regeln machen daraus eine Wahrscheinlichkeitsaussage: sie beziffern, wie
+viel von der Verteilung innerhalb einer, zweier, dreier Standardabweichungen liegt.
+\[
+  \begin{aligned}
+    P(\mu - \sigma \le X \le \mu + \sigma)   &\approx 68{,}3\,\% \\[0.4ex]
+    P(\mu - 2\sigma \le X \le \mu + 2\sigma) &\approx 95{,}4\,\% \\[0.4ex]
+    P(\mu - 3\sigma \le X \le \mu + 3\sigma) &\approx 99{,}7\,\%
+  \end{aligned}
+\]
+
+Diese Zahlen sind keine Eigenschaft der Binomialverteilung, sondern der Glockenkurve.
+Sie gelten deshalb nur, soweit die Näherung aus Abschnitt~\ref{sec:normal} trägt, also
+ab $\sigma > 3$. Das ist der Grund, warum sie hier erst nach $\mu$ und $\sigma$ und vor
+der Normalverteilung stehen: sie sind die Brücke zwischen beiden.
+
+\subsection{Die Probe am Handballbeispiel geht schief --- und das ist lehrreich}
+
+22 Spiele, $p = \tfrac{1}{2}$, also $\mu = 11$ und $\sigma \approx 2{,}35$. Das
+$1\sigma$-In\-ter\-vall ist $[8{,}65;\ 13{,}35]$, es umfasst die ganzen Zahlen 9 bis 13.
+Rechnet man die Binomialverteilung dort exakt aus, kommen $71{,}4\,\%$ heraus, nicht
+$68{,}3\,\%$.
+
+Zwei Gründe wirken zusammen, und beide sind es wert, auseinandergehalten zu werden.
+
+\textbf{Erstens ist $\sigma = 2{,}35 < 3$}, die Laplace-Bedingung also verletzt. Die
+Glockennäherung darf hier streng genommen gar nicht benutzt werden.
+
+\textbf{Zweitens --- und das überrascht --- bleibt die Abweichung auch bestehen, wenn die
+Bedingung erfüllt ist.} Bei $n = 100$ und $p = \tfrac{1}{2}$ ist $\sigma = 5 > 3$, das
+$1\sigma$-Intervall umfasst $k = 45$ bis $55$, und exakt ergibt das $72{,}9\,\%$ --- wieder
+deutlich mehr als $68{,}3\,\%$.
+
+Der Grund ist nicht die Näherung, sondern das Abzählen: Wer die ganzen Zahlen von 45 bis
+55 nimmt, deckt in Wahrheit den Streifen $[44{,}5;\ 55{,}5]$ ab, und der ist
+$1{,}1\sigma$ breit, nicht $1\sigma$. Rechnet man mit $1{,}1$ statt mit $1$, kommt
+$72{,}87\,\%$ heraus --- genau der exakte Wert.
+
+Das ist die \emph{Stetigkeitskorrektur}, die in Abschnitt~\ref{sec:normal} ihren eigenen
+Platz bekommt. Hier zeigt sie sich zum ersten Mal, und wer sie an dieser Stelle
+übergeht, hält später die Sigma-Regeln für ungenau, obwohl sie es nicht sind.
+
+\subsection{Wofür man sie wirklich braucht}
+
+Nicht zum Ausrechnen --- dafür gibt es den Rechner --- sondern zum Einordnen. Die
+Sigma-Regeln beantworten die Frage, ab wann ein Ergebnis auffällig ist. Bei 22
+Handballspielen liegen neun bis dreizehn Siege im üblichen Rahmen; sechzehn Siege liegen
+mehr als zwei Standardabweichungen über dem Erwartungswert, und das passiert bei gleicher
+Spielstärke in weniger als fünf Prozent der Saisons. Ob das an Können liegt oder am
+Zufall, entscheidet die Rechnung nicht --- aber sie sagt, dass die Frage sich lohnt.
+
+\section{Kumulierte Wahrscheinlichkeiten}
+\label{sec:kumuliert}
+
+In Aufgaben steht fast nie »genau $k$«, sondern »höchstens«, »mindestens« oder
+»zwischen«. Dafür werden Einzelwahrscheinlichkeiten aufaddiert:
+\[
+  P(X \le k) = \sum_{i=0}^{k} P(X=i).
+\]
+
+Drei Formulierungen und ihre Übersetzung — hier werden Klausuren verloren:
+
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Im Text & Gerechnet \\
+\midrule
+höchstens $k$        & $P(X \le k)$ \\
+weniger als $k$      & $P(X \le k-1)$ \\
+mindestens $k$       & $1 - P(X \le k-1)$ \\
+mehr als $k$         & $1 - P(X \le k)$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Der Fehler, der dabei immer passiert, ist der Griff um eins daneben: »mindestens 11«
+heißt $1 - P(X \le 10)$, nicht $1 - P(X \le 11)$. Gegenmittel ist, nicht die Formel zu
+merken, sondern zu fragen: \emph{welche Werte schließe ich aus?} Bei »mindestens 11«
+sind das die Werte 0 bis 10.
+
+\textbf{Der Sonderfall »mindestens eins«} ist der häufigste und der schönste, weil er
+ohne Summe auskommt: Das Gegenteil von »mindestens ein Treffer« ist »gar kein Treffer«,
+und das ist ein einziger Pfad. Wie wahrscheinlich ist mindestens eine Sechs in fünf
+Würfen?
+\[
+  P(X \ge 1) = 1 - P(X=0) = 1 - \left(\frac{5}{6}\right)^5
+             = 1 - \frac{3125}{7776} = \frac{4651}{7776} \approx 0{,}598.
+\]
+Knapp \textbf{60\,\%} — eine Zahl, die die meisten zu hoch schätzen, und deshalb ein
+gutes Beispiel.
+
+Zum Werkzeug sind die Fachanforderungen eindeutig:
+
+\vorgabe{»Zur Bestimmung von (auch kumulierten) Wahrscheinlichkeiten sollen digitale
+Mathematikwerkzeuge genutzt werden.«}
+
+Die früher üblichen Binomialtafeln sind damit nicht mehr der Weg. Die Fassung von 2014
+sagte das noch ausdrücklich --- »auf die Nutzung von Tabellen soll so weit wie möglich
+verzichtet werden« ---; 2024 ist der Satz entfallen, weil er sich erübrigt hat.
+
+\section{Ziehen ohne Zurücklegen: die hypergeometrische Verteilung}
+\label{sec:hyper}
+
+Sobald nicht zurückgelegt wird, ändert sich $p$ von Zug zu Zug, und die
+Binomialverteilung ist falsch. Stattdessen zählt man ab: wie viele der möglichen
+Ziehungen sind günstig?
+
+Bei $N$ Objekten, davon $M$ »Treffer«, und $n$ Zügen ohne Zurücklegen:
+\[
+  P(X = k) = \frac{\dbinom{M}{k} \cdot \dbinom{N-M}{\,n-k\,}}{\dbinom{N}{n}}.
+\]
+Im Zähler: $k$ Treffer aus den $M$ vorhandenen auswählen, der Rest aus den übrigen. Im
+Nenner: alle Ziehungen überhaupt.
+
+Die sechs Buchstabensteine noch einmal, jetzt mit der Frage nach zwei A. Es ist
+$N=6$, $M=3$ (die drei A), $n=2$, $k=2$:
+\[
+  P(\text{zwei A}) = \frac{\binom{3}{2}\binom{3}{0}}{\binom{6}{2}}
+                   = \frac{3 \cdot 1}{15} = \frac{1}{5}.
+\]
+
+Der Vergleich macht den Unterschied sichtbar: \emph{mit} Zurücklegen wäre es
+$\left(\tfrac{3}{6}\right)^2 = \tfrac{1}{4}$ gewesen. Ohne Zurücklegen ist es
+unwahrscheinlicher, denn nach dem ersten A sind von fünf Steinen nur noch zwei A übrig.
+
+\subsection{Woran man im Aufgabentext erkennt, welche gemeint ist}
+
+Das Wort »zurücklegen« fällt selten. Verlässlicher sind diese Fragen:
+
+\begin{itemize}
+\item \textbf{Ändert sich die Lage durch das Ziehen?} Karten aus einem Stapel, Lose aus
+  einer Trommel, Schüler aus einer Klasse — hypergeometrisch. Würfeln, Münzwurf,
+  Spiele einer Saison — binomial.
+\item \textbf{Ist die Grundgesamtheit groß gegenüber der Stichprobe?} Dann macht der
+  Unterschied kaum etwas aus, und man rechnet binomial, weil es einfacher ist. Als
+  Faustregel gilt das ab etwa dem Zwanzigfachen.
+\end{itemize}
+
+\section{Normalverteilung}
+\label{sec:normal}
+
+Bis 2014 stand in den Fachanforderungen, die Normalverteilung solle „lediglich der
+Approximation von Binomialverteilungen dienen"; normalverteilte Zufallsgrößen müssten
+nicht betrachtet, der Dichtefunktionsaspekt nicht thematisiert werden. \textbf{Das gilt
+nicht mehr.} Die Fassung von 2024 verlangt ausdrücklich mehr:
+
+\vorgabe{»unterscheiden diskrete und stetige Wahrscheinlichkeitsverteilungen und wenden
+sie situationsgerecht an« --- »geben die Dichtefunktion einer normalverteilten
+Zufallsgröße mithilfe von Erwartungswert und Standardabweichung an und skizzieren die
+zugehörige Glockenkurve«}
+
+Dazu kommen die Gaußsche Integralfunktion und die Näherungsformel von Moivre und Laplace.
+Die Normalverteilung ist damit vom Werkzeug zum Gegenstand geworden.
+
+\subsection{Von der Treppe zur Glocke}
+
+Eine Binomialverteilung ist \textbf{diskret}: Die Wahrscheinlichkeit sitzt auf den ganzen
+Zahlen $0, 1, 2, \dots, n$, dazwischen ist nichts. Zeichnet man sie als Histogramm,
+entsteht eine Treppe aus Balken der Breite 1.
+
+Mit wachsendem $n$ werden die Balken schmaler und zahlreicher, und der Umriss der Treppe
+nähert sich einer glatten Kurve. Diese Kurve ist die Glockenkurve.
+
+Der begriffliche Bruch dabei ist größer, als er aussieht. Bei einer \textbf{stetigen}
+Verteilung ist die Wahrscheinlichkeit, einen \emph{einzelnen} Wert zu treffen, gleich
+null --- Wahrscheinlichkeit ist dort nicht mehr Höhe, sondern \emph{Fläche unter der
+Kurve}. $P(X = k)$ ist bei der Binomialverteilung eine sinnvolle Frage und bei der
+Normalverteilung keine. Gefragt wird stattdessen nach $P(a \le X \le b)$.
+
+\subsection{Die Dichtefunktion}
+
+\[
+  \varphi_{\mu;\sigma}(x) \;=\; \frac{1}{\sigma\sqrt{2\pi}}\;
+    e^{-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^{2}}
+\]
+
+Mehr muss man dazu nicht wissen, aber die beiden Parameter sollte man im Bild lesen
+können:
+
+\begin{itemize}
+\item $\mu$ \textbf{verschiebt} die Glocke nach links oder rechts. Sie ist symmetrisch zu
+  $\mu$, dort liegt ihr Hochpunkt.
+\item $\sigma$ \textbf{staucht oder streckt} sie. Ein großes $\sigma$ macht sie breit und
+  flach, ein kleines schmal und hoch. Die Fläche darunter bleibt dabei immer 1 --- was in
+  die Breite geht, fehlt in der Höhe.
+\item Die \textbf{Wendepunkte} liegen genau bei $\mu - \sigma$ und $\mu + \sigma$. Das ist
+  der schnellste Weg, $\sigma$ aus einer gezeichneten Glocke abzulesen, und ein guter
+  Prüfstein für eine Skizze.
+\end{itemize}
+
+Für $\mu = 0$ und $\sigma = 1$ heißt sie \textbf{Standardnormalverteilung}
+$\varphi_{0;1}$. Ihre Integralfunktion --- die Fläche von $-\infty$ bis $x$ --- ist die
+Gaußsche Integralfunktion $\Phi_{0;1}$, und genau die liefert der Rechner.
+
+\begin{center}
+\begin{tikzpicture}[x=11mm,y=11mm]
+  % Glockenkurve; 0.9 skaliert nur die Höhe für die Zeichnung.
+  \draw[akzent,line width=1pt,domain=-3.3:3.3,samples=120,smooth]
+    plot (\x, {2.2*exp(-\x*\x/2)});
+  \draw[grauton,->] (-3.6,0) -- (3.9,0) node[below,font=\scriptsize] {$x$};
+  \foreach \x/\b in {-2/{\mu-2\sigma}, -1/{\mu-\sigma}, 0/{\mu}, 1/{\mu+\sigma}, 2/{\mu+2\sigma}}
+    \draw[grauton] (\x,-0.08) -- (\x,0.08) node[below=2mm,font=\scriptsize] {$\b$};
+  % Wendepunkte markieren
+  \foreach \x in {-1,1}
+    \fill[akzent] (\x, {2.2*exp(-\x*\x/2)}) circle (0.7mm);
+  \node[akzent,font=\scriptsize,anchor=west] at (1.15,{2.2*exp(-0.5)+0.25}) {Wendepunkt};
+  \node[grauton,font=\scriptsize,anchor=south] at (0,2.3) {$\varphi_{\mu;\sigma}$};
+\end{tikzpicture}
+\end{center}
+
+\subsection{Die Näherungsformel von Moivre und Laplace}
+
+Erlaubt ist die Näherung, wenn die \textbf{Laplace-Bedingung} $\sigma > 3$ erfüllt ist,
+also $n\,p\,(1-p) > 9$. Dann gilt
+\[
+  P(X \le k) \;\approx\; \Phi_{0;1}\!\left(\frac{k + 0{,}5 - \mu}{\sigma}\right).
+\]
+
+\textbf{Der Summand $0{,}5$ ist keine Schönheitskorrektur.} Er heißt
+\emph{Stetigkeitskorrektur} und gleicht genau den Bruch aus, der im vorigen Abschnitt
+aufgefallen ist: Der Balken über der ganzen Zahl $k$ reicht von $k - 0{,}5$ bis
+$k + 0{,}5$. Wer bis $k$ integriert statt bis $k + 0{,}5$, lässt eine halbe Balkenbreite
+liegen.
+
+Wie viel das ausmacht, zeigt die Probe. $n = 100$, $p = \tfrac{1}{2}$, also $\mu = 50$ und
+$\sigma = 5$; gesucht $P(X \le 55)$:
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+ & Wert & Fehler \\
+\midrule
+exakt (Binomialverteilung)        & $86{,}437\,\%$ & --- \\
+Näherung \emph{mit} $+\,0{,}5$    & $86{,}433\,\%$ & $0{,}004$ Prozentpunkte \\
+Näherung \emph{ohne} $+\,0{,}5$   & $84{,}134\,\%$ & $2{,}303$ Prozentpunkte \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Die Korrektur verbessert das Ergebnis um mehr als den Faktor 500. Das ist der
+Unterschied zwischen einer Näherung, die man guten Gewissens benutzt, und einer, die in
+der dritten Stelle schon falsch ist.
+
+\subsection{Was man damit nicht verwechseln sollte}
+
+Die Normalverteilung ist hier ein \emph{Rechenweg} zur Binomialverteilung und zugleich
+ein eigener Verteilungstyp. Beides gilt, und beides wird geprüft --- seit 2024 auch das
+zweite. Was weiterhin \emph{nicht} verlangt wird, ist das Integrieren der Dichtefunktion
+von Hand: die Werte von $\Phi_{0;1}$ kommen aus dem Rechner.
+
+\section{Taschenrechner}
+\label{sec:rechner}
+
+Nach den Fachanforderungen wird mit \emph{digitalen Mathematikwerkzeugen} gerechnet,
+nicht mit Tafeln. Die Fassung von 2024 vermeidet das Wort »Taschenrechner« und
+unterscheidet stattdessen Aufgaben ohne Hilfsmittel, mit WTR und mit \emph{modularem
+Mathematiksystem} (MMS) --- derselbe Gedanke, nur geräteunabhängiger formuliert.
+
+Im Unterricht ist ein \textbf{Casio fx-991DE~X} im Einsatz, also einen WTR; die Angaben hier stammen aus dessen
+Bedienungsanleitung und gelten genauso für das kleinere fx-87DE~X, dem der
+Verteilungsmodus ebenfalls nicht fehlt.
+
+Alles Nötige steckt im Modus \textbf{Verteilungsfkt.} Er kennt sieben Rechentypen; für
+dieses Heft sind drei davon gebraucht:
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Gesucht & Menüpunkt & Eingabe \\
+\midrule
+$P(X = k)$                 & Binomial-Dichte  & $k$, $n$, $p$ \\
+$P(X \le k)$               & Kumul.~Binom.-V  & $k$, $n$, $p$ \\
+Näherung nach Abschnitt~\ref{sec:normal}  & Kumul.~Normal-V  & Untere, Obere, $\sigma$, $\mu$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Wer sich nur merkt »Dichte ist genau, kumulativ ist höchstens«, kommt durch; alles
+andere — mindestens, weniger als, zwischen — baut sich daraus nach der Tabelle in
+Abschnitt~\ref{sec:kumuliert} zusammen.
+
+\textbf{Die Reihenfolge ist $k$, $n$, $p$} --- und das ist die Stelle, an der man
+stolpert. Der Rechner fragt die Werte nacheinander auf einem Variablenbildschirm ab, er
+nimmt keinen Funktionsaufruf entgegen. In Büchern steht die Binomialverteilung meist
+als $B(n; p; k)$, auf dem Gerät wird zuerst nach dem $k$ gefragt. Wer
+die Zahlen in der gewohnten Reihenfolge eintippt, bekommt ein Ergebnis --- nur das
+falsche.
+
+Vor der Eingabe fragt das Gerät noch, wie das $k$ kommen soll: \textbf{Variable} für
+einen einzelnen Wert, \textbf{Liste} für bis zu 45 auf einmal. Die Liste ist mehr als
+Bequemlichkeit --- sie liefert die ganze Verteilung in einem Durchgang. Für die 22
+Handballspiele aus Abschnitt~\ref{sub:handball} sind das die Werte $k = 0$ bis $22$, also 23 Zeilen, und
+damit steht die vollständige Tabelle da, aus der sich ablesen lässt, wie breit die
+Verteilung wirklich ist. Genau das, was die Rechnung mit einem einzelnen $k$ nicht zeigt.
+
+Gerechnet wird auf sechs signifikante Stellen. Für Prozentangaben auf eine Nachkommastelle
+ist das weit mehr als genug.
+
+\section{Was davon wann gebraucht wird}
+
+Dieses Heft erklärt den laufenden Unterrichtsstoff, aber es begründet nebenbei, warum
+in der Nachhilfe trotzdem an den Grundlagen gearbeitet wird. Man sieht es an den
+Rechnungen oben:
+
+\begin{itemize}
+\item $\left(\tfrac{5}{6}\right)^3 = \tfrac{125}{216}$ --- Brüche potenzieren, also
+  Zähler und Nenner getrennt.
+\item $10 \cdot \tfrac{1}{36} \cdot \tfrac{125}{216}$ --- ganze Zahl mal Bruch, ohne
+  den Nenner anzufassen. Das ist Fehler~F5 aus dem Fehlerkatalog.
+\item $1 - \tfrac{3125}{7776}$ --- eine ganze Zahl als $\tfrac{7776}{7776}$ schreiben.
+\item $\tfrac{625}{3888} \approx 0{,}161 \approx 16\,\%$ --- der Wechsel Bruch,
+  Dezimalzahl, Prozent, in jeder einzelnen Aufgabe.
+\end{itemize}
+
+Keine dieser Hürden ist Stochastik. Alle vier stehen in der
+\textbf{Könnensliste}, und solange dort Kästchen leer sind, scheitert die Stochastik
+nicht am Stoff, sondern an der Bruchrechnung darunter. Das ist die Prämisse des
+Curriculums, und die Rechnungen in diesem Heft belegen sie.
+
+Der Reihe nach brauchbar ist das Heft so: Abschnitt~\ref{sec:invers} ist das, was jetzt
+läuft --- bedingte Wahrscheinlichkeit, Vierfeldertafel, inverses Baumdiagramm. Die
+Abschnitte~\ref{sec:zufallsgroesse} und~\ref{sec:bernoulli} schließen unmittelbar an. \ref{sec:binomial}
+bis~\ref{sec:kumuliert} sind der Kern der Jahrgangsstufe und der Teil, der am meisten
+Übung verlangt. Abschnitt~\ref{sec:hyper} kommt dazu, sobald Ziehen ohne Zurücklegen
+auftaucht --- das Blatt zum Ereignisbaum ist genau dieser Fall und liegt schon vor.
+Abschnitt~\ref{sec:normal} war früher Ausblick und ist es seit 2024 nicht mehr: die
+Normalverteilung wird geprüft, nicht nur gestreift.
+
+\vfill
+
+\section*{Quellen}
+\addcontentsline{toc}{section}{Quellen}
+
+{\small
+\emph{Fachanforderungen Mathematik --- Allgemeinbildende Schulen, Sekundarstufe~I und~II},
+2.~überarbeitete Auflage, Ministerium für Allgemeine und Berufliche Bildung, Wissenschaft,
+Forschung und Kultur des Landes Schleswig-Holstein, Kiel, Juni 2024 --- für Umfang und
+Abgrenzung; die eingerückten Stellen sind wörtlich zitiert. Liegt unter
+\texttt{literatur/}. Die zitierten Einschränkungen der Vorgängerfassung von 2014 sind
+als solche gekennzeichnet.
+
+\emph{Mathematisch-naturwissenschaftliche Formelsammlung}, IQB, Stand 14.02.2024 --- das
+im schriftlichen Abitur auf erhöhtem Niveau allein zugelassene Formeldokument. Ebenfalls
+unter \texttt{literatur/}.
+
+Grinstead und Snell, \emph{Introduction to Probability} (GNU FDL) --- als Hintergrund;
+es behandelt die hypergeometrische Verteilung und die Normalverteilungsnäherung als
+Kernstoff, nicht als Beiwerk. Liegt ebenfalls unter \texttt{literatur/}, mit dem
+Vorbehalt zur englischen Notation in \texttt{literatur/literatur.org}.
+
+Die Beispiele mit den Buchstabensteinen und der Handballsaison stammen aus dem eigenen
+Material, \texttt{stochastik/ereignisbaum-banana} und
+\texttt{stochastik/handball-meisterschaft}.}
+
+\end{document}

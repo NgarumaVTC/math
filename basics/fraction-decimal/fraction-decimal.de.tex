@@ -1,0 +1,98 @@
+% Merkblatt: Bruch und Dezimalzahl umwandeln. Stoff 5/6. Vorerst ohne Prozent, siehe
+% notes.de.org. Kein Aufgabenblatt, kein Name. Hintergrund in notes.de.org.
+% Im Buch (basics/book/) ist \imbuch definiert: dann fehlen Klasse,
+% Präambel und document-Umgebung, die das Buch selbst stellt.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{kastenton}{HTML}{EEF4F9}
+
+\setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
+
+\newcommand{\block}[2]{%
+  \vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2mm}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Bruch und Dezimalzahl}\par\vspace{1mm}
+{\small Dieselbe Zahl, zwei Schreibweisen: $\dfrac{1}{4} = 0{,}25$.}\par
+
+\block{Dezimalzahl in Bruch}{die Stellen nach dem Komma geben den Nenner}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \begin{itemize}
+    \item \textbf{1 Stelle:} Nenner 10
+    \item \textbf{2 Stellen:} Nenner 100
+    \item \textbf{3 Stellen:} Nenner 1000
+    \item Dann \textbf{kürzen}.
+  \end{itemize}
+  &
+  $0{,}7 = \dfrac{7}{10}$ \qquad $0{,}35 = \dfrac{35}{100} = \dfrac{7}{20}$\par\vspace{2mm}
+  $0{,}125 = \dfrac{125}{1000} = \dfrac{1}{8}$ \qquad $2{,}5 = 2\dfrac{5}{10} = 2\dfrac{1}{2}$
+\end{tabular}
+
+\block{Bruch in Dezimalzahl}{zwei Wege}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{Weg 1: erweitern} auf 10, 100 oder 1000. Geht schnell, wenn es passt.
+  \par\vspace{2mm}
+  $\dfrac{3}{4} = \dfrac{75}{100} = 0{,}75$\par\vspace{2mm}
+  $\dfrac{7}{20} = \dfrac{35}{100} = 0{,}35$
+  &
+  \textbf{Weg 2: teilen.} Der Bruchstrich heißt „geteilt durch“: Zähler durch Nenner.
+  \par\vspace{2mm}
+  $\dfrac{3}{8} = 3 : 8 = 0{,}375$\par\vspace{1mm}
+  {\small\color{grauton}Schriftlich teilen, mit $3 = 3{,}000$.}
+\end{tabular}
+
+\block{Die wichtigsten Paare}{auswendig lernen spart viel Rechnen}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.7}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+  \hline
+  \rule[-3.8mm]{0pt}{10.4mm}$\dfrac{1}{2}$ & $\dfrac{1}{4}$ & $\dfrac{3}{4}$ & $\dfrac{1}{5}$ & $\dfrac{2}{5}$ &
+  $\dfrac{1}{8}$ & $\dfrac{1}{10}$ & $\dfrac{1}{3}$ & $\dfrac{2}{3}$ \\ \hline
+  $0{,}5$ & $0{,}25$ & $0{,}75$ & $0{,}2$ & $0{,}4$ & $0{,}125$ & $0{,}1$ &
+  $0{,}\overline{3}$ & $0{,}\overline{6}$ \\ \hline
+\end{tabular}
+\end{center}
+
+\block{Wenn die Division nicht aufhört}{periodische Zahlen}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  $\dfrac{1}{3} = 1 : 3 = 0{,}333\ldots = 0{,}\overline{3}$\par\vspace{2mm}
+  $\dfrac{1}{6} = 0{,}1666\ldots = 0{,}1\overline{6}$
+  &
+  Der \textbf{Strich} steht über dem, was sich wiederholt.\par\vspace{1mm}
+  Zum Weiterrechnen meist runden: $\dfrac{1}{3} \approx 0{,}33$.
+\end{tabular}
+
+\block{Bruch und Dezimalzahl vergleichen}{beide gleich schreiben}
+
+$\dfrac{3}{5}$ oder $0{,}58$? \quad $\dfrac{3}{5} = 0{,}6 = 0{,}60$, und
+$0{,}60 > 0{,}58$. Also ist $\dfrac{3}{5}$ größer.
+
+\ifdefined\imbuch\else\end{document}\fi

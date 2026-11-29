@@ -1,0 +1,34 @@
+#+title: Teilbarkeit, ggT und kgV
+#+author: Axel Ramge
+
+Ein Merkblatt, zwei Übungsblätter und ein Faltblatt mit Lernkarten: Teilbarkeitsregeln,
+Primzahlen, Primfaktoren, ggT und kgV. Das Thema bereitet das Kürzen und den Hauptnenner
+der [[file:../bruchrechnung/notiz.org][Bruchrechnung]] vor. Das ältere Übungsmaterial in
+[[file:../ggt-kgv/notiz.org][ggt-kgv]] bleibt und lässt sich zusätzlich nehmen. Kein Name
+auf den Blättern.
+
+* Blätter
+
+- =divisibility.de.tex= :: Merkblatt, eine Seite.
+- =exercise-divisibility-a.de.tex= :: Regeln anwenden, Quersumme, als Zugabe Ziffern ergänzen.
+- =exercise-divisibility-b.de.tex= :: Primfaktoren, ggT und kgV, als Zugabe zwei Sachaufgaben.
+- =flashcards-divisibility.de.tex= :: 16 Karten; jede Frage trägt ihren Kontext.
+
+Dazu gehört das Merkblatt [[file:../teilbarkeit-lean/notiz.org][ggT und Primfaktoren in Lean]], „extra scharf“:
+Euklid und Primfaktorzerlegung als Programm in Lean.
+
+* Entscheidungen
+
+- *Keine Potenzen*: Primfaktoren stehen ausgeschrieben ($2 \cdot 2 \cdot 3$), weil
+  Potenzen an der Schule erst in Klasse 10 kommen.
+- *kgV über die Vielfachen der größeren Zahl*: In Klasse 6 ist das sicherer als die
+  Regel mit den höchsten Exponenten.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 22.11.2026 auf Axels Wunsch als Teil der weiteren Grundlagen-Merkblätter für
+Klasse 6. Fußzeile nach Axels Standard über =lib/fusszeile.tex=.

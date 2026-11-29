@@ -1,0 +1,113 @@
+% Lernkarten zum Merkblatt rechenreihenfolge. Faltblatt für den Lehrer: Fragen links,
+% Antworten rechts, an der gestrichelten Linie nach hinten knicken. Die Schülerinnen
+% schreiben die Karten mit der Hand ab. Erste Hälfte ohne Potenzen, zweite ab Klasse 10.
+%
+% Layout und Makros wie in ../flashcards-basics/flashcards-basics.de.tex: zwei
+% Abhakspalten „Schüler 1“ und „Schüler 2“, kein Name auf dem Blatt, Zusatzinformationen
+% mit „Zusatz“ markiert. Hintergrund in notes.de.org.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+
+\begin{document}
+
+{\color{akzent}\LARGE\bfseries Lernkarten: Reihenfolge beim Rechnen}\par\vspace{1mm}
+{\small Klammer, Punkt, Strich --- und ab Klasse 10 die Potenz.
+Vorlage zum Abschreiben: Frage auf die Vorderseite, Antwort auf die Rückseite,
+ID und Klasse klein in eine Ecke der Vorderseite.
+Was hinter \textbf{\color{akzent}Zusatz} steht, kann mit auf die Karte, muss aber
+nicht.}\par\vspace{3mm}
+
+\begin{karten}
+
+% ====================================================================================
+\thema{Klammer, Punkt, Strich}
+
+\karte{K0060}{G}{Warum gibt es eine feste Reihenfolge beim Rechnen?}{%
+  Es ist eine \textbf{Abmachung}, damit alle dasselbe Ergebnis bekommen.
+  \zusatz{Ohne sie hätte $3 + 4 \cdot 5$ zwei Ergebnisse: 23 und 35.}}
+
+\karte{K0061}{G}{Reihenfolge beim Rechnen, ohne Potenzen?}{%
+  \textbf{Klammer vor Punkt vor Strich.}
+  \zusatz{Kurz: KlaPuStri.}}
+
+\karte{K0062}{G}{Was ist Punktrechnung, was Strichrechnung?}{%
+  Punkt: \ $\cdot$ \ und \ $:$ \ (mal und geteilt)\newline
+  Strich: \ $+$ \ und \ $-$ \ (plus und minus)
+  \zusatz{Die Zeichen verraten den Namen: Malpunkt und Doppelpunkt bestehen aus
+  Punkten, Plus und Minus aus Strichen.}}
+
+\karte{K0063}{G}{$3 + 4 \cdot 5 = \;?$}{%
+  $3 + 20 = \mathbf{23}$ \quad nicht 35
+  \zusatz{35 wäre $(3 + 4) \cdot 5$ --- dafür braucht es die Klammer.}}
+
+\karte{K0064}{G}{Reihenfolge beim Rechnen: Nur Punkt- oder nur Strichrechnungen --- was zuerst?}{%
+  \textbf{Von links nach rechts}, wie beim Lesen.}
+
+\karte{K0065}{G}{$12 : 4 \cdot 3 = \;?$}{%
+  $3 \cdot 3 = \mathbf{9}$ \quad nicht $12 : 12 = 1$}
+
+\karte{K0066}{G}{$20 - 8 + 2 = \;?$}{%
+  $12 + 2 = \mathbf{14}$ \quad nicht $20 - 10 = 10$
+  \zusatz{Das Minus gehört zur 8. Wer $8 + 2$ zuerst rechnet, zieht die 2 mit ab.}}
+
+\karte{K0067}{G}{Klammer in Klammer --- welche Klammer rechne ich zuerst?}{%
+  Die \textbf{innere}.\newline
+  $2 \cdot (10 - (3 + 4)) = 2 \cdot (10 - 7) = 2 \cdot 3 = 6$}
+
+\karte{K0068}{G}{Gilt in der Klammer auch Punkt vor Strich?}{%
+  Ja, in der Klammer gelten dieselben Regeln.\newline
+  $40 - (12 - 2 \cdot 3) = 40 - (12 - 6) = 40 - 6 = 34$}
+
+\karte{K0069}{G}{$5 \cdot 4 - 12 : 3$ --- darf ich beide Punktrechnungen in einem Schritt
+  rechnen?}{%
+  Ja. Das Minus trennt sie, sie stören sich nicht:\newline
+  $20 - 4 = 16$}
+
+\karte{K0070}{G}{Wie schreibe ich eine Rechnung mit mehreren Rechenschritten auf?}{%
+  \textbf{Je Zeile ein Schritt}, jede Zeile beginnt mit $=$.\newline
+  Was dran ist, unterstreichen; alles andere unverändert abschreiben.
+  \zusatz{So steht ein Fehler in genau der Zeile, in der er passiert ist, und lässt
+  sich finden.}}
+
+% ====================================================================================
+\thema{Mit Potenzen \enspace{\normalsize\mdseries ab Klasse 10}}
+
+\karte{K0071}{10}{Reihenfolge beim Rechnen, mit Potenzen?}{%
+  \textbf{Klammer vor Potenz vor Punkt vor Strich.}
+  \zusatz{Kurz: KlaPoPuStri. Die Potenz kommt vor dem Punkt, weil sie selbst ein
+  wiederholtes Malnehmen ist.}}
+
+\karte{K0072}{10}{Was bedeutet $2^3$? Wie heißen die Teile?}{%
+  $2^3 = 2 \cdot 2 \cdot 2 = 8$\newline
+  2 ist die \textbf{Basis}, 3 der \textbf{Exponent} (die Hochzahl), 8 der
+  \textbf{Potenzwert}.
+  \zusatz{$2^3$ ist nicht $2 \cdot 3 = 6$.}}
+
+\karte{K0073}{10}{$2 + 3^2 \cdot 4 = \;?$}{%
+  $2 + 9 \cdot 4 = 2 + 36 = \mathbf{38}$}
+
+\karte{K0074}{10}{$3 \cdot 2^2 = \;?$}{%
+  $3 \cdot 4 = \mathbf{12}$ \quad nicht $6^2 = 36$\newline
+  Der Exponent gilt nur für das, was \textbf{direkt darunter} steht.
+  \zusatz{Soll er für beide gelten, braucht es eine Klammer: $(3 \cdot 2)^2 = 36$.}}
+
+\karte{K0075}{10}{$(4 + 2)^2 = \;?$}{%
+  $6^2 = \mathbf{36}$ \quad nicht $4^2 + 2^2 = 20$\newline
+  Erst die Klammer, dann die Potenz.
+  \zusatz{Derselbe Fehler kommt später mit Buchstaben wieder: $(a + b)^2$ ist \emph{nicht} $a^2 + b^2$.}}
+
+\karte{K0076}{10}{$-3^2$ und $(-3)^2$ --- was ist der Unterschied?}{%
+  $-3^2 = -(3 \cdot 3) = \mathbf{-9}$\newline
+  $(-3)^2 = (-3) \cdot (-3) = \mathbf{9}$\newline
+  Ohne Klammer steht das Minus nicht unter der Potenz.}
+
+\karte{K0077}{10}{Reihenfolge beim Rechnen: Gibt es eine Ausnahme von „gleichrangig von links nach rechts“?}{%
+  Ja, den \textbf{Potenzturm}: von oben nach unten.\newline
+  $2^{3^2} = 2^9 = \mathbf{512}$ \quad nicht $8^2 = 64$
+  \zusatz{Selten. Sonst gilt „gleichrangig von links nach rechts“ immer.}}
+
+\end{karten}
+
+\end{document}

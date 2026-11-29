@@ -1,0 +1,23 @@
+#+title: Grundbegriffe
+#+author: Axel Ramge
+
+Knappe Abgrenzungen für die Begriffe, die im Unterricht ständig durcheinandergehen.
+
+- Ausdruck :: Jede sinnvoll zusammengesetzte mathematische Zeichenkette. Oberbegriff,
+  umfasst Terme, Gleichungen und Ungleichungen.
+- Term :: Ausdruck ohne Relationszeichen, der einen Wert bezeichnet: \(3x^2 + 5\).
+  Hat einen Wert, aber keinen Wahrheitswert.
+- Gleichung :: Zwei Terme, verbunden durch \(=\): \(3x^2 + 5 = 17\). Ist wahr oder
+  falsch, beziehungsweise für bestimmte \(x\) erfüllt.
+- Abbildung :: Zuordnung, die jedem Element einer Menge \(A\) genau ein Element einer
+  Menge \(B\) zuweist: \(f : A \to B\).
+- Funktion :: Dasselbe wie Abbildung. Der Begriff wird üblicherweise benutzt, wenn die
+  Zielmenge aus Zahlen besteht.
+
+Der Unterschied Term/Gleichung ist der praktisch wichtigste: ein Term wird *vereinfacht*,
+eine Gleichung wird *gelöst*. Wer das verwechselt, sucht bei einem Term nach \(x\).
+
+* Herkunft
+
+Chat „Mathematische Grundbegriffe definieren", 20.09.2026. Der Chat driftet später in
+Haskell-Sections und Currying ab — das ist ein eigener Exkurs und gehört nicht hierher.

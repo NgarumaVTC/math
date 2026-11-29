@@ -1,0 +1,106 @@
+% Merkblatt: einfache Prozente, Klasse 6 nach dem schulinternen Fachcurriculum (Themen 1.2, 4.1,
+% 5.1). Prozent als Bruch, Prozentstreifen, Anteile ausrechnen. Ohne Grundwert, Prozentwert
+% und Formel, die kommen in Klasse 7. Kein Aufgabenblatt, kein Name. Hintergrund in notes.de.org.
+% Im Buch (basics/book/) ist \imbuch definiert: dann fehlen Klasse,
+% Präambel und document-Umgebung, die das Buch selbst stellt.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{kastenton}{HTML}{EEF4F9}
+
+\setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
+
+\newcommand{\block}[2]{%
+  \vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2mm}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Einfache Prozente}\par\vspace{1mm}
+{\small Prozent ist nur eine andere Schreibweise für einen Bruch.}\par
+
+\block{Was Prozent heißt}{„von Hundert“}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  $1\,\% = \dfrac{1}{100} = 0{,}01$\par\vspace{2mm}
+  $25\,\% = \dfrac{25}{100} = \dfrac{1}{4} = 0{,}25$
+  &
+  Das Zeichen \% sieht aus wie ein Bruch: oben 0, Strich, unten 0, wie bei 100.
+  \par\vspace{1mm}
+  {\small\color{grauton}$25\,\%$ heißt: 25 von 100 Teilen. Nicht $\frac{1}{25}$!}
+\end{tabular}
+
+\block{Der Prozentstreifen}{das Ganze ist immer 100 \%}
+
+\begin{center}
+\begin{tikzpicture}
+  \fill[akzent!35] (0,0) rectangle (9,0.8);
+  \draw[akzent,line width=0.8pt] (0,0) rectangle (12,0.8);
+  \foreach \x/\p/\w in {0/0/0,3/25/20,6/50/40,9/75/60,12/100/80}{
+    \draw[akzent,line width=0.8pt] (\x,0) -- (\x,0.8);
+    \node[font=\small,above] at (\x,0.8) {\p\,\%};
+    \node[font=\small,below] at (\x,0) {\w\,€};}
+\end{tikzpicture}
+\end{center}
+Oben die Prozente, unten die Menge. Hier sind 100 \% genau 80 €. Abgelesen:
+\textbf{75~\% von 80~€ sind 60~€.}
+
+\block{Diese Paare auswendig}{das spart das meiste Rechnen}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|l|c|c|c|c|c|c|c|}
+  \hline
+  \textbf{Prozent} & 100 \% & 75 \% & 50 \% & 25 \% & 20 \% & 10 \% & 1 \% \\ \hline
+  \rule[-3.8mm]{0pt}{10.4mm}\textbf{Bruch} & $1$ & $\dfrac{3}{4}$ & $\dfrac{1}{2}$ & $\dfrac{1}{4}$ &
+    $\dfrac{1}{5}$ & $\dfrac{1}{10}$ & $\dfrac{1}{100}$ \\ \hline
+  \textbf{Dezimalzahl} & $1$ & $0{,}75$ & $0{,}5$ & $0{,}25$ & $0{,}2$ & $0{,}1$ & $0{,}01$ \\ \hline
+\end{tabular}
+\end{center}
+
+\block{Prozent von einer Zahl}{erst in den Bruch, dann rechnen}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{50 \% von 18:} die Hälfte: \ $18 : 2 = 9$\par\vspace{1mm}
+  \textbf{25 \% von 80:} ein Viertel: \ $80 : 4 = 20$\par\vspace{1mm}
+  \textbf{10 \% von 70:} ein Zehntel: \ $70 : 10 = 7$
+  &
+  \textbf{75 \% von 40:} drei Viertel:\par\vspace{1mm}
+  Ein Viertel: \ $40 : 4 = 10$\par\vspace{1mm}
+  Drei Viertel: \ $3 \cdot 10 = 30$
+\end{tabular}
+
+\block{Wie viel Prozent sind das?}{als Bruch schreiben, kürzen oder erweitern}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{6 von 24:} \ $\dfrac{6}{24} = \dfrac{1}{4} = 25\,\%$
+  &
+  \textbf{3 von 5:} \ $\dfrac{3}{5} = \dfrac{60}{100} = 60\,\%$
+\end{tabular}
+
+\vspace{3mm}
+\achtung{Prozent von was?}{25 \% sind nicht immer gleich viel: 25 \% von 8 € sind 2 €,
+25 \% von 80 € sind 20 €. Schau immer, \textbf{wovon} die Prozente sind.}
+
+\ifdefined\imbuch\else\end{document}\fi

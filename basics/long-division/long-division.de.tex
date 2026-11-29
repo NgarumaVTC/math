@@ -1,0 +1,439 @@
+% Merkblatt: schriftlich dividieren, ohne und mit Komma. Drei Seiten.
+% Schwerpunkt: die vier Schritte im Kreis (teilen, mal, minus, runter) und gegen
+% Flüchtigkeitsfehler eine Nebenrechnung mit den Vielfachen des Divisors, in der man
+% nur nachsieht statt zu raten. Sechs durchgerechnete Beispiele: Grundfall, 0 im
+% Ergebnis, Rest mit Nullen anhängen, Komma im Dividenden, Komma im Divisor,
+% zweistelliger Divisor.
+%
+% Kein Aufgabenblatt und ohne Lösungen: weder arbeitsblatt.tex noch loesung-unten.tex,
+% also weder Knickkante noch Seitenraster. Die Kästchen stehen nur unter den Beispielen,
+% als Vorbild fürs Heft. Goldene Regel: je Kästchen eine Ziffer, das Komma oder ein
+% Rechenzeichen. Kein Name auf dem Blatt. Hintergrund in notes.de.org.
+% Im Buch (basics/book/) ist \imbuch definiert: dann fehlen Klasse,
+% Präambel und document-Umgebung, die das Buch selbst stellt.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=12mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{enumitem}
+\usepackage{needspace}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{neu}{HTML}{2E7D32}
+\definecolor{erste}{HTML}{0F766E}    % erster Schritt: Ergebnisziffer und ihr Produkt
+\definecolor{zweite}{HTML}{7E3A8F}   % zweiter Schritt
+\definecolor{dritte}{HTML}{A16207}   % dritter Schritt
+\definecolor{ungenutzt}{HTML}{E8EAED} % Hintergrund der Vielfachen, die man nicht braucht
+
+\setlist[enumerate]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
+\setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
+
+% Blocküberschrift.
+\newcommand{\block}[2]{%
+  \vspace{4mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2.5mm}}
+
+% Die Rechnung eines Beispiels in der Überschrift: so groß wie der Titel, satt schwarz.
+% Der graue Zusatz in \block bleibt für Kommentare.
+\newcommand{\rechnung}[1]{{\large\color{black}#1}}
+
+% Ein Kasten für das, was man leicht falsch macht.
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+% ------------------------------------------------------------------------------------
+% Bausteine für die Rechnungen im Kästchenpapier, wie in schriftlich-plus-minus und
+% schriftlich-mal. Eine Einheit ist ein Kästchen (7 mm), gezählt wird mit Spalte und
+% Zeile von links unten. step=7mm muss zu x und y passen.
+\newcommand{\kaestchen}[2]{\draw[linie,line width=0.4pt,step=7mm] (0,0) grid (#1,#2);}
+\newcommand{\ziffer}[3]{\node[font=\Large,inner sep=0pt,anchor=base] at ({#1+0.5},{#2+0.3}) {#3};}
+% Mehrere Zeichen in einer Zeile ab Spalte #1: \zahl{Spalte}{Zeile}{Farbe}{2,7,3,6}
+\newcommand{\zahl}[4]{%
+  \foreach \z [count=\i from 0] in {#4} {\ziffer{#1+\i}{#2}{\textcolor{#3}{\z}}}}
+% Strich unter einem Produkt: von Spalte #1 bis vor Spalte #2, unter Zeile #3.
+\newcommand{\minusstrich}[3]{\draw[black,line width=0.9pt] ({#1+0.1},#3) -- ({#2-0.1},#3);}
+% Herunterholen: Pfeil in Spalte #1 von der obersten Zeile #3 bis über Zeile #2.
+% Läuft am rechten Rand der Spalte und nur durch leere Kästchen.
+\newcommand{\runter}[3]{\draw[-{Stealth[length=1.4mm]},akzent!70,line width=0.6pt]
+  ({#1+0.82},{#3-0.05}) -- ({#1+0.82},{#2+0.95});}
+% Kommaspalte hinterlegen: Spalte #1 von Zeile #2 bis unter Zeile #3.
+\newcommand{\kommaspalte}[3]{\fill[akzent,opacity=0.12] (#1,#2) rectangle ({#1+1},{#3+1});}
+% Komma in der Akzentfarbe, angehängte Null in Grün.
+\newcommand{\kk}{\textcolor{akzent}{\bfseries ,}}
+\newcommand{\nn}{\textcolor{neu}{0}}
+
+% ------------------------------------------------------------------------------------
+% Nebenrechnung: die Reihe des Divisors von 1· bis 10·, in Kästchen.
+%
+%   \nebenrechnung{6}{2}{4=erste,5=zweite,6=dritte}
+%
+% #1 Divisor, #2 Stellen des größten Vielfachen (10 · Divisor), #3 die Vielfachen, die
+% in der Rechnung gebraucht werden, mit ihrer Farbe. Alle anderen Zeilen von 1· bis 9·
+% sind grau hinterlegt: Man sieht, dass man sie ausgerechnet, aber nicht gebraucht hat.
+%
+% Die zehnte Zeile ist die Kontrolle. Wer die Reihe durch Addieren rechnet und sich
+% einmal verrechnet, trägt den Fehler in jede weitere Zeile; 10 · Divisor muss aber der
+% Divisor mit einer 0 sein. Stimmt die letzte Zeile, stimmen alle. Deshalb ist sie
+% eingerahmt statt grau. Weil 10 zwei Ziffern hat, bekommt der Faktor zwei Kästchen.
+%
+% Kästchen 5 mm wie im Heft, nicht 7 mm wie die Rechnung: Die Nebenrechnung ist
+% Nebensache, und zehn Zeilen sind so kaum höher als die Rechnung daneben.
+\ExplSyntaxOn
+\int_new:N \l__nr_x_int
+\int_new:N \l__nr_y_int
+\int_new:N \l__nr_w_int
+\int_new:N \l__nr_dl_int
+\tl_new:N \l__nr_farbe_tl
+\tl_new:N \l__nr_wert_tl
+\prop_new:N \l__nr_prop
+\cs_new_protected:Npn \__nr_zeichen:nnn #1#2#3
+  {
+    \node[font=\normalsize,inner~sep=0pt,anchor=base] at ({#1+0.5},{#2+0.27})
+      {\textcolor{\l__nr_farbe_tl}{#3}};
+  }
+\cs_new_protected:Npn \__nr_folge:nnn #1#2#3
+  {
+    \int_set:Nn \l__nr_x_int {#1}
+    \str_map_inline:nn {#3}
+      {
+        \__nr_zeichen:nnn {\int_use:N \l__nr_x_int} {#2} {##1}
+        \int_incr:N \l__nr_x_int
+      }
+  }
+\cs_generate_variant:Nn \__nr_folge:nnn { nnV }
+% Eine Zahl rechtsbündig, so dass ihre letzte Ziffer in Spalte #1 - 1 steht.
+\cs_new_protected:Npn \__nr_rechts:nnn #1#2#3
+  {
+    \tl_set:Nx \l__nr_wert_tl {#3}
+    \__nr_folge:nnV
+      { \int_eval:n { #1 - \tl_count:N \l__nr_wert_tl } } {#2} \l__nr_wert_tl
+  }
+\NewDocumentCommand \nebenrechnung { m m m }
+  {
+    \prop_set_from_keyval:Nn \l__nr_prop {#3}
+    \int_set:Nn \l__nr_dl_int { \str_count:n {#1} }
+    % Spalten: 2 Faktor, 1 Malpunkt, Divisor, 1 Gleich, Vielfaches
+    \int_set:Nn \l__nr_w_int { 4 + \l__nr_dl_int + #2 }
+    \begin{tikzpicture}[x=5mm,y=5mm,baseline=(current~bounding~box.north)]
+      \int_step_inline:nnn {1} {9}
+        {
+          \prop_if_in:NnF \l__nr_prop {##1}
+            { \fill[ungenutzt] (0,{10-##1}) rectangle (\int_use:N \l__nr_w_int,{11-##1}); }
+        }
+      \draw[linie,line~width=0.4pt,step=5mm] (0,0) grid (\int_use:N \l__nr_w_int,10);
+      \int_step_inline:nnn {1} {10}
+        {
+          \int_compare:nNnTF {##1} = {10}
+            { \tl_set:Nn \l__nr_farbe_tl {akzent} }
+            {
+              \prop_get:NnNF \l__nr_prop {##1} \l__nr_farbe_tl
+                { \tl_set:Nn \l__nr_farbe_tl {grauton!75} }
+            }
+          \int_set:Nn \l__nr_y_int { 10 - ##1 }
+          \__nr_rechts:nnn {2} {\int_use:N \l__nr_y_int} {##1}
+          \__nr_zeichen:nnn {2} {\int_use:N \l__nr_y_int} {$\cdot$}
+          \__nr_folge:nnn {3} {\int_use:N \l__nr_y_int} {#1}
+          \int_set:Nn \l__nr_x_int { 3 + \l__nr_dl_int }
+          \__nr_zeichen:nnn {\int_use:N \l__nr_x_int} {\int_use:N \l__nr_y_int} {$=$}
+          \__nr_rechts:nnn {\int_use:N \l__nr_w_int} {\int_use:N \l__nr_y_int}
+            { \int_eval:n { ##1 * #1 } }
+        }
+      \draw[akzent,line~width=0.8pt,rounded~corners=0.6mm]
+        (0.04,0.04) rectangle ({\int_use:N \l__nr_w_int-0.04},0.96);
+      \node[anchor=west,font=\scriptsize,text=akzent,align=left,inner~sep=0pt]
+        at ({\int_use:N \l__nr_w_int+0.4},0.5) {Kontrolle:\\#1~mit~einer~0};
+      \node[above,font=\scriptsize,text=grauton,inner~sep=1.2mm]
+        at ({\int_use:N \l__nr_w_int / 2},10) {Nebenrechnung:~die~Reihe~der~#1};
+    \end{tikzpicture}
+  }
+\ExplSyntaxOff
+
+% Die Rechnung links, die Nebenrechnung daneben, oben bündig.
+\newcommand{\rechnungmitreihe}[2]{%
+  \par\noindent#1\hspace{12mm}#2\par\vspace{3mm}}
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+% ====================================================================================
+{\color{akzent}\LARGE\bfseries Schriftlich teilen}\par\vspace{1mm}
+{\small ohne und mit Komma --- und im Raster bleiben:
+\textbf{je Kästchen eine Ziffer, das Komma oder ein Rechenzeichen}}\par
+
+\vspace{4mm}
+\begin{center}
+\begin{tikzpicture}[schritt/.style={draw=akzent,line width=0.7pt,rounded corners=1.5mm,
+    fill=akzent!8,minimum height=8mm,minimum width=24mm,font=\bfseries},
+    pfeil/.style={-{Stealth[length=1.8mm]},akzent,line width=0.7pt}]
+  \node[schritt] (t) at (0,0)  {1 \enspace teilen};
+  \node[schritt] (m) at (34mm,0) {2 \enspace mal};
+  \node[schritt] (s) at (68mm,0) {3 \enspace minus};
+  \node[schritt] (r) at (102mm,0) {4 \enspace runter};
+  \draw[pfeil] (t) -- (m); \draw[pfeil] (m) -- (s); \draw[pfeil] (s) -- (r);
+  \draw[pfeil] (r.south) -- ++(0,-4mm) -| node[pos=0.25,below,font=\footnotesize,text=grauton]
+    {und wieder von vorn, bis keine Ziffer mehr da ist} (t.south);
+\end{tikzpicture}
+\end{center}
+
+\block{Erst die Nebenrechnung}{nachsehen statt raten}
+
+Bevor es losgeht, schreibst du die \textbf{Reihe des Divisors} an den Rand: $1 \cdot 6$
+bis $10 \cdot 6$. Am sichersten durch Addieren, immer $+\,6$: \enspace
+$6,\ 12,\ 18,\ 24,\ \ldots$ \enspace Die letzte Zeile ist die \textbf{Kontrolle}:
+$10 \cdot 6$ muss $60$ sein, die 6 mit einer 0. Hast du dich unterwegs verrechnet,
+stimmt sie nicht --- denn ein Fehler wandert beim Addieren in jede Zeile danach. Dann musst du beim Teilen nicht mehr im Kopf raten,
+sondern siehst nur nach: \emph{Welche Zahl der Reihe ist die größte, die noch
+hineinpasst?} Ihre Zeile verrät die Ergebnisziffer und das Produkt auf einmal.
+Was du nicht brauchst, bleibt grau.
+
+% ------------------------------------------------------------------------------------
+\Needspace{95mm}
+\block{1 \enspace Der Grundfall}{\rechnung{$2736 : 6$}}
+
+\rechnungmitreihe{%
+  \begin{tikzpicture}[x=7mm,y=7mm,baseline=(current bounding box.north)]
+    \kaestchen{10}{7}
+    \zahl{0}{6}{black}{2,7,3,6}\zahl{4}{6}{black}{:,6,=}
+    \ziffer{7}{6}{\textcolor{erste}{4}}\ziffer{8}{6}{\textcolor{zweite}{5}}
+    \ziffer{9}{6}{\textcolor{dritte}{6}}
+    \zahl{0}{5}{erste}{2,4}\minusstrich{0}{2}{5}
+    \zahl{1}{4}{black}{3,3}\runter{2}{4}{6}
+    \zahl{1}{3}{zweite}{3,0}\minusstrich{1}{3}{3}
+    \zahl{2}{2}{black}{3,6}\runter{3}{2}{6}
+    \zahl{2}{1}{dritte}{3,6}\minusstrich{2}{4}{1}
+    \ziffer{3}{0}{0}
+  \end{tikzpicture}}{%
+  \nebenrechnung{6}{2}{4=erste,5=zweite,6=dritte}}
+
+\begin{enumerate}
+  \item \textbf{Teilen:} Die 6 passt nicht in 2, also nimm 27. In der Reihe: Die größte
+    Zahl bis 27 ist \textcolor{erste}{24} $= \textcolor{erste}{4} \cdot 6$. Die
+    \textcolor{erste}{4} kommt ins Ergebnis.
+  \item \textbf{Mal:} Das Produkt steht schon in der Reihe: \textcolor{erste}{24}
+    unter die 27.
+  \item \textbf{Minus:} $27 - 24 = 3$. Der Rest muss kleiner sein als 6.
+  \item \textbf{Runter:} die nächste Ziffer, die 3, herunterholen. Das gibt 33.
+\end{enumerate}
+\vspace{1mm}
+Wieder von vorn: Bis 33 passt \textcolor{zweite}{30} $= \textcolor{zweite}{5} \cdot 6$,
+Rest 3, die 6 herunter. Bis 36 passt \textcolor{dritte}{36} $= \textcolor{dritte}{6}
+\cdot 6$, Rest 0. Keine Ziffer mehr da: fertig, \enspace ${2736 : 6 = 456}$.\par
+\vspace{1mm}
+{\small\color{grauton} Jede Ergebnisziffer, ihr Produkt und ihre Zeile in der Reihe haben
+dieselbe Farbe. Minuszeichen schreibt man nicht hin, der Strich genügt.}
+
+% ------------------------------------------------------------------------------------
+\Needspace{55mm}
+\block{Prüfen}{bei jedem Schritt und am Ende}
+
+\begin{tabular}{@{}p{84mm}p{84mm}@{}}
+  \vspace{0pt}
+  \begin{itemize}
+    \item \textbf{Der Rest ist immer kleiner als der Divisor.} Ist er größer, war die
+      Ergebnisziffer zu klein --- in der Reihe eine Zeile weiter unten nachsehen.
+    \item \textbf{Ein Rest ist nie negativ.} Geht das Minus nicht, war die Ziffer zu
+      groß: eine Zeile weiter oben.
+    \item \textbf{Die Reihe durch Addieren} rechnen, nicht aus dem Kopf, und immer bis
+      $10 \cdot$. Ist die letzte Zeile nicht der Divisor mit einer 0, steckt irgendwo
+      ein Fehler: von oben neu addieren.
+  \end{itemize}
+  &
+  \vspace{0pt}
+  \begin{itemize}
+    \item \textbf{Vorher überschlagen:} Ü $3000 : 6 = 500$, das Ergebnis $456$ liegt
+      nah dran. Ü $4200 : 6 = 700$ fängt die vergessene 0.
+    \item \textbf{Probe mit Mal:} Ergebnis mal Divisor gibt die erste Zahl.\newline
+      $456 \cdot 6 = 2736$, \enspace $706 \cdot 6 = 4236$,\newline
+      $1{,}75 \cdot 4 = 7$, \enspace $2{,}45 \cdot 3 = 7{,}35$,\newline
+      $60 \cdot 0{,}07 = 4{,}2$, \enspace $14 \cdot 27 = 378$.
+  \end{itemize}
+\end{tabular}
+
+% ====================================================================================
+\Needspace{150mm}
+\block{2 \enspace Die 0 im Ergebnis}{\rechnung{$4236 : 6$}}
+
+\rechnungmitreihe{%
+  \begin{tikzpicture}[x=7mm,y=7mm,baseline=(current bounding box.north)]
+    \kaestchen{10}{7}
+    \zahl{0}{6}{black}{4,2,3,6}\zahl{4}{6}{black}{:,6,=}
+    \ziffer{7}{6}{\textcolor{erste}{7}}\ziffer{8}{6}{\textcolor{zweite}{\bfseries 0}}
+    \ziffer{9}{6}{\textcolor{dritte}{6}}
+    \zahl{0}{5}{erste}{4,2}\minusstrich{0}{2}{5}
+    \zahl{1}{4}{black}{0,3}\runter{2}{4}{6}
+    \ziffer{2}{3}{\textcolor{zweite}{0}}\minusstrich{2}{3}{3}
+    \zahl{2}{2}{black}{3,6}\runter{3}{2}{6}
+    \zahl{2}{1}{dritte}{3,6}\minusstrich{2}{4}{1}
+    \ziffer{3}{0}{0}
+  \end{tikzpicture}}{%
+  \nebenrechnung{6}{2}{7=erste,6=dritte}}
+
+\begin{enumerate}
+  \item Bis 42 passt \textcolor{erste}{42} $= \textcolor{erste}{7} \cdot 6$, Rest 0. Die
+    3 herunter.
+  \item \textbf{Die 6 passt nicht in 3.} Auch das ist ein Schritt: Ins Ergebnis kommt
+    eine \textcolor{zweite}{\textbf{0}}, darunter $\textcolor{zweite}{0} \cdot 6 =
+    \textcolor{zweite}{0}$, Rest 3. In der Reihe steht dafür keine Zeile.
+  \item Erst jetzt die 6 herunter: Bis 36 passt \textcolor{dritte}{36} $=
+    \textcolor{dritte}{6} \cdot 6$, Rest 0. Also ${4236 : 6 = 706}$.
+\end{enumerate}
+
+\vspace{2mm}
+\achtung{Die 0 nicht vergessen.}{Wer bei „passt nicht“ gleich die nächste Ziffer
+dazunimmt, schreibt $76$ statt $706$. Die Regel: \textbf{Jede heruntergeholte Ziffer
+bringt genau eine Ziffer ins Ergebnis} --- notfalls eine 0. Der Überschlag merkt es
+auch: Ü $4200 : 6 = 700$, nicht $70$.}
+
+% ------------------------------------------------------------------------------------
+\Needspace{105mm}
+\block{3 \enspace Es bleibt ein Rest}{\rechnung{$7 : 4$} --- Nullen anhängen}
+
+\rechnungmitreihe{%
+  \begin{tikzpicture}[x=7mm,y=7mm,baseline=(current bounding box.north)]
+    \kommaspalte{1}{0}{6}\kommaspalte{8}{6}{6}
+    \kaestchen{11}{7}
+    \ziffer{0}{6}{7}\ziffer{1}{6}{\kk}\ziffer{2}{6}{\nn}\ziffer{3}{6}{\nn}
+    \zahl{4}{6}{black}{:,4,=}
+    \ziffer{7}{6}{\textcolor{erste}{1}}\ziffer{8}{6}{\kk}
+    \ziffer{9}{6}{\textcolor{zweite}{7}}\ziffer{10}{6}{\textcolor{dritte}{5}}
+    \ziffer{0}{5}{\textcolor{erste}{4}}\minusstrich{0}{1}{5}
+    \ziffer{0}{4}{3}\ziffer{2}{4}{0}\runter{2}{4}{6}
+    \ziffer{0}{3}{\textcolor{zweite}{2}}\ziffer{2}{3}{\textcolor{zweite}{8}}
+    \minusstrich{0}{3}{3}
+    \zahl{2}{2}{black}{2,0}\runter{3}{2}{6}
+    \zahl{2}{1}{dritte}{2,0}\minusstrich{2}{4}{1}
+    \ziffer{3}{0}{0}
+  \end{tikzpicture}}{%
+  \nebenrechnung{4}{2}{1=erste,7=zweite,5=dritte}}
+
+\begin{enumerate}
+  \item $7 : 4$: Bis 7 passt \textcolor{erste}{4} $= \textcolor{erste}{1} \cdot 4$,
+    Rest 3. Aber es ist keine Ziffer mehr da.
+  \item \textbf{Nullen anhängen:} $7 = 7{,}\nn\nn$. Der Wert bleibt gleich, aber jetzt
+    gibt es etwas herunterzuholen.
+  \item Die erste 0 steht hinter dem Komma: \emph{zuerst} das Komma ins Ergebnis. Dann
+    bis 30: \textcolor{zweite}{28} $= \textcolor{zweite}{7} \cdot 4$, Rest 2. Die
+    nächste 0 herunter: bis 20 passt \textcolor{dritte}{20} $= \textcolor{dritte}{5}
+    \cdot 4$, Rest 0. Also ${7 : 4 = 1{,}75}$.
+\end{enumerate}
+\vspace{1mm}
+{\small\color{grauton} Wie viele Nullen? So viele, bis der Rest 0 ist. Hört es nie auf,
+etwa bei $1 : 3 = 0{,}333\ldots$, nach zwei oder drei Stellen runden.}
+
+% ====================================================================================
+\Needspace{100mm}
+\block{4 \enspace Komma in der ersten Zahl}{\rechnung{$7{,}35 : 3$}}
+
+\rechnungmitreihe{%
+  \begin{tikzpicture}[x=7mm,y=7mm,baseline=(current bounding box.north)]
+    \kommaspalte{1}{0}{6}\kommaspalte{8}{6}{6}
+    \kaestchen{11}{7}
+    \ziffer{0}{6}{7}\ziffer{1}{6}{\kk}\zahl{2}{6}{black}{3,5}\zahl{4}{6}{black}{:,3,=}
+    \ziffer{7}{6}{\textcolor{erste}{2}}\ziffer{8}{6}{\kk}
+    \ziffer{9}{6}{\textcolor{zweite}{4}}\ziffer{10}{6}{\textcolor{dritte}{5}}
+    \ziffer{0}{5}{\textcolor{erste}{6}}\minusstrich{0}{1}{5}
+    \ziffer{0}{4}{1}\ziffer{2}{4}{3}\runter{2}{4}{6}
+    \ziffer{0}{3}{\textcolor{zweite}{1}}\ziffer{2}{3}{\textcolor{zweite}{2}}
+    \minusstrich{0}{3}{3}
+    \zahl{2}{2}{black}{1,5}\runter{3}{2}{6}
+    \zahl{2}{1}{dritte}{1,5}\minusstrich{2}{4}{1}
+    \ziffer{3}{0}{0}
+  \end{tikzpicture}}{%
+  \nebenrechnung{3}{2}{2=erste,4=zweite,5=dritte}}
+
+\begin{enumerate}
+  \item Bis 7 passt \textcolor{erste}{6} $= \textcolor{erste}{2} \cdot 3$, Rest 1.
+  \item \textbf{Die 3 herunterholen --- sie steht hinter dem Komma.} Also \emph{zuerst}
+    im Ergebnis das Komma setzen, in ein eigenes Kästchen.
+  \item Weiter wie ohne Komma: bis 13 passt \textcolor{zweite}{12} $=
+    \textcolor{zweite}{4} \cdot 3$, Rest 1; bis 15 passt \textcolor{dritte}{15} $=
+    \textcolor{dritte}{5} \cdot 3$, Rest 0. Also ${7{,}35 : 3 = 2{,}45}$.
+\end{enumerate}
+\vspace{1mm}
+{\small\color{grauton} Die Kommaspalte bleibt in den Zeilen darunter leer: Dort stünde
+sonst ein zweites Zeichen neben der Ziffer.}
+
+% ------------------------------------------------------------------------------------
+\Needspace{95mm}
+\block{5 \enspace Komma in der zweiten Zahl}{\rechnung{$4{,}8 : 0{,}6$} \enspace und \enspace
+\rechnung{$4{,}2 : 0{,}07$}}
+
+Durch eine Kommazahl teilt man nicht. Deshalb schiebt man das Komma \textbf{in beiden
+Zahlen gleich weit nach rechts}, bis der Divisor keins mehr hat. Das Ergebnis ändert
+sich dabei nicht --- beide Zahlen werden ja gleich oft mal 10 genommen.\par\vspace{3mm}
+
+\noindent
+\begin{tikzpicture}[x=7mm,y=7mm,baseline=(current bounding box.north)]
+  \kommaspalte{1}{1}{1}\kommaspalte{5}{1}{1}
+  \kaestchen{7}{2}
+  \ziffer{0}{1}{4}\ziffer{1}{1}{\kk}\ziffer{2}{1}{8}\ziffer{3}{1}{:}
+  \ziffer{4}{1}{\textcolor{grauton}{0}}\ziffer{5}{1}{\kk}\ziffer{6}{1}{6}
+  \zahl{0}{0}{black}{4,8,:,6,=}\ziffer{5}{0}{\textcolor{erste}{\bfseries 8}}
+  \node[font=\scriptsize,text=akzent,anchor=south] at (3.5,2.05)
+    {beide Kommas 1 Stelle nach rechts};
+\end{tikzpicture}
+\hspace{14mm}
+\begin{tikzpicture}[x=7mm,y=7mm,baseline=(current bounding box.north)]
+  \kommaspalte{1}{1}{1}\kommaspalte{5}{1}{1}
+  \kaestchen{8}{2}
+  \ziffer{0}{1}{4}\ziffer{1}{1}{\kk}\ziffer{2}{1}{2}\ziffer{3}{1}{:}
+  \ziffer{4}{1}{\textcolor{grauton}{0}}\ziffer{5}{1}{\kk}\ziffer{6}{1}{0}\ziffer{7}{1}{7}
+  \zahl{0}{0}{black}{4,2}\ziffer{2}{0}{\nn}\zahl{3}{0}{black}{:,7,=}
+  \ziffer{6}{0}{\textcolor{erste}{6}}\ziffer{7}{0}{\textcolor{zweite}{0}}
+  \node[font=\scriptsize,text=akzent,anchor=south] at (4,2.05)
+    {beide Kommas 2 Stellen nach rechts};
+\end{tikzpicture}
+\par\vspace{3mm}
+
+\begin{itemize}
+  \item $4{,}8 : 0{,}6$: \enspace $0{,}6$ hat eine Stelle hinter dem Komma, also beide
+    Kommas \textbf{eine} Stelle nach rechts: \enspace ${48 : 6 = 8}$. Das ist
+    Einmaleins.
+  \item $4{,}2 : 0{,}07$: \enspace $0{,}07$ hat zwei Stellen, also \textbf{zwei} nach
+    rechts. Bei $4{,}2$ fehlt dafür eine Stelle --- eine \nn{} anhängen:
+    \enspace ${420 : 7 = 60}$. \enspace Die letzte 0 im Ergebnis ist wieder eine aus
+    Beispiel 2: $0 : 7 = 0$.
+\end{itemize}
+
+% ====================================================================================
+\Needspace{95mm}
+\block{6 \enspace Zweistelliger Divisor}{\rechnung{$378 : 27$}}
+
+Hier hilft die Reihe am meisten: $27, 54, 81, \ldots$ kennt niemand auswendig. Durch
+Addieren ist sie schnell da --- immer $+\,27$. Ohne Reihe rät man bei 108 leicht 3 oder 5.
+\par\vspace{3mm}
+
+\rechnungmitreihe{%
+  \begin{tikzpicture}[x=7mm,y=7mm,baseline=(current bounding box.north)]
+    \kaestchen{9}{5}
+    \zahl{0}{4}{black}{3,7,8,:,2,7,=}
+    \ziffer{7}{4}{\textcolor{erste}{1}}\ziffer{8}{4}{\textcolor{zweite}{4}}
+    \zahl{0}{3}{erste}{2,7}\minusstrich{0}{2}{3}
+    \zahl{0}{2}{black}{1,0,8}\runter{2}{2}{4}
+    \zahl{0}{1}{zweite}{1,0,8}\minusstrich{0}{3}{1}
+    \ziffer{2}{0}{0}
+  \end{tikzpicture}}{%
+  \nebenrechnung{27}{3}{1=erste,4=zweite}}
+
+\begin{enumerate}
+  \item Die 27 passt nicht in 3, also 37. In der Reihe: Bis 37 passt
+    \textcolor{erste}{27} $= \textcolor{erste}{1} \cdot 27$, Rest 10.
+  \item Die 8 herunter: 108. In der Reihe steht \textcolor{zweite}{108} $=
+    \textcolor{zweite}{4} \cdot 27$ genau. Rest 0, also ${378 : 27 = 14}$.
+\end{enumerate}
+
+\ifdefined\imbuch\else\end{document}\fi

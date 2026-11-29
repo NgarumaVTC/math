@@ -1,0 +1,42 @@
+#+title: Taschenrechner
+#+author: Axel Ramge
+
+In Schleswig-Holstein ist der wissenschaftliche Taschenrechner (WTR) Standard. Grafikfähige
+Rechner (GTR) sind *nicht* zulässig, CAS nur, wenn die Schule das CAS-Abitur gewählt hat.
+Welche Prüfungsart sie anbietet, entscheidet jede Schule selbst.
+
+* Was gilt
+
+- WTR :: Standard. Üblich ist ein Casio FX-87DE X oder ein vergleichbares Gerät.
+- GTR :: nicht zulässig.
+- CAS :: nur bei Schulen mit CAS-Abitur.
+- Ab Abitur 2030 :: das Gerät muss zusätzlich auf der KMK-Zulassungsliste stehen.
+- iPhone :: in Klassenarbeiten und Prüfungen nicht erlaubt, weil kommunikationsfähig.
+  Im Unterricht entscheidet die Lehrkraft.
+
+* Ihr Gerät
+
+Seit dem 03.10.2026 entschieden: Die Schülerin hat einen *Casio fx-991DE X*. Ich habe mir
+denselben gekauft, damit Tastenwege und Menünamen in der Stunde zusammenpassen und ich
+nicht aus einem anderen Gerät heraus erkläre.
+
+Damit ist auch die Prüfungsfrage fast beantwortet: der fx-991DE X ist ein
+wissenschaftlicher Taschenrechner ohne CAS. Wenn die Schule ihn vorgibt, schreibt sie
+WTR-Abitur. Nachfragen bei der Fachschaft bleibt sinnvoll, ist aber nur noch eine
+Bestätigung, keine offene Entscheidung mehr. Siehe todo.org (nicht öffentlich).
+
+* Handbuch
+
+Die Bedienungsanleitung des fx-87DE X liegt in
+[[file:../../literatur/casio-fx-87de-x-991de-x-bedienungsanleitung.pdf][literatur/]], samt
+[[file:../../literatur/literatur.org][Notiz]] dazu. Festgehalten ist dort vor allem, dass der
+Verteilungsmodus (Binomial, Poisson, Normal) schon im fx-87DE X steckt und nicht erst im
+fx-991DE X — für die Stochastik der Oberstufe genügt also der WTR.
+
+* TODO Mathe-Fachschaft von ihrer Schule fragen, welche Prüfungsart gilt
+Das ist die einzige verlässliche Auskunft; davon hängt ab, ob CAS überhaupt in Frage kommt.
+
+* Herkunft
+
+Chat „Zugelassene Taschenrechner an Gymnasien in Schleswig-Holstein", 19.09.2026.
+Beantwortet den Punkt „Welchen Taschenrechner?" aus todo.org (nicht öffentlich).

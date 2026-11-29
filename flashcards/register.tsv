@@ -1,0 +1,237 @@
+ID	Klasse	Status	Datei	Frage
+K0001	10	eingezogen	basics/rechenregeln/lernkarten-rechenregeln.tex	Reihenfolge beim Rechnen: Was gilt?
+K0002	G	eingezogen	basics/rechenregeln/lernkarten-rechenregeln.tex	$3 + 4 \cdot 5 = \;?$
+K0003	G	eingezogen	basics/rechenregeln/lernkarten-rechenregeln.tex	$(3 + 4) \cdot 5 = \;?$
+K0004	10	eingezogen	basics/rechenregeln/lernkarten-rechenregeln.tex	$2 + 3^{2} \cdot 4 = \;?$
+K0005	G	eingezogen	basics/rechenregeln/lernkarten-rechenregeln.tex	$12 : 4 \cdot 3 = \;?$
+K0006	10	eingezogen	basics/rechenregeln/lernkarten-rechenregeln.tex	$-3^{2}$ und $(-3)^{2}$ --- was ist der Unterschied?
+K0007	7	eingezogen	basics/rechenregeln/lernkarten-rechenregeln.tex	Minus vor einer Klammer: Was passiert?
+K0008	7	eingezogen	basics/rechenregeln/lernkarten-rechenregeln.tex	Vorzeichenregeln bei $\cdot$ und $:$?
+K0009	5	eingezogen	basics/rechenregeln/lernkarten-rechenregeln.tex	Wie heißen die Zahlen bei $a : b = c$?
+K0010	5	aktiv	basics/order-of-operations/flashcards-terms.de.tex	Wie heißen die Zahlen bei $\cdot$, $+$ und $-$?
+K0011	5	aktiv	basics/order-of-operations/flashcards-terms.de.tex	Die Null beim Teilen: $0 : 5$ und $5 : 0$?
+K0012	6	eingezogen	basics/rechenregeln/lernkarten-rechenregeln.tex	Schriftlich mal: Was tun mit dem Komma?
+K0013	6	eingezogen	basics/rechenregeln/lernkarten-rechenregeln.tex	Schriftlich teilen: Was tun mit einem Komma im Divisor?
+K0014	5	eingezogen	basics/rechenregeln/lernkarten-rechenregeln.tex	Schriftlich teilen mit mehrstelligem Divisor: $1176 : 24$?
+K0015	9	eingezogen	basics/rechenregeln/lernkarten-rechenregeln.tex	Reihenfolge beim Rechnen: Was sind versteckte Klammern?
+K0016	10	eingezogen	basics/rechenregeln/lernkarten-rechenregeln.tex	Reihenfolge beim Rechnen: Ausnahme Potenzturm $2^{3^{2}}$?
+K0017	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Längeneinheiten von groß nach klein --- mit Umrechnungszahlen?
+K0018	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Gewichtseinheiten von groß nach klein --- mit Umrechnungszahlen?
+K0019	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Volumen und Geld --- Umrechnungszahlen?
+K0020	5	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Einheiten umwandeln in die \textbf{kleinere} Einheit: mal oder durch? Wohin rückt das Komma?
+K0021	5	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Einheiten umwandeln in die \textbf{größere} Einheit: mal oder durch? Wohin rückt das Komma?
+K0022	5	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Einheiten umwandeln: Um wie viele Stellen rückt das Komma?
+K0023	5	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Wo ist das Komma bei der Zahl 25?
+K0024	5	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Einheiten umwandeln: Das Komma springt über den Rand der Zahl --- was tun?
+K0025	5	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Welche Nullen in einer Zahl dürfen weg?
+K0026	5	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Welche Nullen in einer Zahl dürfen \textbf{nie} weg?
+K0027	5	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	3 kg 20 g --- in g und in kg?
+K0028	5	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Zeit: Umrechnungszahlen? Was ist anders?
+K0029	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich rechnen: Die goldene Regel für die Kästchen?
+K0030	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich plus und minus: Wie schreibe ich die Zahlen untereinander?
+K0031	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich plus: Wohin kommt der Übertrag?
+K0032	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich plus: Kann der Übertrag größer als 1 sein?
+K0033	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich minus durch Ergänzen: Wie rechne ich eine Spalte?
+K0034	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich minus: Wohin kommt der Übertrag, und was mache ich mit ihm?
+K0035	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich minus: In der oberen Zahl steht eine 0. Was tun?
+K0036	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Der häufigste Fehler beim schriftlichen Minus?
+K0037	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Wie mache ich die Probe beim schriftlichen Minus?
+K0038	6	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich plus und minus mit Kommazahlen --- worauf achten?
+K0039	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Was ist ein Überschlag?
+K0040	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich mal: Wie schreibe ich die Aufgabe hin?
+K0041	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich mal: Mit welcher Ziffer fange ich an, und wohin kommt das Teilprodukt?
+K0042	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich mal: Wohin kommen die Überträge?
+K0043	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich mal: Im zweiten Faktor steht eine 0. Was tun?
+K0044	6	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich mal mit Kommazahlen --- wie?
+K0045	6	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich mal: Muss Komma unter Komma stehen?
+K0046	6	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Mal mit Kommazahlen: Die Ziffern reichen nicht für die Kommastellen. Was tun?
+K0047	6	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Mal mit Kommazahlen: Wie prüfe ich, ob das Komma stimmt?
+K0048	5	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Wie heißen die Zahlen in $2736 : 6 = 456$?
+K0049	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Die vier Schritte beim schriftlichen Teilen?
+K0050	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich teilen: Was schreibe ich vorher an den Rand?
+K0051	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich teilen: Warum die Reihe am Rand bis $10 \cdot$?
+K0052	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich teilen: Der Divisor passt nicht in die erste Ziffer. Was tun?
+K0053	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich teilen: Woran merke ich, dass die Ergebnisziffer falsch ist?
+K0054	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich teilen: Nach dem Herunterholen passt der Divisor nicht. Was tun?
+K0055	6	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich teilen: Keine Ziffer mehr da, aber ein Rest bleibt. Was tun?
+K0056	6	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich teilen: Komma in der \textbf{ersten} Zahl, dem Dividenden?
+K0057	6	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich teilen: Komma in der \textbf{zweiten} Zahl, dem Divisor?
+K0058	5	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Schriftlich teilen: Zweistelliger Divisor --- was ist anders?
+K0059	G	aktiv	basics/flashcards-basics/flashcards-basics.de.tex	Wie mache ich die Probe beim schriftlichen Teilen?
+K0060	G	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	Warum gibt es eine feste Reihenfolge beim Rechnen?
+K0061	G	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	Reihenfolge beim Rechnen, ohne Potenzen?
+K0062	G	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	Was ist Punktrechnung, was Strichrechnung?
+K0063	G	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	$3 + 4 \cdot 5 = \;?$
+K0064	G	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	Reihenfolge beim Rechnen: Nur Punkt- oder nur Strichrechnungen --- was zuerst?
+K0065	G	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	$12 : 4 \cdot 3 = \;?$
+K0066	G	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	$20 - 8 + 2 = \;?$
+K0067	G	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	Klammer in Klammer --- welche Klammer rechne ich zuerst?
+K0068	G	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	Gilt in der Klammer auch Punkt vor Strich?
+K0069	G	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	$5 \cdot 4 - 12 : 3$ --- darf ich beide Punktrechnungen in einem Schritt rechnen?
+K0070	G	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	Wie schreibe ich eine Rechnung mit mehreren Rechenschritten auf?
+K0071	10	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	Reihenfolge beim Rechnen, mit Potenzen?
+K0072	10	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	Was bedeutet $2^3$? Wie heißen die Teile?
+K0073	10	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	$2 + 3^2 \cdot 4 = \;?$
+K0074	10	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	$3 \cdot 2^2 = \;?$
+K0075	10	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	$(4 + 2)^2 = \;?$
+K0076	10	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	$-3^2$ und $(-3)^2$ --- was ist der Unterschied?
+K0077	10	aktiv	basics/order-of-operations/flashcards-order-of-operations.de.tex	Reihenfolge beim Rechnen: Gibt es eine Ausnahme von „gleichrangig von links nach rechts“?
+K0078	6	aktiv	basics/place-value-decimals/flashcards-place-value.de.tex	Dezimalzahlen: Wie heißen die Stellen rund ums Komma, von links nach rechts?
+K0079	6	aktiv	basics/place-value-decimals/flashcards-place-value.de.tex	Stellenwerttafel: Was passiert mit dem Wert, wenn eine Ziffer einen Platz nach links rückt?
+K0080	6	aktiv	basics/place-value-decimals/flashcards-place-value.de.tex	Welchen Wert hat die 6 in $12{,}06$?
+K0081	6	aktiv	basics/place-value-decimals/flashcards-place-value.de.tex	Wie liest man die Dezimalzahl $3{,}25$?
+K0082	6	aktiv	basics/place-value-decimals/flashcards-place-value.de.tex	Dezimalzahlen: Warum ist $3{,}05$ nicht dasselbe wie $3{,}5$?
+K0083	6	aktiv	basics/place-value-decimals/flashcards-place-value.de.tex	Dezimalzahlen: Welche Null darf man weglassen?
+K0084	6	aktiv	basics/place-value-decimals/flashcards-place-value.de.tex	Wie vergleiche ich zwei Dezimalzahlen?
+K0085	6	aktiv	basics/place-value-decimals/flashcards-place-value.de.tex	Dezimalzahlen: Was ist größer, $3{,}7$ oder $3{,}65$?
+K0086	5	aktiv	basics/place-value-decimals/flashcards-place-value.de.tex	Runden: Woran sehe ich, ob ich auf- oder abrunde?
+K0087	6	aktiv	basics/place-value-decimals/flashcards-place-value.de.tex	$3{,}746$ auf Hundertstel runden?
+K0088	6	aktiv	basics/place-value-decimals/flashcards-place-value.de.tex	$2{,}96$ auf Zehntel runden?
+K0089	6	aktiv	basics/place-value-decimals/flashcards-place-value.de.tex	Dezimalzahl mal 10, 100, 1000: Wohin und wie weit rückt das Komma?
+K0090	6	aktiv	basics/place-value-decimals/flashcards-place-value.de.tex	Dezimalzahl durch 10, 100, 1000: Wohin und wie weit rückt das Komma?
+K0091	6	aktiv	basics/place-value-decimals/flashcards-place-value.de.tex	Komma verschieben: Es fehlt ein Platz. Was tun?
+K0092	6	aktiv	basics/place-value-decimals/flashcards-place-value.de.tex	Wo steht das Komma bei einer ganzen Zahl?
+K0093	6	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Was ist ein \textbf{Teiler} einer Zahl?
+K0094	6	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Was ist ein \textbf{Vielfaches} einer Zahl?
+K0095	G	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Teilbarkeit: Woran sehe ich, dass eine Zahl durch 2 geht?
+K0096	G	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Teilbarkeit: Woran sehe ich, dass eine Zahl durch 5 geht?
+K0097	G	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Teilbarkeit: Woran sehe ich, dass eine Zahl durch 10 geht?
+K0098	6	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Teilbarkeit: Woran sehe ich, dass eine Zahl durch 4 geht?
+K0099	6	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Was ist die \textbf{Quersumme} einer Zahl?
+K0100	6	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Teilbarkeit: Woran sehe ich, dass eine Zahl durch 3 geht?
+K0101	6	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Teilbarkeit: Woran sehe ich, dass eine Zahl durch 9 geht?
+K0102	6	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Was ist eine \textbf{Primzahl}?
+K0103	6	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Primzahlen: Ist die 1 eine Primzahl?
+K0104	6	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Wie zerlege ich eine Zahl in Primfaktoren?
+K0105	6	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Wofür steht \textbf{ggT}, und wozu brauche ich ihn?
+K0106	6	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Wie finde ich den ggT von 24 und 36?
+K0107	6	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Wofür steht \textbf{kgV}, und wozu brauche ich es?
+K0108	6	aktiv	basics/divisibility/flashcards-divisibility.de.tex	Wie finde ich das kgV von 12 und 18?
+K0109	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Bruch: Was sagen Zähler und Nenner?
+K0110	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Bruch: Was bedeutet \textbf{Erweitern}?
+K0111	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Bruch: Was bedeutet \textbf{Kürzen}?
+K0112	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Bruch kürzen: Darf ich in $\dfrac{2 + 5}{2}$ die 2 wegkürzen?
+K0113	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Was ist eine \textbf{gemischte Zahl}?
+K0114	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Wie wird aus einer gemischten Zahl ein Bruch?
+K0115	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Wie wird aus einem Bruch wie $\dfrac{17}{5}$ eine gemischte Zahl?
+K0116	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Wie vergleiche ich zwei Brüche?
+K0117	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Was ist der \textbf{Hauptnenner} zweier Brüche?
+K0118	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Brüche plus und minus mit \textbf{gleichem} Nenner?
+K0119	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Brüche plus und minus mit \textbf{verschiedenen} Nennern?
+K0120	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Brüche: $\dfrac{1}{2} + \dfrac{1}{3} = \;?$
+K0121	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Wie nehme ich zwei Brüche mal?
+K0122	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Ganze Zahl mal Bruch: $3 \cdot \dfrac{1}{5} = \;?$
+K0123	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Bruch: Was ist der \textbf{Kehrwert}?
+K0124	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Wie teile ich durch einen Bruch?
+K0125	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Wie teile ich einen Bruch durch eine ganze Zahl?
+K0126	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Gemischte Zahlen plus und minus --- wie?
+K0127	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Gemischte Zahlen mal und geteilt --- wie?
+K0128	6	aktiv	basics/fractions/flashcards-fractions.de.tex	Brüche: Bei welchen Rechenarten brauche ich einen Hauptnenner?
+K0129	6	aktiv	basics/fraction-decimal/flashcards-fraction-decimal.de.tex	Dezimalzahl in Bruch: Woher kommt der Nenner?
+K0130	6	aktiv	basics/fraction-decimal/flashcards-fraction-decimal.de.tex	$0{,}35$ als gekürzter Bruch?
+K0131	6	aktiv	basics/fraction-decimal/flashcards-fraction-decimal.de.tex	$2{,}5$ als gemischte Zahl?
+K0132	6	aktiv	basics/fraction-decimal/flashcards-fraction-decimal.de.tex	Bruch in Dezimalzahl: Welche zwei Wege gibt es?
+K0133	6	aktiv	basics/fraction-decimal/flashcards-fraction-decimal.de.tex	Was bedeutet der Bruchstrich als Rechenzeichen?
+K0134	6	aktiv	basics/fraction-decimal/flashcards-fraction-decimal.de.tex	$\dfrac{3}{4}$ als Dezimalzahl, durch Erweitern?
+K0135	6	aktiv	basics/fraction-decimal/flashcards-fraction-decimal.de.tex	$\dfrac{3}{8}$ als Dezimalzahl, durch Teilen?
+K0136	G	aktiv	basics/fraction-decimal/flashcards-fraction-decimal.de.tex	Dezimalzahl von $\dfrac{1}{2}$, $\dfrac{1}{4}$, $\dfrac{3}{4}$?
+K0137	6	aktiv	basics/fraction-decimal/flashcards-fraction-decimal.de.tex	Dezimalzahl von $\dfrac{1}{5}$, $\dfrac{2}{5}$, $\dfrac{1}{10}$?
+K0138	G	aktiv	basics/fraction-decimal/flashcards-fraction-decimal.de.tex	Dezimalzahl von $\dfrac{1}{8}$?
+K0139	6	aktiv	basics/fraction-decimal/flashcards-fraction-decimal.de.tex	Dezimalzahl von $\dfrac{1}{3}$ und $\dfrac{2}{3}$?
+K0140	6	aktiv	basics/fraction-decimal/flashcards-fraction-decimal.de.tex	Was ist eine \textbf{periodische} Dezimalzahl?
+K0141	6	aktiv	basics/fraction-decimal/flashcards-fraction-decimal.de.tex	Wie vergleiche ich einen Bruch mit einer Dezimalzahl?
+K0142	6*	aktiv	basics/units-engineering-method/flashcards-engineering-method.de.tex	Wie heißt die 1 in Bezug auf die Multiplikation?
+K0143	6*	aktiv	basics/units-engineering-method/flashcards-engineering-method.de.tex	Wie heißt die 0 in Bezug auf die Addition?
+K0144	6*	aktiv	basics/units-engineering-method/flashcards-engineering-method.de.tex	Ingenieurmethode: Was ist eine \textbf{verkleidete 1}?
+K0145	6*	aktiv	basics/units-engineering-method/flashcards-engineering-method.de.tex	Ingenieurmethode: Warum ändert sich der Wert beim Umrechnen nicht?
+K0146	6*	aktiv	basics/units-engineering-method/flashcards-engineering-method.de.tex	Ingenieurmethode: Welche drei Schritte?
+K0147	6*	aktiv	basics/units-engineering-method/flashcards-engineering-method.de.tex	Ingenieurmethode: Wohin kommt die alte Einheit, wohin die neue?
+K0148	6*	aktiv	basics/units-engineering-method/flashcards-engineering-method.de.tex	Ingenieurmethode: Woran merke ich, dass der Bruch falsch herum steht?
+K0149	6*	aktiv	basics/units-engineering-method/flashcards-engineering-method.de.tex	Ingenieurmethode: 2,5 t in kg?
+K0150	6*	aktiv	basics/units-engineering-method/flashcards-engineering-method.de.tex	Ingenieurmethode: 750 g in kg?
+K0151	6*	aktiv	basics/units-engineering-method/flashcards-engineering-method.de.tex	Ingenieurmethode: 90 min in h?
+K0152	6*	aktiv	basics/units-engineering-method/flashcards-engineering-method.de.tex	Ingenieurmethode: 3 km in cm, über zwei Stufen?
+K0153	6*	aktiv	basics/units-engineering-method/flashcards-engineering-method.de.tex	Ingenieurmethode: Welche 1 steckt in Prozent?
+K0154	6*	aktiv	basics/units-engineering-method/flashcards-engineering-method.de.tex	Ingenieurmethode: $\dfrac{3}{4}$ in Prozent?
+K0155	6*	aktiv	basics/units-engineering-method/flashcards-engineering-method.de.tex	Ingenieurmethode: 40\,\% als Dezimalzahl?
+K0156	G	aktiv	basics/area-volume/flashcards-area-volume.de.tex	Was ist der \textbf{Umfang} einer Figur?
+K0157	5	aktiv	basics/area-volume/flashcards-area-volume.de.tex	Rechteck: Wie berechne ich den Umfang?
+K0158	5	aktiv	basics/area-volume/flashcards-area-volume.de.tex	Rechteck: Wie berechne ich die Fläche?
+K0159	5	aktiv	basics/area-volume/flashcards-area-volume.de.tex	Rechteck: Woran erkenne ich an der Einheit, ob Umfang oder Fläche gemeint ist?
+K0160	5	aktiv	basics/area-volume/flashcards-area-volume.de.tex	Flächeneinheiten von groß nach klein?
+K0161	5	aktiv	basics/area-volume/flashcards-area-volume.de.tex	Flächeneinheiten: Wie groß ist die Umrechnungszahl?
+K0162	5	aktiv	basics/area-volume/flashcards-area-volume.de.tex	Was bedeuten die Flächeneinheiten a und ha?
+K0163	5	aktiv	basics/area-volume/flashcards-area-volume.de.tex	Was ist das \textbf{Volumen} eines Körpers?
+K0164	5	aktiv	basics/area-volume/flashcards-area-volume.de.tex	Quader: Wie berechne ich das Volumen?
+K0165	5	aktiv	basics/area-volume/flashcards-area-volume.de.tex	Quader: Wie berechne ich die Oberfläche?
+K0166	5	aktiv	basics/area-volume/flashcards-area-volume.de.tex	Würfel mit Kante 4 cm: Volumen und Oberfläche?
+K0167	5	aktiv	basics/area-volume/flashcards-area-volume.de.tex	Volumeneinheiten von groß nach klein?
+K0168	5	aktiv	basics/area-volume/flashcards-area-volume.de.tex	Volumeneinheiten: Wie groß ist die Umrechnungszahl?
+K0169	5	aktiv	basics/area-volume/flashcards-area-volume.de.tex	Volumen: Wie viel ist 1 Liter in dm³?
+K0170	G	aktiv	basics/word-problems/flashcards-word-problems.de.tex	Sachaufgabe: Welche fünf Schritte gehe ich durch?
+K0171	G	aktiv	basics/word-problems/flashcards-word-problems.de.tex	Sachaufgabe: Womit fange ich an?
+K0172	G	aktiv	basics/word-problems/flashcards-word-problems.de.tex	Sachaufgabe: Muss ich jede Zahl aus dem Text benutzen?
+K0173	G	aktiv	basics/word-problems/flashcards-word-problems.de.tex	Sachaufgabe: Was tue ich bei verschiedenen Einheiten?
+K0174	G	aktiv	basics/word-problems/flashcards-word-problems.de.tex	Sachaufgabe: Wie prüfe ich, ob mein Ergebnis stimmen kann?
+K0175	G	aktiv	basics/word-problems/flashcards-word-problems.de.tex	Was gehört in einen Antwortsatz?
+K0176	G	aktiv	basics/word-problems/flashcards-word-problems.de.tex	Sachaufgabe: Welche Wörter deuten auf Plus hin?
+K0177	G	aktiv	basics/word-problems/flashcards-word-problems.de.tex	Sachaufgabe: Welche Wörter deuten auf Minus hin?
+K0178	G	aktiv	basics/word-problems/flashcards-word-problems.de.tex	Sachaufgabe: Welche Wörter deuten auf Mal hin?
+K0179	G	aktiv	basics/word-problems/flashcards-word-problems.de.tex	Sachaufgabe: Welche Wörter deuten auf Geteilt hin?
+K0180	G	aktiv	basics/word-problems/flashcards-word-problems.de.tex	Sachaufgabe: Was mache ich mit einem Rest beim Teilen?
+K0181	G	aktiv	basics/word-problems/flashcards-word-problems.de.tex	Sachaufgabe mit Uhrzeit: 7:45 Uhr plus 1 h 25 min?
+K0182	G	aktiv	basics/charts-mean/flashcards-charts.de.tex	Diagramm: Worauf schaue ich zuerst?
+K0183	G	aktiv	basics/charts-mean/flashcards-charts.de.tex	Diagramm: Was ist die \textbf{Skala}?
+K0184	G	aktiv	basics/charts-mean/flashcards-charts.de.tex	Was zeigt ein \textbf{Säulendiagramm}?
+K0185	G	aktiv	basics/charts-mean/flashcards-charts.de.tex	Was ist ein \textbf{Balkendiagramm}?
+K0186	G	aktiv	basics/charts-mean/flashcards-charts.de.tex	Wofür nimmt man ein \textbf{Liniendiagramm}?
+K0187	6	aktiv	basics/charts-mean/flashcards-charts.de.tex	Was ist der \textbf{Mittelwert}?
+K0188	6	aktiv	basics/charts-mean/flashcards-charts.de.tex	Wie berechne ich den Mittelwert?
+K0189	6	aktiv	basics/charts-mean/flashcards-charts.de.tex	Mittelwert: Wo muss er liegen?
+K0190	6	aktiv	basics/charts-mean/flashcards-charts.de.tex	Mittelwert von 12, 8, 15, 10, 5?
+K0191	6	aktiv	basics/percent-basics/flashcards-percent-basics.de.tex	Was heißt \textbf{Prozent}?
+K0192	6	aktiv	basics/percent-basics/flashcards-percent-basics.de.tex	Prozent: Wie viel sind 100\,\%?
+K0193	6	aktiv	basics/percent-basics/flashcards-percent-basics.de.tex	Was ist ein \textbf{Prozentstreifen}?
+K0194	6	aktiv	basics/percent-basics/flashcards-percent-basics.de.tex	Prozent als Bruch: 50\,\%, 25\,\%, 75\,\%?
+K0195	6	aktiv	basics/percent-basics/flashcards-percent-basics.de.tex	Prozent als Bruch: 20\,\%, 10\,\%, 1\,\%?
+K0196	6	aktiv	basics/percent-basics/flashcards-percent-basics.de.tex	Prozent als Dezimalzahl: 75\,\%, 20\,\%, 1\,\%?
+K0197	6	aktiv	basics/percent-basics/flashcards-percent-basics.de.tex	Wie rechne ich Prozent von einer Zahl aus?
+K0198	6	aktiv	basics/percent-basics/flashcards-percent-basics.de.tex	Prozent: 50\,\% von 18?
+K0199	6	aktiv	basics/percent-basics/flashcards-percent-basics.de.tex	Prozent: 10\,\% von 70?
+K0200	6	aktiv	basics/percent-basics/flashcards-percent-basics.de.tex	Prozent: 75\,\% von 40?
+K0201	6	aktiv	basics/percent-basics/flashcards-percent-basics.de.tex	Prozent: 6 von 24 sind wie viel Prozent?
+K0202	6	aktiv	basics/percent-basics/flashcards-percent-basics.de.tex	Prozent: 3 von 5 sind wie viel Prozent?
+K0203	6	aktiv	basics/percent-basics/flashcards-percent-basics.de.tex	Prozent: Sind 25\,\% immer gleich viel?
+K0204	6	aktiv	basics/ratios/flashcards-ratios.de.tex	Was bedeutet das \textbf{Verhältnis} $2 : 3$?
+K0205	6	aktiv	basics/ratios/flashcards-ratios.de.tex	Verhältnis $2 : 3$: Wie viele Teile sind es zusammen?
+K0206	6	aktiv	basics/ratios/flashcards-ratios.de.tex	Verhältnis $2 : 3$: Welcher Anteil vom Ganzen ist die erste Sorte?
+K0207	6	aktiv	basics/ratios/flashcards-ratios.de.tex	Wie kürze ich ein Verhältnis?
+K0208	6	aktiv	basics/ratios/flashcards-ratios.de.tex	Ist das Verhältnis $2 : 3$ dasselbe wie $3 : 2$?
+K0209	6	aktiv	basics/ratios/flashcards-ratios.de.tex	Verhältnis: Wie teile ich eine Menge auf?
+K0210	6	aktiv	basics/ratios/flashcards-ratios.de.tex	Verhältnis: 20 Bonbons im Verhältnis $2 : 3$ teilen?
+K0211	6	aktiv	basics/ratios/flashcards-ratios.de.tex	Verhältnis beim Mischen: Sirup zu Wasser $1 : 4$, wie viel Wasser zu 2 Bechern Sirup?
+K0212	5	aktiv	basics/ratios/flashcards-ratios.de.tex	Was bedeutet der \textbf{Maßstab} $1 : 100$?
+K0213	5	aktiv	basics/ratios/flashcards-ratios.de.tex	Maßstab $1 : 100$: Auf dem Plan 3 cm. Wie lang in Wirklichkeit?
+K0214	5	aktiv	basics/ratios/flashcards-ratios.de.tex	Maßstab $1 : 100$: In Wirklichkeit 5 m. Wie lang auf dem Plan?
+K0215	5	aktiv	basics/ratios/flashcards-ratios.de.tex	Maßstab $1 : 25\,000$: Auf der Karte 4 cm. Wie weit in Wirklichkeit?
+K0216	5*	aktiv	basics/learning/flashcards-learning.de.tex	Lernen: Was bringt mehr — nochmal \textbf{durchlesen} oder mich \textbf{abfragen}?
+K0217	5*	aktiv	basics/learning/flashcards-learning.de.tex	Lernblätter: Warum steht die Lösung \textbf{hinter dem Knick}?
+K0218	5*	aktiv	basics/learning/flashcards-learning.de.tex	Lernkarten: Ich wusste eine Karte nicht. Ist das schlimm?
+K0219	5*	aktiv	basics/learning/flashcards-learning.de.tex	Klassenarbeit: Abends vorher \textbf{alles auf einmal} pauken — gut?
+K0220	5*	aktiv	basics/learning/flashcards-learning.de.tex	Lernen: \textbf{Wann} wiederhole ich etwas Neues?
+K0221	5*	aktiv	basics/learning/flashcards-learning.de.tex	Lernkarten: Eine Karte zweimal gewusst. Weg damit?
+K0222	5*	aktiv	basics/learning/flashcards-learning.de.tex	Übungsblätter: Warum sind die Aufgaben \textbf{gemischt}?
+K0223	5*	aktiv	basics/learning/flashcards-learning.de.tex	Lernen: Ich habe die Lösung gelesen und verstanden. \textbf{Kann} ich es jetzt?
+K0224	5*	aktiv	basics/learning/flashcards-learning.de.tex	Neuer Stoff: Warum soll ich \textbf{probieren}, bevor es erklärt wird?
+K0225	5*	aktiv	basics/learning/flashcards-learning.de.tex	Lernen: Wie merke ich mir Neues \textbf{besser}?
+K0226	5*	aktiv	basics/learning/flashcards-learning.de.tex	Nach der Stunde: Welche \textbf{drei Fragen} stelle ich mir?
+K0227	5*	aktiv	basics/learning/flashcards-learning.de.tex	Lernen: Bin ich ein „visueller“ oder „auditiver“ \textbf{Lerntyp}?
+K0228	5*	aktiv	basics/learning/flashcards-learning.de.tex	Mathe: Ist man dafür \textbf{begabt} — oder eben nicht?
+K0229	5*	aktiv	basics/learning/flashcards-learning.de.tex	Lernen fühlt sich \textbf{schwer} an. Mache ich etwas falsch?
+K0230	L	aktiv	basics/learning/flashcards-learning.de.tex	Make It Stick: Die \textbf{drei Grundstrategien} — und was ihnen gemeinsam ist?
+K0231	L	aktiv	basics/learning/flashcards-learning.de.tex	Erwünschte Erschwernis: Wann wird sie \textbf{unerwünscht}?
+K0232	L	aktiv	basics/learning/flashcards-learning.de.tex	Üben am Stück: Warum halten Lernende es für \textbf{besser}?
+K0233	L	aktiv	basics/learning/flashcards-learning.de.tex	Rückmeldung: \textbf{sofort} oder \textbf{später}?
+K0234	L	aktiv	basics/learning/flashcards-learning.de.tex	Kurztests: Wie sehen \textbf{gute} aus?
+K0235	L	aktiv	basics/learning/flashcards-learning.de.tex	Darstellung: Wonach richtet sie sich, wenn \textbf{nicht nach dem Lerntyp}?
+K0236	L	aktiv	basics/learning/flashcards-learning.de.tex	Transparenz: Was muss ich den Schülerinnen über das Lernen \textbf{sagen}?

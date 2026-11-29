@@ -1,0 +1,113 @@
+#+title: Schriftlich teilen
+#+author: Axel Ramge
+
+Ein Merkblatt auf drei Seiten zur schriftlichen Division, ohne und mit Komma — das
+vierte nach [[file:../schriftlich-plus-minus/notiz.org][plus und minus]] und
+[[file:../schriftlich-mal/notiz.org][mal]], mit denselben Kästchen und derselben goldenen
+Regel: je Kästchen eine Ziffer, das Komma oder ein Rechenzeichen. Gegen
+Flüchtigkeitsfehler steht neben jeder Rechnung eine Nebenrechnung mit den Vielfachen des
+Divisors. Kein Name auf dem Blatt.
+
+* Aufbau
+
+Seite 1:
+1. *Vier Schritte im Kreis*: teilen, mal, minus, runter — und wieder von vorn. Als
+   Schema oben, weil das Verfahren nicht schwer ist, sondern lang.
+2. *Erst die Nebenrechnung*: die Reihe des Divisors von $1 \cdot$ bis $10 \cdot$, durch
+   Addieren gerechnet; die zehnte Zeile ist die Kontrolle. Beim Teilen wird nur noch nachgesehen: die größte Zahl der Reihe,
+   die hineinpasst. Ihre Zeile gibt Ergebnisziffer und Produkt zugleich.
+3. *Beispiel 1, der Grundfall* $2736 : 6 = 456$, alle vier Schritte ausgeschrieben.
+4. *Prüfen*: Rest kleiner als der Divisor (sonst eine Zeile tiefer), nie negativ (sonst
+   eine höher), Reihe durch Addieren, Überschlag, Probe mit Mal für alle sechs
+   Beispiele.
+
+Seite 2 und 3, je mit Rechnung und Nebenrechnung:
+5. *Beispiel 2, die 0 im Ergebnis* $4236 : 6 = 706$, mit Warnkasten: Jede
+   heruntergeholte Ziffer bringt genau eine Ziffer ins Ergebnis.
+6. *Beispiel 3, Rest — Nullen anhängen* $7 : 4 = 7{,}00 : 4 = 1{,}75$, die
+   angehängten Nullen grün. Dazu, wann man aufhört ($1 : 3$ runden).
+7. *Beispiel 4, Komma in der ersten Zahl* $7{,}35 : 3 = 2{,}45$. Wer beim
+   Herunterholen über das Komma geht, setzt zuerst das Komma ins Ergebnis.
+8. *Beispiel 5, Komma in der zweiten Zahl*: $4{,}8 : 0{,}6 = 48 : 6$ und
+   $4{,}2 : 0{,}07 = 420 : 7 = 60$, als Kästchenbild vor und nach dem Verschieben. Das
+   zweite braucht eine angehängte 0 und hat eine 0 im Ergebnis.
+9. *Beispiel 6, zweistelliger Divisor* $378 : 27 = 14$. Hier lohnt die Reihe am
+   meisten: $27, 54, 81, \ldots$ kennt niemand auswendig.
+
+Die Beispiele 2, 3, 5 und 6 standen in der ersten Fassung (einseitig) nur als Tipps
+und sind jetzt durchgerechnet.
+
+* Übungsblatt
+
+=exercise-division.de.tex= — das Stundenblatt dazu, zwei Seiten, Lösungen rechts hinter der
+senkrechten Knickkante, 5-mm-Raster. Die Aufgaben stehen schon in den Kästchen des
+Hintergrundrasters (wie bei =../column-addition-subtraction/exercise-addition-subtraction.de.tex=).
+
+- *A, ohne Komma* — $2989 : 7 = 427$ (Grundfall) und $5642 : 7 = 806$ (0 im Ergebnis).
+- *B, mit Komma* — $9{,}36 : 8 = 1{,}17$ (über das Komma) und $6 : 8 = 0{,}75$ (Nullen
+  anhängen; die drei Kästchen für „,00“ sind frei gelassen, und das Ergebnis beginnt
+  mit 0).
+- *C, Zugabe* — hinter der Sollbruchstelle, auf Seite 2: $6{,}3 : 0{,}9$ und
+  $2{,}8 : 0{,}04$ (Kommas verschieben, die neue Aufgabe in die Zeile darunter) und
+  $552 : 24 = 23$ (zweistelliger Divisor).
+
+Je zwei Aufgaben teilen sich einen Divisor, damit sich eine Reihe lohnt. Die
+Nebenrechnung ist vorbereitet: Faktor (zwei Kästchen), Malpunkt, Divisor und
+Gleichheitszeichen stehen da, die Vielfachen trägt die Schülerin selbst ein — durch
+Addieren. Die zehnte Zeile ist als Kontrolle eingerahmt. Grau hinterlegt wird hier
+nichts; welche Zeilen sie gebraucht hat, sieht sie selbst. Die Lösungen nennen die ganze
+Reihe, die benutzten Vielfachen und die Probe.
+
+* Die Nebenrechnung
+
+Zehn Zeilen, $k \cdot d = $ Vielfaches, in 5-mm-Kästchen wie im Heft. Die Zeilen, die die
+Rechnung braucht, stehen in der Farbe ihres Schritts — dieselbe wie Ergebnisziffer und
+Produkt in der Rechnung. Alle anderen sind grau hinterlegt: ausgerechnet, nicht
+gebraucht. Die Reihe immer ganz, nicht nur die vermuteten Zeilen: Wer nur die Zeile
+ausrechnet, die er erwartet, rät doch wieder.
+
+*Bis $10 \cdot$, nicht bis $9 \cdot$.* Wer die Reihe durch Addieren rechnet und sich
+einmal verrechnet, trägt den Fehler in jede weitere Zeile. $10 \cdot d$ muss aber $d$ mit
+einer angehängten 0 sein, und das sieht man ohne Rechnen. Stimmt die zehnte Zeile,
+stimmen alle davor; stimmt sie nicht, von oben neu addieren. Deshalb ist sie nicht grau,
+sondern eingerahmt und mit „Kontrolle“ beschriftet. Die 10 hat zwei Ziffern, also hat
+die Faktorspalte zwei Kästchen (goldene Regel). Ergänzt auf Axels Hinweis.
+
+Für Beispiel 2 steht die 0 nicht in der Reihe ($0 \cdot 6$ hat keine Zeile); der Text
+sagt das ausdrücklich.
+
+* Entscheidungen
+
+- *Keine Minuszeichen.* Unter jedem Produkt steht nur der Strich. Mit Minuszeichen
+  bräuchte jedes Produkt ein Kästchen links davor, und beim Komma-Beispiel fiele das
+  Minus vor $15$ in die Kommaspalte. Ob das Schulheft Minuszeichen verlangt, ist nicht
+  geprüft; wenn ja, ist das Blatt anzupassen.
+- *Einstelliger Divisor in den ersten Beispielen.* Schriftliche Division in der Grundschule
+  geht in S-H nur durch einstellige Zahlen (siehe
+  [[file:../../curricula/grundschule/notiz.org][Curricula der Grundschule]]); der
+  zweistellige Divisor ist Stoff der Orientierungsstufe und steht deshalb als letztes
+  Beispiel.
+
+* Layout
+
+Kein Aufgabenblatt, deshalb weder =arbeitsblatt.tex= noch =loesung-unten.tex= und kein
+Seitenraster. Kästchen 7 mm, Makros wie in den beiden anderen Merkblättern, dazu
+=\minusstrich{von}{bis}{Zeile}= für den Strich unter einem Produkt und
+=\runter{Spalte}{Zeile}{oberste Zeile}= für den Pfeil beim Herunterholen,
+=\kommaspalte= zum Hinterlegen und =\nebenrechnung{Divisor}{Stellen}{k=Farbe,…}= für die
+Reihe (expl3, rechnet die Vielfachen selbst aus). Seitenumbrüche fallen von allein;
+=\Needspace= vor jedem Beispiel verhindert, dass eines zerrissen wird. Die Pfeile laufen am rechten
+Rand ihrer Spalte, damit sie keine Ziffer kreuzen; sie gehen nur durch leere Kästchen.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 19.11.2026 auf Axels Wunsch („viermal darfst du raten“) als viertes Blatt
+nach plus, minus und mal. Anlass ist auch der Anamnese-Bogen einer Schülerin (17.11.2026:
+$918 : 6$ angefangen, nicht gelöst). Andere Zahlen als auf dem Bogen. Am selben Tag
+auf Axels Wunsch ausführlicher: Nebenrechnung mit den Vielfachen des Divisors, die nicht
+verwendeten grau hinterlegt, und die Beispiele aus den Tipps durchgerechnet.
+Übungsblatt am selben Tag.

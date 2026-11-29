@@ -1,0 +1,159 @@
+% Übungsblatt zum Merkblatt schriftlich-mal.
+%
+% Drei Aufgaben: A zweistelliger zweiter Faktor (eine 0 im ersten Faktor bei c), B
+% dreistelliger zweiter Faktor, einmal mit einer 0 darin (Nullzeile), C als Zugabe mit
+% Komma: Kommas weglassen, selbst ins Raster schreiben, Kommastellen zählen. A und B
+% stehen schon in den Kästchen, mit Strich unter der Aufgabe, je Teilprodukt einer
+% getönten Zeile für die kleinen Überträge, einer Zeile für die Überträge beim Plus und
+% dem Strich darunter. Andere Zahlen als
+% auf dem Merkblatt und auf den Anamnese-Bögen.
+%
+% Aufgaben links, Lösungen rechts hinter der senkrechten Knickkante (arbeitsblatt.tex),
+% mit 5-mm-Raster. Die vorgegebenen Zeichen rasten wie in
+% schriftlich-plus-minus/uebung-schriftlich.tex auf das Raster der Seite ein. Goldene
+% Regel: je Kästchen eine Ziffer, das Komma oder der Malpunkt. Kein Name auf dem Blatt.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+
+% ------------------------------------------------------------------------------------
+% Zeichen im Raster der Seite, wie in schriftlich-teilen/uebung-teilen.tex.
+%
+%   \imraster{Breite}{Höhe}{… \malrechnung{Spalte}{Zeile}{a)}{735}{69} …}
+%
+% Breite und Höhe in Kästchen. Spalten zählen von links, Zeilen von oben, beide ab 0.
+% Der Ursprung des Bildes ist seine linke obere Ecke und wird auf das nächste
+% Gitterkreuz rechts darunter verschoben; dafür hält der Rahmen ein Kästchen Luft.
+% Das Raster aus raster.tex zählt von der linken oberen Blattecke aus; A4 ist 297 mm
+% hoch, also kein Vielfaches von 5 mm — die untere Ecke taugt nicht.
+\newlength{\kaestchenmass}\setlength{\kaestchenmass}{5mm}
+\newcommand{\rz}[3]{\node[font=\large,inner sep=0pt,anchor=base]
+  at ({#1+0.5},{-#2-0.72}) {#3};}
+
+\ExplSyntaxOn
+\int_new:N \l__rz_spalte_int
+\int_new:N \l__rz_a_int
+\int_new:N \l__rz_b_int
+\int_new:N \l__rz_y_int
+\cs_new_protected:Npn \__rz_kette:nnn #1#2#3
+  {
+    \int_set:Nn \l__rz_spalte_int {#1}
+    \str_map_inline:nn {#3}
+      {
+        \rz{\int_use:N \l__rz_spalte_int}{#2}{##1}
+        \int_incr:N \l__rz_spalte_int
+      }
+  }
+
+% Eine Malaufgabe ab Spalte #1, Zeile #2, Marke #3, Faktoren #4 und #5. Die Marke steht
+% in Spalte #1, die Aufgabe ab #1+1 in einer Zeile, der Malpunkt in einem eigenen
+% Kästchen. Darunter der Strich, je Ziffer von #5 eine getönte Zeile für die kleinen
+% Überträge und eine für das Teilprodukt, dann eine getönte Zeile für die Überträge beim
+% Plus, der Strich, eine Zeile fürs Ergebnis. Belegt 2 mal #5 plus 3 Zeilen; das Ergebnis
+% passt in die Breite der Aufgabe.
+\NewDocumentCommand \malrechnung { m m m m m }
+  {
+    \int_set:Nn \l__rz_a_int { \str_count:n {#4} }
+    \int_set:Nn \l__rz_b_int { \str_count:n {#5} }
+    \node[font=\bfseries,text=akzent,inner~sep=0pt,anchor=base]
+      at ({#1+0.5},{-#2-0.72}) {#3};
+    \__rz_kette:nnn {#1+1} {#2} {#4}
+    \int_set:Nn \l__rz_spalte_int { #1 + 1 + \l__rz_a_int }
+    \rz{\int_use:N \l__rz_spalte_int}{#2}{$\cdot$}
+    \__rz_kette:nnn {#1+2+\l__rz_a_int} {#2} {#5}
+    \draw[black,line~width=0.9pt]
+      ({#1+1.1},{-#2-1}) -- ({#1+2+\l__rz_a_int+\l__rz_b_int-0.1},{-#2-1});
+    \int_step_inline:nn { \l__rz_b_int + 1 }
+      {
+        \fill[akzent,opacity=0.13]
+          ({#1+1},{-(#2+2*##1-1)}) rectangle
+          ({#1+2+\l__rz_a_int+\l__rz_b_int},{-(#2+2*##1)});
+      }
+    \int_set:Nn \l__rz_y_int { #2 + 2 * \l__rz_b_int + 2 }
+    \draw[black,line~width=0.9pt]
+      ({#1+1.1},{-\l__rz_y_int}) -- ({#1+2+\l__rz_a_int+\l__rz_b_int-0.1},{-\l__rz_y_int});
+  }
+
+\NewDocumentCommand \imraster { m m +m }
+  {
+    \begin{tikzpicture}[remember~picture,x=\kaestchenmass,y=\kaestchenmass,baseline=0pt]
+      \useasboundingbox (0,0) rectangle ({#1+1},{-#2-1});
+      \path (current~page.north~west); \pgfgetlastxy{\l__rz_px_tl}{\l__rz_py_tl}
+      \pgfmathsetlengthmacro{\l__rz_dx_tl}
+        {14.22638*ceil(-\l__rz_px_tl/14.22638)+\l__rz_px_tl}
+      \pgfmathsetlengthmacro{\l__rz_dy_tl}
+        {\l__rz_py_tl-14.22638*ceil(\l__rz_py_tl/14.22638)}
+      \begin{scope}[overlay,shift={(\l__rz_dx_tl,\l__rz_dy_tl)}]
+        #3
+      \end{scope}
+    \end{tikzpicture}
+  }
+\ExplSyntaxOff
+
+\begin{document}
+
+\blattkopf{Schriftlich multiplizieren}{Übung --- jede Zeile endet unter ihrer Ziffer}
+\zeitplan{zweistellig/15 min, dreistellig/10 min, mit Komma/Zugabe}
+
+\merkkasten{%
+  \textbf{Mit der ersten Ziffer des zweiten Faktors anfangen.} Das Teilprodukt entsteht
+  von hinten: Seine letzte Ziffer kommt \textbf{genau unter die Ziffer}, mit der du
+  malnimmst.\\[1mm]
+  Steht dort eine \textbf{0}, schreib eine Zeile aus Nullen.\\[1mm]
+  \textbf{Überträge klein aufschreiben} („8 hin, 1 im Sinn“), in die getönte Zeile über
+  dem Teilprodukt. Die getönte Zeile über dem unteren Strich gehört dem Plus.}
+
+\aufgabe{A}{\textbf{Zweistellig.} Rechne.\par\vspace{2mm}
+  \imraster{20}{15}{%
+    \malrechnung{0}{0}{a)}{357}{24}\malrechnung{11}{0}{b)}{649}{38}
+    \malrechnung{0}{8}{c)}{806}{47}\malrechnung{11}{8}{d)}{735}{69}}}{0}{\raggedright
+  \textbf{A)}\\
+  a) $357 \cdot 24 = 8568$\\
+  {\color{grauton}$714$ und $1428$.}\\[1mm]
+  b) $649 \cdot 38 = 24662$\\
+  {\color{grauton}$1947$ und $5192$.}\\[1mm]
+  c) $806 \cdot 47 = 37882$\\
+  {\color{grauton}$3224$ und $5642$. Die 0 in $806$ ist kein Sonderfall: $0 \cdot 4 = 0$,
+  plus Übertrag.}\\[1mm]
+  d) $735 \cdot 69 = 50715$\\
+  {\color{grauton}$4410$ und $6615$.}}
+
+\aufgabe{B}{\textbf{Dreistellig.} Drei Teilprodukte, jedes eine Stelle weiter rechts.
+  Bei a) steht eine 0 im zweiten Faktor.\par\vspace{2mm}
+  \imraster{20}{9}{%
+    \malrechnung{0}{0}{a)}{428}{305}\malrechnung{11}{0}{b)}{263}{147}}}{0}{\raggedright
+  \textbf{B)}\\
+  a) $428 \cdot 305 = 130540$\\
+  {\color{grauton}$1284$, \ $000$, \ $2140$. Ohne Nullzeile rückt die $2140$ eine
+  Stelle zu weit nach links.}\\[1mm]
+  b) $263 \cdot 147 = 38661$\\
+  {\color{grauton}$263$, \ $1052$, \ $1841$.}}
+
+\newpage
+\sollbruchstelle
+\vspace{2mm}
+
+\aufgabe{C}{\textbf{Mit Komma.} Lass die Kommas weg und schreib die Aufgabe selbst in
+  die Kästchen. Rechne, zähl die Kommastellen beider Faktoren und setz das Komma ins
+  Ergebnis.\par\vspace{2mm}
+  a) \enspace $2{,}45 \cdot 3{,}2$ \qquad
+  b) \enspace $1{,}25 \cdot 0{,}8$ \qquad
+  c) \enspace $0{,}7 \cdot 0{,}04$\par\vspace{70mm}}{0}{\raggedright
+  \textbf{C)}\\
+  a) $245 \cdot 32 = 7840$, 3 Stellen:\\ $7{,}840 = 7{,}84$\\[1mm]
+  b) $125 \cdot 8 = 1000$, 3 Stellen:\\ $1{,}000 = 1$\\
+  {\color{grauton}Erst das Komma setzen, dann die Nullen hinten streichen.}\\[1mm]
+  c) $7 \cdot 4 = 28$, 3 Stellen:\\ $0{,}028$\\
+  {\color{grauton}Die Ziffern reichen nicht, also vorne mit 0 auffüllen.}}
+
+\end{document}

@@ -1,0 +1,68 @@
+% Lernkarten zu Teilbarkeit, ggT und kgV. Faltblatt: Fragen links, Antworten rechts, zwei
+% Abhakspalten „Schüler 1“ und „Schüler 2“, kein Name. Jede Frage trägt ihren Kontext.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+
+\begin{document}
+
+{\color{akzent}\LARGE\bfseries Lernkarten: Teilbarkeit, ggT und kgV}\par\vspace{1mm}
+{\small Vorlage zum Abschreiben: Frage auf die Vorderseite, Antwort auf die Rückseite,
+ID und Klasse klein in eine Ecke der Vorderseite.
+Was hinter \textbf{\color{akzent}Zusatz} steht, kann mit auf die Karte, muss aber
+nicht.}\par\vspace{3mm}
+
+\begin{karten}
+
+\karte{K0093}{6}{Was ist ein \textbf{Teiler} einer Zahl?}{%
+  Eine Zahl, durch die sie \textbf{ohne Rest} geht.\newline Teiler von 12: 1, 2, 3, 4, 6, 12}
+
+\karte{K0094}{6}{Was ist ein \textbf{Vielfaches} einer Zahl?}{%
+  Ein Ergebnis aus ihrer Malreihe.\newline Vielfache von 12: 12, 24, 36, \ldots}
+
+\karte{K0095}{G}{Teilbarkeit: Woran sehe ich, dass eine Zahl durch 2 geht?}{%
+  Die letzte Ziffer ist \textbf{gerade}: 0, 2, 4, 6 oder 8.}
+
+\karte{K0096}{G}{Teilbarkeit: Woran sehe ich, dass eine Zahl durch 5 geht?}{%
+  Die letzte Ziffer ist \textbf{0 oder 5}.}
+
+\karte{K0097}{G}{Teilbarkeit: Woran sehe ich, dass eine Zahl durch 10 geht?}{%
+  Die letzte Ziffer ist \textbf{0}.}
+
+\karte{K0098}{6}{Teilbarkeit: Woran sehe ich, dass eine Zahl durch 4 geht?}{%
+  Die letzten \textbf{zwei} Ziffern gehen durch 4.\newline 1316: $16 : 4 = 4$}
+
+\karte{K0099}{6}{Was ist die \textbf{Quersumme} einer Zahl?}{%
+  Die Summe aller Ziffern.\newline 471: $4 + 7 + 1 = 12$}
+
+\karte{K0100}{6}{Teilbarkeit: Woran sehe ich, dass eine Zahl durch 3 geht?}{%
+  Die \textbf{Quersumme} geht durch 3.\zusatz{Die letzte Ziffer sagt nichts: 13 geht nicht durch 3.}}
+
+\karte{K0101}{6}{Teilbarkeit: Woran sehe ich, dass eine Zahl durch 9 geht?}{%
+  Die \textbf{Quersumme} geht durch 9.\newline 2835: $2 + 8 + 3 + 5 = 18$\zusatz{Was durch 9 geht, geht auch durch 3.}}
+
+\karte{K0102}{6}{Was ist eine \textbf{Primzahl}?}{%
+  Eine Zahl mit \textbf{genau zwei} Teilern: 1 und sich selbst.\newline 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, \ldots}
+
+\karte{K0103}{6}{Primzahlen: Ist die 1 eine Primzahl?}{%
+  \textbf{Nein}, sie hat nur einen Teiler.\zusatz{Die 2 ist die einzige gerade Primzahl.}}
+
+\karte{K0104}{6}{Wie zerlege ich eine Zahl in Primfaktoren?}{%
+  Immer durch die \textbf{kleinste Primzahl} teilen, die aufgeht, bis eine Primzahl übrig ist.\newline $60 = 2 \cdot 2 \cdot 3 \cdot 5$}
+
+\karte{K0105}{6}{Wofür steht \textbf{ggT}, und wozu brauche ich ihn?}{%
+  \textbf{größter gemeinsamer Teiler}.\newline Zum \textbf{Kürzen} von Brüchen.}
+
+\karte{K0106}{6}{Wie finde ich den ggT von 24 und 36?}{%
+  Primfaktoren, die \textbf{beide} haben:\newline $24 = 2 \cdot 2 \cdot 2 \cdot 3$, \ $36 = 2 \cdot 2 \cdot 3 \cdot 3$\newline ggT $= 2 \cdot 2 \cdot 3 = \mathbf{12}$}
+
+\karte{K0107}{6}{Wofür steht \textbf{kgV}, und wozu brauche ich es?}{%
+  \textbf{kleinstes gemeinsames Vielfaches}.\newline Für den \textbf{Hauptnenner} beim Plus und Minus von Brüchen.}
+
+\karte{K0108}{6}{Wie finde ich das kgV von 12 und 18?}{%
+  Vielfache der \textbf{größeren} Zahl durchgehen, bis die kleinere aufgeht:\newline 18 nein, \textbf{36} ja.}
+
+\end{karten}
+
+\end{document}

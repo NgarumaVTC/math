@@ -1,0 +1,63 @@
+#+title: Mathe-Grundlagen – das Buch der Merkblätter
+#+author: Axel Ramge
+
+Die fünfzehn Merkblätter aus =basics/= als ein Buch: Titelseite, Impressum,
+Inhaltsverzeichnis, dann jedes Merkblatt als Kapitel, inhaltlich und optisch unverändert.
+21 Seiten. Die Blätter bleiben eigene Quelldateien und bauen weiterhin als eigene PDFs;
+das Buch liest sie nur ein. Kein Name einer Schülerin darin.
+
+* Kapitelfolge
+
+Nach dem Lehrplan, nicht alphabetisch: die Blätter bauen aufeinander auf (Teilbarkeit vor
+Brüchen, Brüche vor Bruch und Dezimalzahl, schriftliches Rechnen vor den Größen). Zum
+Nachschlagen genügt bei fünfzehn Kapiteln das Inhaltsverzeichnis. Die drei Teile stehen
+nur im Inhaltsverzeichnis, ohne eigene Trennseiten.
+
+- *Teil I, Zahlen und Rechnen* :: Stellenwerte und Dezimalzahlen; schriftlich plus und
+  minus, mal, teilen; Reihenfolge beim Rechnen; Teilbarkeit, ggT und kgV.
+- *Teil II, Brüche und Anteile* :: Brüche; Bruch und Dezimalzahl; einfache Prozente;
+  Verhältnisse und Maßstab.
+- *Teil III, Größen und Sachrechnen* :: Einheiten umwandeln; Ingenieurmethode; Fläche und
+  Volumen; Diagramme und Mittelwert; Sachaufgaben.
+
+Nicht dabei: =ggt-kgv.tex= und =ueberschlag.tex= (Übungsblätter, laden =arbeitsblatt=),
+die Übungs- und Lernkartenblätter.
+
+* Wie es gebaut ist
+
+Jedes Merkblatt fragt =\ifdefined\imbuch=. Im Buch ist =\imbuch= definiert; dann überspringt
+das Blatt Klasse, Präambel, =\begin{document}= und =\end{document}=. Farben und Makros
+der Blätter bleiben stehen und werden von =\kapitel= in einer Gruppe eingelesen, gelten
+also nur für ihr Kapitel. Das ist nötig: =\komma=, =\block=, =\zahl=, =\klein= sind von
+Blatt zu Blatt verschieden definiert.
+
+Der Satzspiegel des Buchs (oben 14, unten 12, seitlich 18 mm) ist mindestens so groß wie
+der jedes Blattes, darum hat jedes Kapitel genau so viele Seiten wie sein Einzelblatt. Die
+Fußzeile nennt links das Kapitel statt der Quelldatei. In der Mitte steht seit 29.11.2026
+der Git-Stand des Merkblatts, nicht der des Buchs — derselbe wie auf dem Einzelblatt. Ist
+ein Merkblatt geändert, sieht man so, welche gedruckten Seiten auszutauschen sind, statt
+das ganze Buch neu zu drucken. Das Makefile liefert die Stände in
+=FUSSZEILE_GIT_KAPITEL=, =\gitstandvon= in =lib/fusszeile.tex= liest sie.
+Nicht erfasst: Änderungen an =lib/= oder an der Präambel des Buchs, die das
+Aussehen eines Kapitels ändern, ohne sein Merkblatt anzufassen. Und verschiebt ein
+Kapitel mit mehr Seiten die übrigen, stimmen deren Seitenzahlen rechts nicht mehr.
+
+** Ein neues Merkblatt aufnehmen
+
+1. Die Weiche einbauen wie in den übrigen Blättern (drei Stellen).
+2. Pakete und TikZ-Bibliotheken des Blattes in die Präambel von =basics-book.de.tex=
+   übernehmen; sonst bricht das Buch ab, das Einzelblatt nicht.
+3. Eine Zeile =\kapitel{Titel}{../ordner/datei}= an die passende Stelle.
+
+* Lizenz
+
+© 2026 Axel Ramge, Creative Commons BY-SA 4.0. Gewählt, weil das Material auch in
+Tanzania benutzt und dafür übersetzt werden soll: jeder darf es kopieren, bearbeiten und
+übersetzen, muss den Namen nennen und Bearbeitungen unter derselben Lizenz weitergeben.
+Die Lizenz gilt für das Buch, nicht für das Repo — das bleibt privat.
+
+* Herkunft
+
+Am 26.11.2026 aus den vorhandenen Merkblättern zusammengestellt, mit Claude Code. Die
+Einzel-PDFs sind dabei Pixel für Pixel gleich geblieben, bis auf den Git-Stand in der
+Fußzeile.

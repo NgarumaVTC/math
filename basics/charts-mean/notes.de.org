@@ -1,0 +1,35 @@
+#+title: Diagramme und Mittelwert
+#+author: Axel Ramge
+
+Ein Merkblatt, ein Übungsblatt und ein Faltblatt mit Lernkarten zum Lesen von Tabellen,
+Säulen-, Balken- und Liniendiagrammen, zum Mittelwert und zum Median. Stoff 5/6 (einfache Statistik
+und Zuordnungen in Tabellen und Diagrammen). Kein Name auf den Blättern.
+
+* Blätter
+
+- =charts-mean.de.tex= :: Merkblatt, eine Seite.
+- =exercise-charts.de.tex= :: Säulendiagramm ablesen, Mittelwert, als Zugabe ein
+  Liniendiagramm zeichnen.
+- =flashcards-charts.de.tex= :: 9 Karten; jede Frage trägt ihren Kontext.
+
+* Entscheidungen
+
+- *Vorerst ohne Kreisdiagramm*: Die Primarstufe nennt es, das schulinterne Fachcurriculum führt
+  es in Klasse 6 als optional. Die frühere Begründung „Prozent erst ab Klasse 7“ stimmte
+  für die Schule nicht.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 22.11.2026 auf Axels Wunsch als Teil der weiteren Grundlagen-Merkblätter für
+Klasse 6. Fußzeile über =lib/fusszeile.tex=.
+
+Median am 29.11.2026 ergänzt, auf Axels Wunsch, mit einem Kasten „Extra scharf“:
+Taschengeld mit einem Ausreißer (5, 6, 8, 11, 95 €; Mittelwert 25 €, Median 8 €), weil
+Einkommen für Elfjährige zu weit weg sind; als Ausblick ein Satz zu Mittelwert und Median der Bruttojahresverdienste 2025 von Vollzeitbeschäftigten
+(64 441 € und 54 066 €), aus der Pressemitteilung Nr. 113 des Statistischen Bundesamts
+vom 1. April 2026. Im Lehrplan steht der Median erst in Klasse 7–8
+(=curricula/overview-grade1-abitur/=), darum die Chili nur am Kasten.

@@ -1,0 +1,42 @@
+#+title: Wie Lernen funktioniert — Lernkarten
+#+author: Axel Ramge
+
+Ein Faltblatt mit 21 Lernkarten zu /Make It Stick/ von Brown, Roediger und McDaniel
+(2014): 14 Schülerkarten, 7 Lehrerkarten. Die Schülerinnen sollen wissen, /warum/ das
+Material so gebaut ist — warum die Lösung hinter dem Knick steht, warum gemischt wird,
+warum es sich schwer anfühlen darf. Darum das Übergewicht der Schülerkarten. Kein
+Merkblatt; die Zusammenfassung des Buchs steht in den nicht öffentlichen Notizen.
+
+* Blätter
+
+- =flashcards-learning.de.tex= :: K0216–K0236. Seite 1 Schülerkarten (Klasse =5*=), Seite 2
+  Lehrerkarten (Klasse =L=, gesetzt als „Lehrer“). Die Lehrerkarten nennen im Zusatz die
+  Seite der englischen Ausgabe in [[file:../../literatur/][references/]].
+
+* Warum 21 und nicht 30
+
+Das Buch hat etwa elf tragende Ideen: drei Grundstrategien (abrufen, verteilen, mischen),
+fünf weitere Methoden (elaborieren, generieren, reflektieren, kalibrieren, Merkhilfen)
+und drei Grundhaltungen (erwünschte Erschwernisse, keine Lerntypen, Fähigkeiten sind
+nicht fest). Die Schülerkarten zerlegen einige davon in die Fragen, die ein Kind sich
+wirklich stellt. Mehr Karten gäbe es nur aus den Fallgeschichten und Studiendetails, und
+das wäre Füllstoff. Merkhilfen fehlen bewusst: für Mathe taugen sie kaum.
+
+* Klasse 5* und L
+
+Lernen lernen steht in keinem Lehrplan im Repo, also =5*=; die Schülerkarten sind für
+Fünft- und Sechstklässlerinnen geschrieben, in der Du-Form. Lehrerkarten haben keine
+Klassenstufe und tragen =L=. Weil alle übrigen Karten im Repo ohnehin Schülerkarten
+sind, braucht nur die Lehrerkarte ein eigenes Zeichen. Die Schülerkarten kommen
+mit aufs [[file:../../lernkarten/ausschneiden/notiz.org][Kartenblatt zum Ausschneiden]], die
+Lehrerkarten nicht.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 28.11.2026 auf Axels Wunsch. Inhalt aus Kapitel 8 des Buchs (S. 200–210 für
+Lernende, S. 225–228 für Lehrende) und den „Takeaway"-Abschnitten; die Stellen der
+Lehrerkarten am Text nachgeprüft.

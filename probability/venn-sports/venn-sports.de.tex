@@ -1,0 +1,153 @@
+% Venn-Diagramm: Sportarten in der Klasse.
+% Aufgabe oben, Knickkante, Lösung unten.
+% Inhalt aus dem Chat „Venn-Diagramme verstehen" vom 2026-10-02.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=16mm,bottom=14mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{tinte}{HTML}{1F2933}
+\definecolor{handball}{HTML}{2F6FB5}
+\definecolor{boxen}{HTML}{C2553B}
+\definecolor{minigolf}{HTML}{3F8F5B}
+
+% Venn-Diagramm mit drei Mengen. Optionales Argument: die acht Anzahlen
+% H/B/M/HB/HM/BM/HBM/keine - leer lässt das Diagramm zum Ausfüllen.
+\newcommand{\vennbild}[1][]{%
+\begin{tikzpicture}[x=1mm,y=1mm,
+    menge/.style={line width=1.2pt,fill opacity=0.16,draw opacity=1},
+    zahl/.style={font=\bfseries\large,text=tinte},
+    bez/.style={font=\bfseries\small}]
+  \def\r{17}
+  % Grundmenge
+  \draw[grauton,line width=0.8pt,fill=black!2,rounded corners=3mm]
+    (-0.5*3.55*\r,-0.5*3.25*\r-1) rectangle (0.5*3.55*\r,0.5*3.25*\r-1);
+  \node[grauton,font=\scriptsize,anchor=south west]
+    at (-0.5*3.55*\r+2.5,-0.5*3.25*\r-1+2) {Klasse: 28};
+
+  \draw[menge,draw=handball,fill=handball] (-0.5*\r, 0.2887*\r) circle (\r);
+  \draw[menge,draw=boxen,fill=boxen]       ( 0.5*\r, 0.2887*\r) circle (\r);
+  \draw[menge,draw=minigolf,fill=minigolf] ( 0, -0.5774*\r)     circle (\r);
+
+  \node[bez,text=handball,anchor=east]  at (-1.05*\r, 1.25*\r) {Handball};
+  \node[bez,text=boxen,anchor=west]     at ( 1.05*\r, 1.25*\r) {Boxen};
+  \node[bez,text=minigolf,anchor=north] at ( 0, -1.72*\r)      {Minigolf};
+
+  \ifx\relax#1\relax
+    \node[grauton,font=\scriptsize,anchor=south east]
+      at (0.5*3.55*\r-2.5,-0.5*3.25*\r-1+2) {keine: \rule[-0.4ex]{10mm}{0.4pt}};
+  \else
+    \node[grauton,font=\scriptsize,anchor=south east]
+      at (0.5*3.55*\r-2.5,-0.5*3.25*\r-1+2) {keine: \textbf{\textcolor{tinte}{5}}};
+    \foreach \wert/\px/\py in {#1}{\node[zahl] at (\px,\py) {\wert};}
+  \fi
+\end{tikzpicture}}
+
+\begin{document}
+
+%% ---------------- Aufgabe ----------------
+\begin{minipage}[b]{0.70\linewidth}
+  {\color{akzent}\LARGE\bfseries Venn-Diagramme: Sport in der Klasse}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.28\linewidth}
+  \raggedleft\color{grauton}\small
+  Name: \rule[-0.4ex]{30mm}{0.4pt}\\[0.8ex]
+  Datum: \rule[-0.4ex]{26mm}{0.4pt}
+\end{minipage}
+
+\vspace{1.5mm}
+{\color{akzent}\hrule height 1.2pt}
+\vspace{2mm}
+
+\zeitplan{Diagramm ausfüllen/15 min, b und c/10 min, d bedingte Wahrscheinlichkeit/Zugabe}
+
+\vspace{2mm}
+
+\begin{minipage}[t]{0.56\linewidth}
+\vspace{0pt}
+In einer Klasse mit \textbf{28 Schülern} wurde gefragt, welche Sportarten sie mögen.
+Mehrfachnennungen waren möglich.
+
+\vspace{2.5mm}
+\begin{itemize}\setlength{\itemsep}{0.6mm}\setlength{\topsep}{0pt}\setlength{\leftmargin}{4mm}
+  \item 14 mögen Handball, 8 mögen Boxen, 12 mögen Minigolf
+  \item 4 mögen Handball \textit{und} Boxen
+  \item 6 mögen Handball \textit{und} Minigolf
+  \item 3 mögen Boxen \textit{und} Minigolf
+  \item 2 mögen alle drei Sportarten
+\end{itemize}
+
+\vspace{3mm}
+\textbf{a)} Trage die Anzahl in jedes Feld des Venn-Diagramms ein.
+
+\vspace{1.5mm}
+\textbf{b)} Wie viele Schüler mögen keine der drei Sportarten?
+
+\vspace{1.5mm}
+\textbf{c)} Mit welcher Wahrscheinlichkeit mag ein zufällig gewählter Schüler
+\textit{genau eine} Sportart?
+
+\vspace{1.5mm}
+\textbf{d)} Ein Schüler mag Handball. Mit welcher Wahrscheinlichkeit mag er auch Boxen?
+
+\vspace{4mm}
+{\color{grauton}\small\itshape Tipp: Fang in der Mitte an.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.40\linewidth}
+\vspace{0pt}
+\centering
+\vennbild
+\end{minipage}
+
+\vspace{5mm}
+{\color{grauton}\small Platz für deine Rechnung}
+
+\vfill
+
+%% ---------------- Knickkante ----------------
+\begin{tikzpicture}
+  \node[grauton,font=\scriptsize,inner sep=2mm] (t) at (0.5\linewidth,0)
+    {hier nach hinten knicken -- Lösung erst danach ansehen};
+  \draw[grauton,dashed] (0,0) -- (t.west);
+  \draw[grauton,dashed] (t.east) -- (\dimexpr\linewidth-0.4pt\relax,0);
+\end{tikzpicture}
+
+\vspace{3mm}
+
+%% ---------------- Lösung ----------------
+{\color{akzent}\large\bfseries Lösung}
+\vspace{1mm}
+{\color{akzent}\hrule height 0.8pt}
+\vspace{3mm}
+
+\begin{minipage}[t]{0.40\linewidth}
+\vspace{0pt}
+\centering
+% Anzahlen mit ihren Positionen im Diagramm (x, y in mm).
+\vennbild[6/-16.6/9.8, 3/16.6/9.8, 5/0/-18.6, 2/0/13.6, 4/-11.7/-6.8, 1/11.7/-6.8, 2/0/0]
+\end{minipage}\hfill
+\begin{minipage}[t]{0.56\linewidth}
+\vspace{0pt}\small
+\textbf{a)} Von innen nach außen: Mitte $= 2$. Zweier-Überschneidungen ohne die Mitte:
+$4 - 2 = \mathbf{2}$, $6 - 2 = \mathbf{4}$, $3 - 2 = \mathbf{1}$.
+Nur eine Sportart: Handball $14 - 2 - 2 - 4 = \mathbf{6}$,
+Boxen $8 - 2 - 2 - 1 = \mathbf{3}$, Minigolf $12 - 2 - 4 - 1 = \mathbf{5}$.
+
+\vspace{2mm}
+\textbf{b)} Mindestens eine Sportart: $6 + 3 + 5 + 2 + 4 + 1 + 2 = 23$.
+Kontrolle mit der Siebformel: $14 + 8 + 12 - 4 - 6 - 3 + 2 = 23$.\\
+Keine Sportart: $28 - 23 = \mathbf{5}$.
+
+\vspace{2mm}
+\textbf{c)} Genau eine: $6 + 3 + 5 = 14 \;\Rightarrow\; P = \frac{14}{28} = \mathbf{\frac{1}{2}}$.
+
+\vspace{2mm}
+\textbf{d)} Bedingte Wahrscheinlichkeit:
+$P(B \mid H) = \frac{|H \cap B|}{|H|} = \frac{4}{14} = \mathbf{\frac{2}{7}} \approx 29\,\%$.
+\end{minipage}
+
+\end{document}

@@ -1,0 +1,169 @@
+% Ereignisbaum mit Buchstabensteinen (BANANA).
+% Neu gesetzt aus vorlagen/ereignisbaum-banana.dc.html, Artifact vom 2026-10-02.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=16mm,bottom=14mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{2F5D8A}
+\definecolor{steinfarbe}{HTML}{EFDCB4}
+\definecolor{steinrand}{HTML}{B8955A}
+\definecolor{steintext}{HTML}{2A2116}
+\definecolor{grauton}{HTML}{5F6368}
+
+% Ein Buchstabenstein: #1 Buchstabe, #2 Punktwert.
+\newcommand{\stein}[2]{%
+  \begin{tikzpicture}[baseline=-0.9ex]
+    \draw[fill=steinfarbe,draw=steinrand,rounded corners=1.2mm]
+      (0,0) rectangle (11mm,11mm);
+    \node[text=steintext] at (5.5mm,6.2mm) {\large\bfseries #1};
+    \node[text=steintext] at (8.8mm,2.2mm) {\tiny #2};
+  \end{tikzpicture}%
+}
+
+\begin{document}
+
+%% ------------------------------------------------ Kopf
+{\color{akzent}\footnotesize\bfseries\MakeUppercase{Wahrscheinlichkeit}}
+
+\vspace{-1mm}
+\begin{minipage}[b]{0.66\linewidth}
+  {\LARGE\bfseries Ereignisbaum mit Buchstabensteinen}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.32\linewidth}
+  \raggedleft\small
+  Name: \rule[-0.4ex]{32mm}{0.4pt}\\[0.9ex]
+  Datum: \rule[-0.4ex]{28mm}{0.4pt}
+\end{minipage}
+
+\vspace{1.5mm}
+\hrule height 1pt
+\vspace{4mm}
+
+%% ------------------------------------------------ Aufgabenstellung
+\begin{minipage}[c]{0.42\linewidth}
+  \stein{B}{3}\,\stein{A}{1}\,\stein{N}{1}\,\stein{A}{1}\,\stein{N}{1}\,\stein{A}{1}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.55\linewidth}
+  Die sechs Steine von \textbf{BANANA} kommen in einen Beutel:
+  3$\times$\,A, 2$\times$\,N, 1$\times$\,B. Die kleine Zahl ist der Punktwert.
+\end{minipage}
+
+\vspace{4mm}
+Ziehe \textbf{zwei Steine nacheinander}, ohne den ersten zurückzulegen.
+
+\vspace{2mm}
+\begin{list}{}{%
+  \setlength{\leftmargin}{7mm}\setlength{\labelwidth}{5mm}
+  \setlength{\itemsep}{1.2mm}\setlength{\topsep}{0pt}}
+  \item[{\color{akzent}\bfseries a)}] Zeichne den Ereignisbaum und schreibe an jeden Ast die Wahrscheinlichkeit.
+  \item[{\color{akzent}\bfseries b)}] Wie groß ist die Wahrscheinlichkeit, \textbf{zwei A} zu ziehen?
+  \item[{\color{akzent}\bfseries c)}] Wie groß ist die Wahrscheinlichkeit, \textbf{zweimal denselben Buchstaben} zu ziehen?
+  \item[{\color{akzent}\bfseries d)}] \textit{Bonus:} Wie wahrscheinlich ist es, dass beide Steine zusammen \textbf{genau 4 Punkte} ergeben?
+\end{list}
+
+\vspace{3mm}
+
+%% ------------------------------------------------ Platz zum Rechnen
+\begin{tikzpicture}
+  \draw[draw=grauton,rounded corners=2mm] (0,0) rectangle (\dimexpr\linewidth-0.4pt\relax,74mm);
+  \node[anchor=north west,text=grauton,font=\footnotesize]
+    at (3mm,71mm) {Platz für deinen Baum und deine Rechnungen};
+  \node[anchor=south west,text=grauton,font=\footnotesize,text width=0.9\linewidth]
+    at (3mm,2mm) {Tipp: Zieh die Steine vorher ein paar Mal wirklich aus dem
+                  Beutel. Wie viele sind beim zweiten Zug noch drin?};
+\end{tikzpicture}
+
+\vspace{3mm}
+
+%% ------------------------------------------------ Knickkante
+\begin{tikzpicture}
+  \node[font=\footnotesize,inner sep=2mm] (t) at (0.5\linewidth,0)
+    {Hier nach hinten knicken -- Lösung erst danach anschauen};
+  \draw[dashed] (0,0) -- (t.west);
+  \draw[dashed] (t.east) -- (\dimexpr\linewidth-0.4pt\relax,0);
+\end{tikzpicture}
+
+\vspace{2mm}
+
+%% ------------------------------------------------ Lösung
+{\large\bfseries Lösung}
+
+\vspace{2mm}
+\begin{minipage}[t]{0.56\linewidth}
+\vspace{0pt}
+\begin{tikzpicture}[
+    x=1mm,y=1mm,
+    stein/.style={circle,draw=steinrand,fill=steinfarbe,inner sep=0pt,
+                  minimum size=5.2mm,font=\small\bfseries,text=steintext},
+    ast/.style={draw,thin},
+    p/.style={font=\scriptsize\bfseries,text=akzent,inner sep=1pt},
+    erg/.style={font=\scriptsize,anchor=west,inner sep=1pt}]
+
+  \node[stein,minimum size=4mm] (w) at (0,32) {};
+
+  % Erster Zug
+  \node[stein] (a)  at (20,56) {A};
+  \node[stein] (n)  at (20,32) {N};
+  \node[stein] (b)  at (20,10) {B};
+  \draw[ast] (w) -- (a) node[p,midway,fill=white] {$\tfrac{3}{6}$};
+  \draw[ast] (w) -- (n) node[p,midway,fill=white] {$\tfrac{2}{6}$};
+  \draw[ast] (w) -- (b) node[p,midway,fill=white] {$\tfrac{1}{6}$};
+
+  % Zweiter Zug, nach A
+  \node[stein] (aa) at (48,66) {A};
+  \node[stein] (an) at (48,56) {N};
+  \node[stein] (ab) at (48,46) {B};
+  \draw[ast] (a) -- (aa) node[p,midway,fill=white] {$\tfrac{2}{5}$};
+  \draw[ast] (a) -- (an) node[p,midway,fill=white] {$\tfrac{2}{5}$};
+  \draw[ast] (a) -- (ab) node[p,midway,fill=white] {$\tfrac{1}{5}$};
+
+  % Zweiter Zug, nach N
+  \node[stein] (na) at (48,36) {A};
+  \node[stein] (nn) at (48,26) {N};
+  \node[stein] (nb) at (48,16) {B};
+  \draw[ast] (n) -- (na) node[p,midway,fill=white] {$\tfrac{3}{5}$};
+  \draw[ast] (n) -- (nn) node[p,midway,fill=white] {$\tfrac{1}{5}$};
+  \draw[ast] (n) -- (nb) node[p,midway,fill=white] {$\tfrac{1}{5}$};
+
+  % Zweiter Zug, nach B -- kein zweites B vorhanden
+  \node[stein] (ba) at (48,6)  {A};
+  \node[stein] (bn) at (48,-4) {N};
+  \draw[ast] (b) -- (ba) node[p,midway,fill=white] {$\tfrac{3}{5}$};
+  \draw[ast] (b) -- (bn) node[p,midway,fill=white] {$\tfrac{2}{5}$};
+
+  % Pfadwahrscheinlichkeiten
+  \node[erg] at (52,66) {AA $=\tfrac{6}{30}$};
+  \node[erg] at (52,56) {AN $=\tfrac{6}{30}$};
+  \node[erg] at (52,46) {AB $=\tfrac{3}{30}$};
+  \node[erg] at (52,36) {NA $=\tfrac{6}{30}$};
+  \node[erg] at (52,26) {NN $=\tfrac{2}{30}$};
+  \node[erg] at (52,16) {NB $=\tfrac{2}{30}$};
+  \node[erg] at (52,6)  {BA $=\tfrac{3}{30}$};
+  \node[erg] at (52,-4) {BN $=\tfrac{2}{30}$};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.40\linewidth}
+  \vspace{0pt}
+  \small
+  {\color{akzent}\bfseries b)} $P(\text{AA}) = \frac{3}{6}\cdot\frac{2}{5}
+    = \frac{6}{30} = \mathbf{\frac{1}{5}}$
+
+  \vspace{2.5mm}
+  {\color{akzent}\bfseries c)} $P(\text{AA}) + P(\text{NN})
+    = \frac{6}{30} + \frac{2}{30} = \frac{8}{30} = \mathbf{\frac{4}{15}}$\\
+  BB geht nicht -- es gibt nur ein B.
+
+  \vspace{2.5mm}
+  {\color{akzent}\bfseries d)} 4 Punkte heißt: genau ein B ist dabei.\\
+  $\text{AB} + \text{NB} + \text{BA} + \text{BN}
+    = \frac{3+2+3+2}{30} = \frac{10}{30} = \mathbf{\frac{1}{3}}$
+
+  \vspace{2.5mm}
+  {\color{grauton} Probe: Alle Pfade zusammen ergeben $\frac{30}{30} = 1$.}
+\end{minipage}
+
+\end{document}

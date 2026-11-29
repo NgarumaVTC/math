@@ -1,0 +1,27 @@
+#+title: Stellenwerte und Dezimalzahlen
+#+author: Axel Ramge
+
+Ein Merkblatt, zwei Übungsblätter und ein Faltblatt mit Lernkarten zu Stellenwerten,
+Vergleichen, Runden und dem Verschieben des Kommas. Stoff 5/6 nach den Fachanforderungen
+(siehe [[file:../../curricula/sekundarstufe/notiz.org][Curricula der Sekundarstufe]]). Das
+Thema trägt Einheiten, schriftliches Rechnen mit Komma und den Überschlag. Kein Name auf
+den Blättern.
+
+* Blätter
+
+- =place-value-decimals.de.tex= :: Merkblatt, eine Seite: Tafel, vergleichen, runden,
+  mal und durch 10, 100, 1000.
+- =exercise-place-value-a.de.tex= :: Stellenwert ablesen, vergleichen, als Zugabe ordnen.
+- =exercise-place-value-b.de.tex= :: runden, Komma verschieben, als Zugabe Fehler finden.
+- =flashcards-place-value.de.tex= :: 15 Karten, Layout wie
+  [[file:../lernkarten-grundlagen/notiz.org][Lernkarten: Grundlagen]]; jede Frage trägt
+  ihren Kontext.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 22.11.2026 auf Axels Wunsch als Teil der weiteren Grundlagen-Merkblätter für
+Klasse 6. Fußzeile nach Axels Standard über =lib/fusszeile.tex=.

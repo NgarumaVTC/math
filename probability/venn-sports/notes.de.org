@@ -1,0 +1,27 @@
+#+title: Venn-Diagramm Sportarten
+#+author: Axel Ramge
+
+Drei Mengen, 28 Schüler, Handball, Boxen und Minigolf. Führt von der Mengenlehre zur
+bedingten Wahrscheinlichkeit, ohne dass das Wort vorher fallen muss.
+
+* Inhalt
+
+Aufgabe a) Felder ausfüllen, b) wie viele mögen keine der drei, c) Wahrscheinlichkeit
+für genau eine Sportart, d) \(P(B \mid H)\).
+
+Lösung: Felder 6/3/5 außen, 2/4/1 in den Zweierschnitten, 2 in der Mitte, 5 außerhalb.
+Genau eine Sportart: \(\frac{14}{28} = \frac12\). \(P(B \mid H) = \frac{4}{14}
+= \frac27 \approx 29\,\%\).
+
+Der Tipp „Fang in der Mitte an" ist nötig — von außen nach innen zu rechnen führt
+zuverlässig in die Irre. Die Siebformel \(14+8+12-4-6-3+2 = 23\) dient als Kontrolle,
+nicht als Lösungsweg.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Chat „Venn-Diagramme verstehen", 02.10.2026. Das damals erzeugte
+=Venn-Diagramm_Sportarten.pdf= war nie im Repo; rekonstruiert aus dem Erzeugungscode.

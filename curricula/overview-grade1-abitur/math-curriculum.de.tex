@@ -1,0 +1,112 @@
+% Mathematik von Klasse 1 bis zum Abitur - Überblick nach den fünf Leitideen.
+% Inhalt aus einem Nachhilfe-Chat (2026-09-22) und „Mathematik-Lehrplan
+% Schleswig-Holstein Gymnasium" (2026-09-13).
+\documentclass[10pt,a4paper,landscape]{article}
+\input{praeambel}
+\usepackage[top=10mm,bottom=8mm,left=12mm,right=12mm]{geometry}
+\usepackage{longtable}
+\usepackage{colortbl}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\definecolor{kopfton}{HTML}{2F3E4E}
+\definecolor{zeilenton}{HTML}{F2F4F6}
+\definecolor{stochastik}{HTML}{FFF4DC}
+\definecolor{gitter}{HTML}{B8C0C8}
+\definecolor{grauton}{HTML}{555555}
+
+\arrayrulecolor{gitter}
+\setlength{\arrayrulewidth}{0.4pt}
+\renewcommand{\arraystretch}{1.15}
+
+\newcommand{\zelle}{\fontsize{8.3}{10.8}\selectfont}
+\newcolumntype{S}{>{\zelle\bfseries\raggedright\arraybackslash}p{20mm}}
+\newcolumntype{Z}{>{\zelle\raggedright\arraybackslash}p{61mm}}
+\newcolumntype{G}{>{\zelle\raggedright\arraybackslash}p{63mm}}
+\newcolumntype{D}{>{\zelle\raggedright\arraybackslash}p{58mm}}
+\newcommand{\kopf}[1]{\textcolor{white}{\zelle\bfseries #1}}
+\newcommand{\stufe}[2]{#1\\[-0.3ex]{\fontsize{7}{8}\selectfont\mdseries\textcolor{grauton}{#2}}}
+
+\begin{document}
+
+{\large\bfseries Mathematik von Klasse 1 bis zum Abitur}
+
+\vspace{0.8mm}
+{\color{grauton}\small Überblick Schleswig-Holstein (Gymnasium G9) nach den fünf Leitideen \textperiodcentered{}
+\textbf{fett} $=$ Kernthemen \textperiodcentered{} gelb $=$ Weg zur Stochastik}
+
+\vspace{3mm}
+
+\begin{longtable}{SZZGD}
+\rowcolor{kopfton}
+\kopf{Stufe} & \kopf{Zahl \& Algebra} & \kopf{Funktionen} & \kopf{Geometrie \& Messen} & \kopf{Daten \& Zufall}\\
+\hline
+\endfirsthead
+
+\stufe{Kl.\ 1--2}{Grundschule}
+& Zahlen bis 100, Stellenwerte; Addition und Subtraktion; Verdoppeln und Halbieren; kleines Einmaleins, Teilen als Umkehrung
+& Zahlenmuster und Folgen fortsetzen
+& Ebene Figuren (Dreieck, Viereck, Kreis), Lagebeziehungen, Symmetrie; Größen: Geld, Uhrzeit, Längen
+& \cellcolor{stochastik}Strichlisten, einfache Tabellen und Bilddiagramme\\
+\hline
+
+\rowcolor{zeilenton}
+\stufe{Kl.\ 3--4}{Grundschule}
+& Zahlen bis 1 Million; \textbf{schriftliche Addition, Subtraktion, Multiplikation}; halbschriftliche Division; Überschlag
+& Muster, Sachaufgaben, einfache Zuordnungen
+& Würfel, Quader, Körpernetze; Achsensymmetrie; Umfang und Fläche (Einheitsquadrate); Gewichte, Zeitspannen, Rauminhalt
+& \cellcolor{stochastik}Säulendiagramme; sicher, möglich, unmöglich; einfache Kombinatorik\\
+\hline
+
+\stufe{Kl.\ 5--6}{Sek I}
+& \textbf{Schriftliche Division}; Teilbarkeit, Primzahlen, ggT und kgV; \textbf{Brüche und Dezimalzahlen} (alle Grundrechenarten); negative Zahlen (Einstieg)
+& Einfache proportionale Zuordnungen, Dreisatz (Einstieg)
+& Koordinatensystem, Winkel, Parallele und Senkrechte; Flächen und Volumen von Rechteck und Quader; Maßstab; Spiegeln, Verschieben, Drehen
+& \cellcolor{stochastik}Absolute und relative Häufigkeit, arithmetisches Mittel, Diagramme lesen und erstellen\\
+\hline
+
+\rowcolor{zeilenton}
+\stufe{Kl.\ 7--8}{Sek I}
+& Rationale Zahlen; \textbf{Prozent- und Zinsrechnung}; Terme, Gleichungen, Äquivalenzumformungen; binomische Formeln; lineare Gleichungssysteme
+& Proportionale und antiproportionale Zuordnungen; \textbf{lineare Funktionen}
+& Dreiecke (Winkelsumme, Kongruenz, Konstruktionen), Vierecke; Kreisumfang und -fläche; Prisma, Zylinder
+& \cellcolor{stochastik}\textbf{Laplace-Wahrscheinlichkeit, Baumdiagramme, Pfadregeln}; Median, Quartile, Boxplot\\
+\hline
+
+\stufe{Kl.\ 9--10}{Sek I}
+& Reelle Zahlen, Wurzeln, Potenzgesetze; quadratische Gleichungen (pq-Formel); Logarithmus (Einstieg)
+& \textbf{Quadratische Funktionen}, Potenz- und Exponentialfunktionen, exponentielles Wachstum; Sinusfunktion
+& Pythagoras, Strahlensätze, Ähnlichkeit; Trigonometrie im Dreieck, Sinus- und Kosinussatz; Pyramide, Kegel, Kugel
+& \cellcolor{stochastik}Mehrstufige Zufallsexperimente; \textbf{Vierfeldertafel, bedingte Wahrscheinlichkeit}\\
+\hline
+
+\rowcolor{zeilenton}
+\stufe{Kl.\ 11}{Einführung}
+& Sicherer Umgang mit Termen und Gleichungen als Werkzeug
+& Funktionen wiederholen und vertiefen; ganzrationale Funktionen; \textbf{Änderungsrate, Ableitung}, Ableitungsregeln, Extrema
+& Vektoren (Einstieg, je nach Schule)
+& \cellcolor{stochastik}Grundbegriffe; Baumdiagramm und inverses Baumdiagramm; \textbf{Vierfeldertafel}, \textbf{bedingte Wahrscheinlichkeit}; stochastische Unabhängigkeit\\
+\hline
+
+\stufe{Kl.\ 12--13}{Qualifikation}
+& Lineare Gleichungssysteme als Werkzeug; Matrizen und Übergangsprozesse (je nach Kurs)
+& \textbf{Analysis:} Kurvendiskussion, Produkt- und Kettenregel, e-Funktion und ln, Funktionenscharen; \textbf{Integralrechnung}, Hauptsatz, Flächen; Wachstumsmodelle
+& \textbf{Analytische Geometrie:} Geraden und Ebenen, Lagebeziehungen, Abstände, Winkel
+& \cellcolor{stochastik}Zufallsgröße, Erwartungswert, Streuungsmaße; \textbf{Binomialverteilung}, hypergeometrische Verteilung, Sigma-Regeln, Normalverteilung; dann Signifikanztest und Schätzen\\
+\hline
+
+\rowcolor{zeilenton}
+\textbf{Abitur}
+& \multicolumn{4}{p{\dimexpr61mm+61mm+63mm+58mm+6\tabcolsep+3\arrayrulewidth\relax}}{\zelle Zentral, grundlegendes (gA) oder erhöhtes Anforderungsniveau (eA); hilfsmittelfreier Teil plus Teil mit Hilfsmitteln}\\
+\hline
+\end{longtable}
+
+\vspace{2mm}
+{\color{grauton}\footnotesize
+\textbf{Weg zur Stochastik:} Brüche (Kl.\ 5--6) $\to$ Prozent (Kl.\ 7) $\to$ Baumdiagramm und
+Pfadregeln (Kl.\ 7--8) $\to$ Vierfeldertafel und bedingte Wahrscheinlichkeit (Kl.\ 9--11)
+$\to$ Zufallsgrößen und Binomialverteilung (Kl.\ 12--13).\\
+Grobüberblick nach den KMK-Bildungsstandards und den Fachanforderungen Schleswig-Holstein;
+die genaue Verteilung auf die Jahrgänge legt das Fachcurriculum der jeweiligen Schule fest.}
+
+\end{document}

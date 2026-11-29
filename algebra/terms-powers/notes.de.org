@@ -1,0 +1,22 @@
+#+title: Terme und Potenzen
+#+author: Axel Ramge
+
+Noch kein Material. Vier der zehn häufigsten Oberstufenfehler liegen hier, darunter der
+häufigste überhaupt.
+
+* Was ein Blatt abdecken muss
+
+- Binomische Formeln :: \((x+3)^2 = x^2+6x+9\), nicht \(x^2+9\). Laut Quelle der
+  häufigste Fehler der gesamten Oberstufe. Gegenmittel: \((x+3)(x+3)\) ausschreiben.
+  Abgrenzung: \((3x)^2 = 9x^2\) *ist* erlaubt — bei einem Produkt, nicht bei einer Summe.
+- Potenzgesetze :: gleiche Basis multiplizieren heißt Exponenten addieren, dividieren
+  heißt subtrahieren; die Basis bleibt stehen. \(4^3 \cdot 4^2 = 4^5\), nicht \(16^5\).
+- Quadratwurzel :: \(x^2 = 9\) hat zwei Lösungen, \(x = \pm 3\).
+- Exponentialgleichungen :: ein Faktor vor der Potenz lässt sich nicht mit der Basis
+  verrechnen. \(3 \cdot 2^x = 36\) wird erst durch 3 geteilt.
+
+* TODO Arbeitsblatt terme-und-potenzen.tex
+
+* Herkunft
+
+[[file:../../didaktik/fehlerkatalog/fehlerkatalog.org][Fehlerkatalog]], Plätze 1, 2, 3 und 7.

@@ -1,0 +1,172 @@
+% Übungsblatt zum Merkblatt schriftlich-teilen.
+%
+% Drei Aufgaben: A ohne Komma (Grundfall und 0 im Ergebnis), B mit Komma (Komma im
+% Dividenden, Nullen anhängen), C als Zugabe (Komma im Divisor, zweistelliger Divisor).
+% Je zwei Rechnungen teilen sich einen Divisor und damit eine Nebenrechnung. Die
+% Nebenrechnung ist vorbereitet: Faktoren, Malpunkt, Divisor und Gleichheitszeichen
+% stehen da, die Vielfachen trägt die Schülerin ein, die zehnte Zeile ist als Kontrolle
+% eingerahmt. Andere Zahlen als auf dem Merkblatt.
+%
+% Aufgaben links, Lösungen rechts hinter der senkrechten Knickkante (arbeitsblatt.tex),
+% mit 5-mm-Raster. Die vorgegebenen Zeichen rasten wie in
+% schriftlich-plus-minus/uebung-schriftlich.tex auf das Raster der Seite ein. Goldene
+% Regel: je Kästchen eine Ziffer, das Komma oder ein Rechenzeichen. Kein Name auf dem
+% Blatt.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+
+% ------------------------------------------------------------------------------------
+% Zeichen im Raster der Seite.
+%
+%   \imraster{Breite}{Höhe}{… \kette{Spalte}{Zeile}{2989:7=} … \reihe{13}{0}{7} …}
+%
+% Breite und Höhe in Kästchen. Spalten zählen von links, Zeilen von oben, beide ab 0.
+% Der Ursprung des Bildes ist seine linke obere Ecke und wird auf das nächste
+% Gitterkreuz rechts darunter verschoben; dafür hält der Rahmen ein Kästchen Luft.
+% Das Raster aus raster.tex zählt von der linken oberen Blattecke aus; A4 ist 297 mm
+% hoch, also kein Vielfaches von 5 mm — die untere Ecke taugt nicht.
+\newlength{\kaestchenmass}\setlength{\kaestchenmass}{5mm}
+\newcommand{\rz}[3]{\node[font=\large,inner sep=0pt,anchor=base]
+  at ({#1+0.5},{-#2-0.72}) {#3};}
+\newcommand{\marke}[2]{\node[font=\bfseries,text=akzent,inner sep=0pt,anchor=base]
+  at (0.5,{-#1-0.72}) {#2};}
+
+\ExplSyntaxOn
+\int_new:N \l__rz_spalte_int
+\int_new:N \l__rz_y_int
+\cs_new_protected:Npn \__rz_kette:nnn #1#2#3
+  {
+    \int_set:Nn \l__rz_spalte_int {#1}
+    \str_map_inline:nn {#3}
+      {
+        \rz{\int_use:N \l__rz_spalte_int}{#2}{##1}
+        \int_incr:N \l__rz_spalte_int
+      }
+  }
+% Eine Zeichenkette ab Spalte #1 in Zeile #2, ein Zeichen je Kästchen.
+\NewDocumentCommand \kette { m m m } { \__rz_kette:nnn {#1} {#2} {#3} }
+
+% Vorbereitete Nebenrechnung ab Spalte #1, Zeile #2 für den Divisor #3; #4 Stellen
+% des größten Vielfachen. Faktor in zwei Kästchen (wegen der 10), Malpunkt, Divisor,
+% Gleich, dann #4 leere Kästchen. Die zehnte Zeile ist eingerahmt.
+\int_new:N \l__rz_w_int
+\int_new:N \l__rz_x_int
+\NewDocumentCommand \reihe { m m m m }
+  {
+    \int_set:Nn \l__rz_w_int { 4 + \str_count:n {#3} + #4 }
+    \int_step_inline:nnn {1} {10}
+      {
+        \int_set:Nn \l__rz_y_int { #2 + ##1 - 1 }
+        \int_compare:nNnTF {##1} = {10}
+          { \__rz_kette:nnn {#1} {\int_use:N \l__rz_y_int} {10} }
+          { \__rz_kette:nnn {#1+1} {\int_use:N \l__rz_y_int} {##1} }
+        \int_set:Nn \l__rz_x_int { #1 + 2 }
+        \rz{\int_use:N \l__rz_x_int}{\int_use:N \l__rz_y_int}{$\cdot$}
+        \__rz_kette:nnn {#1+3} {\int_use:N \l__rz_y_int} {#3}
+        \int_set:Nn \l__rz_x_int { #1 + 3 + \str_count:n {#3} }
+        \rz{\int_use:N \l__rz_x_int}{\int_use:N \l__rz_y_int}{$=$}
+      }
+    \draw[akzent,line~width=0.8pt,rounded~corners=0.6mm]
+      ({#1+0.05},{-#2-9.95}) rectangle ({#1+\int_use:N \l__rz_w_int-0.05},{-#2-9.05});
+    \node[font=\scriptsize,text=akzent,anchor=north,inner~sep=0.8mm]
+      at ({#1+\int_use:N \l__rz_w_int/2},{-#2-10}) {Kontrolle:~#3~mit~einer~0};
+    \node[font=\scriptsize,text=grauton,anchor=south,inner~sep=0.8mm]
+      at ({#1+\int_use:N \l__rz_w_int/2},{-#2}) {Reihe~der~#3};
+  }
+
+\NewDocumentCommand \imraster { m m +m }
+  {
+    \begin{tikzpicture}[remember~picture,x=\kaestchenmass,y=\kaestchenmass,baseline=0pt]
+      \useasboundingbox (0,0) rectangle ({#1+1},{-#2-1});
+      \path (current~page.north~west); \pgfgetlastxy{\l__rz_px_tl}{\l__rz_py_tl}
+      \pgfmathsetlengthmacro{\l__rz_dx_tl}
+        {14.22638*ceil(-\l__rz_px_tl/14.22638)+\l__rz_px_tl}
+      \pgfmathsetlengthmacro{\l__rz_dy_tl}
+        {\l__rz_py_tl-14.22638*ceil(\l__rz_py_tl/14.22638)}
+      \begin{scope}[overlay,shift={(\l__rz_dx_tl,\l__rz_dy_tl)}]
+        #3
+      \end{scope}
+    \end{tikzpicture}
+  }
+\ExplSyntaxOff
+
+\begin{document}
+
+\blattkopf{Schriftlich teilen}{Übung --- erst die Reihe, dann rechnen}
+\zeitplan{ohne Komma/15 min, mit Komma/15 min, Komma im Divisor und zweistellig/Zugabe}
+
+\merkkasten{%
+  \textbf{teilen --- mal --- minus --- runter,} und wieder von vorn.\\[1mm]
+  \textbf{Erst die Reihe} des Divisors bis $10 \cdot$, durch Addieren. Kontrolle: Die
+  letzte Zeile ist der Divisor mit einer 0.\\[1mm]
+  Jede heruntergeholte Ziffer bringt eine Ziffer ins Ergebnis, \textbf{notfalls eine
+  0}. Geht es über das Komma: \textbf{zuerst das Komma} ins Ergebnis.}
+
+\aufgabe{A}{\textbf{Ohne Komma.} Füll zuerst die Reihe der 7 aus. Dann rechne beide
+  Aufgaben und sieh in der Reihe nach.\par\vspace{2mm}
+  \imraster{20}{15}{%
+    \marke{0}{a)}\kette{1}{0}{2989:7=}
+    \marke{8}{b)}\kette{1}{8}{5642:7=}
+    \reihe{13}{1}{7}{2}}}{0}{\raggedright
+  \textbf{A)}\\
+  Reihe der 7: $7, 14, 21, 28, 35,$\\ $42, 49, 56, 63, 70$.\\[1mm]
+  a) $2989 : 7 = 427$\\
+  {\color{grauton}$28 = 4 \cdot 7$, \ $14 = 2 \cdot 7$, \ $49 = 7 \cdot 7$.\newline
+  Probe: $427 \cdot 7 = 2989$.}\\[1mm]
+  b) $5642 : 7 = 806$\\
+  {\color{grauton}$56 = 8 \cdot 7$; die 4: 7 passt nicht, also 0 ins Ergebnis;
+  $42 = 6 \cdot 7$.\newline Probe: $806 \cdot 7 = 5642$.}}
+
+\aufgabe{B}{\textbf{Mit Komma.} Füll die Reihe der 8 aus. Bei b) hängst du Nullen an
+  --- die Kästchen dafür sind frei gelassen.\par\vspace{2mm}
+  \imraster{20}{16}{%
+    \marke{0}{a)}\kette{1}{0}{9,36:8=}
+    \marke{8}{b)}\kette{1}{8}{6}\kette{5}{8}{:8=}
+    \reihe{13}{1}{8}{2}}}{0}{\raggedright
+  \textbf{B)}\\
+  Reihe der 8: $8, 16, 24, 32, 40,$\\ $48, 56, 64, 72, 80$.\\[1mm]
+  a) $9{,}36 : 8 = 1{,}17$\\
+  {\color{grauton}$8 = 1 \cdot 8$; die 3 steht hinter dem Komma, also Komma ins
+  Ergebnis; $8 = 1 \cdot 8$, \ $56 = 7 \cdot 8$.\newline
+  Probe: $1{,}17 \cdot 8 = 9{,}36$.}\\[1mm]
+  b) $6{,}00 : 8 = 0{,}75$\\
+  {\color{grauton}$6 : 8$ geht 0-mal, also $0$; Nullen anhängen, Komma ins Ergebnis;
+  $56 = 7 \cdot 8$, \ $40 = 5 \cdot 8$.\newline
+  Probe: $0{,}75 \cdot 8 = 6$.}}
+
+\newpage
+\sollbruchstelle
+\vspace{2mm}
+
+\aufgabe{C}{\textbf{Zugabe.} Bei a) und b) schiebst du zuerst beide Kommas, bis der
+  Divisor keins mehr hat, und schreibst die neue Aufgabe in die Zeile darunter. Bei c)
+  hilft die Reihe der 24.\par\vspace{2mm}
+  \imraster{20}{10}{%
+    \marke{0}{a)}\kette{1}{0}{6,3:0,9}
+    \marke{4}{b)}\kette{1}{4}{2,8:0,04}}\par\vspace{2mm}
+  \imraster{20}{12}{%
+    \marke{0}{c)}\kette{1}{0}{552:24=}
+    \reihe{11}{1}{24}{3}}}{0}{\raggedright
+  \textbf{C)}\\
+  a) $6{,}3 : 0{,}9 = 63 : 9 = 7$\\
+  {\color{grauton}Beide Kommas eine Stelle nach rechts.}\\[1mm]
+  b) $2{,}8 : 0{,}04 = 280 : 4 = 70$\\
+  {\color{grauton}Zwei Stellen nach rechts; bei $2{,}8$ fehlt eine, also eine 0
+  anhängen. Die 0 im Ergebnis: $0 : 4 = 0$.}\\[1mm]
+  Reihe der 24: $24, 48, 72, 96, 120,$\\ $144, 168, 192, 216, 240$.\\[1mm]
+  c) $552 : 24 = 23$\\
+  {\color{grauton}$48 = 2 \cdot 24$, Rest 7; $72 = 3 \cdot 24$.\newline
+  Probe: $23 \cdot 24 = 552$.}}
+
+\end{document}

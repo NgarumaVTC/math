@@ -1,0 +1,80 @@
+% Übungsblatt a zu Stellenwerte und Dezimalzahlen: Stellenwert ablesen, vergleichen,
+% ordnen. Aufgaben links, Lösungen hinter der Knickkante, 5-mm-Raster. Kein Name.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+
+\newcommand{\paar}[4]{%
+  \makebox[52mm][l]{\textbf{\color{akzent}#1}\enspace $#2$}%
+  \makebox[52mm][l]{\textbf{\color{akzent}#3}\enspace $#4$}\par\vspace{3mm}}
+
+% Kästchen für das Vergleichszeichen.
+\newcommand{\luecke}{\tikz[baseline=0pt]\draw[line width=0.5pt] (0,-0.8mm) rectangle (3.8mm,3mm);}
+
+\begin{document}
+
+\blattkopf{Stellenwerte und Dezimalzahlen}{Übung a --- ablesen und vergleichen}
+\zeitplan{Stellenwert/10 min, vergleichen/10 min, ordnen/Zugabe}
+
+\merkkasten{%
+  \textbf{T H Z E , z h t} --- jede Ziffer hat ihren Platz.\\[1mm]
+  Vergleichen: Komma unter Komma, hinten mit Nullen auffüllen, von links Stelle für
+  Stelle.}
+
+\aufgabe{A}{\textbf{Welchen Wert hat die unterstrichene Ziffer?} Schreib Name und Zahl,
+  zum Beispiel: 7 Zehner $= 70$.\par\vspace{3mm}
+  \paar{a)}{4\underline{7}3{,}2}{b)}{5{,}\underline{3}8}
+  \vspace{5mm}
+  \paar{c)}{12{,}0\underline{6}}{d)}{\underline{2}084{,}5}
+  \vspace{5mm}
+  \paar{e)}{0{,}10\underline{9}}{f)}{30\underline{5}{,}1}
+  \vspace{5mm}}{0}{\raggedright
+  \textbf{A)}\\
+  a) 7 Zehner $= 70$\\
+  b) 3 Zehntel $= 0{,}3$\\
+  c) 6 Hundertstel $= 0{,}06$\\
+  d) 2 Tausender $= 2000$\\
+  e) 9 Tausendstel $= 0{,}009$\\
+  f) 5 Einer $= 5$}
+
+\vspace{2mm}
+\aufgabe{B}{\textbf{Setz $<$, $>$ oder $=$ ein.} Schreib die Zahlen dazu untereinander,
+  wenn du unsicher bist.\par\vspace{3mm}
+  \paar{a)}{3{,}7 \ \luecke\  3{,}65}{b)}{0{,}5 \ \luecke\  0{,}50}
+  \vspace{14mm}
+  \paar{c)}{2{,}09 \ \luecke\  2{,}1}{d)}{4{,}125 \ \luecke\  4{,}13}
+  \vspace{14mm}
+  \paar{e)}{7{,}08 \ \luecke\  7{,}008}{f)}{0{,}9 \ \luecke\  0{,}89}
+  \vspace{14mm}}{0}{\raggedright
+  \textbf{B)}\\
+  a) $3{,}70 > 3{,}65$\\
+  b) $0{,}50 = 0{,}50$\\
+  c) $2{,}09 < 2{,}10$\\
+  d) $4{,}125 < 4{,}130$\\
+  e) $7{,}080 > 7{,}008$\\
+  f) $0{,}90 > 0{,}89$\\[1mm]
+  {\color{grauton}a), d): Mehr Ziffern heißt nicht mehr wert.}}
+
+\sollbruchstelle
+\vspace{2mm}
+
+\aufgabe{C}{\textbf{Ordnen.} Schreib die Zahlen von der kleinsten zur größten.
+  \par\vspace{3mm}
+  $0{,}7 \qquad 0{,}07 \qquad 0{,}75 \qquad 0{,}705 \qquad 0{,}077$
+  \par\vspace{24mm}}{0}{\raggedright
+  \textbf{C)}\\
+  $0{,}07 < 0{,}077 < 0{,}7$\\
+  $< 0{,}705 < 0{,}75$\\[1mm]
+  {\color{grauton}Alle auf drei Stellen auffüllen: 700, 070, 750, 705, 077.}}
+
+\end{document}

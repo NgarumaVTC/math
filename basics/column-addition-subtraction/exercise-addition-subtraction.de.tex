@@ -1,0 +1,139 @@
+% Übungsblatt zum Merkzettel schriftlich-plus-minus.
+%
+% Drei Aufgaben: A addieren, B subtrahieren durch Ergänzen — beide schon untereinander
+% in die Kästchen gesetzt, mit freier Zeile für die Überträge —, C als Zugabe mit Komma,
+% selbst untereinander zu schreiben. Andere Zahlen als auf dem Merkzettel.
+%
+% Aufgaben links, Lösungen rechts hinter der senkrechten Knickkante (arbeitsblatt.tex),
+% mit 5-mm-Raster. Kein Name auf dem Blatt.
+%
+% Die vorgegebenen Rechnungen liegen genau in den Kästchen des Hintergrundrasters:
+% \rechnung rastet auf das 5-mm-Gitter der Seite ein (remember picture, braucht zwei
+% Läufe, die latexmk von allein macht). Goldene Regel: je Kästchen eine Ziffer oder
+% das Komma.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+
+% ------------------------------------------------------------------------------------
+% Rechnungen im Raster der Seite.
+%
+%   \rechnung{a)}{+}{5}{3476,2518}
+%
+% #1 Marke, #2 Rechenzeichen, #3 Zahl der Ziffernspalten, #4 die Zahlen von oben nach
+% unten. Jedes Zeichen einer Zahl bekommt ein Kästchen, auch das Komma; rechtsbündig.
+% Unter den Zahlen bleibt eine Zeile für die Überträge frei, dann der Strich, dann eine
+% Zeile fürs Ergebnis.
+%
+% Spalten: 0 Marke, 1 Rechenzeichen, 2 bis #3+1 Ziffern. Zeilen zählen von oben, 0 ist
+% die erste Zahl. Der Ursprung des Bildes ist seine linke obere Ecke; er wird auf das
+% nächste Gitterkreuz rechts darunter verschoben, und dafür hält der Rahmen rechts und
+% unten ein Kästchen Luft.
+\newlength{\kaestchenmass}\setlength{\kaestchenmass}{5mm}
+\newcommand{\rz}[3]{\node[font=\large,inner sep=0pt,anchor=base]
+  at ({#1+0.5},{-#2-0.72}) {#3};}
+
+\ExplSyntaxOn
+\int_new:N \l__rz_spalte_int
+\int_new:N \l__rz_zeile_int
+\cs_new_protected:Npn \__rz_zahl:nnn #1#2#3
+  {
+    % #1 Zeile, #2 Ziffernspalten, #3 Zahl
+    \int_set:Nn \l__rz_spalte_int { #2 + 2 - \str_count:n {#3} }
+    \str_map_inline:nn {#3}
+      {
+        \rz{\int_use:N \l__rz_spalte_int}{#1}{##1}
+        \int_incr:N \l__rz_spalte_int
+      }
+  }
+\NewDocumentCommand \rechnung { m m m m }
+  {
+    \begin{tikzpicture}[remember~picture,x=\kaestchenmass,y=\kaestchenmass,baseline=0pt]
+      \int_set:Nn \l__rz_zeile_int { \clist_count:n {#4} }
+      \useasboundingbox (0,0) rectangle
+        ({#3+3},{-\int_use:N \l__rz_zeile_int-3});
+      % Das Raster aus raster.tex zählt von der linken oberen Blattecke aus; A4 ist
+      % 297 mm hoch, also kein Vielfaches von 5 mm — die untere Ecke taugt nicht.
+      \path (current~page.north~west); \pgfgetlastxy{\l__rz_px_tl}{\l__rz_py_tl}
+      \pgfmathsetlengthmacro{\l__rz_dx_tl}
+        {14.22638*ceil(-\l__rz_px_tl/14.22638)+\l__rz_px_tl}
+      \pgfmathsetlengthmacro{\l__rz_dy_tl}
+        {\l__rz_py_tl-14.22638*ceil(\l__rz_py_tl/14.22638)}
+      \begin{scope}[overlay,shift={(\l__rz_dx_tl,\l__rz_dy_tl)}]
+        \node[font=\bfseries,text=akzent,inner~sep=0pt,anchor=base]
+          at (0.5,-0.72) {#1};
+        \int_zero:N \l__rz_zeile_int
+        \clist_map_inline:nn {#4}
+          {
+            \__rz_zahl:nnn {\int_use:N \l__rz_zeile_int} {#3} {##1}
+            \int_incr:N \l__rz_zeile_int
+          }
+        \rz{1}{\int_eval:n {\l__rz_zeile_int-1}}{$#2$}
+        \draw[black,line~width=0.9pt]
+          (1.1,{-\int_use:N \l__rz_zeile_int-1}) -- ({#3+1.9},{-\int_use:N \l__rz_zeile_int-1});
+      \end{scope}
+    \end{tikzpicture}
+  }
+\ExplSyntaxOff
+
+\begin{document}
+
+\blattkopf{Schriftlich plus und minus}{Übung --- im Raster bleiben}
+\zeitplan{Plus/10 min, Minus/15 min, mit Komma/Zugabe}
+
+\merkkasten{%
+  \textbf{Je Kästchen eine Ziffer oder das Komma.}\\[1mm]
+  Der \textbf{Übertrag} kommt klein in die nächste Spalte links, in die Zeile
+  \textbf{direkt über dem Strich} --- beim Plus wie beim Minus.\\[1mm]
+  Beim Minus \textbf{von unten nach oben ergänzen}: „8 plus wie viel ist 15?“}
+
+\aufgabe{A}{\textbf{Plus.} Rechne. Die Überträge kommen in die leere Zeile über dem
+  Strich.\par\vspace{2mm}
+  \rechnung{a)}{+}{5}{3476,2518}\hspace{8mm}\rechnung{b)}{+}{5}{5839,2687}\par
+  \rechnung{c)}{+}{5}{7465,3758}\hspace{8mm}\rechnung{d)}{+}{5}{467,385,299}}{0}{%
+  \textbf{A)}\\
+  a) $5994$ \quad b) $8526$\\
+  c) $11223$ \quad d) $1151$\\[1mm]
+  {\color{grauton}c): Der letzte Übertrag wird unten zur neuen Ziffer.\newline
+  d): Bei drei Zahlen ist der Übertrag zweimal 2.}}
+
+\vspace{2mm}
+\aufgabe{B}{\textbf{Minus.} Rechne durch Ergänzen. Mach bei c) und d) die Probe im
+  Kopf oder am Rand.\par\vspace{2mm}
+  \rechnung{a)}{-}{4}{8574,3261}\hspace{13mm}\rechnung{b)}{-}{4}{7352,2816}\par
+  \rechnung{c)}{-}{4}{6030,2457}\hspace{13mm}\rechnung{d)}{-}{4}{9004,4568}}{0}{%
+  \textbf{B)}\\
+  a) $5313$ \quad b) $4536$\\
+  c) $3573$ \quad d) $4436$\\[1mm]
+  {\color{grauton}a): ganz ohne Übertrag.\newline
+  c), d): Die Nullen oben sind kein Sonderfall, einfach bis 10 ergänzen.\newline
+  Probe c): $3573 + 2457 = 6030$.\newline
+  Probe d): $4436 + 4568 = 9004$.}}
+
+\newpage
+\sollbruchstelle
+\vspace{2mm}
+
+\aufgabe{C}{\textbf{Mit Komma.} Schreib jede Aufgabe selbst untereinander in die
+  Kästchen: Komma unter Komma, das Komma in ein eigenes Kästchen, leere Stellen hinten
+  mit 0 füllen.\par\vspace{2mm}
+  a) \enspace $23{,}4 + 8{,}75$ \qquad
+  b) \enspace $15{,}2 - 6{,}85$ \qquad
+  c) \enspace $7 - 2{,}36$\par\vspace{58mm}}{0}{%
+  \textbf{C)}\\
+  a) $23{,}40 + 8{,}75 = 32{,}15$\\
+  b) $15{,}20 - 6{,}85 = 8{,}35$\\
+  c) $7{,}00 - 2{,}36 = 4{,}64$\\[1mm]
+  {\color{grauton}c): Die 7 hat ein unsichtbares Komma: $7 = 7{,}00$.}}
+
+\end{document}

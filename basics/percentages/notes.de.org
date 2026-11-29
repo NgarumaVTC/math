@@ -1,0 +1,24 @@
+#+title: Prozentrechnung
+#+author: Axel Ramge
+
+Noch kein eigenes Blatt. Prozentrechnung ist laut
+[[file:../../curricula/uebersicht-kl1-abitur/notiz.org][Curriculum]] Stoff aus Klasse 7
+und liegt auf dem Weg zur Stochastik: Brüche → Prozent → Baumdiagramm → Vierfeldertafel.
+
+Geübt wurde sie bisher im Selbstversuch mit der
+[[file:../../didaktik/feynman-methode/notiz.org][Feynman-Methode]], zusammen mit den
+Rechenregeln.
+
+Die einfachen Prozente aus Klasse 6 stehen auf einem eigenen Blatt:
+[[file:../prozente-einfach/notiz.org][Einfache Prozente]]. Hier geht es um die Prozentrechnung
+mit Grundwert, Prozentwert und Prozentsatz, an der Schule Klasse 7.
+
+* TODO Arbeitsblatt prozentrechnung.tex
+
+Anknüpfen an [[file:../bruchrechnung/notiz.org][Bruchrechnung]] — Prozent ist nichts
+anderes als ein Bruch mit Nenner 100. Wer Brüche nicht sicher kürzt, scheitert hier
+zwangsläufig.
+
+* Herkunft
+
+Chat „Feynman-Methode für Prozentrechnung üben", 23.09.2026.

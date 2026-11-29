@@ -1,0 +1,89 @@
+% Übungsblatt zu Diagrammen und Mittelwert: ablesen, Mittelwert, als Zugabe selbst ein
+% Liniendiagramm zeichnen. Aufgaben links, Lösungen hinter der Knickkante, 5-mm-Raster.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+
+\newcommand{\paar}[4]{%
+  \makebox[52mm][l]{\textbf{\color{akzent}#1}\enspace $#2$}%
+  \makebox[52mm][l]{\textbf{\color{akzent}#3}\enspace $#4$}\par\vspace{3mm}}
+
+% Kästchen für das Vergleichszeichen.
+\newcommand{\luecke}{\tikz[baseline=0pt]\draw[line width=0.5pt] (0,-0.8mm) rectangle (3.8mm,3mm);}
+
+\begin{document}
+
+\blattkopf{Diagramme und Mittelwert}{Übung --- ablesen und rechnen}
+\zeitplan{ablesen/10 min, Mittelwert/15 min, zeichnen/Zugabe}
+
+\merkkasten{%
+  \textbf{Diagramm:} Überschrift, Achsen, Skala --- dann ablesen.\\[1mm]
+  \textbf{Mittelwert:} alle Werte zusammenzählen, durch ihre Anzahl teilen.}
+
+\aufgabe{A}{\textbf{Verkaufte Brezeln an einem Schulkiosk.}\par\vspace{2mm}
+  \begin{tikzpicture}
+    \foreach \y in {10,20,30,40,50}{
+      \draw[gray!45] (0,\y*0.05) -- (5.7,\y*0.05);
+      \node[font=\scriptsize,left] at (0,\y*0.05) {\y};}
+    \fill[akzent!55] (0.25,0) rectangle (0.95,1.5);
+    \node[font=\scriptsize,below] at (0.6,0) {Mo};
+    \fill[akzent!55] (1.35,0) rectangle (2.05,2.25);
+    \node[font=\scriptsize,below] at (1.7000000000000002,0) {Di};
+    \fill[akzent!55] (2.45,0) rectangle (3.1500000000000004,1.25);
+    \node[font=\scriptsize,below] at (2.8000000000000003,0) {Mi};
+    \fill[akzent!55] (3.5500000000000003,0) rectangle (4.25,2.0);
+    \node[font=\scriptsize,below] at (3.9000000000000004,0) {Do};
+    \fill[akzent!55] (4.65,0) rectangle (5.3500000000000005,1.75);
+    \node[font=\scriptsize,below] at (5.0,0) {Fr};
+    \draw[->] (0,0) -- (5.9,0);
+    \draw[->] (0,0) -- (0,2.8);
+  \end{tikzpicture}\par\vspace{2mm}
+  a) \enspace Wie viele Brezeln am Donnerstag? \underline{\hspace{18mm}}\par\vspace{3mm}
+  b) \enspace An welchem Tag die meisten? \underline{\hspace{18mm}}\par\vspace{3mm}
+  c) \enspace Wie viele mehr am Dienstag als am Mittwoch? \underline{\hspace{18mm}}\par\vspace{3mm}
+  d) \enspace Wie viele in der ganzen Woche? \underline{\hspace{18mm}}\par\vspace{3mm}}{0}{\raggedright
+  \textbf{A)}\\
+  a) 40\\
+  b) Dienstag\\
+  c) $45 - 25 = 20$\\
+  d) $30 + 45 + 25 + 40 + 35 = 175$}
+
+\vspace{2mm}
+\aufgabe{B}{\textbf{Berechne den Mittelwert.}\par\vspace{3mm}
+  a) \enspace 4, \ 7, \ 6, \ 3\par\vspace{9mm}
+  b) \enspace 12, \ 15, \ 9\par\vspace{9mm}
+  c) \enspace 2,5 \ 3,5 \ 1,5 \ 4,5\par\vspace{9mm}}{0}{\raggedright
+  \textbf{B)}\\
+  a) $20 : 4 = 5$\\
+  b) $36 : 3 = 12$\\
+  c) $12 : 4 = 3$}
+
+\sollbruchstelle
+\vspace{1mm}
+
+\aufgabe{C}{\textbf{Zeichne ein Liniendiagramm.} Temperatur an einem Tag:
+  \par\vspace{1mm}
+  \begin{tabular}{|l|c|c|c|c|c|}
+    \hline Uhrzeit & 8 & 10 & 12 & 14 & 16 \\ \hline
+    °C & 4 & 7 & 10 & 12 & 9 \\ \hline
+  \end{tabular}\par\vspace{2mm}
+  \begin{tikzpicture}[x=0.55cm,y=0.2cm]
+    \draw[->] (0,0) -- (10.5,0);
+    \draw[->] (0,0) -- (0,14);
+    \foreach \x/\l in {1/8,3/10,5/12,7/14,9/16}{\draw (\x,0) -- (\x,-0.4);\node[font=\scriptsize,below] at (\x,-0.3) {\l};}
+    \foreach \y in {2,4,...,12}{\draw (0,\y) -- (-0.12,\y);\node[font=\scriptsize,left] at (-0.1,\y) {\y};}
+  \end{tikzpicture}}{0}{\raggedright
+  \textbf{C)}\\
+  8 Uhr: 4 °C, 10 Uhr: 7 °C, 12 Uhr: 10 °C, 14 Uhr: 12 °C, 16 Uhr: 9 °C. Die Punkte der Reihe nach verbinden.}
+
+\end{document}

@@ -1,0 +1,121 @@
+% Merkblatt: Stellenwerte und Dezimalzahlen. Stoff 5/6.
+% Stellenwerttafel, vergleichen, runden, mal und durch 10, 100, 1000.
+% Kein Aufgabenblatt und ohne Lösungen, also weder Knickkante noch Raster. Kein Name auf
+% dem Blatt. Hintergrund in notes.de.org.
+% Im Buch (basics/book/) ist \imbuch definiert: dann fehlen Klasse,
+% Präambel und document-Umgebung, die das Buch selbst stellt.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{kastenton}{HTML}{EEF4F9}
+
+\setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
+
+\newcommand{\block}[2]{%
+  \vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2mm}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Stellenwerte und Dezimalzahlen}\par\vspace{1mm}
+{\small Jede Ziffer hat einen Platz, und der Platz bestimmt ihren Wert.}\par
+
+\block{Die Stellenwerttafel}{das Komma steht zwischen Einern und Zehnteln}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{|c|c|c|c|>{\columncolor{kastenton}}c|c|c|c|}
+  \hline
+  \textbf{T} & \textbf{H} & \textbf{Z} & \textbf{E} & \textbf{,} & \textbf{z} & \textbf{h} & \textbf{t} \\
+  \footnotesize Tausender & \footnotesize Hunderter & \footnotesize Zehner &
+  \footnotesize Einer & & \footnotesize Zehntel & \footnotesize Hundertstel &
+  \footnotesize Tausendstel \\
+  \hline
+  4 & 0 & 7 & 3 & , & 2 & 0 & 5 \\
+  \hline
+\end{tabular}
+\end{center}
+\vspace{1mm}
+$4073{,}205$ heißt: 4 Tausender, 0 Hunderter, 7 Zehner, 3 Einer, 2 Zehntel, 0 Hundertstel,
+5 Tausendstel. Gelesen wird nach dem Komma \textbf{Ziffer für Ziffer}:
+„viertausenddreiundsiebzig Komma zwei null fünf“.\par\vspace{1.5mm}
+Ein Platz nach links ist \textbf{10-mal so viel}, ein Platz nach rechts ein
+\textbf{Zehntel davon}. Die 0 hält einen Platz frei: $3{,}05$ ist nicht $3{,}5$.
+
+\block{Dezimalzahlen vergleichen}{Komma unter Komma}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \begin{itemize}
+    \item \textbf{Komma unter Komma} schreiben.
+    \item Hinten mit \textbf{Nullen auffüllen}, bis beide gleich lang sind.
+    \item \textbf{Von links} Stelle für Stelle vergleichen. Die erste verschiedene
+      Ziffer entscheidet.
+  \end{itemize}
+  &
+  \begin{minipage}[t]{13mm}\vspace{0pt}$3{,}70$\\$3{,}65$\end{minipage}%
+  \begin{minipage}[t]{65mm}\vspace{0pt}Einer gleich, Zehntel: $7 > 6$,\\
+  also $3{,}7 > 3{,}65$.\end{minipage}\par\vspace{1.5mm}
+  {\small\color{grauton} Nicht: „65 ist mehr als 7“. Mehr Ziffern heißt nach dem Komma
+  nicht mehr wert.}
+\end{tabular}
+
+\block{Runden}{auf eine bestimmte Stelle}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \begin{itemize}
+    \item Die \textbf{Rundungsstelle} markieren.
+    \item Auf die Ziffer \textbf{rechts daneben} schauen.
+    \item \textbf{0 bis 4}: abrunden, die Stelle bleibt.\newline
+      \textbf{5 bis 9}: aufrunden, die Stelle wird um 1 größer.
+    \item Alles dahinter fällt weg.
+  \end{itemize}
+  &
+  Auf Hundertstel: \ $3{,}7\underline{4}6 \approx 3{,}75$\par\vspace{1mm}
+  Auf Zehntel: \ $8{,}\underline{0}4 \approx 8{,}0$\par\vspace{1mm}
+  Auf Zehntel: \ $2{,}\underline{9}6 \approx 3{,}0$\par\vspace{1mm}
+  {\small\color{grauton} Die 0 am Ende bleibt stehen: Sie zeigt, auf welche Stelle
+  gerundet wurde.}
+\end{tabular}
+
+\block{Mal und durch 10, 100, 1000}{das Komma wandert}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{Mal:} Komma nach \textbf{rechts}, so viele Stellen, wie die Zahl Nullen
+  hat.\par\vspace{1mm}
+  $3{,}75 \cdot 10 = 37{,}5$\par
+  $3{,}75 \cdot 100 = 375$\par
+  $0{,}6 \cdot 1000 = 600$
+  &
+  \textbf{Durch:} Komma nach \textbf{links}, so viele Stellen, wie die Zahl Nullen
+  hat.\par\vspace{1mm}
+  $3{,}75 : 10 = 0{,}375$\par
+  $42 : 100 = 0{,}42$\par
+  $5 : 1000 = 0{,}005$
+\end{tabular}
+
+\vspace{3mm}
+\achtung{Fehlt ein Platz?}{Mit Nullen auffüllen. Bei einer ganzen Zahl steht das Komma
+unsichtbar hinter der letzten Ziffer: $42 = 42{,}0$.}
+
+\ifdefined\imbuch\else\end{document}\fi

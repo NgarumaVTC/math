@@ -1,0 +1,36 @@
+#+title: Überschlagen
+#+author: Axel Ramge
+
+Ein Stundenblatt, das den Überschlag für sich einführt, statt ihn beim schriftlichen
+Rechnen vorauszusetzen. Es zerlegt ihn in drei Schritte: runden, mit runden Zahlen
+malnehmen, ein Ergebnis damit prüfen. Schließt an das
+[[file:../schriftlich-mal/notiz.org][Merkblatt schriftlich multiplizieren]] an und nimmt
+im Merkkasten dessen Beispiel $486 \cdot 35$ auf. Kein Name auf dem Blatt.
+
+* Aufbau
+
+- *A, Runden* — sechs Zahlen auf die vorderste Stelle, darunter $1950 \to 2000$.
+- *B, Überschlagen* — vier Malaufgaben, der Überschlag ist als Lückenzeile vorbereitet.
+- *C, Kann das stimmen?* — drei Ergebnisse zur Wahl, die sich nur in der Stellenzahl
+  oder im Komma unterscheiden. Genau gerechnet wird nicht.
+
+Lösungen rechts hinter der senkrechten Knickkante, 5-mm-Raster.
+
+* Entscheidungen
+
+- *Eine einzige Rundungsregel.* Immer auf die vorderste Stelle. So bleibt nur eine
+  Ziffer je Zahl, und das Malnehmen läuft über das kleine Einmaleins.
+- *Nullen zählen steht im Merkkasten.* Beim Beispiel $5 \cdot 4 = 20$ bringt das
+  Einmaleins selbst schon eine Null mit, dazu kommen die drei angehängten. Das ist die
+  Stelle, an der man sich am ehesten verzählt.
+- *Nur Malaufgaben.* Plus, Minus und Teilen kämen als eigene Blätter dazu, falls nötig.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 23.11.2026 auf Axels Wunsch, nach der Rückmeldung von Cornelia Ulrich zu den
+Merkblättern: Wort und Technik des Überschlags seien ein eigenes Thema und rechenschwachen
+Kindern nicht unbedingt geläufig.

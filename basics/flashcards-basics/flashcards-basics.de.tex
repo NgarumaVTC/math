@@ -1,0 +1,260 @@
+% Lernkarten zu den vier Merkblättern der Grundlagen: Einheiten umwandeln, schriftlich
+% plus und minus, mal, teilen. Faltblatt für den Lehrer, keine Schnittvorlage: Fragen
+% links, Antworten rechts, an der gestrichelten Linie nach hinten knicken. Die
+% Schülerinnen schreiben die Karten mit der Hand ab.
+%
+% Vor jeder Frage zwei Kästchen zum Abhaken, „Schüler 1“ und „Schüler 2“ — kein Name
+% auf dem Blatt. Zusatzinformationen in den Antworten sind mit „Zusatz“ markiert.
+%
+% Kein Aufgabenblatt, also weder arbeitsblatt.tex noch loesung-unten.tex und kein
+% Raster; die Knickkante zeichnet das Blatt selbst. Hintergrund in notes.de.org.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+
+\begin{document}
+
+{\color{akzent}\LARGE\bfseries Lernkarten: Grundlagen}\par\vspace{1mm}
+{\small Einheiten umwandeln, schriftlich plus, minus, mal und teilen ---
+Vorlage zum Abschreiben: Frage auf die Vorderseite, Antwort auf die Rückseite,
+ID und Klasse klein in eine Ecke der Vorderseite.
+Was hinter \textbf{\color{akzent}Zusatz} steht, kann mit auf die Karte, muss aber
+nicht.}\par\vspace{3mm}
+
+\begin{karten}
+
+% ====================================================================================
+\thema{Einheiten umwandeln}
+
+\karte{K0017}{G}{Längeneinheiten von groß nach klein --- mit Umrechnungszahlen?}{%
+  km \;$\xrightarrow{1000}$\; m \;$\xrightarrow{10}$\; dm \;$\xrightarrow{10}$\;
+  cm \;$\xrightarrow{10}$\; mm
+  \zusatz{1 m $=$ 100 cm $=$ 1000 mm.}}
+
+\karte{K0018}{G}{Gewichtseinheiten von groß nach klein --- mit Umrechnungszahlen?}{%
+  t \;$\xrightarrow{1000}$\; kg \;$\xrightarrow{1000}$\; g \;$\xrightarrow{1000}$\; mg
+  \zusatz{Beim Gewicht ist es immer 1000.}}
+
+\karte{K0019}{G}{Volumen und Geld --- Umrechnungszahlen?}{%
+  1 l $=$ 1000 ml \qquad 1 € $=$ 100 ct
+  \zusatz{Geld ist eine Kommazahl mit zwei Stellen: 3,05 € $=$ 305 ct.}}
+
+\karte{K0020}{5}{Einheiten umwandeln in die \textbf{kleinere} Einheit: mal oder durch? Wohin rückt das Komma?}{%
+  \textbf{Mal}, das Komma rückt nach \textbf{rechts}.\newline
+  Kleinere Einheit, größere Zahl: 4 m $=$ 400 cm.}
+
+\karte{K0021}{5}{Einheiten umwandeln in die \textbf{größere} Einheit: mal oder durch? Wohin rückt das Komma?}{%
+  \textbf{Durch}, das Komma rückt nach \textbf{links}.\newline
+  Größere Einheit, kleinere Zahl: 750 g $=$ 0,75 kg.}
+
+\karte{K0022}{5}{Einheiten umwandeln: Um wie viele Stellen rückt das Komma?}{%
+  So viele, wie die Umrechnungszahl Nullen hat:\newline
+  10 $\to$ 1 Stelle, \ 100 $\to$ 2, \ 1000 $\to$ 3.
+  \zusatz{Über mehrere Stufen die Nullen zusammenzählen. km in cm: 1000, 10, 10, also
+  $3 + 1 + 1 = 5$ Stellen: 2 km $=$ 200\,000 cm.}}
+
+\karte{K0023}{5}{Wo ist das Komma bei der Zahl 25?}{%
+  Unsichtbar hinter der letzten Ziffer: $25 = 25{,}0$.\newline
+  Von dort läuft es beim Umwandeln los.}
+
+\karte{K0024}{5}{Einheiten umwandeln: Das Komma springt über den Rand der Zahl --- was tun?}{%
+  Für jeden leeren Platz eine \textbf{0} ergänzen.\newline
+  2,5 km $=$ 2500 m \qquad 3 g $=$ 0,003 kg
+  \zusatz{Vor dem Komma steht immer etwas, mindestens eine 0.}}
+
+\karte{K0025}{5}{Welche Nullen in einer Zahl dürfen weg?}{%
+  Nullen ganz hinten hinter dem Komma: \ 2,500 $=$ 2,5\newline
+  ein Komma ganz am Ende: \ 2500, $=$ 2500\newline
+  Nullen ganz vorne: \ 0500 $=$ 500}
+
+\karte{K0026}{5}{Welche Nullen in einer Zahl dürfen \textbf{nie} weg?}{%
+  Nullen zwischen Ziffern und zwischen Komma und Ziffer --- sie halten Plätze frei.
+  \newline
+  3,020 $=$ 3,02, aber $\neq$ 3,2 \quad $0{,}05 \neq 0{,}5$ \quad $3020 \neq 320$}
+
+\karte{K0027}{5}{3 kg 20 g --- in g und in kg?}{%
+  3020 g $=$ 3,02 kg.\newline
+  Die Gramm haben drei Plätze, weil 1 kg $=$ 1000 g. 20 füllt nur zwei, also vorne eine
+  0: \ 3 kg \textbf{0}20 g.
+  \zusatz{Falsch wären 3,2 kg oder 0,320 g.}}
+
+\karte{K0028}{5}{Zeit: Umrechnungszahlen? Was ist anders?}{%
+  1 h $=$ 60 min, \ 1 min $=$ 60 s. Mit 60 statt 10, 100, 1000 --- \textbf{kein}
+  wanderndes Komma.\newline
+  90 min $=$ 60 min $+$ 30 min $=$ 1 h 30 min $=$ 1,5 h
+  \zusatz{0,5 h $=$ 30 min, \ 0,25 h $=$ 15 min. \ 1 h 30 min ist 1,5 h,
+  \emph{nicht} 1,30 h. \ 1 Tag $=$ 24 h.}}
+
+% ====================================================================================
+\thema{Schriftlich plus und minus}
+
+\karte{K0029}{G}{Schriftlich rechnen: Die goldene Regel für die Kästchen?}{%
+  Je Kästchen \textbf{ein} Zeichen: eine Ziffer, das Komma oder ein Rechenzeichen.
+  \zusatz{Lieber eine Spalte frei lassen als zwei Zeichen in ein Kästchen quetschen.}}
+
+\karte{K0030}{G}{Schriftlich plus und minus: Wie schreibe ich die Zahlen untereinander?}{%
+  \textbf{Einer unter Einer}, rechtsbündig. Größere Zahl beim Minus oben.\newline
+  Gerechnet wird \textbf{von rechts}, Spalte für Spalte.}
+
+\karte{K0031}{G}{Schriftlich plus: Wohin kommt der Übertrag?}{%
+  Klein in die \textbf{nächste Spalte links}, in die Zeile \textbf{direkt über dem
+  Strich} --- dort, wo man als Nächstes rechnet.
+  \zusatz{Ganz links wird er unten zur neuen Ziffer: $6785 + 4648 = 11433$.}}
+
+\karte{K0032}{G}{Schriftlich plus: Kann der Übertrag größer als 1 sein?}{%
+  Ja, bei drei oder mehr Zahlen: $9 + 8 + 7 = 24$ --- 4 unten, \textbf{2} klein in die
+  nächste Spalte.}
+
+\karte{K0033}{G}{Schriftlich minus durch Ergänzen: Wie rechne ich eine Spalte?}{%
+  \textbf{Von unten nach oben} ergänzen: „8 plus wie viel ist 5?“\newline
+  Geht nicht, also bis 15: $8 + 7 = 15$. Die 7 kommt unter den Strich, die 1 wird
+  Übertrag.
+  \zusatz{Nichts wird durchgestrichen.}}
+
+\karte{K0034}{G}{Schriftlich minus: Wohin kommt der Übertrag, und was mache ich mit ihm?}{%
+  Wie beim Plus: klein in die nächste Spalte links, direkt über den Strich.\newline
+  Dort wird er zur \textbf{unteren} Ziffer gezählt: $3 + 1 = 4$, von 4 bis 10: 6.}
+
+\karte{K0035}{G}{Schriftlich minus: In der oberen Zahl steht eine 0. Was tun?}{%
+  Kein Sonderfall: \textbf{bis 10 ergänzen}.\newline
+  $6205 - 2738 = 3467$}
+
+\karte{K0036}{G}{Der häufigste Fehler beim schriftlichen Minus?}{%
+  \textbf{Umdrehen}: von oben nach unten zählen (von 5 bis 8 statt von 8 bis 15).
+  \newline Immer von unten nach oben.
+  \zusatz{Bei $6205 - 2738$ käme 4533 heraus. Die Probe merkt es.}}
+
+\karte{K0037}{G}{Wie mache ich die Probe beim schriftlichen Minus?}{%
+  Ergebnis \textbf{plus} untere Zahl $=$ obere Zahl.\newline
+  $3467 + 2738 = 6205$}
+
+\karte{K0038}{6}{Schriftlich plus und minus mit Kommazahlen --- worauf achten?}{%
+  \textbf{Komma unter Komma}, das Komma in ein eigenes Kästchen.\newline
+  Leere Stellen hinten mit 0 füllen: $12{,}5 + 3{,}75 \to 12{,}50 + 3{,}75 = 16{,}25$.
+  \newline Das Komma im Ergebnis in dieselbe Spalte.
+  \zusatz{Der Übertrag springt über die Kommaspalte zu den Einern. \
+  Ganze Zahl? Unsichtbares Komma: $7 - 2{,}36 = 7{,}00 - 2{,}36 = 4{,}64$.}}
+
+\karte{K0039}{G}{Was ist ein Überschlag?}{%
+  Vorher mit gerundeten Zahlen grob rechnen, mit „Ü“ davor:\newline
+  Ü $6800 + 4600 = 11400$. Das Ergebnis muss nah dran liegen.
+  \zusatz{Der Überschlag findet verrutschte Stellen, vergessene Nullen und ein falsches
+  Komma --- bei jeder Rechenart.}}
+
+% ====================================================================================
+\thema{Schriftlich mal}
+
+\karte{K0040}{G}{Schriftlich mal: Wie schreibe ich die Aufgabe hin?}{%
+  In \textbf{eine Zeile}, der Malpunkt in ein eigenes Kästchen, darunter ein Strich.
+  \zusatz{Die längere Zahl nach vorn: $486 \cdot 35$ gibt zwei Zeilen,
+  $35 \cdot 486$ drei.}}
+
+\karte{K0041}{G}{Schriftlich mal: Mit welcher Ziffer fange ich an, und wohin kommt das Teilprodukt?}{%
+  Mit der \textbf{ersten} Ziffer des zweiten Faktors. Die letzte Ziffer des
+  Teilprodukts kommt \textbf{genau unter diese Ziffer}. Jede Zeile rückt eine Stelle
+  nach rechts.\newline
+  $486 \cdot 35$: \ 1458 unter der 3, \ 2430 unter der 5, \ zusammen 17010.}
+
+\karte{K0042}{G}{Schriftlich mal: Wohin kommen die Überträge?}{%
+  \textbf{Klein aufschreiben}, in eine eigene Zeile direkt über dem Teilprodukt, über
+  die nächste Spalte: $6 \cdot 3 = 18$, die 8 hin, die 1 klein darüber.
+  \zusatz{Merken erst, wenn es richtig flüssig läuft. Einmaleins unsicher? Am Rand
+  ausrechnen, nicht raten.}}
+
+\karte{K0043}{G}{Schriftlich mal: Im zweiten Faktor steht eine 0. Was tun?}{%
+  Eine \textbf{Zeile aus Nullen} hinschreiben. Dann rückt die nächste Zeile richtig.
+  \zusatz{$428 \cdot 305$: \ 1284, \ 000, \ 2140. Ohne Nullzeile rückt die 2140 eine
+  Stelle zu weit nach links.}}
+
+\karte{K0044}{6}{Schriftlich mal mit Kommazahlen --- wie?}{%
+  1.\ Kommas \textbf{weglassen} und rechnen.\newline
+  2.\ \textbf{Kommastellen} beider Faktoren zusammenzählen.\newline
+  3.\ Im Ergebnis so viele Stellen \textbf{von rechts} abzählen, Komma setzen.\newline
+  $3{,}24 \cdot 1{,}05$: \ $324 \cdot 105 = 34020$, \ $2 + 2 = 4$ Stellen:
+  $3{,}4020 = 3{,}402$
+  \zusatz{Nullen hinter dem Komma zählen mit. Die 0 am Ende erst \emph{nach} dem
+  Komma-Setzen streichen.}}
+
+\karte{K0045}{6}{Schriftlich mal: Muss Komma unter Komma stehen?}{%
+  \textbf{Nein.} Komma unter Komma gilt nur beim Plus und Minus.\newline
+  Beim Mal: Kommas weglassen, am Ende Stellen zählen.}
+
+\karte{K0046}{6}{Mal mit Kommazahlen: Die Ziffern reichen nicht für die Kommastellen. Was tun?}{%
+  Vorne mit \textbf{0} auffüllen.\newline
+  $0{,}3 \cdot 0{,}2$: \ $3 \cdot 2 = 6$, 2 Stellen: $0{,}06$}
+
+\karte{K0047}{6}{Mal mit Kommazahlen: Wie prüfe ich, ob das Komma stimmt?}{%
+  Mit dem Überschlag: $3{,}24 \cdot 1{,}05$, \ Ü $3 \cdot 1 = 3$.\newline
+  Also $3{,}402$ --- nicht $34{,}02$ und nicht $0{,}3402$.}
+
+% ====================================================================================
+\thema{Schriftlich teilen}
+
+\karte{K0048}{5}{Wie heißen die Zahlen in $2736 : 6 = 456$?}{%
+  \textbf{Dividend} : \textbf{Divisor} $=$ \textbf{Quotient}
+  \zusatz{Der Divisor ist die Zahl, \emph{durch} die geteilt wird.}}
+
+\karte{K0049}{G}{Die vier Schritte beim schriftlichen Teilen?}{%
+  \textbf{teilen --- mal --- minus --- runter}\newline
+  und wieder von vorn, bis keine Ziffer mehr da ist.
+  \zusatz{Minuszeichen schreibt man nicht hin, der Strich genügt.}}
+
+\karte{K0050}{G}{Schriftlich teilen: Was schreibe ich vorher an den Rand?}{%
+  Die \textbf{Reihe des Divisors}, $1 \cdot$ bis $10 \cdot$, durch Addieren:
+  6, 12, 18, \ldots, 60.\newline
+  Dann nachsehen statt raten: die größte Zahl der Reihe, die hineinpasst. Ihre Zeile
+  gibt Ergebnisziffer und Produkt.}
+
+\karte{K0051}{G}{Schriftlich teilen: Warum die Reihe am Rand bis $10 \cdot$?}{%
+  Zur \textbf{Kontrolle}: $10 \cdot$ Divisor ist der Divisor mit einer 0
+  ($10 \cdot 6 = 60$).\newline
+  Stimmt die letzte Zeile nicht, steckt ein Fehler darin: von oben neu addieren.
+  \zusatz{Ein Fehler beim Addieren wandert in jede Zeile danach.}}
+
+\karte{K0052}{G}{Schriftlich teilen: Der Divisor passt nicht in die erste Ziffer. Was tun?}{%
+  Die nächste Ziffer dazunehmen: $2736 : 6$ \ $\to$ \ 6 passt nicht in 2, also 27.
+  \newline Das Ergebnis beginnt erst hier.
+  \zusatz{Mit Komma steht vor dem Komma mindestens eine 0: $6 : 8 = 0{,}75$.}}
+
+\karte{K0053}{G}{Schriftlich teilen: Woran merke ich, dass die Ergebnisziffer falsch ist?}{%
+  Der Rest muss \textbf{kleiner als der Divisor} sein --- sonst war die Ziffer zu klein:
+  eine Zeile tiefer.\newline
+  Der Rest ist \textbf{nie negativ} --- sonst war sie zu groß: eine Zeile höher.}
+
+\karte{K0054}{G}{Schriftlich teilen: Nach dem Herunterholen passt der Divisor nicht. Was tun?}{%
+  Eine \textbf{0 ins Ergebnis}, dann die nächste Ziffer herunter.\newline
+  $4236 : 6 = 706$, nicht 76.
+  \zusatz{Die Regel: Jede heruntergeholte Ziffer bringt genau eine Ziffer ins Ergebnis.
+  Der Überschlag merkt es auch: Ü $4200 : 6 = 700$.}}
+
+\karte{K0055}{6}{Schriftlich teilen: Keine Ziffer mehr da, aber ein Rest bleibt. Was tun?}{%
+  \textbf{Nullen anhängen}: $7 = 7{,}00$. Zuerst das Komma ins Ergebnis, dann weiter.
+  \newline $7 : 4 = 1{,}75$
+  \zusatz{So viele Nullen, bis der Rest 0 ist. Hört es nie auf ($1 : 3 = 0{,}333\ldots$),
+  nach zwei oder drei Stellen runden.}}
+
+\karte{K0056}{6}{Schriftlich teilen: Komma in der \textbf{ersten} Zahl, dem Dividenden?}{%
+  Geht es beim Herunterholen über das Komma: \textbf{zuerst das Komma} ins Ergebnis,
+  in ein eigenes Kästchen.\newline
+  $7{,}35 : 3 = 2{,}45$}
+
+\karte{K0057}{6}{Schriftlich teilen: Komma in der \textbf{zweiten} Zahl, dem Divisor?}{%
+  In \textbf{beiden} Zahlen das Komma gleich weit nach rechts schieben, bis der Divisor
+  keins mehr hat.\newline
+  $4{,}8 : 0{,}6 = 48 : 6 = 8$ \qquad $4{,}2 : 0{,}07 = 420 : 7 = 60$
+  \zusatz{Das Ergebnis ändert sich nicht, beide Zahlen werden gleich oft mal 10
+  genommen. Fehlt eine Stelle, eine 0 anhängen.}}
+
+\karte{K0058}{5}{Schriftlich teilen: Zweistelliger Divisor --- was ist anders?}{%
+  Nichts am Verfahren. Die Reihe hilft hier am meisten:\newline
+  $378 : 27$: \ 27, 54, 81, 108, \ldots \ $\to$ \ 14
+  \zusatz{Durch Addieren ist die Reihe schnell da, immer $+\,27$.}}
+
+\karte{K0059}{G}{Wie mache ich die Probe beim schriftlichen Teilen?}{%
+  Ergebnis \textbf{mal} Divisor $=$ erste Zahl.\newline
+  $456 \cdot 6 = 2736$ \qquad $1{,}75 \cdot 4 = 7$}
+
+\end{karten}
+
+\end{document}

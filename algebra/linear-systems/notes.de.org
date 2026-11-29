@@ -1,0 +1,36 @@
+#+title: Lineare Gleichungssysteme
+#+author: Axel Ramge
+
+Der Einstieg geht über ein Beispiel, das sich zuerst *ohne* jede Formel durch Hinschauen
+lösen lässt. Das Verfahren kommt danach und erklärt nur, was die Schülerin schon im Kopf gemacht
+hat.
+
+* Beim Bäcker
+
+#+begin_quote
+Die Schülerin kauft 2 Brötchen und 1 Kakao und zahlt 3,00 €.
+Ihre Freundin kauft 1 Brötchen und 1 Kakao und zahlt 2,20 €.
+Was kostet ein Brötchen, was ein Kakao?
+#+end_quote
+
+Der Unterschied zwischen beiden Einkäufen ist genau ein Brötchen, also kostet es
+0,80 €. Damit kostet der Kakao 1,40 €.
+
+*Erst danach* dasselbe aufschreiben:
+
+\[ 2b + k = 3{,}00 \qquad b + k = 2{,}20 \]
+
+Sie sieht dann, dass das Subtrahieren der Gleichungen — das Additionsverfahren — genau
+das ist, was sie eben im Kopf getan hat.
+
+* Fortsetzung
+
+Zwei Handytarife, jeweils Grundgebühr plus Preis pro Gigabyte. Die Frage „Ab wann lohnt
+sich welcher?" ist der Schnittpunkt zweier Geraden — damit wird der Übergang zu
+[[file:../../analysis/funktionen/][analysis/funktionen]] sichtbar.
+
+* TODO Arbeitsblatt: Bäcker, dann Handytarife, dann ein Fall ohne Lösung
+
+* Herkunft
+
+Chat „Lineare Gleichungssysteme", 26.09.2026.

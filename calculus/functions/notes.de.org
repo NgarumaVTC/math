@@ -1,0 +1,27 @@
+#+title: Funktionen
+#+author: Axel Ramge
+
+Noch kein Material. Für die Schülerin das aktuellste Gebiet neben der Stochastik — Funktionen
+stehen im 11. Jahrgang an.
+
+* Die eine Falle, die zählt
+
+\(\sin(x+y)\) ist nicht \(\sin x + \sin y\), und \(\log(x+4)\) lässt sich nicht
+zerlegen. \(\sin\) und \(\log\) sind Funktionen, nicht Faktoren vor einer Klammer; die
+Klammer ist ihr *Argument*. Das Distributivgesetz gilt für Produkte, nicht für
+Funktionsargumente.
+
+Richtig wäre \(\sin(x+y) = \sin x \cos y + \cos x \sin y\) — ein Additionstheorem, keine
+Umformung durch Ausmultiplizieren.
+
+* TODO Was gehört noch hierher
+
+Begriffsklärung Funktion/Abbildung steht in
+[[file:../../grundlagen/grundbegriffe/notiz.org][grundlagen/grundbegriffe]].
+Der Übergang von [[file:../../algebra/lineare-gleichungssysteme/notiz.org][linearen
+Gleichungssystemen]] über zwei Handytarife zum Schnittpunkt zweier Geraden gehört
+hierher.
+
+* Herkunft
+
+[[file:../../didaktik/fehlerkatalog/fehlerkatalog.org][Fehlerkatalog]], Platz 4.

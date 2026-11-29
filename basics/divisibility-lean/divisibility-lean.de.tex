@@ -1,0 +1,152 @@
+% Merkblatt „extra scharf“: ggT, kgV und Primfaktoren in Lean 4. Lean prüft, dass ein
+% Programm aufhört, und erlaubt echte Beweise — darum Lean und nicht Haskell. Jede Zeile
+% ist ein Rechenschritt aus dem Merkblatt Teilbarkeit. Hintergrund in notes.de.org.
+% Der Code ist ASCII-Lean (->, =>, <=), weil lmmono die Zeichen → und ≤ nicht hat.
+% Im Buch (basics/book/) ist \imbuch definiert: dann fehlen Klasse,
+% Präambel und document-Umgebung, die das Buch selbst stellt.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usepackage{fancyvrb}
+\pagestyle{empty}
+\input{fusszeile}
+\input{chili}
+\setlength{\parindent}{0pt}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{warnung}{HTML}{B45309}
+
+\newcommand{\block}[2]{%
+  \vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2mm}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+% Code: Schreibmaschinenschrift (lmmono), etwas eingerückt, ohne Rahmen.
+\fvset{fontsize=\small,xleftmargin=4mm}
+
+\ifdefined\imbuch\else\begin{document}\fi
+\extrascharf
+
+{\color{akzent}\LARGE\bfseries ggT und Primfaktoren in Lean}\par\vspace{1mm}
+\begin{minipage}{140mm}
+{\small Die Verfahren aus \emph{Teilbarkeit, ggT und kgV} als Programm in Lean. Lean
+rechnet nicht nur, es prüft auch: Ein Programm nimmt es nur an, wenn bewiesen ist, dass es
+aufhört. Hinter \texttt{-{}-} steht ein Kommentar, hinter \texttt{\#eval} wird gerechnet.}
+\end{minipage}\par
+
+\block{ggT nach Euklid}{erst abziehen, dann den Rest nehmen}
+
+\begin{Verbatim}
+-- Nat sind die Zahlen 0, 1, 2, ...  Abziehen bleibt bei 0 stehen: 3 - 5 = 0.
+-- Bei jedem "if" merkt sich Lean, was gilt. Das braucht der Beweis unten.
+def ggT (a b : Nat) : Nat :=
+  if a = 0 then b                    -- die 0 abfangen, sonst endlos
+  else if b = 0 then a
+  else if a = b then a               -- gleich: fertig
+  else if a > b then ggT (a - b) b   -- 36 24  ->  12 24
+  else ggT a (b - a)                 -- 12 24  ->  12 12  ->  12
+termination_by a + b                 -- die Summe wird jedes Mal kleiner;
+decreasing_by all_goals omega        -- omega rechnet das nach
+
+-- Schneller: statt oft abziehen gleich den Rest nehmen.
+def ggT' (a b : Nat) : Nat :=
+  if b = 0 then a
+  else ggT' b (a % b)                -- 36 24  ->  24 12  ->  12 0  ->  12
+termination_by b                     -- der Rest ist kleiner als der Teiler
+decreasing_by exact Nat.mod_lt a (by omega)
+
+-- kgV: die Probe  ggT · kgV = a · b,  nach kgV umgestellt.
+def kgV (a b : Nat) : Nat := a / ggT' a b * b
+
+#eval ggT 36 24      -- 12
+#eval kgV 12 18      -- 36
+\end{Verbatim}
+
+\achtung{Warum termination\_by?}{Lean fragt bei jeder Funktion, die sich selbst aufruft:
+Hört das auf? Man nennt eine Zahl, die bei jedem Aufruf kleiner wird, und beweist das.
+Ohne die erste Zeile mit der 0 gelänge der Beweis nicht --- und tatsächlich liefe
+\texttt{ggT 0 5} dann endlos: $5 - 0$ ist wieder 5.}
+
+\block{Primfaktorzerlegung}{immer durch die kleinste Zahl, die aufgeht}
+
+\begin{Verbatim}
+-- Die kleinste Zahl, die aufgeht, ist von selbst eine Primzahl:
+-- hätte sie einen kleineren Teiler, wäre der schon vorher aufgegangen.
+-- Ist t * t > m, hat m keinen Teiler mehr: der Partner wäre kleiner als t.
+def zerlege (m t : Nat) : List Nat :=
+  if m <= 1 then []
+  else if t < 2 then []                          -- kommt nicht vor, wir starten bei 2
+  else if m % t = 0 then t :: zerlege (m / t) t  -- geht auf: merken
+  else if t * t > m then [m]                     -- m ist prim
+  else zerlege m (t + 1)                         -- nächste Zahl
+-- Aufhören: Entweder wird m kleiner, oder m bleibt und der Abstand m - t sinkt.
+termination_by (m, m - t)
+decreasing_by
+  · exact Prod.Lex.left _ _ (Nat.div_lt_self (by omega) (by omega))
+  · have : t < t * t := Nat.lt_mul_self_iff.mpr (by omega)
+    exact Prod.Lex.right _ (by omega)
+
+def primfaktoren (n : Nat) : List Nat := zerlege n 2
+
+#eval primfaktoren 60      -- [2, 2, 3, 5]
+\end{Verbatim}
+
+\newpage
+\block{ggT und kgV aus den Primfaktoren}{„die beide haben“ und „alle“}
+
+\begin{Verbatim}
+-- Beide Listen sind aufsteigend; man geht sie nebeneinander durch.
+-- Hier sieht Lean von selbst, dass es aufhört: die Listen werden nur kürzer.
+def gemeinsam : List Nat -> List Nat -> List Nat
+  | x :: xs, y :: ys =>
+    if x = y then x :: gemeinsam xs ys      -- beide haben x: einmal nehmen
+    else if x < y then gemeinsam xs (y :: ys)
+    else gemeinsam (x :: xs) ys
+  | _, _ => []
+
+def alle : List Nat -> List Nat -> List Nat
+  | x :: xs, y :: ys =>
+    if x = y then x :: alle xs ys           -- gemeinsam: einmal nehmen
+    else if x < y then x :: alle xs (y :: ys)
+    else y :: alle (x :: xs) ys
+  | xs, [] => xs                            -- eine Liste leer: Rest anhängen
+  | [], ys => ys
+
+def produkt : List Nat -> Nat
+  | [] => 1
+  | x :: xs => x * produkt xs
+
+#eval produkt (gemeinsam (primfaktoren 24) (primfaktoren 36))   -- 12
+#eval produkt (alle      (primfaktoren 24) (primfaktoren 36))   -- 72
+\end{Verbatim}
+
+\block{Ein echter Beweis}{nicht für Beispiele, sondern für alle Zahlen}
+
+\begin{Verbatim}
+-- ggT' liefert immer dasselbe wie Nat.gcd, den ggT, der in Lean eingebaut ist.
+-- "induction ... using ggT'.induct" macht aus den zwei Zeilen von ggT' zwei Fälle.
+theorem ggT'_ist_gcd (a b : Nat) : ggT' a b = Nat.gcd a b := by
+  induction a, b using ggT'.induct with
+  | case1 a =>                -- b = 0:  ggT' a 0 = a = gcd a 0
+    unfold ggT'; simp
+  | case2 a b h ih =>         -- b nicht 0:  ein Schritt Euklid
+    unfold ggT'; simp [h]
+    rw [ih, Nat.gcd_comm a b, Nat.gcd_rec b a, Nat.gcd_comm]
+\end{Verbatim}
+
+{\small\color{grauton} \texttt{Nat.gcd\_rec} sagt $\mathrm{ggT}(b, a) = \mathrm{ggT}(a \bmod b,
+b)$ --- genau Euklids Idee. \\Ausprobieren ohne Installation: \mbox{\texttt{live.lean-lang.org}}.}
+
+\ifdefined\imbuch\else\end{document}\fi

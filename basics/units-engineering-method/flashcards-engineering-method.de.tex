@@ -1,0 +1,78 @@
+% Lernkarten zur Ingenieurmethode. Faltblatt: Fragen links, Antworten rechts, zwei
+% Abhakspalten „Schüler 1“ und „Schüler 2“, kein Name. Jede Frage trägt ihren Kontext.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\kartenluft
+\renewcommand{\arraystretch}{1.42}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{eins}{HTML}{2E7D32}
+% Einheit, weggekürzte Einheit (Strich mit TikZ, das Paket cancel zieht line10 herein).
+\newcommand{\e}[1]{\,\text{#1}}
+\newcommand{\streich}[1]{\tikz[baseline=(s.base)]{\node[inner sep=0.3pt] (s) {#1};
+  \draw[warnung,line width=0.7pt] (s.south west) -- (s.north east);}}
+\newcommand{\weg}[1]{\,\streich{#1}}
+\newcommand{\eins}[2]{\textcolor{eins}{\dfrac{#1}{#2}}}
+
+\begin{document}
+
+{\color{akzent}\LARGE\bfseries Lernkarten: Ingenieurmethode}\par\vspace{1mm}
+{\small Vorlage zum Abschreiben: Frage auf die Vorderseite, Antwort auf die Rückseite,
+ID und Klasse klein in eine Ecke der Vorderseite.
+Was hinter \textbf{\color{akzent}Zusatz} steht, kann mit auf die Karte, muss aber
+nicht.}\par\vspace{3mm}
+
+\begin{karten}
+
+\thema{Die verkleidete 1}
+
+\karte{K0142}{6*}{Wie heißt die 1 in Bezug auf die Multiplikation?}{%
+  \textbf{Neutrales Element} der Multiplikation: Sie ändert beim Malnehmen nichts.\newline $1 \cdot 7 = 7$}
+
+\karte{K0143}{6*}{Wie heißt die 0 in Bezug auf die Addition?}{%
+  \textbf{Neutrales Element} der Addition: Sie ändert beim Plus nichts.\newline $0 + 7 = 7$}
+
+\karte{K0144}{6*}{Ingenieurmethode: Was ist eine \textbf{verkleidete 1}?}{%
+  Ein Bruch mit \textbf{gleich viel oben und unten}.\newline $\dfrac{1000\e{g}}{1\e{kg}} = 1$\zusatz{1000 g und 1 kg sind genau gleich schwer.}}
+
+\karte{K0145}{6*}{Ingenieurmethode: Warum ändert sich der Wert beim Umrechnen nicht?}{%
+  Weil ich nur \textbf{mit 1 malnehme}.\zusatz{Die Zahl sieht anders aus, die Menge bleibt dieselbe.}}
+
+\karte{K0146}{6*}{Ingenieurmethode: Welche drei Schritte?}{%
+  1.\ Zahl mit Einheit hinschreiben.\newline 2.\ Mit der passenden 1 malnehmen.\newline 3.\ Alte Einheit wegkürzen und rechnen.}
+
+\karte{K0147}{6*}{Ingenieurmethode: Wohin kommt die alte Einheit, wohin die neue?}{%
+  Die \textbf{alte nach unten}, die \textbf{neue nach oben}.\zusatz{Dann steht die alte einmal oben und einmal unten und fällt weg.}}
+
+\karte{K0148}{6*}{Ingenieurmethode: Woran merke ich, dass der Bruch falsch herum steht?}{%
+  Die alte Einheit lässt sich \textbf{nicht wegkürzen}, sie steht zweimal oben.\newline Dann den Bruch umdrehen.}
+
+\thema{Umrechnen}
+
+\karte{K0149}{6*}{Ingenieurmethode: 2,5 t in kg?}{%
+  $2{,}5\weg{t} \cdot \dfrac{1000\e{kg}}{1\weg{t}} = \mathbf{2500\e{kg}}$}
+
+\karte{K0150}{6*}{Ingenieurmethode: 750 g in kg?}{%
+  $750\weg{g} \cdot \dfrac{1\e{kg}}{1000\weg{g}} = \mathbf{0{,}75\e{kg}}$}
+
+\karte{K0151}{6*}{Ingenieurmethode: 90 min in h?}{%
+  $90\weg{min} \cdot \dfrac{1\e{h}}{60\weg{min}} = \mathbf{1{,}5\e{h}}$}
+
+\karte{K0152}{6*}{Ingenieurmethode: 3 km in cm, über zwei Stufen?}{%
+  $3\weg{km} \cdot \dfrac{1000\weg{m}}{1\weg{km}} \cdot \dfrac{100\e{cm}}{1\weg{m}} = \mathbf{300\,000\e{cm}}$\zusatz{Für jede Stufe eine eigene 1.}}
+
+\thema{Mit Prozent}
+
+\karte{K0153}{6*}{Ingenieurmethode: Welche 1 steckt in Prozent?}{%
+  $1 = \mathbf{100\,\%}$\zusatz{Als Bruch auch $\dfrac{100\,\%}{1}$ oder $\dfrac{1}{100\,\%}$.}}
+
+\karte{K0154}{6*}{Ingenieurmethode: $\dfrac{3}{4}$ in Prozent?}{%
+  $\dfrac{3}{4} \cdot 100\,\% = \mathbf{75\,\%}$}
+
+\karte{K0155}{6*}{Ingenieurmethode: 40\,\% als Dezimalzahl?}{%
+  $40\,\streich{\%} \cdot \dfrac{1}{100\,\streich{\%}} = \mathbf{0{,}4}$}
+
+\end{karten}
+
+\end{document}

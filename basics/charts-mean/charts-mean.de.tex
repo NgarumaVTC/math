@@ -1,0 +1,151 @@
+% Merkblatt: Diagramme lesen, Mittelwert und Median. Stoff 5/6 (einfache Statistik). Vorerst ohne
+% Kreisdiagramm, siehe notes.de.org. Kein Aufgabenblatt, kein Name. Hintergrund in notes.de.org.
+% Im Buch (basics/book/) ist \imbuch definiert: dann fehlen Klasse,
+% Präambel und document-Umgebung, die das Buch selbst stellt.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\input{chili}
+\setlength{\parindent}{0pt}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{kastenton}{HTML}{EEF4F9}
+
+\setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
+
+\newcommand{\block}[2]{%
+  \vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2mm}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Diagramme und Mittelwert}\par\vspace{1mm}
+{\small Erst schauen, was dargestellt ist. Dann ablesen.}\par
+
+\block{So liest du ein Diagramm}{immer zuerst}
+
+\begin{itemize}
+  \item \textbf{Überschrift:} Worum geht es?
+  \item \textbf{Achsen:} Was steht an welcher Achse, in welcher Einheit?
+  \item \textbf{Skala:} Wie viel ist ein Kästchen wert? Sie geht nicht immer in 1er-Schritten.
+\end{itemize}
+
+\block{Tabelle und Säulendiagramm}{Werte nebeneinander vergleichen}
+
+\begin{tabular}{@{}p{72mm}p{88mm}@{}}
+  Ausgeliehene Bücher in einer Woche:\par\vspace{2mm}
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{|l|c|c|c|c|c|}
+    \hline Tag & Mo & Di & Mi & Do & Fr \\ \hline
+    Bücher & 12 & 8 & 15 & 10 & 5 \\ \hline
+  \end{tabular}\par\vspace{2mm}
+  {\small\color{grauton}Die höchste Säule ist der größte Wert: am Mittwoch 15 Bücher.}
+  &
+  \begin{tikzpicture}[baseline=(current bounding box.north)]
+    \foreach \y in {5,10,15}{
+      \draw[linie] (0,\y*0.13) -- (5.7,\y*0.13);
+      \node[font=\scriptsize,left] at (0,\y*0.13) {\y};}
+    \fill[akzent!55] (0.25,0) rectangle (0.95,1.56);
+    \node[font=\scriptsize,below] at (0.6,0) {Mo};
+    \fill[akzent!55] (1.35,0) rectangle (2.05,1.04);
+    \node[font=\scriptsize,below] at (1.7000000000000002,0) {Di};
+    \fill[akzent!55] (2.45,0) rectangle (3.1500000000000004,1.9500000000000002);
+    \node[font=\scriptsize,below] at (2.8000000000000003,0) {Mi};
+    \fill[akzent!55] (3.5500000000000003,0) rectangle (4.25,1.3);
+    \node[font=\scriptsize,below] at (3.9000000000000004,0) {Do};
+    \fill[akzent!55] (4.65,0) rectangle (5.3500000000000005,0.65);
+    \node[font=\scriptsize,below] at (5.0,0) {Fr};
+    \draw[->] (0,0) -- (5.9,0);
+    \draw[->] (0,0) -- (0,2.3);
+    \node[font=\scriptsize,right] at (0,2.3) {Bücher};
+  \end{tikzpicture}
+\end{tabular}
+
+\block{Balken und Linie}{zwei weitere Formen}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{Balkendiagramm:} wie Säulen, nur liegend. Gut bei langen Namen.\par\vspace{2mm}
+  \begin{tikzpicture}[baseline=(current bounding box.north),x=0.42cm,y=0.42cm]
+    \foreach \n/\w/\y in {Fußball/9/3,Schwimmen/6/2,Tanzen/5/1,Reiten/4/0}{
+      \fill[akzent!55] (0,\y+0.15) rectangle (\w,\y+0.85);
+      \node[font=\scriptsize,left] at (0,\y+0.5) {\n};
+      \node[font=\scriptsize,right] at (\w,\y+0.5) {\w};}
+    \draw (0,0) -- (0,4);
+  \end{tikzpicture}
+  &
+  \textbf{Liniendiagramm:} zeigt, wie sich etwas \textbf{mit der Zeit} ändert.\par\vspace{2mm}
+  \begin{tikzpicture}[baseline=(current bounding box.north),x=0.11cm,y=0.13cm]
+    \foreach \y in {5,10}{\draw[linie] (0,\y) -- (44,\y);
+      \node[font=\scriptsize,left] at (0,\y) {\y\,°C};}
+    \draw[akzent,line width=1pt] (4,6) -- (14,8) -- (24,11) -- (34,13) -- (42,12);
+    \foreach \x/\y in {4/6,14/8,24/11,34/13,42/12}{\fill[akzent] (\x,\y) circle (0.7mm);}
+    \foreach \x/\l in {4/8,14/10,24/12,34/14,42/16}{\node[font=\scriptsize,below] at (\x,0) {\l};}
+    \draw[->] (0,0) -- (46,0);
+    \draw[->] (0,0) -- (0,15);
+    \node[font=\scriptsize,anchor=west] at (46,0) {Uhr};
+  \end{tikzpicture}
+\end{tabular}
+
+\block{Der Mittelwert}{alle Werte gleichmäßig verteilt}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{1.} Alle Werte zusammenzählen.\par
+  \textbf{2.} Durch die \textbf{Anzahl} der Werte teilen.\par\vspace{1mm}
+  {\small\color{grauton}Der Mittelwert muss zwischen dem kleinsten und dem größten Wert
+  liegen. Er muss selbst keiner der Werte sein.}
+  &
+  Bücher von Mo bis Fr:\par\vspace{1mm}
+  $12 + 8 + 15 + 10 + 5 = 50$\par
+  $50 : 5 = 10$\par\vspace{1mm}
+  Im Mittel wurden \textbf{10 Bücher} je Tag ausgeliehen.
+\end{tabular}
+
+\block{Der Median}{der Wert in der Mitte}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{1.} Alle Werte der Größe nach ordnen.\par
+  \textbf{2.} Der Wert in der Mitte ist der \textbf{Median}.\par\vspace{1mm}
+  {\small\color{grauton}Bei gerader Anzahl gibt es zwei mittlere Werte: Der Median ist
+  ihr Mittelwert.}
+  &
+  Bücher von Mo bis Fr, geordnet:\par\vspace{1mm}
+  $5 \quad 8 \quad \mathbf{10} \quad 12 \quad 15$\par\vspace{1mm}
+  Der Median ist \textbf{10 Bücher}.
+\end{tabular}
+
+\vspace{3mm}
+\begin{tikzpicture}
+  \node[draw=akzent,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+        text width=\linewidth-6mm,align=left] (k) {%
+    {\color{akzent}\bfseries Extra scharf: Mittelwert oder Median?}\par\vspace{1mm}
+    Taschengeld im Monat: $5 \quad 6 \quad \mathbf{8} \quad 11 \quad 95$ Euro.\par
+    Mittelwert: $125 : 5 = 25$\,€. Aber vier von fünf bekommen viel weniger!\par
+    Median: \textbf{8\,€}. Ein einzelner Ausreißer zieht den Mittelwert nach oben, den
+    Median nicht.\par\vspace{1mm}
+    Bei den Einkommen in Deutschland ist es genauso: Mittelwert 64\,441\,€, Median
+    54\,066\,€.\par
+    {\footnotesize\color{grauton}Vollzeit, brutto im Jahr 2025. Statistisches Bundesamt,
+    Pressemitteilung Nr.~113 vom 1.~April 2026}};
+  \node[anchor=north east,inner sep=0pt] at ([xshift=-1.5mm,yshift=-1.5mm]k.north east)
+    {\scalebox{0.4}{\chililogo}};
+\end{tikzpicture}
+
+\ifdefined\imbuch\else\end{document}\fi

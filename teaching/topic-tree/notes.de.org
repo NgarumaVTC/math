@@ -1,0 +1,126 @@
+#+title: Stoffbaum
+#+author: Axel Ramge
+
+Notiz an mich selbst, kein Material für die Schülerin. Der
+[[file:../../curricula/uebersicht-kl1-abitur/notiz.org][Überblick Klasse 1 bis Abitur]]
+sagt, /wann/ was dran ist, aber nicht, /was wovon trägt/. Diese Notiz sortiert dieselben
+Bereiche nach Tragfähigkeit: Wurzeln, Stamm, Äste, Blätter. Nutzen ist vor allem
+diagnostisch — wenn etwas klemmt, liegt die Ursache fast immer weiter unten.
+
+* Zwei Bedeutungen von „wichtig"
+
+Sie fallen regelmäßig auseinander:
+
+- *tragend* — anderes steht darauf; fehlt es, bricht Stoff ein, der scheinbar nichts
+  damit zu tun hat
+- *prüfungsrelevant* — bringt Punkte
+
+Bruchrechnen wird im Abitur nie als Aufgabe gestellt und steckt in fast jeder. Die
+hypergeometrische Verteilung kann eine ganze Teilaufgabe tragen und trägt selbst nichts.
+Der Baum sortiert nach dem ersten Kriterium, weil nur das zweite sich kurzfristig
+nachholen lässt.
+
+* Wurzeln — unsichtbar, nicht abgefragt, Voraussetzung für alles
+
+Kleines Einmaleins, Zahlbeziehungen, Überschlag, Verdoppeln und Halbieren, Stellenwert.
+Steht im Überblick unter Klasse 1 bis 4 und taucht danach nie wieder auf, weil es als
+selbstverständlich gilt. Wer hier stockt, verbraucht Arbeitsgedächtnis für
+Nebenrechnungen und hat keins mehr für die eigentliche Aufgabe.
+
+Das ist der Grund, warum Grundlagenarbeit nicht nach „zurück" aussehen darf: es geht um
+Kapazität, nicht um Stoff.
+
+* Stamm — fünf Dinge
+
+1. *Zahldarstellungen und Bruchrechnen* — Bruch ↔ Dezimalzahl ↔ Prozent, Kürzen,
+   Erweitern, Multiplizieren, Addieren. Trägt: die ganze Stochastik, Prozent, Steigung,
+   jede Analysis-Aufgabe mit nicht-ganzen Koeffizienten.
+2. *Termstruktur und Rechenregeln* — Klammern, Punkt vor Strich, Bruchstrich als
+   Klammer, Vorzeichen vor Klammern. Das ist die Syntax der Mathematik, nicht ein
+   Kapitel darin. Falsch gelesene Struktur erzeugt Fehler, die wie Verständnislücken im
+   jeweiligen Gebiet aussehen.
+3. *Äquivalentes Umformen* — eine Variable isolieren. pq-Formel, Extremstellen,
+   Schnittpunkte, Stichprobenumfang abschätzen: alles endet mit „nach x auflösen".
+4. *Potenzgesetze*, samt negativer und gebrochener Exponenten und Wurzel als Potenz.
+   Trägt: Ableitungsregeln, e-Funktion und ln, Wachstum, \(p^k(1-p)^{n-k}\).
+5. *Funktionsbegriff* — Zuordnung, Einsetzen, \(f(x)\) als Wert gegenüber \(f\) als Term,
+   Graph als Bild derselben Sache. Ohne das wird Analysis ein Ritual mit richtigen
+   Ergebnissen und ohne Bedeutung.
+
+Mit etwas Nachsicht gehört *Proportionalität* dazu: Dreisatz, Prozent, Steigung, lineare
+Funktion und Erwartungswert sind dieselbe Idee in fünf Kostümen.
+
+** Der Fehlerkatalog bestätigt den Stamm
+
+Alle zehn Fehler aus [[file:../error-catalogue/error-catalogue.de.org][F1 bis F10]] sitzen im
+Stamm — Rechenregeln, Brüche, Potenzen, Umformen. Kein einziger ist ein Analysis- oder
+Geometriefehler, F7 als Grenzfall ausgenommen. Die Liste ist unabhängig von diesem Baum
+entstanden; dass sie ihn trifft, ist das stärkste Argument für die Einteilung, das hier
+vorliegt.
+
+* Äste — je ein eigener Bereich, untereinander fast unabhängig
+
+| Ast                                                                      | Umfang im Abitur | Hängt ab von         | Trägt weiter                                           |
+|--------------------------------------------------------------------------+------------------+----------------------+--------------------------------------------------------|
+| Analysis (Ableitungsbegriff → Regeln → Kurvendiskussion → Integral)      | größter Teil     | Stamm 3, 4, 5        | innerhalb des Astes sehr viel                          |
+| Stochastik (Grundbegriffe → Baum, Vierfeldertafel → Zufallsgröße → Test) | etwa ein Drittel | Stamm 1, massiv      | nichts außerhalb                                       |
+| Analytische Geometrie (Vektoren, Geraden, Ebenen)                        | etwa ein Drittel | Stamm 3, Pythagoras  | nichts                                                 |
+| Geometrie Sek I (Pythagoras, Trigonometrie, Ähnlichkeit)                 | Mittelstufe      | Stamm 2, 3           | wächst wieder ein: Sinusfunktion, Abstände, Raumwinkel |
+
+Die drei Oberstufenäste sind in der Reihenfolge austauschbar und für das Verständnis der
+anderen bis zu einem gewissen Grad verzichtbar. Ein Analysis-Loch macht Stochastik nicht
+schwerer. Ein Bruchrechnen-Loch macht beides schwerer.
+
+Jeder Ast hat intern wieder einen Stamm: in der Analysis den Ableitungsbegriff als
+Änderungsrate plus die Ableitungsregeln, in der Stochastik den Wahrscheinlichkeitsbegriff
+plus die beiden Pfadregeln. Alles andere im Ast hängt daran.
+
+* Blätter — lokal nützlich, tragen nichts
+
+Sinus- und Kosinussatz, hypergeometrische Verteilung, Sigma-Regeln als Zahlen, Boxplot
+und Quartile, Kongruenzsätze und Zirkelkonstruktionen, Körperformeln für Kegel und Kugel,
+Matrizen und Übergangsprozesse, mehrstellige schriftliche Division, die Wahl zwischen
+pq- und Mitternachtsformel, die Normalverteilung solange sie Tastenfolge bleibt.
+
+„Blatt" heißt nicht unwichtig. Ein Blatt kann in der Klausur sechs Punkte wert sein. Es
+heißt: in zwanzig Minuten aus der Formelsammlung nachholbar, in der Woche davor. Der
+Stamm ist das nicht — und das ist die ganze Unterscheidung.
+
+Dass die mehrstellige Division hier steht, ist keine neue Entscheidung: sie steht so
+schon im Curriculum (nicht öffentlich), begründet mit dem
+hilfsmittelfreien Teil.
+
+* Wofür der Baum taugt
+
+Diagnostisch, nicht planerisch. Wenn ein Blatt klemmt, liegt die Ursache fast immer
+weiter unten. „Sie kann die Pfadregel nicht" heißt meistens „sie kann zwei Brüche nicht
+multiplizieren". Wer daraufhin die Pfadregel üben lässt, übt das Falsche. Der
+Fehlerkatalog sagt dasselbe von der anderen Seite her.
+
+* Grenze der Metapher
+
+Stamm und Äste wachsen nicht nacheinander. Brüche werden nicht durch mehr Bruchaufgaben
+sicher, sondern dadurch, dass man sie im Baumdiagramm braucht — der Stamm verdickt sich
+von den Ästen her. Genau das macht der Aufbau „zwanzig Minuten Aufwärmen, dann ihr
+laufender Stoff" aus dem Curriculum (nicht öffentlich) schon
+richtig. Der Baum begründet ihn nachträglich, er ändert ihn nicht.
+
+* Für die Schülerin
+
+Ihr Ast — Stochastik im Einführungsjahrgang, also Vierfeldertafel, bedingte
+Wahrscheinlichkeit, Unabhängigkeit — hat die dünnste eigene Theorie und die stärkste
+Stammabhängigkeit von allen drei Oberstufenästen. Günstiger Zufall: die Zeit, die jetzt
+in Brüche und Prozent geht, ist gleichzeitig Vorbereitung auf ihren laufenden Stoff und
+auf die Analysis im nächsten Jahr. Der gelbe Pfad im Überblick zeigt dieselbe Linie, von
+unten her gelesen.
+
+Was davon sitzt, ist in der Könnensliste (nicht öffentlich) zu sehen.
+
+* Herkunft
+
+Eigene Einteilung, entstanden im Gespräch am 04.10.2026 aus der Frage, welche Bereiche
+des Curriculums tragen und welche man zur Not stehen lassen kann. Stoffbestand aus
+[[file:../../curricula/uebersicht-kl1-abitur/notiz.org][Überblick Klasse 1 bis Abitur]]
+und damit aus den Fachanforderungen Schleswig-Holstein (2024); die Zuordnung zu Wurzel,
+Stamm, Ast und Blatt ist meine, keine Quelle sagt das so. Die Deckung mit dem
+Fehlerkatalog ist nachträglich geprüft, nicht konstruiert.

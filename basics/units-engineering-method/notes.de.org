@@ -1,0 +1,47 @@
+#+title: Einheiten umwandeln: Ingenieurmethode
+#+author: Axel Ramge
+
+Ein Merkblatt auf einer Seite, ein Übungsblatt und ein Faltblatt mit Lernkarten: Jede
+Umrechnung ist ein Malnehmen mit einer verkleideten 1,
+die alte Einheit kürzt sich weg. Es ergänzt das Kommaschieben aus
+[[file:../einheiten-umwandeln/notiz.org][Einheiten umwandeln]] und braucht die
+[[file:../bruchrechnung/notiz.org][Brüche]]. Kein Name auf dem Blatt.
+
+* Aufbau
+
+1. *Neutrale Elemente*: die 1 bei der Multiplikation, die 0 bei der Addition.
+2. *Die 1 in Verkleidung*: $\frac{1000\,\text{g}}{1\,\text{kg}}$ und ihre Kehrwerte.
+3. *Das Rezept* in drei Schritten, an $2{,}5$ t $= 2500$ kg.
+4. *Beispiele*: $750$ g $= 0{,}75$ kg, $90$ min $= 1{,}5$ h, mehrere Stufen
+   $3$ km $= 300\,000$ cm.
+5. *Falsch herum*: Die Einheit lässt sich nicht kürzen, also den Bruch umdrehen.
+6. *Mit Prozent*: $1 = 100\,\%$, in Prozent und wieder heraus.
+
+* Übungsblatt und Lernkarten
+
+- =exercise-engineering-method.de.tex= :: A die passende 1 wählen, B umrechnen (auch über zwei
+  Stufen), C als Zugabe Prozent.
+- =flashcards-engineering-method.de.tex= :: 14 Karten, K0142 bis K0155, die letzten drei mit
+  Prozent. IDs siehe [[file:../../lernkarten/notiz.org][Lernkarten-IDs]].
+
+* Entscheidungen
+
+- *Prozent hinter einer Trennlinie*: Das schulinterne Fachcurriculum bringt einfache Prozente
+  (25, 50, 75 %) schon in Klasse 6. Der frühere Vermerk „ab Klasse 7“ folgte dem
+  Landesrahmen und ist am 22.11.2026 entfallen.
+- *Klasse 6 mit Stern*: Weder das neutrale Element noch die Ingenieurmethode stehen in
+  einem der Lehrpläne im Repo. Die Sache gehört zum Erweitern von Brüchen, Klasse 6.
+- *Extra scharf, aber mild*: Seit 29.11.2026 trägt das Merkblatt die Chili. Eine
+  befreundete Mathelehrerin war von der Methode begeistert, gab aber zu bedenken, dass
+  Kinder in Klasse 5/6 teils noch nicht sicher kürzen können — und ohne Kürzen trägt die
+  Methode nicht. Darum unter dem Titel der Hinweis, das Kürzen vorher zu üben.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 22.11.2026 auf Axels Wunsch: Einheiten umwandeln mit der Ingenieurmethode, mit
+Prozent und Brüchen, ausgehend von $1 = 100\,\% = 1000$ kg$/1$ t $= 1$ kg$/1000$ g und
+$1 \cdot x = x$. Fußzeile über =lib/fusszeile.tex=.

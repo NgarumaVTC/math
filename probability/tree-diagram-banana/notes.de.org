@@ -1,0 +1,28 @@
+#+title: Ereignisbaum BANANA
+#+author: Axel Ramge
+
+Ziehen ohne Zurücklegen mit sechs Buchstabensteinen: 3×A, 2×N, 1×B. Der Witz ist, dass
+Die Schülerin die Steine wirklich in der Hand hat — die Frage „wie viele sind beim zweiten Zug
+noch drin?" beantwortet sie durch Hingreifen, nicht durch Nachdenken über Formeln.
+
+* Inhalt
+
+Aufgabe a) Baum zeichnen und Astwahrscheinlichkeiten eintragen, b) \(P(\text{AA})\),
+c) zweimal derselbe Buchstabe, d) als Bonus genau 4 Punkte — was heißt, dass genau ein B
+dabei ist.
+
+Ergebnisse: \(P(\text{AA}) = \frac15\), \(P(\text{gleich}) = \frac{4}{15}\),
+\(P(4\ \text{Punkte}) = \frac13\). Pfadsumme \(\frac{30}{30} = 1\) als Probe.
+
+Dass BB nicht vorkommt, weil es nur ein B gibt, ist die Stelle, an der der Baum anders
+aussieht als erwartet — und damit die lehrreichste.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Chat „Ereignisbaum mit Scrabblesteinen", 02.10.2026. Entstanden, weil die Schülerin englische
+Scrabblesteine geschenkt bekam. Quellfassung als Design-Canvas in
+[[file:../../vorlagen/][vorlagen/]].

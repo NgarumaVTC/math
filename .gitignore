@@ -1,0 +1,24 @@
+# Kontodatenexport von claude.ai: enthält alle Konversationen des Kontos.
+# Gehört nie in dieses Repo.
+claude-export/
+conversations.json
+projects.json
+users.json
+*.json.gz
+data-*.zip
+
+# Die globale ~/.config/git/ignore schließt *.tex aus (Org-Mode erzeugt beim
+# LaTeX-Export welche). Hier sind die .tex-Dateien die Quellen und müssen mit.
+!*.tex
+
+# LaTeX-Nebenprodukte
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Bereitstellung für die Webseite, erzeugt von make publish.
+build/

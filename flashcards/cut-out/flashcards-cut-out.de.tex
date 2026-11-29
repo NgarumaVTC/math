@@ -1,0 +1,601 @@
+% Lernkarten zum Ausschneiden, A7 beidseitig. ERZEUGT von
+% flashcards/cut_out.py aus den Lernkarten-Faltblättern; nicht von Hand
+% ändern, sondern die Faltblätter und dann das Skript neu laufen lassen.
+\documentclass[11pt]{article}
+\input{praeambel}
+\input{karteikarten}
+% aus basics/units-engineering-method/flashcards-engineering-method.de.tex
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{eins}{HTML}{2E7D32}
+% Einheit, weggekürzte Einheit (Strich mit TikZ, das Paket cancel zieht line10 herein).
+\newcommand{\e}[1]{\,\text{#1}}
+\newcommand{\streich}[1]{\tikz[baseline=(s.base)]{\node[inner sep=0.3pt] (s) {#1};
+  \draw[warnung,line width=0.7pt] (s.south west) -- (s.north east);}}
+\newcommand{\weg}[1]{\,\streich{#1}}
+\newcommand{\eins}[2]{\textcolor{eins}{\dfrac{#1}{#2}}}
+
+\begin{document}
+
+% ---- basics/order-of-operations/flashcards-terms.de.tex
+\merkblatt{Reihenfolge beim Rechnen}
+\karte{K0010}{5}{Wie heißen die Zahlen bei $\cdot$, $+$ und $-$?}{%
+  Faktor $\cdot$ Faktor $=$ \textbf{Produkt} \newline
+    Summand $+$ Summand $=$ \textbf{Summe} \newline
+    Minuend $-$ Subtrahend $=$ \textbf{Differenz}}
+\karte{K0011}{5}{Die Null beim Teilen: $0 : 5$ und $5 : 0$?}{%
+  $0 : 5 = \mathbf{0}$ \newline
+    $5 : 0 = $ \textbf{nicht definiert}, nie durch 0 teilen}
+
+% ---- basics/flashcards-basics/flashcards-basics.de.tex
+\merkblatt{Einheiten umwandeln}
+\karte{K0017}{G}{Längeneinheiten von groß nach klein --- mit Umrechnungszahlen?}{%
+  km \;$\xrightarrow{1000}$\; m \;$\xrightarrow{10}$\; dm \;$\xrightarrow{10}$\;
+  cm \;$\xrightarrow{10}$\; mm
+  \zusatz{1 m $=$ 100 cm $=$ 1000 mm.}}
+\karte{K0018}{G}{Gewichtseinheiten von groß nach klein --- mit Umrechnungszahlen?}{%
+  t \;$\xrightarrow{1000}$\; kg \;$\xrightarrow{1000}$\; g \;$\xrightarrow{1000}$\; mg
+  \zusatz{Beim Gewicht ist es immer 1000.}}
+\karte{K0019}{G}{Volumen und Geld --- Umrechnungszahlen?}{%
+  1 l $=$ 1000 ml \qquad 1 € $=$ 100 ct
+  \zusatz{Geld ist eine Kommazahl mit zwei Stellen: 3,05 € $=$ 305 ct.}}
+\karte{K0020}{5}{Einheiten umwandeln in die \textbf{kleinere} Einheit: mal oder durch? Wohin rückt das Komma?}{%
+  \textbf{Mal}, das Komma rückt nach \textbf{rechts}.\newline
+  Kleinere Einheit, größere Zahl: 4 m $=$ 400 cm.}
+\karte{K0021}{5}{Einheiten umwandeln in die \textbf{größere} Einheit: mal oder durch? Wohin rückt das Komma?}{%
+  \textbf{Durch}, das Komma rückt nach \textbf{links}.\newline
+  Größere Einheit, kleinere Zahl: 750 g $=$ 0,75 kg.}
+\karte{K0022}{5}{Einheiten umwandeln: Um wie viele Stellen rückt das Komma?}{%
+  So viele, wie die Umrechnungszahl Nullen hat:\newline
+  10 $\to$ 1 Stelle, \ 100 $\to$ 2, \ 1000 $\to$ 3.
+  \zusatz{Über mehrere Stufen die Nullen zusammenzählen. km in cm: 1000, 10, 10, also
+  $3 + 1 + 1 = 5$ Stellen: 2 km $=$ 200\,000 cm.}}
+\karte{K0023}{5}{Wo ist das Komma bei der Zahl 25?}{%
+  Unsichtbar hinter der letzten Ziffer: $25 = 25{,}0$.\newline
+  Von dort läuft es beim Umwandeln los.}
+\karte{K0024}{5}{Einheiten umwandeln: Das Komma springt über den Rand der Zahl --- was tun?}{%
+  Für jeden leeren Platz eine \textbf{0} ergänzen.\newline
+  2,5 km $=$ 2500 m \qquad 3 g $=$ 0,003 kg
+  \zusatz{Vor dem Komma steht immer etwas, mindestens eine 0.}}
+\karte{K0025}{5}{Welche Nullen in einer Zahl dürfen weg?}{%
+  Nullen ganz hinten hinter dem Komma: \ 2,500 $=$ 2,5\newline
+  ein Komma ganz am Ende: \ 2500, $=$ 2500\newline
+  Nullen ganz vorne: \ 0500 $=$ 500}
+\karte{K0026}{5}{Welche Nullen in einer Zahl dürfen \textbf{nie} weg?}{%
+  Nullen zwischen Ziffern und zwischen Komma und Ziffer --- sie halten Plätze frei.
+  \newline
+  3,020 $=$ 3,02, aber $\neq$ 3,2 \quad $0{,}05 \neq 0{,}5$ \quad $3020 \neq 320$}
+\karte{K0027}{5}{3 kg 20 g --- in g und in kg?}{%
+  3020 g $=$ 3,02 kg.\newline
+  Die Gramm haben drei Plätze, weil 1 kg $=$ 1000 g. 20 füllt nur zwei, also vorne eine
+  0: \ 3 kg \textbf{0}20 g.
+  \zusatz{Falsch wären 3,2 kg oder 0,320 g.}}
+\karte{K0028}{5}{Zeit: Umrechnungszahlen? Was ist anders?}{%
+  1 h $=$ 60 min, \ 1 min $=$ 60 s. Mit 60 statt 10, 100, 1000 --- \textbf{kein}
+  wanderndes Komma.\newline
+  90 min $=$ 60 min $+$ 30 min $=$ 1 h 30 min $=$ 1,5 h
+  \zusatz{0,5 h $=$ 30 min, \ 0,25 h $=$ 15 min. \ 1 h 30 min ist 1,5 h,
+  \emph{nicht} 1,30 h. \ 1 Tag $=$ 24 h.}}
+\merkblatt{Schriftlich plus und minus}
+\karte{K0029}{G}{Schriftlich rechnen: Die goldene Regel für die Kästchen?}{%
+  Je Kästchen \textbf{ein} Zeichen: eine Ziffer, das Komma oder ein Rechenzeichen.
+  \zusatz{Lieber eine Spalte frei lassen als zwei Zeichen in ein Kästchen quetschen.}}
+\karte{K0030}{G}{Schriftlich plus und minus: Wie schreibe ich die Zahlen untereinander?}{%
+  \textbf{Einer unter Einer}, rechtsbündig. Größere Zahl beim Minus oben.\newline
+  Gerechnet wird \textbf{von rechts}, Spalte für Spalte.}
+\karte{K0031}{G}{Schriftlich plus: Wohin kommt der Übertrag?}{%
+  Klein in die \textbf{nächste Spalte links}, in die Zeile \textbf{direkt über dem
+  Strich} --- dort, wo man als Nächstes rechnet.
+  \zusatz{Ganz links wird er unten zur neuen Ziffer: $6785 + 4648 = 11433$.}}
+\karte{K0032}{G}{Schriftlich plus: Kann der Übertrag größer als 1 sein?}{%
+  Ja, bei drei oder mehr Zahlen: $9 + 8 + 7 = 24$ --- 4 unten, \textbf{2} klein in die
+  nächste Spalte.}
+\karte{K0033}{G}{Schriftlich minus durch Ergänzen: Wie rechne ich eine Spalte?}{%
+  \textbf{Von unten nach oben} ergänzen: „8 plus wie viel ist 5?“\newline
+  Geht nicht, also bis 15: $8 + 7 = 15$. Die 7 kommt unter den Strich, die 1 wird
+  Übertrag.
+  \zusatz{Nichts wird durchgestrichen.}}
+\karte{K0034}{G}{Schriftlich minus: Wohin kommt der Übertrag, und was mache ich mit ihm?}{%
+  Wie beim Plus: klein in die nächste Spalte links, direkt über den Strich.\newline
+  Dort wird er zur \textbf{unteren} Ziffer gezählt: $3 + 1 = 4$, von 4 bis 10: 6.}
+\karte{K0035}{G}{Schriftlich minus: In der oberen Zahl steht eine 0. Was tun?}{%
+  Kein Sonderfall: \textbf{bis 10 ergänzen}.\newline
+  $6205 - 2738 = 3467$}
+\karte{K0036}{G}{Der häufigste Fehler beim schriftlichen Minus?}{%
+  \textbf{Umdrehen}: von oben nach unten zählen (von 5 bis 8 statt von 8 bis 15).
+  \newline Immer von unten nach oben.
+  \zusatz{Bei $6205 - 2738$ käme 4533 heraus. Die Probe merkt es.}}
+\karte{K0037}{G}{Wie mache ich die Probe beim schriftlichen Minus?}{%
+  Ergebnis \textbf{plus} untere Zahl $=$ obere Zahl.\newline
+  $3467 + 2738 = 6205$}
+\karte{K0038}{6}{Schriftlich plus und minus mit Kommazahlen --- worauf achten?}{%
+  \textbf{Komma unter Komma}, das Komma in ein eigenes Kästchen.\newline
+  Leere Stellen hinten mit 0 füllen: $12{,}5 + 3{,}75 \to 12{,}50 + 3{,}75 = 16{,}25$.
+  \newline Das Komma im Ergebnis in dieselbe Spalte.
+  \zusatz{Der Übertrag springt über die Kommaspalte zu den Einern. \
+  Ganze Zahl? Unsichtbares Komma: $7 - 2{,}36 = 7{,}00 - 2{,}36 = 4{,}64$.}}
+\karte{K0039}{G}{Was ist ein Überschlag?}{%
+  Vorher mit gerundeten Zahlen grob rechnen, mit „Ü“ davor:\newline
+  Ü $6800 + 4600 = 11400$. Das Ergebnis muss nah dran liegen.
+  \zusatz{Der Überschlag findet verrutschte Stellen, vergessene Nullen und ein falsches
+  Komma --- bei jeder Rechenart.}}
+\merkblatt{Schriftlich multiplizieren}
+\karte{K0040}{G}{Schriftlich mal: Wie schreibe ich die Aufgabe hin?}{%
+  In \textbf{eine Zeile}, der Malpunkt in ein eigenes Kästchen, darunter ein Strich.
+  \zusatz{Die längere Zahl nach vorn: $486 \cdot 35$ gibt zwei Zeilen,
+  $35 \cdot 486$ drei.}}
+\karte{K0041}{G}{Schriftlich mal: Mit welcher Ziffer fange ich an, und wohin kommt das Teilprodukt?}{%
+  Mit der \textbf{ersten} Ziffer des zweiten Faktors. Die letzte Ziffer des
+  Teilprodukts kommt \textbf{genau unter diese Ziffer}. Jede Zeile rückt eine Stelle
+  nach rechts.\newline
+  $486 \cdot 35$: \ 1458 unter der 3, \ 2430 unter der 5, \ zusammen 17010.}
+\karte{K0042}{G}{Schriftlich mal: Wohin kommen die Überträge?}{%
+  \textbf{Klein aufschreiben}, in eine eigene Zeile direkt über dem Teilprodukt, über
+  die nächste Spalte: $6 \cdot 3 = 18$, die 8 hin, die 1 klein darüber.
+  \zusatz{Merken erst, wenn es richtig flüssig läuft. Einmaleins unsicher? Am Rand
+  ausrechnen, nicht raten.}}
+\karte{K0043}{G}{Schriftlich mal: Im zweiten Faktor steht eine 0. Was tun?}{%
+  Eine \textbf{Zeile aus Nullen} hinschreiben. Dann rückt die nächste Zeile richtig.
+  \zusatz{$428 \cdot 305$: \ 1284, \ 000, \ 2140. Ohne Nullzeile rückt die 2140 eine
+  Stelle zu weit nach links.}}
+\karte{K0044}{6}{Schriftlich mal mit Kommazahlen --- wie?}{%
+  1.\ Kommas \textbf{weglassen} und rechnen.\newline
+  2.\ \textbf{Kommastellen} beider Faktoren zusammenzählen.\newline
+  3.\ Im Ergebnis so viele Stellen \textbf{von rechts} abzählen, Komma setzen.\newline
+  $3{,}24 \cdot 1{,}05$: \ $324 \cdot 105 = 34020$, \ $2 + 2 = 4$ Stellen:
+  $3{,}4020 = 3{,}402$
+  \zusatz{Nullen hinter dem Komma zählen mit. Die 0 am Ende erst \emph{nach} dem
+  Komma-Setzen streichen.}}
+\karte{K0045}{6}{Schriftlich mal: Muss Komma unter Komma stehen?}{%
+  \textbf{Nein.} Komma unter Komma gilt nur beim Plus und Minus.\newline
+  Beim Mal: Kommas weglassen, am Ende Stellen zählen.}
+\karte{K0046}{6}{Mal mit Kommazahlen: Die Ziffern reichen nicht für die Kommastellen. Was tun?}{%
+  Vorne mit \textbf{0} auffüllen.\newline
+  $0{,}3 \cdot 0{,}2$: \ $3 \cdot 2 = 6$, 2 Stellen: $0{,}06$}
+\karte{K0047}{6}{Mal mit Kommazahlen: Wie prüfe ich, ob das Komma stimmt?}{%
+  Mit dem Überschlag: $3{,}24 \cdot 1{,}05$, \ Ü $3 \cdot 1 = 3$.\newline
+  Also $3{,}402$ --- nicht $34{,}02$ und nicht $0{,}3402$.}
+\merkblatt{Schriftlich teilen}
+\karte{K0048}{5}{Wie heißen die Zahlen in $2736 : 6 = 456$?}{%
+  \textbf{Dividend} : \textbf{Divisor} $=$ \textbf{Quotient}
+  \zusatz{Der Divisor ist die Zahl, \emph{durch} die geteilt wird.}}
+\karte{K0049}{G}{Die vier Schritte beim schriftlichen Teilen?}{%
+  \textbf{teilen --- mal --- minus --- runter}\newline
+  und wieder von vorn, bis keine Ziffer mehr da ist.
+  \zusatz{Minuszeichen schreibt man nicht hin, der Strich genügt.}}
+\karte{K0050}{G}{Schriftlich teilen: Was schreibe ich vorher an den Rand?}{%
+  Die \textbf{Reihe des Divisors}, $1 \cdot$ bis $10 \cdot$, durch Addieren:
+  6, 12, 18, \ldots, 60.\newline
+  Dann nachsehen statt raten: die größte Zahl der Reihe, die hineinpasst. Ihre Zeile
+  gibt Ergebnisziffer und Produkt.}
+\karte{K0051}{G}{Schriftlich teilen: Warum die Reihe am Rand bis $10 \cdot$?}{%
+  Zur \textbf{Kontrolle}: $10 \cdot$ Divisor ist der Divisor mit einer 0
+  ($10 \cdot 6 = 60$).\newline
+  Stimmt die letzte Zeile nicht, steckt ein Fehler darin: von oben neu addieren.
+  \zusatz{Ein Fehler beim Addieren wandert in jede Zeile danach.}}
+\karte{K0052}{G}{Schriftlich teilen: Der Divisor passt nicht in die erste Ziffer. Was tun?}{%
+  Die nächste Ziffer dazunehmen: $2736 : 6$ \ $\to$ \ 6 passt nicht in 2, also 27.
+  \newline Das Ergebnis beginnt erst hier.
+  \zusatz{Mit Komma steht vor dem Komma mindestens eine 0: $6 : 8 = 0{,}75$.}}
+\karte{K0053}{G}{Schriftlich teilen: Woran merke ich, dass die Ergebnisziffer falsch ist?}{%
+  Der Rest muss \textbf{kleiner als der Divisor} sein --- sonst war die Ziffer zu klein:
+  eine Zeile tiefer.\newline
+  Der Rest ist \textbf{nie negativ} --- sonst war sie zu groß: eine Zeile höher.}
+\karte{K0054}{G}{Schriftlich teilen: Nach dem Herunterholen passt der Divisor nicht. Was tun?}{%
+  Eine \textbf{0 ins Ergebnis}, dann die nächste Ziffer herunter.\newline
+  $4236 : 6 = 706$, nicht 76.
+  \zusatz{Die Regel: Jede heruntergeholte Ziffer bringt genau eine Ziffer ins Ergebnis.
+  Der Überschlag merkt es auch: Ü $4200 : 6 = 700$.}}
+\karte{K0055}{6}{Schriftlich teilen: Keine Ziffer mehr da, aber ein Rest bleibt. Was tun?}{%
+  \textbf{Nullen anhängen}: $7 = 7{,}00$. Zuerst das Komma ins Ergebnis, dann weiter.
+  \newline $7 : 4 = 1{,}75$
+  \zusatz{So viele Nullen, bis der Rest 0 ist. Hört es nie auf ($1 : 3 = 0{,}333\ldots$),
+  nach zwei oder drei Stellen runden.}}
+\karte{K0056}{6}{Schriftlich teilen: Komma in der \textbf{ersten} Zahl, dem Dividenden?}{%
+  Geht es beim Herunterholen über das Komma: \textbf{zuerst das Komma} ins Ergebnis,
+  in ein eigenes Kästchen.\newline
+  $7{,}35 : 3 = 2{,}45$}
+\karte{K0057}{6}{Schriftlich teilen: Komma in der \textbf{zweiten} Zahl, dem Divisor?}{%
+  In \textbf{beiden} Zahlen das Komma gleich weit nach rechts schieben, bis der Divisor
+  keins mehr hat.\newline
+  $4{,}8 : 0{,}6 = 48 : 6 = 8$ \qquad $4{,}2 : 0{,}07 = 420 : 7 = 60$
+  \zusatz{Das Ergebnis ändert sich nicht, beide Zahlen werden gleich oft mal 10
+  genommen. Fehlt eine Stelle, eine 0 anhängen.}}
+\karte{K0058}{5}{Schriftlich teilen: Zweistelliger Divisor --- was ist anders?}{%
+  Nichts am Verfahren. Die Reihe hilft hier am meisten:\newline
+  $378 : 27$: \ 27, 54, 81, 108, \ldots \ $\to$ \ 14
+  \zusatz{Durch Addieren ist die Reihe schnell da, immer $+\,27$.}}
+\karte{K0059}{G}{Wie mache ich die Probe beim schriftlichen Teilen?}{%
+  Ergebnis \textbf{mal} Divisor $=$ erste Zahl.\newline
+  $456 \cdot 6 = 2736$ \qquad $1{,}75 \cdot 4 = 7$}
+
+% ---- basics/order-of-operations/flashcards-order-of-operations.de.tex
+\merkblatt{Reihenfolge beim Rechnen}
+\karte{K0060}{G}{Warum gibt es eine feste Reihenfolge beim Rechnen?}{%
+  Es ist eine \textbf{Abmachung}, damit alle dasselbe Ergebnis bekommen.
+  \zusatz{Ohne sie hätte $3 + 4 \cdot 5$ zwei Ergebnisse: 23 und 35.}}
+\karte{K0061}{G}{Reihenfolge beim Rechnen, ohne Potenzen?}{%
+  \textbf{Klammer vor Punkt vor Strich.}
+  \zusatz{Kurz: KlaPuStri.}}
+\karte{K0062}{G}{Was ist Punktrechnung, was Strichrechnung?}{%
+  Punkt: \ $\cdot$ \ und \ $:$ \ (mal und geteilt)\newline
+  Strich: \ $+$ \ und \ $-$ \ (plus und minus)
+  \zusatz{Die Zeichen verraten den Namen: Malpunkt und Doppelpunkt bestehen aus
+  Punkten, Plus und Minus aus Strichen.}}
+\karte{K0063}{G}{$3 + 4 \cdot 5 = \;?$}{%
+  $3 + 20 = \mathbf{23}$ \quad nicht 35
+  \zusatz{35 wäre $(3 + 4) \cdot 5$ --- dafür braucht es die Klammer.}}
+\karte{K0064}{G}{Reihenfolge beim Rechnen: Nur Punkt- oder nur Strichrechnungen --- was zuerst?}{%
+  \textbf{Von links nach rechts}, wie beim Lesen.}
+\karte{K0065}{G}{$12 : 4 \cdot 3 = \;?$}{%
+  $3 \cdot 3 = \mathbf{9}$ \quad nicht $12 : 12 = 1$}
+\karte{K0066}{G}{$20 - 8 + 2 = \;?$}{%
+  $12 + 2 = \mathbf{14}$ \quad nicht $20 - 10 = 10$
+  \zusatz{Das Minus gehört zur 8. Wer $8 + 2$ zuerst rechnet, zieht die 2 mit ab.}}
+\karte{K0067}{G}{Klammer in Klammer --- welche Klammer rechne ich zuerst?}{%
+  Die \textbf{innere}.\newline
+  $2 \cdot (10 - (3 + 4)) = 2 \cdot (10 - 7) = 2 \cdot 3 = 6$}
+\karte{K0068}{G}{Gilt in der Klammer auch Punkt vor Strich?}{%
+  Ja, in der Klammer gelten dieselben Regeln.\newline
+  $40 - (12 - 2 \cdot 3) = 40 - (12 - 6) = 40 - 6 = 34$}
+\karte{K0069}{G}{$5 \cdot 4 - 12 : 3$ --- darf ich beide Punktrechnungen in einem Schritt
+  rechnen?}{%
+  Ja. Das Minus trennt sie, sie stören sich nicht:\newline
+  $20 - 4 = 16$}
+\karte{K0070}{G}{Wie schreibe ich eine Rechnung mit mehreren Rechenschritten auf?}{%
+  \textbf{Je Zeile ein Schritt}, jede Zeile beginnt mit $=$.\newline
+  Was dran ist, unterstreichen; alles andere unverändert abschreiben.
+  \zusatz{So steht ein Fehler in genau der Zeile, in der er passiert ist, und lässt
+  sich finden.}}
+
+% ---- basics/place-value-decimals/flashcards-place-value.de.tex
+\merkblatt{Stellenwerte und Dezimalzahlen}
+\karte{K0078}{6}{Dezimalzahlen: Wie heißen die Stellen rund ums Komma, von links nach rechts?}{%
+  T, H, Z, E, \textbf{Komma}, z, h, t:\newline Tausender, Hunderter, Zehner, Einer, Zehntel, Hundertstel, Tausendstel}
+\karte{K0079}{6}{Stellenwerttafel: Was passiert mit dem Wert, wenn eine Ziffer einen Platz nach links rückt?}{%
+  Er wird \textbf{10-mal so groß}.\zusatz{Ein Platz nach rechts: ein Zehntel davon.}}
+\karte{K0080}{6}{Welchen Wert hat die 6 in $12{,}06$?}{%
+  6 \textbf{Hundertstel} $= 0{,}06$}
+\karte{K0081}{6}{Wie liest man die Dezimalzahl $3{,}25$?}{%
+  „drei Komma \textbf{zwei fünf}“\zusatz{Nicht „drei Komma fünfundzwanzig“: Hinter dem Komma steht jede Ziffer für sich.}}
+\karte{K0082}{6}{Dezimalzahlen: Warum ist $3{,}05$ nicht dasselbe wie $3{,}5$?}{%
+  Die 0 hält den Platz der Zehntel frei.\newline $3{,}05$: 5 Hundertstel. \ $3{,}5$: 5 Zehntel.}
+\karte{K0083}{6}{Dezimalzahlen: Welche Null darf man weglassen?}{%
+  Nullen \textbf{ganz hinten} nach dem Komma: $2{,}50 = 2{,}5$.\zusatz{Beim Runden bleibt sie stehen, sie zeigt die Genauigkeit.}}
+\karte{K0084}{6}{Wie vergleiche ich zwei Dezimalzahlen?}{%
+  \textbf{Komma unter Komma}, hinten mit Nullen auffüllen, von links Stelle für Stelle. Die erste verschiedene Ziffer entscheidet.}
+\karte{K0085}{6}{Dezimalzahlen: Was ist größer, $3{,}7$ oder $3{,}65$?}{%
+  $\mathbf{3{,}7}$, denn $3{,}70 > 3{,}65$.\zusatz{Mehr Ziffern heißt nach dem Komma nicht mehr wert.}}
+\karte{K0086}{5}{Runden: Woran sehe ich, ob ich auf- oder abrunde?}{%
+  An der Ziffer \textbf{rechts neben} der Rundungsstelle:\newline 0 bis 4 abrunden, 5 bis 9 aufrunden.}
+\karte{K0087}{6}{$3{,}746$ auf Hundertstel runden?}{%
+  $\mathbf{3{,}75}$, die 6 rundet auf.}
+\karte{K0088}{6}{$2{,}96$ auf Zehntel runden?}{%
+  $\mathbf{3{,}0}$\zusatz{Die 9 wird zu 10, das läuft in die Einer. Die 0 bleibt stehen.}}
+\karte{K0089}{6}{Dezimalzahl mal 10, 100, 1000: Wohin und wie weit rückt das Komma?}{%
+  Nach \textbf{rechts}, so viele Stellen, wie die Zahl Nullen hat.\newline $3{,}75 \cdot 100 = 375$}
+\karte{K0090}{6}{Dezimalzahl durch 10, 100, 1000: Wohin und wie weit rückt das Komma?}{%
+  Nach \textbf{links}, so viele Stellen, wie die Zahl Nullen hat.\newline $3{,}75 : 10 = 0{,}375$}
+\karte{K0091}{6}{Komma verschieben: Es fehlt ein Platz. Was tun?}{%
+  Mit \textbf{Nullen} auffüllen.\newline $0{,}6 \cdot 1000 = 600$ \qquad $5 : 1000 = 0{,}005$}
+\karte{K0092}{6}{Wo steht das Komma bei einer ganzen Zahl?}{%
+  Unsichtbar hinter der letzten Ziffer: $42 = 42{,}0$.}
+
+% ---- basics/divisibility/flashcards-divisibility.de.tex
+\merkblatt{Teilbarkeit, ggT und kgV}
+\karte{K0093}{6}{Was ist ein \textbf{Teiler} einer Zahl?}{%
+  Eine Zahl, durch die sie \textbf{ohne Rest} geht.\newline Teiler von 12: 1, 2, 3, 4, 6, 12}
+\karte{K0094}{6}{Was ist ein \textbf{Vielfaches} einer Zahl?}{%
+  Ein Ergebnis aus ihrer Malreihe.\newline Vielfache von 12: 12, 24, 36, \ldots}
+\karte{K0095}{G}{Teilbarkeit: Woran sehe ich, dass eine Zahl durch 2 geht?}{%
+  Die letzte Ziffer ist \textbf{gerade}: 0, 2, 4, 6 oder 8.}
+\karte{K0096}{G}{Teilbarkeit: Woran sehe ich, dass eine Zahl durch 5 geht?}{%
+  Die letzte Ziffer ist \textbf{0 oder 5}.}
+\karte{K0097}{G}{Teilbarkeit: Woran sehe ich, dass eine Zahl durch 10 geht?}{%
+  Die letzte Ziffer ist \textbf{0}.}
+\karte{K0098}{6}{Teilbarkeit: Woran sehe ich, dass eine Zahl durch 4 geht?}{%
+  Die letzten \textbf{zwei} Ziffern gehen durch 4.\newline 1316: $16 : 4 = 4$}
+\karte{K0099}{6}{Was ist die \textbf{Quersumme} einer Zahl?}{%
+  Die Summe aller Ziffern.\newline 471: $4 + 7 + 1 = 12$}
+\karte{K0100}{6}{Teilbarkeit: Woran sehe ich, dass eine Zahl durch 3 geht?}{%
+  Die \textbf{Quersumme} geht durch 3.\zusatz{Die letzte Ziffer sagt nichts: 13 geht nicht durch 3.}}
+\karte{K0101}{6}{Teilbarkeit: Woran sehe ich, dass eine Zahl durch 9 geht?}{%
+  Die \textbf{Quersumme} geht durch 9.\newline 2835: $2 + 8 + 3 + 5 = 18$\zusatz{Was durch 9 geht, geht auch durch 3.}}
+\karte{K0102}{6}{Was ist eine \textbf{Primzahl}?}{%
+  Eine Zahl mit \textbf{genau zwei} Teilern: 1 und sich selbst.\newline 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, \ldots}
+\karte{K0103}{6}{Primzahlen: Ist die 1 eine Primzahl?}{%
+  \textbf{Nein}, sie hat nur einen Teiler.\zusatz{Die 2 ist die einzige gerade Primzahl.}}
+\karte{K0104}{6}{Wie zerlege ich eine Zahl in Primfaktoren?}{%
+  Immer durch die \textbf{kleinste Primzahl} teilen, die aufgeht, bis eine Primzahl übrig ist.\newline $60 = 2 \cdot 2 \cdot 3 \cdot 5$}
+\karte{K0105}{6}{Wofür steht \textbf{ggT}, und wozu brauche ich ihn?}{%
+  \textbf{größter gemeinsamer Teiler}.\newline Zum \textbf{Kürzen} von Brüchen.}
+\karte{K0106}{6}{Wie finde ich den ggT von 24 und 36?}{%
+  Primfaktoren, die \textbf{beide} haben:\newline $24 = 2 \cdot 2 \cdot 2 \cdot 3$, \ $36 = 2 \cdot 2 \cdot 3 \cdot 3$\newline ggT $= 2 \cdot 2 \cdot 3 = \mathbf{12}$}
+\karte{K0107}{6}{Wofür steht \textbf{kgV}, und wozu brauche ich es?}{%
+  \textbf{kleinstes gemeinsames Vielfaches}.\newline Für den \textbf{Hauptnenner} beim Plus und Minus von Brüchen.}
+\karte{K0108}{6}{Wie finde ich das kgV von 12 und 18?}{%
+  Vielfache der \textbf{größeren} Zahl durchgehen, bis die kleinere aufgeht:\newline 18 nein, \textbf{36} ja.}
+
+% ---- basics/fractions/flashcards-fractions.de.tex
+\merkblatt{Brüche}
+\karte{K0109}{6}{Bruch: Was sagen Zähler und Nenner?}{%
+  \textbf{Nenner}: in wie viele gleiche Teile das Ganze geteilt ist.\newline \textbf{Zähler}: wie viele Teile ich nehme.\zusatz{Zaunkönig über Nest: Zähler oben, Nenner unten.}}
+\karte{K0110}{6}{Bruch: Was bedeutet \textbf{Erweitern}?}{%
+  Zähler und Nenner mit \textbf{derselben} Zahl malnehmen.\newline $\dfrac{2}{3} = \dfrac{8}{12}$\zusatz{Der Wert bleibt gleich.}}
+\karte{K0111}{6}{Bruch: Was bedeutet \textbf{Kürzen}?}{%
+  Zähler und Nenner durch \textbf{dieselbe} Zahl teilen.\newline $\dfrac{18}{24} = \dfrac{3}{4}$\zusatz{Mit dem ggT geht es in einem Schritt.}}
+\karte{K0112}{6}{Bruch kürzen: Darf ich in $\dfrac{2 + 5}{2}$ die 2 wegkürzen?}{%
+  \textbf{Nein.} Kürzen geht nur bei Mal: $\dfrac{2 + 5}{2} = \dfrac{7}{2}$.\zusatz{Bei $\dfrac{2 \cdot 5}{2} = 5$ darf die 2 weg, sie ist Faktor.}}
+\karte{K0113}{6}{Was ist eine \textbf{gemischte Zahl}?}{%
+  Ganze und ein Bruch: $2\dfrac{3}{4} = 2 + \dfrac{3}{4}$}
+\karte{K0114}{6}{Wie wird aus einer gemischten Zahl ein Bruch?}{%
+  \textbf{Ganze mal Nenner, plus Zähler}; der Nenner bleibt.\newline $2\dfrac{3}{4} = \dfrac{2 \cdot 4 + 3}{4} = \dfrac{11}{4}$}
+\karte{K0115}{6}{Wie wird aus einem Bruch wie $\dfrac{17}{5}$ eine gemischte Zahl?}{%
+  Zähler durch Nenner; der Rest wird der neue Zähler.\newline $17 : 5 = 3$ Rest $2$, also $3\dfrac{2}{5}$}
+\karte{K0116}{6}{Wie vergleiche ich zwei Brüche?}{%
+  Auf \textbf{denselben Nenner} bringen, dann die Zähler vergleichen.\newline $\dfrac{3}{4} = \dfrac{9}{12} < \dfrac{10}{12} = \dfrac{5}{6}$}
+\karte{K0117}{6}{Was ist der \textbf{Hauptnenner} zweier Brüche?}{%
+  Das \textbf{kgV} der Nenner.\newline $\dfrac{1}{4}$ und $\dfrac{1}{6}$: Hauptnenner 12}
+\karte{K0118}{6}{Brüche plus und minus mit \textbf{gleichem} Nenner?}{%
+  Zähler rechnen, \textbf{Nenner bleibt}.\newline $\dfrac{2}{7} + \dfrac{3}{7} = \dfrac{5}{7}$}
+\karte{K0119}{6}{Brüche plus und minus mit \textbf{verschiedenen} Nennern?}{%
+  Erst auf den \textbf{Hauptnenner} erweitern, dann Zähler rechnen.\newline $\dfrac{1}{4} + \dfrac{1}{6} = \dfrac{3}{12} + \dfrac{2}{12} = \dfrac{5}{12}$}
+\karte{K0120}{6}{Brüche: $\dfrac{1}{2} + \dfrac{1}{3} = \;?$}{%
+  $\dfrac{3}{6} + \dfrac{2}{6} = \mathbf{\dfrac{5}{6}}$ \quad nicht $\dfrac{2}{5}$\zusatz{Nenner werden nie zusammengezählt.}}
+\karte{K0121}{6}{Wie nehme ich zwei Brüche mal?}{%
+  \textbf{Zähler mal Zähler, Nenner mal Nenner.}\newline $\dfrac{2}{3} \cdot \dfrac{3}{4} = \dfrac{6}{12} = \dfrac{1}{2}$\zusatz{Kein Hauptnenner nötig. Vorher kürzen spart Arbeit.}}
+\karte{K0122}{6}{Ganze Zahl mal Bruch: $3 \cdot \dfrac{1}{5} = \;?$}{%
+  $\mathbf{\dfrac{3}{5}}$ \quad nicht $\dfrac{3}{15}$\zusatz{Die 3 ist $\dfrac{3}{1}$, sie geht nur in den Zähler.}}
+\karte{K0123}{6}{Bruch: Was ist der \textbf{Kehrwert}?}{%
+  Zähler und Nenner getauscht.\newline Kehrwert von $\dfrac{2}{5}$ ist $\dfrac{5}{2}$, von $4$ ist $\dfrac{1}{4}$.}
+\karte{K0124}{6}{Wie teile ich durch einen Bruch?}{%
+  \textbf{Mal dem Kehrwert.}\newline $\dfrac{3}{4} : \dfrac{2}{5} = \dfrac{3}{4} \cdot \dfrac{5}{2} = \dfrac{15}{8} = 1\dfrac{7}{8}$}
+\karte{K0125}{6}{Wie teile ich einen Bruch durch eine ganze Zahl?}{%
+  Die Zahl als Kehrwert malnehmen.\newline $\dfrac{2}{3} : 4 = \dfrac{2}{3} \cdot \dfrac{1}{4} = \dfrac{1}{6}$}
+\karte{K0126}{6}{Gemischte Zahlen plus und minus --- wie?}{%
+  \textbf{Ganze und Brüche getrennt} rechnen.\newline $2\dfrac{1}{2} + 1\dfrac{1}{3} = 3\dfrac{5}{6}$\zusatz{Reicht der Bruch beim Minus nicht, erst in einen Bruch umwandeln.}}
+\karte{K0127}{6}{Gemischte Zahlen mal und geteilt --- wie?}{%
+  Erst in einen \textbf{Bruch umwandeln}.\newline $1\dfrac{1}{2} \cdot \dfrac{2}{3} = \dfrac{3}{2} \cdot \dfrac{2}{3} = 1$}
+\karte{K0128}{6}{Brüche: Bei welchen Rechenarten brauche ich einen Hauptnenner?}{%
+  Nur bei \textbf{Plus und Minus}. Bei Mal und Geteilt nicht.}
+
+% ---- basics/fraction-decimal/flashcards-fraction-decimal.de.tex
+\merkblatt{Bruch und Dezimalzahl}
+\karte{K0129}{6}{Dezimalzahl in Bruch: Woher kommt der Nenner?}{%
+  Aus der Zahl der \textbf{Stellen nach dem Komma}:\newline 1 Stelle: 10, \ 2 Stellen: 100, \ 3 Stellen: 1000.}
+\karte{K0130}{6}{$0{,}35$ als gekürzter Bruch?}{%
+  $\dfrac{35}{100} = \mathbf{\dfrac{7}{20}}$}
+\karte{K0131}{6}{$2{,}5$ als gemischte Zahl?}{%
+  $2\dfrac{5}{10} = \mathbf{2\dfrac{1}{2}}$}
+\karte{K0132}{6}{Bruch in Dezimalzahl: Welche zwei Wege gibt es?}{%
+  1. \textbf{Erweitern} auf 10, 100 oder 1000.\newline 2. \textbf{Teilen}: Zähler durch Nenner.}
+\karte{K0133}{6}{Was bedeutet der Bruchstrich als Rechenzeichen?}{%
+  \textbf{Geteilt durch}: $\dfrac{3}{8} = 3 : 8$}
+\karte{K0134}{6}{$\dfrac{3}{4}$ als Dezimalzahl, durch Erweitern?}{%
+  $\dfrac{75}{100} = \mathbf{0{,}75}$}
+\karte{K0135}{6}{$\dfrac{3}{8}$ als Dezimalzahl, durch Teilen?}{%
+  $3{,}000 : 8 = \mathbf{0{,}375}$}
+\karte{K0136}{G}{Dezimalzahl von $\dfrac{1}{2}$, $\dfrac{1}{4}$, $\dfrac{3}{4}$?}{%
+  $0{,}5$, \ $0{,}25$, \ $0{,}75$}
+\karte{K0137}{6}{Dezimalzahl von $\dfrac{1}{5}$, $\dfrac{2}{5}$, $\dfrac{1}{10}$?}{%
+  $0{,}2$, \ $0{,}4$, \ $0{,}1$}
+\karte{K0138}{G}{Dezimalzahl von $\dfrac{1}{8}$?}{%
+  $0{,}125$}
+\karte{K0139}{6}{Dezimalzahl von $\dfrac{1}{3}$ und $\dfrac{2}{3}$?}{%
+  $0{,}\overline{3}$ und $0{,}\overline{6}$\zusatz{Gerundet: 0,33 und 0,67.}}
+\karte{K0140}{6}{Was ist eine \textbf{periodische} Dezimalzahl?}{%
+  Eine, deren Ziffern sich endlos wiederholen.\newline $0{,}333\ldots = 0{,}\overline{3}$\zusatz{Der Strich steht über dem, was sich wiederholt.}}
+\karte{K0141}{6}{Wie vergleiche ich einen Bruch mit einer Dezimalzahl?}{%
+  Beide \textbf{gleich schreiben}, am einfachsten als Dezimalzahl.\newline $\dfrac{3}{5} = 0{,}60 > 0{,}58$}
+
+% ---- basics/units-engineering-method/flashcards-engineering-method.de.tex
+\merkblatt{Einheiten umwandeln: Ingenieurmethode}
+\karte{K0142}{6*}{Wie heißt die 1 in Bezug auf die Multiplikation?}{%
+  \textbf{Neutrales Element} der Multiplikation: Sie ändert beim Malnehmen nichts.\newline $1 \cdot 7 = 7$}
+\karte{K0143}{6*}{Wie heißt die 0 in Bezug auf die Addition?}{%
+  \textbf{Neutrales Element} der Addition: Sie ändert beim Plus nichts.\newline $0 + 7 = 7$}
+\karte{K0144}{6*}{Ingenieurmethode: Was ist eine \textbf{verkleidete 1}?}{%
+  Ein Bruch mit \textbf{gleich viel oben und unten}.\newline $\dfrac{1000\e{g}}{1\e{kg}} = 1$\zusatz{1000 g und 1 kg sind genau gleich schwer.}}
+\karte{K0145}{6*}{Ingenieurmethode: Warum ändert sich der Wert beim Umrechnen nicht?}{%
+  Weil ich nur \textbf{mit 1 malnehme}.\zusatz{Die Zahl sieht anders aus, die Menge bleibt dieselbe.}}
+\karte{K0146}{6*}{Ingenieurmethode: Welche drei Schritte?}{%
+  1.\ Zahl mit Einheit hinschreiben.\newline 2.\ Mit der passenden 1 malnehmen.\newline 3.\ Alte Einheit wegkürzen und rechnen.}
+\karte{K0147}{6*}{Ingenieurmethode: Wohin kommt die alte Einheit, wohin die neue?}{%
+  Die \textbf{alte nach unten}, die \textbf{neue nach oben}.\zusatz{Dann steht die alte einmal oben und einmal unten und fällt weg.}}
+\karte{K0148}{6*}{Ingenieurmethode: Woran merke ich, dass der Bruch falsch herum steht?}{%
+  Die alte Einheit lässt sich \textbf{nicht wegkürzen}, sie steht zweimal oben.\newline Dann den Bruch umdrehen.}
+\karte{K0149}{6*}{Ingenieurmethode: 2,5 t in kg?}{%
+  $2{,}5\weg{t} \cdot \dfrac{1000\e{kg}}{1\weg{t}} = \mathbf{2500\e{kg}}$}
+\karte{K0150}{6*}{Ingenieurmethode: 750 g in kg?}{%
+  $750\weg{g} \cdot \dfrac{1\e{kg}}{1000\weg{g}} = \mathbf{0{,}75\e{kg}}$}
+\karte{K0151}{6*}{Ingenieurmethode: 90 min in h?}{%
+  $90\weg{min} \cdot \dfrac{1\e{h}}{60\weg{min}} = \mathbf{1{,}5\e{h}}$}
+\karte{K0152}{6*}{Ingenieurmethode: 3 km in cm, über zwei Stufen?}{%
+  $3\weg{km} \cdot \dfrac{1000\weg{m}}{1\weg{km}} \cdot \dfrac{100\e{cm}}{1\weg{m}} = \mathbf{300\,000\e{cm}}$\zusatz{Für jede Stufe eine eigene 1.}}
+\karte{K0153}{6*}{Ingenieurmethode: Welche 1 steckt in Prozent?}{%
+  $1 = \mathbf{100\,\%}$\zusatz{Als Bruch auch $\dfrac{100\,\%}{1}$ oder $\dfrac{1}{100\,\%}$.}}
+\karte{K0154}{6*}{Ingenieurmethode: $\dfrac{3}{4}$ in Prozent?}{%
+  $\dfrac{3}{4} \cdot 100\,\% = \mathbf{75\,\%}$}
+\karte{K0155}{6*}{Ingenieurmethode: 40\,\% als Dezimalzahl?}{%
+  $40\,\streich{\%} \cdot \dfrac{1}{100\,\streich{\%}} = \mathbf{0{,}4}$}
+
+% ---- basics/area-volume/flashcards-area-volume.de.tex
+\merkblatt{Fläche und Volumen}
+\karte{K0156}{G}{Was ist der \textbf{Umfang} einer Figur?}{%
+  Die Länge des \textbf{Weges einmal außen herum}.}
+\karte{K0157}{5}{Rechteck: Wie berechne ich den Umfang?}{%
+  $2 \cdot$ Länge $+\ 2 \cdot$ Breite\newline 8 cm und 5 cm: $16 + 10 = 26$ cm}
+\karte{K0158}{5}{Rechteck: Wie berechne ich die Fläche?}{%
+  \textbf{Länge mal Breite}\newline $8\text{ cm} \cdot 5\text{ cm} = 40\text{ cm}^2$\zusatz{Vorher beide Seiten in dieselbe Einheit bringen.}}
+\karte{K0159}{5}{Rechteck: Woran erkenne ich an der Einheit, ob Umfang oder Fläche gemeint ist?}{%
+  Umfang: \textbf{cm}, eine Länge.\newline Fläche: \textbf{cm²}, kleine Quadrate.}
+\karte{K0160}{5}{Flächeneinheiten von groß nach klein?}{%
+  km², ha, a, m², dm², cm², mm²}
+\karte{K0161}{5}{Flächeneinheiten: Wie groß ist die Umrechnungszahl?}{%
+  Von Stufe zu Stufe immer \textbf{100}; das Komma rückt um \textbf{2 Stellen}.\newline $3\text{ m}^2 = 300\text{ dm}^2$\zusatz{1 dm² ist ein Quadrat aus 10 mal 10 Quadraten von 1 cm².}}
+\karte{K0162}{5}{Was bedeuten die Flächeneinheiten a und ha?}{%
+  a: \textbf{Ar}, $1\text{ a} = 100\text{ m}^2$\newline ha: \textbf{Hektar}, $1\text{ ha} = 100\text{ a}$}
+\karte{K0163}{5}{Was ist das \textbf{Volumen} eines Körpers?}{%
+  Wie viel \textbf{hineinpasst}.}
+\karte{K0164}{5}{Quader: Wie berechne ich das Volumen?}{%
+  \textbf{Länge mal Breite mal Höhe}\newline $5 \cdot 4 \cdot 3 = 60\text{ cm}^3$}
+\karte{K0165}{5}{Quader: Wie berechne ich die Oberfläche?}{%
+  Alle 6 Flächen; je 2 sind gleich.\newline $2 \cdot (5 \cdot 4 + 5 \cdot 3 + 4 \cdot 3) = 94\text{ cm}^2$}
+\karte{K0166}{5}{Würfel mit Kante 4 cm: Volumen und Oberfläche?}{%
+  Volumen: $4 \cdot 4 \cdot 4 = 64\text{ cm}^3$\newline Oberfläche: $6 \cdot 16 = 96\text{ cm}^2$}
+\karte{K0167}{5}{Volumeneinheiten von groß nach klein?}{%
+  m³, dm³, cm³, mm³}
+\karte{K0168}{5}{Volumeneinheiten: Wie groß ist die Umrechnungszahl?}{%
+  Von Stufe zu Stufe immer \textbf{1000}; das Komma rückt um \textbf{3 Stellen}.\newline $2\text{ m}^3 = 2000\text{ dm}^3$}
+\karte{K0169}{5}{Volumen: Wie viel ist 1 Liter in dm³?}{%
+  $1\text{ l} = \mathbf{1\text{ dm}^3}$\zusatz{$1\text{ ml} = 1\text{ cm}^3$, \ $1\text{ m}^3 = 1000$ l.}}
+
+% ---- basics/word-problems/flashcards-word-problems.de.tex
+\merkblatt{Sachaufgaben}
+\karte{K0170}{G}{Sachaufgabe: Welche fünf Schritte gehe ich durch?}{%
+  1.\ Frage finden \ 2.\ Angaben herausschreiben \ 3.\ Rechnung aufstellen \ 4.\ Rechnen und prüfen \ 5.\ Antwortsatz}
+\karte{K0171}{G}{Sachaufgabe: Womit fange ich an?}{%
+  Mit der \textbf{Frage}: Was soll herauskommen? Unterstreichen.}
+\karte{K0172}{G}{Sachaufgabe: Muss ich jede Zahl aus dem Text benutzen?}{%
+  \textbf{Nein.} Manche Angaben sind überflüssig.\zusatz{Das Alter hilft beim Einkaufen selten.}}
+\karte{K0173}{G}{Sachaufgabe: Was tue ich bei verschiedenen Einheiten?}{%
+  Vor dem Rechnen in \textbf{dieselbe Einheit} umwandeln.\newline 1,5 m und 40 cm: 150 cm und 40 cm}
+\karte{K0174}{G}{Sachaufgabe: Wie prüfe ich, ob mein Ergebnis stimmen kann?}{%
+  Mit dem \textbf{Überschlag}: grob rechnen und vergleichen.}
+\karte{K0175}{G}{Was gehört in einen Antwortsatz?}{%
+  Ein \textbf{ganzer Satz}, der die Frage beantwortet, mit \textbf{Einheit}.\zusatz{Der Verein bekommt 50 € zurück.}}
+\karte{K0176}{G}{Sachaufgabe: Welche Wörter deuten auf Plus hin?}{%
+  zusammen, insgesamt, dazu, mehr als, die Summe}
+\karte{K0177}{G}{Sachaufgabe: Welche Wörter deuten auf Minus hin?}{%
+  übrig, weniger als, Unterschied, wie viel fehlt, zurück}
+\karte{K0178}{G}{Sachaufgabe: Welche Wörter deuten auf Mal hin?}{%
+  je, jeder, pro, das Dreifache, mal so viele}
+\karte{K0179}{G}{Sachaufgabe: Welche Wörter deuten auf Geteilt hin?}{%
+  verteilen, aufteilen, gleich viele, die Hälfte, ein Drittel}
+\karte{K0180}{G}{Sachaufgabe: Was mache ich mit einem Rest beim Teilen?}{%
+  Überlegen, was er \textbf{bedeutet}.\newline 58 Kinder, 9 je Bus: 6 Rest 4, also \textbf{7 Busse}.}
+\karte{K0181}{G}{Sachaufgabe mit Uhrzeit: 7:45 Uhr plus 1 h 25 min?}{%
+  \textbf{9:10 Uhr}\zusatz{Erst bis zur vollen Stunde: 7:45 plus 15 min ist 8:00, dann noch 1 h 10 min.}}
+
+% ---- basics/charts-mean/flashcards-charts.de.tex
+\merkblatt{Diagramme und Mittelwert}
+\karte{K0182}{G}{Diagramm: Worauf schaue ich zuerst?}{%
+  \textbf{Überschrift, Achsen, Skala}: Worum geht es, was steht an den Achsen, wie viel ist ein Kästchen wert?}
+\karte{K0183}{G}{Diagramm: Was ist die \textbf{Skala}?}{%
+  Die Einteilung der Achse.\zusatz{Sie geht nicht immer in 1er-Schritten, oft in 5er- oder 10er-Schritten.}}
+\karte{K0184}{G}{Was zeigt ein \textbf{Säulendiagramm}?}{%
+  Werte als senkrechte Säulen, gut zum \textbf{Vergleichen}.}
+\karte{K0185}{G}{Was ist ein \textbf{Balkendiagramm}?}{%
+  Wie ein Säulendiagramm, nur \textbf{liegend}.\zusatz{Praktisch bei langen Namen.}}
+\karte{K0186}{G}{Wofür nimmt man ein \textbf{Liniendiagramm}?}{%
+  Um zu zeigen, wie sich etwas \textbf{mit der Zeit} ändert, zum Beispiel die Temperatur.}
+\karte{K0187}{6}{Was ist der \textbf{Mittelwert}?}{%
+  Der Wert, den alle hätten, wenn man die Summe \textbf{gleichmäßig verteilt}.}
+\karte{K0188}{6}{Wie berechne ich den Mittelwert?}{%
+  Alle Werte \textbf{zusammenzählen}, durch ihre \textbf{Anzahl} teilen.\newline $(4 + 7 + 6 + 3) : 4 = 5$}
+\karte{K0189}{6}{Mittelwert: Wo muss er liegen?}{%
+  Zwischen dem \textbf{kleinsten und größten} Wert.\zusatz{Er muss selbst keiner der Werte sein.}}
+\karte{K0190}{6}{Mittelwert von 12, 8, 15, 10, 5?}{%
+  $50 : 5 = \mathbf{10}$}
+
+% ---- basics/percent-basics/flashcards-percent-basics.de.tex
+\merkblatt{Einfache Prozente}
+\karte{K0191}{6}{Was heißt \textbf{Prozent}?}{%
+  \textbf{„Von Hundert“.}\newline $1\,\% = \dfrac{1}{100} = 0{,}01$}
+\karte{K0192}{6}{Prozent: Wie viel sind 100\,\%?}{%
+  \textbf{Das Ganze}, also $1$.}
+\karte{K0193}{6}{Was ist ein \textbf{Prozentstreifen}?}{%
+  Ein Streifen für das Ganze: oben die Prozente von 0 bis 100, unten die Menge.\zusatz{Bei 80 € steht unter 25\,\% die 20 und unter 75\,\% die 60.}}
+\karte{K0194}{6}{Prozent als Bruch: 50\,\%, 25\,\%, 75\,\%?}{%
+  $\dfrac{1}{2}$, \ $\dfrac{1}{4}$, \ $\dfrac{3}{4}$}
+\karte{K0195}{6}{Prozent als Bruch: 20\,\%, 10\,\%, 1\,\%?}{%
+  $\dfrac{1}{5}$, \ $\dfrac{1}{10}$, \ $\dfrac{1}{100}$}
+\karte{K0196}{6}{Prozent als Dezimalzahl: 75\,\%, 20\,\%, 1\,\%?}{%
+  $0{,}75$, \ $0{,}2$, \ $0{,}01$}
+\karte{K0197}{6}{Wie rechne ich Prozent von einer Zahl aus?}{%
+  Erst \textbf{in den Bruch}, dann rechnen.\newline 25\,\% von 80: $80 : 4 = 20$}
+\karte{K0198}{6}{Prozent: 50\,\% von 18?}{%
+  Die Hälfte: $18 : 2 = \mathbf{9}$}
+\karte{K0199}{6}{Prozent: 10\,\% von 70?}{%
+  Ein Zehntel: $70 : 10 = \mathbf{7}$}
+\karte{K0200}{6}{Prozent: 75\,\% von 40?}{%
+  Ein Viertel ist 10, drei Viertel sind $3 \cdot 10 = \mathbf{30}$.}
+\karte{K0201}{6}{Prozent: 6 von 24 sind wie viel Prozent?}{%
+  $\dfrac{6}{24} = \dfrac{1}{4} = \mathbf{25\,\%}$}
+\karte{K0202}{6}{Prozent: 3 von 5 sind wie viel Prozent?}{%
+  $\dfrac{3}{5} = \dfrac{60}{100} = \mathbf{60\,\%}$\zusatz{Auf den Nenner 100 erweitern.}}
+\karte{K0203}{6}{Prozent: Sind 25\,\% immer gleich viel?}{%
+  \textbf{Nein.} 25\,\% von 8 € sind 2 €, von 80 € sind es 20 €.\zusatz{Immer schauen, wovon die Prozente sind.}}
+
+% ---- basics/ratios/flashcards-ratios.de.tex
+\merkblatt{Verhältnisse und Maßstab}
+\karte{K0204}{6}{Was bedeutet das \textbf{Verhältnis} $2 : 3$?}{%
+  Auf \textbf{2 Teile} vom einen kommen \textbf{3 Teile} vom anderen.\zusatz{Gelesen: „zwei zu drei“.}}
+\karte{K0205}{6}{Verhältnis $2 : 3$: Wie viele Teile sind es zusammen?}{%
+  $2 + 3 = \mathbf{5}$ Teile}
+\karte{K0206}{6}{Verhältnis $2 : 3$: Welcher Anteil vom Ganzen ist die erste Sorte?}{%
+  $\mathbf{\dfrac{2}{5}}$ \quad nicht $\dfrac{2}{3}$\zusatz{Der Nenner ist die Zahl aller Teile.}}
+\karte{K0207}{6}{Wie kürze ich ein Verhältnis?}{%
+  \textbf{Beide Zahlen} durch dieselbe Zahl, wie beim Bruch.\newline $6 : 9 = 2 : 3$}
+\karte{K0208}{6}{Ist das Verhältnis $2 : 3$ dasselbe wie $3 : 2$?}{%
+  \textbf{Nein.} Die erste Zahl gehört zum ersten Wort.}
+\karte{K0209}{6}{Verhältnis: Wie teile ich eine Menge auf?}{%
+  1.\ Alle Teile zählen.\newline 2.\ Menge durch die Teile: ein Teil.\newline 3.\ Mit den Zahlen des Verhältnisses malnehmen.}
+\karte{K0210}{6}{Verhältnis: 20 Bonbons im Verhältnis $2 : 3$ teilen?}{%
+  5 Teile, ein Teil ist 4: \ \textbf{8 und 12}\zusatz{Probe: $8 + 12 = 20$.}}
+\karte{K0211}{6}{Verhältnis beim Mischen: Sirup zu Wasser $1 : 4$, wie viel Wasser zu 2 Bechern Sirup?}{%
+  $1 : 4 = 2 : 8$, also \textbf{8 Becher}.}
+\karte{K0212}{5}{Was bedeutet der \textbf{Maßstab} $1 : 100$?}{%
+  1 cm auf dem Plan sind \textbf{100 cm} in Wirklichkeit, also 1 m.}
+\karte{K0213}{5}{Maßstab $1 : 100$: Auf dem Plan 3 cm. Wie lang in Wirklichkeit?}{%
+  $3 \cdot 100\text{ cm} = 300\text{ cm} = \mathbf{3\text{ m}}$}
+\karte{K0214}{5}{Maßstab $1 : 100$: In Wirklichkeit 5 m. Wie lang auf dem Plan?}{%
+  $500\text{ cm} : 100 = \mathbf{5\text{ cm}}$}
+\karte{K0215}{5}{Maßstab $1 : 25\,000$: Auf der Karte 4 cm. Wie weit in Wirklichkeit?}{%
+  $100\,000\text{ cm} = 1000\text{ m} = \mathbf{1\text{ km}}$}
+
+% ---- basics/learning/flashcards-learning.de.tex
+\merkblatt{Wie Lernen funktioniert}
+\karte{K0216}{5*}{Lernen: Was bringt mehr — nochmal \textbf{durchlesen} oder mich
+\textbf{abfragen}?}{%
+  \textbf{Abfragen.} Durchlesen fühlt sich gut an, weil alles bekannt aussieht — hängen
+  bleibt davon wenig.}
+\karte{K0217}{5*}{Lernblätter: Warum steht die Lösung \textbf{hinter dem Knick}?}{%
+  Damit du \textbf{erst selbst} versuchst und dann nachsiehst. Das Erinnern ist das
+  eigentliche Lernen.}
+\karte{K0218}{5*}{Lernkarten: Ich wusste eine Karte nicht. Ist das schlimm?}{%
+  \textbf{Nein} — wenn du danach nachsiehst. Gerade das mühsame Suchen im Kopf macht das
+  Wissen fest.}
+\karte{K0219}{5*}{Klassenarbeit: Abends vorher \textbf{alles auf einmal} pauken — gut?}{%
+  Hilft für den nächsten Tag, dann ist es weg. Besser \textbf{kurz und oft}, über viele
+  Tage verteilt.}
+\karte{K0220}{5*}{Lernen: \textbf{Wann} wiederhole ich etwas Neues?}{%
+  Mit \textbf{wachsenden Abständen}: morgen, in ein paar Tagen, in einer Woche, in einem
+  Monat.\zusatz{Ein bisschen vergessen ist gut: Das Wiederfinden macht es stärker.}}
+\karte{K0221}{5*}{Lernkarten: Eine Karte zweimal gewusst. Weg damit?}{%
+  \textbf{Nicht wegwerfen}, nur seltener abfragen — im Lernkasten ein Fach weiter.}
+\karte{K0222}{5*}{Übungsblätter: Warum sind die Aufgaben \textbf{gemischt}?}{%
+  In der Arbeit musst du \textbf{erkennen}, welche Art Aufgabe es ist. Das übt man nur
+  gemischt, nicht zehnmal dieselbe hintereinander.}
+\karte{K0223}{5*}{Lernen: Ich habe die Lösung gelesen und verstanden. \textbf{Kann} ich es
+jetzt?}{%
+  \textbf{Vielleicht nicht.} Verstehen ist nicht Können. Probe: die Aufgabe ohne Vorlage
+  selbst rechnen.}
+\karte{K0224}{5*}{Neuer Stoff: Warum soll ich \textbf{probieren}, bevor es erklärt wird?}{%
+  Wer vorher selbst gegrübelt hat, versteht und \textbf{behält} die Erklärung besser —
+  auch wenn der Versuch falsch war.}
+\karte{K0225}{5*}{Lernen: Wie merke ich mir Neues \textbf{besser}?}{%
+  Mit etwas verbinden, das ich schon kenne; \textbf{in eigenen Worten} erklären; ein Bild
+  oder Beispiel dazu finden.}
+\karte{K0226}{5*}{Nach der Stunde: Welche \textbf{drei Fragen} stelle ich mir?}{%
+  Was lief gut? Was lief nicht? Was übe ich als Nächstes?}
+\karte{K0227}{5*}{Lernen: Bin ich ein „visueller“ oder „auditiver“ \textbf{Lerntyp}?}{%
+  Lerntypen sind \textbf{nicht belegt}. Wie man etwas am besten lernt, hängt vom
+  \textbf{Stoff} ab, nicht von dir: Geometrie zeichnet man, Wörter sagt man.}
+\karte{K0228}{5*}{Mathe: Ist man dafür \textbf{begabt} — oder eben nicht?}{%
+  Können ist \textbf{nicht fest}. Anstrengung beim Lernen verändert das Gehirn. Fehler
+  zeigen, wo es weitergeht.}
+\karte{K0229}{5*}{Lernen fühlt sich \textbf{schwer} an. Mache ich etwas falsch?}{%
+  Meist das Gegenteil: Was \textbf{leicht} geht, ist schnell vergessen. Mühe ist ein
+  Zeichen, dass gelernt wird.}
+
+\end{document}

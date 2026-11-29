@@ -1,0 +1,68 @@
+#+title: Tempo
+#+author: Axel Ramge
+
+Notiz an mich selbst, kein Material für die Schülerin. Das Problem ist nicht, dass sie zu
+langsam ist, sondern dass ich mir für eine Stunde zu viel vornehme und dann beschleunige,
+statt zu kürzen.
+
+* Der Befund
+
+Am 22.09. sind wir auf dem Blatt nicht bis zum schriftlichen Dividieren gekommen, die
+Zeit lief weg. Beim Nachlesen stellt sich heraus: das war der *geplante* Verzicht. Im
+Curriculum (nicht öffentlich) steht für Stunde 1 „höchstens die
+Hälfte, besser ein Drittel der Stunde", und direkt darunter: „Wenn es eng wird, fallen
+die Tricks für mehrstellige Divisoren zuerst weg." Begründet ist das auch schon —
+mehrstellige schriftliche Division braucht sie im hilfsmittelfreien Teil selten.
+
+Der Plan hat also funktioniert. Er lag nur im falschen Dokument: in einer Datei auf dem
+Rechner statt auf dem Blatt, das auf dem Tisch liegt. Deshalb steht die Priorität
+seitdem auf dem Blatt selbst — =\zeitplan= und =\sollbruchstelle= in
+[[file:../../lib/arbeitsblatt.tex][lib/arbeitsblatt.tex]].
+
+* Woran ich merke, dass es zu schnell geht
+
+- Sie rechnet weiter, sagt aber nichts mehr. Solange sie mitredet, ist das Tempo in
+  Ordnung; Schweigen bei fortgesetztem Schreiben ist das erste Zeichen.
+- Sie wartet auf das nächste Stichwort, statt selbst anzusetzen. Jeder Schritt beginnt
+  mit einem Blick zu mir.
+- Dieselben Fehler werden beim Wiederholen nicht weniger. Dann ist der Stoff nicht
+  verstanden, sondern nachgemacht — Weiterüben verfestigt ihn bloß.
+- Ich erkläre zum zweiten Mal dasselbe mit anderen Worten. Das ist mein Reflex gegen
+  Zeitdruck und genau das Falsche.
+
+* Was ich dann tue
+
+Die Agenda kürzen, nicht schneller erklären. Konkret: den Rest des Blattes zur Zugabe
+erklären — laut sagen, dass wir hier aufhören, nicht einfach auslaufen lassen. Ein
+bewusst abgebrochenes Blatt ist ein Ergebnis, ein verlaufenes ist keins.
+
+Was wegfällt, steht schon fest, bevor die Stunde anfängt: das ist der Zweck der
+Sollbruchstelle. In der Stunde wird darüber nicht mehr entschieden.
+
+* Der Rechenfehler in meiner Planung
+
+Eine Stunde trägt weniger, als die Agenda hergibt. Faustzahl aus der ersten Stunde:
+geplant waren fünf Punkte für ein Drittel der Stunde, erreicht wurden drei. Also rund
+drei Fünftel — bis sich das durch weitere Stunden besser schätzen lässt, plane ich *drei*
+Posten, wo ich fünf für machbar halte.
+
+Das gilt auch für die Blätter: ein Blatt = eine Sache = höchstens drei Aufgaben. Wird es
+mehr, werden es zwei Blätter. Steht als Grundsatz im README (nicht öffentlich).
+
+* Merksatz
+
+Lieber eine Sache, die sitzt, als drei, die wackeln. Sichtbar wird das „sitzt" erst über
+die Könnensliste (nicht öffentlich) — ohne sie bleibt der Eindruck,
+viel geschafft zu haben, unwiderlegt.
+
+* Siehe auch
+
+- [[file:../kniffe/notiz.org][Kniffe]] — kurz raus, Augen zu, tief atmen: wenn die Kraft fehlt, nicht die Mühe
+- [[file:../lernmethoden/notiz.org][Lernmethoden]] — aktives Abrufen, verteiltes
+  Wiederholen; beides braucht Zeit, die eine volle Agenda nicht lässt
+- Könnensliste (nicht öffentlich)
+
+* Herkunft
+
+Eigene Beobachtung nach der Stunde vom 22.09.2026, abgeglichen mit dem Curriculum.
+Notiert am 03.10.2026.

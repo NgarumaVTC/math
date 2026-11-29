@@ -1,0 +1,105 @@
+% ggT und kgV - Arbeitsblatt in zwei Teilen.
+% Aufgaben links, Lösungen rechts; an der Knickkante nach hinten falten.
+% Inhalt aus dem Chat „ggT und kgV ermitteln und anwenden" vom 2026-09-27.
+\documentclass[10pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\usepackage{longtable}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\input{arbeitsblatt}
+
+\begin{document}
+
+%% ================= Blatt 1 =================
+\blattkopf{ggT und kgV}{Teiler und Vielfache --- Arbeitsblatt 1}
+\zeitplan{Teiler und Vielfache/10 min, ggT und kgV/15 min, Textaufgaben/Zugabe}
+
+\merkkasten{%
+  \textbf{Teiler} von 12: Zahlen, durch die 12 ohne Rest teilbar ist $\to$ 1, 2, 3, 4, 6, 12\\
+  \textbf{Vielfache} von 4: die Viererreihe $\to$ 4, 8, 12, 16, 20, \dots\\
+  \textbf{ggT} $=$ größter gemeinsamer Teiler $\to$ zum \textbf{Kürzen}\\
+  \textbf{kgV} $=$ kleinstes gemeinsames Vielfaches $\to$ für den \textbf{Hauptnenner}}
+
+\aufgabe{1}{Schreibe alle Teiler auf und bestimme den ggT.\\
+  a) $T(12) = $ \qquad $T(18) = $ \qquad $\mathrm{ggT}(12, 18) = $\\
+  b) $T(20) = $ \qquad $T(30) = $ \qquad $\mathrm{ggT}(20, 30) = $}{3}{%
+  \textbf{1a)} $T(12)$: 1, 2, 3, 4, 6, 12\\ $T(18)$: 1, 2, 3, 6, 9, 18\\ ggT $= \mathbf{6}$\\[1mm]
+  \textbf{1b)} $T(20)$: 1, 2, 4, 5, 10, 20\\ $T(30)$: 1, 2, 3, 5, 6, 10, 15, 30\\ ggT $= \mathbf{10}$}
+
+\aufgabe{2}{Schreibe die ersten acht Vielfachen auf und bestimme das kgV.\\
+  a) $V(4)$ und $V(6)$ $\to$ $\mathrm{kgV}(4, 6) = $\\
+  b) $V(3)$ und $V(5)$ $\to$ $\mathrm{kgV}(3, 5) = $}{3}{%
+  \textbf{2a)} $V(4)$: 4, 8, \textbf{12}, 16, 20, 24 \dots\\ $V(6)$: 6, \textbf{12}, 18, 24 \dots\\ kgV $= \mathbf{12}$\\[1mm]
+  \textbf{2b)} $V(3)$: 3, 6, 9, 12, \textbf{15} \dots\\ $V(5)$: 5, 10, \textbf{15} \dots\\ kgV $= \mathbf{15}$}
+
+\aufgabe{3}{Bestimme den ggT.\\
+  a) $\mathrm{ggT}(8, 12)$ \quad b) $\mathrm{ggT}(15, 25)$ \quad c) $\mathrm{ggT}(14, 21)$ \quad d) $\mathrm{ggT}(16, 24)$}{2}{%
+  \textbf{3)} a) 4 \quad b) 5 \quad c) 7 \quad d) 8}
+
+\aufgabe{4}{Bestimme das kgV.\\
+  a) $\mathrm{kgV}(2, 3)$ \quad b) $\mathrm{kgV}(4, 10)$ \quad c) $\mathrm{kgV}(6, 9)$ \quad d) $\mathrm{kgV}(5, 10)$}{2}{%
+  \textbf{4)} a) 6 \quad b) 20 \quad c) 18 \quad d) 10}
+
+\aufgabe{5}{Kürze mit dem ggT so weit wie möglich: \quad
+  a) $\frac{12}{18}$ \quad b) $\frac{15}{25}$ \quad c) $\frac{16}{24}$}{2}{%
+  \textbf{5)} a) $\frac{2}{3}$ (durch 6)\\ b) $\frac{3}{5}$ (durch 5)\\ c) $\frac{2}{3}$ (durch 8)}
+
+\sollbruchstelle
+
+\aufgabe{6}{Bus A fährt alle 6 Minuten, Bus B alle 8 Minuten. Um 7:00 Uhr fahren beide
+  gleichzeitig ab. Wann fahren sie das nächste Mal gleichzeitig?}{2}{%
+  \textbf{6)} $\mathrm{kgV}(6, 8) = 24$\\ $\to$ um \textbf{7:24 Uhr}}
+
+\aufgabe{7}{Lea hat 24 Schokoriegel und 36 Tüten Gummibärchen. Sie will alles auf möglichst
+  viele gleiche Päckchen verteilen, ohne dass etwas übrig bleibt. Wie viele Päckchen werden
+  es, und was ist in jedem?}{2}{%
+  \textbf{7)} $\mathrm{ggT}(24, 36) = 12$\\ $\to$ \textbf{12 Päckchen} mit je 2 Riegeln und 3 Tüten}
+
+\newpage
+
+%% ================= Blatt 2 =================
+\blattkopf{Primfaktorzerlegung}{Ergänzung --- Arbeitsblatt 2}
+\zeitplan{Primzahlen/5 min, Zerlegen/10 min, ggT und kgV daraus/10 min}
+
+\merkkasten{%
+  Eine \textbf{Primzahl} hat genau zwei Teiler: 1 und sich selbst. (1 ist \textbf{keine} Primzahl.)\\
+  \textbf{Zerlegen:} Teile immer wieder durch die kleinste Primzahl, die passt, bis 1 übrig bleibt.\\
+  $60 : 2 = 30 \;\to\; 30 : 2 = 15 \;\to\; 15 : 3 = 5 \;\to\; 5 : 5 = 1$\\
+  $\mathbf{60 = 2 \cdot 2 \cdot 3 \cdot 5}$}
+
+\aufgabe{1}{Kreise alle Primzahlen ein.\\[2mm]
+  \begin{tabular}{@{}*{10}{p{10.5mm}@{}}}
+   1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10\\[3mm]
+   11 & 12 & 13 & 14 & 15 & 16 & 17 & 18 & 19 & 20\\[3mm]
+   21 & 22 & 23 & 24 & 25 & 26 & 27 & 28 & 29 & 30\\
+  \end{tabular}}{0}{%
+  \textbf{1)} 2, 3, 5, 7, 11, 13, 17, 19, 23, 29}
+
+\aufgabe{2}{Zerlege in Primfaktoren.\\
+  a) 12 \quad b) 18 \quad c) 30 \quad d) 36 \quad e) 45 \quad f) 84}{6}{%
+  \textbf{2)} a) $2 \cdot 2 \cdot 3$\\ b) $2 \cdot 3 \cdot 3$\\ c) $2 \cdot 3 \cdot 5$\\
+  d) $2 \cdot 2 \cdot 3 \cdot 3$\\ e) $3 \cdot 3 \cdot 5$\\ f) $2 \cdot 2 \cdot 3 \cdot 7$}
+
+\merkkasten{%
+  \textbf{ggT:} nur die Faktoren, die \textbf{beide} Zahlen haben, malnehmen.\\
+  \textbf{kgV:} \textbf{alle} Faktoren nehmen, jeden so oft, wie er höchstens vorkommt.\\
+  $12 = \underline{2} \cdot 2 \cdot \underline{3}$ \qquad $18 = \underline{2} \cdot \underline{3} \cdot 3$
+  \qquad $\to$ ggT $= 2 \cdot 3 = 6$ \qquad kgV $= 2 \cdot 2 \cdot 3 \cdot 3 = 36$}
+
+\aufgabe{3}{Bestimme ggT und kgV mit den Primfaktoren aus Aufgabe 2.\\
+  a) 12 und 18 \quad b) 30 und 45 \quad c) 36 und 84}{6}{%
+  \textbf{3a)} ggT 6, kgV 36\\
+  \textbf{3b)} ggT $3 \cdot 5 = 15$\\ kgV $2 \cdot 3 \cdot 3 \cdot 5 = 90$\\
+  \textbf{3c)} ggT $2 \cdot 2 \cdot 3 = 12$\\ kgV $2 \cdot 2 \cdot 3 \cdot 3 \cdot 7 = 252$}
+
+\aufgabe{4}{\textbf{Probe:} ggT $\cdot$ kgV $=$ erste Zahl $\cdot$ zweite Zahl.
+  Prüfe deine Ergebnisse aus Aufgabe 3.}{3}{%
+  \textbf{4)} $6 \cdot 36 = 12 \cdot 18 = 216$\\
+  $15 \cdot 90 = 30 \cdot 45 = 1350$\\
+  $12 \cdot 252 = 36 \cdot 84 = 3024$}
+
+\end{document}

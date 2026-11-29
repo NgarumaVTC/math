@@ -1,0 +1,30 @@
+#+title: Fläche und Volumen
+#+author: Axel Ramge
+
+Ein Merkblatt, zwei Übungsblätter und ein Faltblatt mit Lernkarten zu Rechteck und Quader
+samt ihren Einheiten, Stoff 5/6. Es ergänzt
+[[file:../einheiten-umwandeln/notiz.org][Einheiten umwandeln]] um Flächen- und
+Raumeinheiten. Kein Name auf den Blättern.
+
+* Blätter
+
+- =area-volume.de.tex= :: Merkblatt, eine Seite.
+- =exercise-area-a.de.tex= :: Rechteck, Flächeneinheiten, als Zugabe eine zusammengesetzte
+  Figur.
+- =exercise-area-b.de.tex= :: Quader, Volumeneinheiten und Liter, als Zugabe ein Aquarium.
+- =flashcards-area-volume.de.tex= :: 14 Karten; jede Frage trägt ihren Kontext.
+
+* Entscheidungen
+
+- *Formeln in Worten*: Variablen und Terme kommen erst im Block 7/8/9. Die Hochzahlen
+  stehen nur in den Einheiten.
+- *Ohne Kreis und n-Ecke*: gehören zu 7/8/9.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 22.11.2026 auf Axels Wunsch als Teil der weiteren Grundlagen-Merkblätter für
+Klasse 6. Fußzeile über =lib/fusszeile.tex=.

@@ -1,0 +1,6 @@
+#+title: Integralrechnung
+#+author: Axel Ramge
+
+Noch leer. Hierher gehören Stammfunktion, Hauptsatz, Flächenberechnung — laut
+[[file:../../curricula/uebersicht-kl1-abitur/notiz.org][Curriculum]] Stoff der
+Qualifikationsphase, für die Schülerin also noch nicht aktuell.

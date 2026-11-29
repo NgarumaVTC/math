@@ -1,0 +1,33 @@
+#+title: Offene Punkte
+#+author: Axel Ramge
+
+Was in diesem Repo noch zu tun ist. Die Lücken im Stoff stehen hier, soweit sie keinem
+Fehler F1–F10 zugeordnet sind; die übrigen in der Spalte „Material“ von
+=teaching/error-catalogue/error-catalogue.de.org=.
+
+* Ausrichtung Tanzania
+Das Material folgt vorerst dem Gymnasium in Schleswig-Holstein. Abgleich, Befund und
+Vorbehalte: [[file:curricula/tanzania/notes.de.org][curricula/tanzania/notes.de.org]]. Die vier
+offenen Punkte stehen dort unter „Offen“.
+
+* Englische Fassung
+** TODO Makro für Swahili inline in =lib/=
+Etwa =\sw{sehemu}= hinter dem englischen Fachwort, klein und grau. Feste Zeichenketten
+(„Aufgabe“, „Lösung“, „hier nach hinten knicken“) je Sprache an einer Stelle halten; babel
+liefert für Swahili keine Beschriftungen und keine Silbentrennung.
+** TODO =make check-translations=
+Meldet jede =….en.tex=, deren =translation-of=-Commit älter ist als der letzte Commit der
+deutschen Vorlage.
+** TODO Erstes Blatt übersetzen
+Vorschlag: =basics/fractions/fractions.de.tex=, weil Brüche in VETA Level I die Wochen 4–7
+füllen.
+
+* Umzug vom 29.11.2026
+** TODO GitHub-Repo NgarumaVTC/math anlegen, zuerst privat
+Öffentlich erst auf ausdrückliches OK.
+** TODO Website aus diesem Repo veröffentlichen
+=make publish= mit =WWW_PUBLISH= auf das homelab-Skript; die Zielnamen in
+=www/release.list= sind unverändert.
+** TODO =curricula/primary/notes.de.tex= auf =lib/praeambel.tex= umstellen
+Org-Export ohne Präambel: Computer Modern und fehlende Zeichen („, —, €). Schon im alten
+Repo so.

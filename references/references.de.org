@@ -1,0 +1,516 @@
+#+title: Literatur
+#+author: Axel Ramge
+
+Für die Schülerin das Schulbuch ihrer eigenen Schule, für mich als Hintergrund die
+OpenStax-Bände. Der Bronstein taugt als Nachschlagewerk, nicht für Nachhilfe.
+
+* Für die Schülerin
+
+In Schleswig-Holstein werden Schulbücher ausgeliehen; Eltern zahlen nur Atlanten,
+Lektüren und Nachschlagewerke. Arbeitshefte und Formelsammlungen kommen hinzu, weil man
+hineinschreibt. Die Schülerin hat ihr Buch also wahrscheinlich schon zu Hause — ich brauche nur
+ein eigenes Exemplar desselben Bandes, gebraucht günstig zu bekommen.
+
+Damit ist der Punkt „Welche Formelsammlung" entschieden: die, die ihre Schule benutzt.
+Alles andere erzeugt Abweichungen in Notation und Bezeichnungen, die beim Üben stören.
+
+* Bestellt am 03.10.2026
+
+| ISBN              | Titel                                                                    |
+|-------------------+--------------------------------------------------------------------------|
+| 978-3-98270-620-7 | Maximilian Josch: /Mathe Spickzettel A6 Pro. Lernkarten für das Gymnasium/, Studimup 2025, 119 S. |
+| 978-3-411-71308-0 | Günther Rolles, Michael Unger: /Basiswissen Schule — Mathematik 5. bis 10. Klasse/, Duden |
+
+** Mathe Spickzettel A6 Pro
+
+Gedruckte Formelkarten im Format A6. Ergänzt die
+[[file:../lernkarten/notiz.org][selbst geschriebenen Lernkarten]], ersetzt
+sie aber nicht: der Nutzen der eigenen Karten liegt im Abschreiben selbst, das ist
+aktives Abrufen. Die gekauften sind Nachschlagewerk, die eigenen sind Lernmittel.
+Siehe [[file:../didaktik/lernmethoden/notiz.org][didaktik/lernmethoden]].
+
+Passt zum [[file:../hilfsmittel/lernkasten/notiz.org][Lernkasten]], falls das Format
+mit den handgeschriebenen Karten zusammengeht — A6 ist größer als die üblichen
+Karteikarten A7, das ist beim Kauf des Kastens zu bedenken.
+
+** Basiswissen Schule — Mathematik 5. bis 10. Klasse
+
+Genau der Bereich, in dem ihre Lücken liegen. Das Buch deckt die Mittelstufe ab, also
+das, worauf die Oberstufe aufbaut und was im
+Curriculum (nicht öffentlich) nachgeholt wird: Brüche, Prozent,
+Terme, Gleichungen umstellen, Potenzen.
+
+Damit ist es das Nachschlagewerk für die Grundlagenarbeit — anders als das Schulbuch
+ihrer Schule, das beim aktuellen Stoff ansetzt.
+
+Auflage und Erscheinungsjahr habe ich nicht verifiziert; Titel, Autoren und
+Klassenstufen stehen fest.
+
+* Für mich als Hintergrund
+
+[[https://openstax.org][OpenStax]], kostenlos als PDF: /Algebra and Trigonometry/
+(Mittelstufe, Funktionen, Trigonometrie), /Calculus Volume 1/ (Analysis) und
+/Calculus Volume 3, Kapitel 2/ (Vektoren, analytische Geometrie). Alle mit vielen
+Aufgaben und Lösungen. Schlankere Alternative zur Analysis: /Active Calculus/ von Matt
+Boelkins. Für Stochastik nicht OpenStax, sondern Grinstead & Snell — siehe unten.
+
+* Freie englische Lehrbücher
+
+Deutsche freie Mathebücher taugen wenig; englische gibt es in guter Qualität. Das
+Problem ist, die guten zu erkennen — „kostenlos im Netz" sagt nichts.
+
+** Woran man Qualität erkennt
+
+An der [[https://textbooks.aimath.org/textbooks/approved-textbooks/][Open Textbook
+Initiative des AIM]]: dort kommt ein Buch nur hin, wenn es als Hauptlehrbuch eines Kurses
+taugt und von anderen Lehrenden als dem Autor eingesetzt wird.
+
+** Der Goldstandard
+
+[[file:stitz-zeager-precalculus-2013.pdf][Stitz, Zeager: /Precalculus/]], 3. korrigierte
+Auflage 2013, CC BY-NC-SA 3.0, 1094 Seiten. Das einzige Buch, das zugleich AIM-zugelassen
+ist, Algebra bis Trigonometrie in einem Band abdeckt, offen lizenziert ist und mit Sätzen
+und Beweisen statt Kochrezepten arbeitet.
+
+Schwächen: von 2013 und nicht mehr neu aufgelegt, einfarbig, dünn bei Modellierung,
+stückweise definierte Funktionen kommen zu kurz. Setzt voraus, dass jemand danebensitzt.
+
+** Keine Stochastik darin
+
+/probability/ kommt im ganzen Buch null mal vor — /Precalculus/ heißt in den USA
+Funktionen und Trigonometrie, Stochastik ist ein eigener Kurs. Dafür steht unten
+Grinstead & Snell. Brauchbar bleiben Abschnitt 9.4 /The Binomial Theorem/ (S. 681) für
+den Binomialkoeffizienten und 9.2 /Summation Notation/ (S. 661).
+
+** Was für die Schülerin taugt — im Moment keines davon
+
+Nicht wegen der Sprache, sondern wegen der Stufe: /college readiness/ fängt dort an, wo
+ihre Lücke aufhört. Ihren Bereich deckt das bestellte /Basiswissen Schule/ auf Deutsch
+ab. Es bleibt bei dem, was unten steht: Aufgaben entnehmen, nicht daraus lernen lassen.
+
+** Falls Stitz–Zeager an einer Stelle nicht trägt
+
+[[https://activecalculus.org/prelude/][Boelkins: /Active Prelude to Calculus/]] und
+[[http://www.opentextbookstore.com/precalc/][Lippman & Rasmussen: /Precalculus/]], beide
+CC BY-SA 4.0.
+
+*Lizenzfalle:* OpenStax-Erstauflagen stehen unter CC BY 4.0, alle Zweitauflagen unter
+CC BY-NC-SA 4.0; Stitz–Zeager ist ebenfalls NC. Wer je ins Deutsche übersetzen und
+weitergeben will, baut auf den beiden oben auf.
+
+* Stochastik: Grinstead & Snell
+
+[[file:grinstead-snell-introduction-to-probability-2006.pdf][/Introduction to Probability/]],
+Grinstead und Snell, Fassung vom 4. Juli 2006 nach der 2. Auflage (AMS 2003), GNU FDL,
+518 Seiten. Auf der AIM-Liste unter /Probability/ — der Kategorie, in der das deutsche
+Fach liegt. Behandelt den Lehrplanstoff als Kernmathematik: hypergeometrische Verteilung
+in Kapitel 5 hergeleitet, Normalverteilungsnäherung in Kapitel 9 aus der standardisierten
+Summe, Sätze und Beweise wie bei Stitz–Zeager.
+
+*Grenzen, geprüft:* Die Stetigkeitskorrektur \(+0{,}5\) steht dort nicht (Theorem 9.1 ist
+die lokale Grenzwertform); Konfidenzintervalle ja, ausgebauter Signifikanztest nein; die
+Wörter /Vierfeldertafel/ und /Sigma-Regeln/ fehlen.
+
+Auf Deutsch gibt es nichts Gleichwertiges: [[https://de.serlo.org/mathe/46743/abiturkurs-stochastik][Serlo]]
+und o-mathe.de sind gut, aber reines Web ohne Datei und mit Lücken im Lehrplan; Wikibooks
+/Statistik/ ist ein BWL-Skript. Serlo taugt als deutsche Vokabelbrücke.
+
+* Vorsicht bei englischen Büchern
+
+Die Mathematik ist dieselbe, Schreibweise und Begriffe weichen ab:
+
+| Englisch              | Deutsch                                      |
+|-----------------------+----------------------------------------------|
+| 3.5                   | 3,5 (Dezimalpunkt statt Komma)               |
+| [a, b)                | [a, b[                                       |
+| log                   | meist \(\log_{10}\); ln ist gleich           |
+| \(\sin^{-1} x\)       | \(\arcsin x\) — leicht mit \(1/\sin x\) verwechselt |
+| y = mx + b            | y = mx + n                                   |
+| quadratic formula     | Mitternachtsformel; eine p-q-Formel gibt es nicht |
+| ⟨a, b, c⟩             | Spaltenvektor                                |
+| range / slope         | Wertebereich / Steigung                      |
+| critical point        | Kandidat für einen Extrempunkt               |
+
+Konsequenz: aus englischen Büchern nur Aufgaben nehmen und die Notation beim Üben auf
+die deutsche umstellen.
+
+* Fachdidaktik
+
+[[https://www.mathematik.uni-wuerzburg.de/didaktik/][Lehrstuhl für Mathematik V — Didaktik der Mathematik]],
+Universität Würzburg (Prof. Dr. Hans-Stefan Siller). Kein Lehrwerk, sondern eine
+Fundstelle: Unterrichtsmaterial, nach Gebieten geordnete Literaturübersichten
+(Algebra, Geometrie, Stochastik) und die Reihe /Neue Materialien für einen
+realitätsbezogenen Mathematikunterricht/.
+
+Zwei Dinge daran sind für hier brauchbar:
+
+- Die **Literaturübersichten** sortieren Fachdidaktik nach Stoffgebiet — dieselbe
+  Gliederung, der dieses Repo folgt. Nützlich, wenn zu einem Gebiet die Frage
+  auftaucht, /warum/ ein Fehler systematisch auftritt und nicht nur, /dass/ er
+  auftritt. Ergänzt damit [[file:../didaktik/fehlerkatalog/fehlerkatalog.org][den Fehlerkatalog]],
+  dessen Rangfolge bislang aus einer einzelnen Quelle stammt.
+- Die **Forscheraufgaben** des Co-Sinus-Programms (Satz des Pythagoras, Pascalsches
+  Dreieck, magische Quadrate, geometrische Körper). Das Pascalsche Dreieck greift
+  direkt in [[file:../stochastik/lehrerheft/notiz.org][stochastik/lehrerheft]], wo die
+  Binomialverteilung von Grund auf aufgebaut wird.
+
+Einschränkung: der Lehrstuhl richtet sich an Lehrkräfte im Klassenverband. Die
+Forscheraufgaben liegen überwiegend in der Mittel- und Unterstufe, und die
+realitätsbezogenen Materialien rechnen mit Gruppenarbeit über mehrere Stunden. Für
+Nachhilfe zu zweit ist daraus eher der didaktische Hintergrund zu holen als ein
+fertiges Blatt. Siehe [[file:../didaktik/tempo/notiz.org][didaktik/tempo]].
+
+Ich habe nur die Übersichtsseite gesehen, nicht die einzelnen Materialien geöffnet.
+Umfang, Lizenz und Eignung sind damit nicht geprüft.
+
+* Lernpsychologie: Make It Stick
+
+Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: /Make It Stick. The Science of
+Successful Learning/, Belknap Press of Harvard University Press 2014,
+ISBN 978-0-674-72901-8, 328 S. Liegt als
+[[file:brown-roediger-mcdaniel-make-it-stick-2014.pdf][PDF]] hier.
+
+Die empirische Grundlage dessen, was in [[file:../didaktik/lernmethoden/notiz.org][didaktik/lernmethoden]]
+steht: Abrufen statt Wiederlesen, verteilt wiederholen, gemischt üben. Kapitel 8 fasst
+alles als Tipps zusammen, getrennt nach Lernenden, Lehrenden und Ausbildern.
+
+Die Kenntnis des Buchs ist
+Einstellungsvoraussetzung (nicht öffentlich).
+
+*Nicht weitergeben.* „All rights reserved"; das PDF gehört nicht in
+=www/release.list= und an niemanden außerhalb dieses Rechners.
+
+* Gerätehandbuch Taschenrechner
+
+[[file:casio-fx-87de-x-991de-x-bedienungsanleitung.pdf][Casio fx-87DE X / fx-991DE X — Bedienungsanleitung]],
+58 Seiten, deutsch (CASIO, RJA532713-001V01). Deckt beide Modelle in einem Heft ab;
+Funktionen, die nur das fx-991DE X hat, sind dort einzeln gekennzeichnet.
+
+Das Heft gilt für den Gerätetyp, der in Schleswig-Holstein Standard ist — siehe
+[[file:../hilfsmittel/taschenrechner/notiz.org][hilfsmittel/taschenrechner]]. Gebraucht
+wird es für den Abschnitt /Taschenrechner/ im
+[[file:../stochastik/lehrerheft/notiz.org][Lehrerheft Stochastik]]: dort stehen die
+Funktionen bisher unter ihren Rechenbezeichnungen, nicht unter den Menünamen des Geräts.
+
+Was die Anleitung dazu festlegt (S. 38–40, „Berechnungen von Verteilungen"):
+
+| Im Heft      | Menüname auf dem Gerät | Eingabe   |
+|--------------+------------------------+-----------|
+| =binompdf=   | Binomial-Dichte        | k, n, p   |
+| =binomcdf=   | Kumul. Binom.-V        | k, n, p   |
+
+Drei Dinge, die nur hier stehen:
+
+- Der Verteilungsmodus liegt **nicht** beim fx-991DE X allein, das fx-87DE X hat ihn
+  auch. Binomial- und Poisson-Verteilung, Normalverteilung samt Umkehrung sind also
+  auf dem WTR verfügbar — nichts am Stoff des Lehrerhefts verlangt ein höheres Gerät.
+- Die Eingabe erfolgt über einen Variablenbildschirm in der Reihenfolge **k, n, p**,
+  nicht als Funktionsaufruf \(f(n, p, k)\). Beim Abtippen aus dem Heft ist das die
+  erste Stolperstelle.
+- Mit der Eingabemethode „Liste" lassen sich bis zu 45 k-Werte auf einmal rechnen. Damit
+  entsteht eine ganze Verteilungstabelle in einem Durchgang, was für die 22 Spiele aus
+  Handball-Meisterschaft (nicht öffentlich) genau
+  reicht. Genauigkeit laut Anleitung: sechs signifikante Stellen.
+
+Nur das Inhaltsverzeichnis und der Verteilungsteil sind gelesen.
+
+Nachtrag vom 03.10.2026: Die Schülerin hat einen *fx-991DE X*, ich ebenfalls. Das Handbuch deckt
+beide Modelle ab, es gilt also unverändert — der Verteilungsmodus ist bei beiden
+derselbe. Zusätzlich hat nur das fx-991DE X die Funktionen P, Q, R für die
+Standardnormalverteilung im Statistikmodus; für den Stoff der Fachanforderungen werden
+sie nicht gebraucht, weil =Kumul. Normal-V= im Verteilungsmodus dasselbe leistet.
+Siehe [[file:../hilfsmittel/taschenrechner/notiz.org][hilfsmittel/taschenrechner]].
+
+* Amtliche Grundlagen
+
+** Fachanforderungen Mathematik Sekundarstufe (2024)
+
+[[file:fachanforderungen-mathematik-sek-2024.pdf][Im Repo]]. Ministerium für Allgemeine
+und Berufliche Bildung, Wissenschaft, Forschung und Kultur des Landes Schleswig-Holstein,
+Kiel, Juni 2024, 2. überarbeitete Auflage, 88 Seiten. Gelten „ab dem Schuljahr 2024/25
+aufwachsend", also für ihren Jahrgang.
+
+Die Fassung von 2014 ist gelöscht. Was sich geändert hat und was das für das Lehrerheft
+bedeutete, steht dort: [[file:../stochastik/lehrerheft/notiz.org][stochastik/lehrerheft]].
+Die Git-Historie behält die alte Datei.
+
+** Mathematisch-naturwissenschaftliche Formelsammlung (IQB, 2024)
+
+[[file:iqb-formelsammlung-mathematik-naturwissenschaften-2024.pdf][Im Repo]]. Institut zur
+Qualitätsentwicklung im Bildungswesen, Stand 14.02.2024, 71 Seiten, für den gemeinsamen
+Abituraufgabenpool der Länder. In der schriftlichen Abiturprüfung auf erhöhtem Niveau ist
+laut Fachanforderungen „ausschließlich" dieses Dokument zugelassen; im Unterricht
+entscheidet weiter die Fachkonferenz. Damit ist „Welche Formelsammlung" aus
+todo.org (nicht öffentlich) nur halb beantwortet.
+
+Mathematik sind nur die Seiten 3 bis 8. Es nennt sich selbst „keine Formelsammlung im
+klassischen Sinn" — Gültigkeitsvoraussetzungen und Bezeichnungen fehlen. Ein
+Prüfungshilfsmittel, kein Nachschlagewerk; der Umgang damit muss geübt werden.
+
+Keine Lizenzklausel im PDF; die kursierende Angabe „CC BY-NC-ND 4.0" ist nicht belegt.
+Für den Eigengebrauch hier unproblematisch, aber nicht weiterverbreiten.
+
+*Eine KMK-Musterformelsammlung gibt es nicht* — der Begriff ist kein amtlicher
+Dokumenttitel, und die KMK-Bildungsstandards von 2012 haben keinen Formelanhang.
+
+** Schulinternes Fachcurriculum Mathematik eines Gymnasiums (September 2025)
+
+Nicht im öffentlichen Repo. Schulinternes Fachcurriculum eines Gymnasiums in
+Schleswig-Holstein, Fachschaft Mathematik, Stand September 2025, 66 Seiten, für den Bildungsgang G9.
+Gegliedert in Sekundarstufe I (Klassen 5 bis 10) und Sekundarstufe II (E-Jahrgang, dann
+Q1 und Q2 getrennt nach erhöhtem und grundlegendem Niveau).
+
+Damit ist die dritte Ebene beisammen: die Fachanforderungen des Landes sagen, /was/ im
+Abitur verlangt wird, dieses Dokument sagt, /wann/ es an ihrer Schule gelehrt wird. Die
+Reihenfolge ist in der Oberstufe ausdrücklich verbindlich, nicht nur der Inhalt; die
+Übersichtstabellen sind spaltenweise von links nach rechts zu lesen.
+
+*** Der E-Jahrgang — ihr Jahrgang
+
+Die Reihenfolge lautet Stochastik, Analysis 1, Analytische Geometrie, Analysis 2. Der
+laufende Stochastik-Block ist also der erste von vier; danach kommt Analysis 1 mit
+mittlerer und lokaler Änderungsrate, Differenzenquotient, Tangente und Normale,
+Newton-Verfahren, Ableitungsfunktion, Potenz-, Summen- und Faktorregel, Extrem- und
+Wendepunkten.
+
+Die Stochastik des E-Jahrgangs endet früher als gedacht. Verbindlich sind: empirisches
+Gesetz der großen Zahlen, Grundbegriffe, Laplace, die Kolmogorow-Regeln, Vereinigung und
+Schnitt von Ereignissen, bedingte Wahrscheinlichkeit mit Vierfeldertafel, Baumdiagramm,
+umgekehrtem Baumdiagramm und Satz von Bayes, schließlich stochastische Unabhängigkeit.
+/Zufallsgröße/ und /Wahrscheinlichkeitsverteilung/ mit Erwartungswert stehen dort nur als
+*optional*. Binomialverteilung, Sigma-Regeln und hypergeometrische Verteilung kommen erst
+im Q1, die Normalverteilung auf erhöhtem Niveau ebenfalls im Q1 („Stochastik 2"), auf
+grundlegendem Niveau später.
+
+Für [[file:../stochastik/lehrerheft/notiz.org][stochastik/lehrerheft]] heißt das: der Teil
+zur Vierfeldertafel und zum inversen Baumdiagramm trifft genau den laufenden Stoff, der
+Aufbau der Binomialverteilung liegt ein Jahr vor der Zeit. Als eigene Lücke zu schließen
+bleibt er richtig, als Stundenstoff ist er es noch nicht.
+
+Umfang: 3 Wochenstunden im ersten Halbjahr, im zweiten 3 plus eine flexible Ressource.
+Drei Klausuren über das Jahr (eine im ersten, zwei im zweiten Halbjahr), je 90 Minuten,
+Klausurersatzleistungen sind in Mathematik nicht zugelassen.
+
+*** Die flexible Ressource — dasselbe Vorgehen wie hier
+
+Fällt die zusätzliche Wochenstunde im zweiten Halbjahr dem Fach Mathematik zu, werden
+darin „grundlegende Kenntnisse der Mittelstufe" behandelt, die die Oberstufe braucht. Die
+Beispieltabelle paart Oberstufenthema und Mittelstufenlücke:
+
+| Thema nach Fachanforderung  | Vertiefung                                      |
+|-----------------------------+-------------------------------------------------|
+| —                           | Terme und Gleichungen, binomische Formeln       |
+| Rechnen mit Wahrscheinlichkeiten | Bruchrechnung, Prozentrechnung             |
+| Tangenten und Sekanten      | Lineare Funktion, Steigungsdreieck              |
+| Ableitungen bilden          | Potenzgesetze                                   |
+| Extrem- und Wendestellen    | Gleichungen lösen, auch mit Taschenrechner      |
+| Lagebeziehungen             | Gleichungssysteme lösen                         |
+
+Das ist der Ansatz aus Curriculum (nicht öffentlich) in der Fassung der
+Fachschaft: Bruch- und Prozentrechnung hängen an der Wahrscheinlichkeitsrechnung, Terme
+und binomische Formeln stehen ganz oben ohne Zuordnung zu einem einzelnen Thema. Die
+Reihenfolge, die
+[[file:../didaktik/fehlerkatalog/fehlerkatalog.org][der Fehlerkatalog]] aus den
+Fehlerhäufigkeiten gewonnen hat, stimmt damit überein.
+
+*** Taschenrechner und Formelsammlung
+
+Beides steht fest, und beides bestätigt, was in
+[[file:../hilfsmittel/taschenrechner/notiz.org][hilfsmittel/taschenrechner]] steht:
+
+- Der Rechner wird im Lauf der 7. Klasse angeschafft, die Fachschaft empfiehlt den *Casio
+  Classwiz fx-991DE X* — genau ihr Gerät. Durchweg ist von WTR die Rede; von CAS oder
+  GTR steht im ganzen Dokument nichts. Ein CAS-Abitur schließe ich daraus aus, ausdrücklich
+  verneint wird es nirgends.
+- Ab dem E-Jahrgang hat jede Klausur beider Niveaus einen hilfsmittelfreien Teil von
+  mindestens 15 und höchstens 30 Minuten.
+- Im hilfsmittelgestützten Teil („Komplexaufgabenteil") sind „ausschließlich
+  Taschenrechner, das Formeldokument des IQB und Zeichengeräte" zugelassen. Markierungen
+  im Formeldokument sind verboten, die Lehrkraft kontrolliert es oder stellt es; laut
+  Fachschaftsbeschluss vom 05.06.2025 bringt sie es mit, den Rechner dagegen nicht.
+- Eine andere Formelsammlung ist nur in einem Kurs auf grundlegendem Niveau erlaubt, in
+  dem niemand eine Prüfung in Mathematik ablegt.
+
+Damit ist die Frage „Welche Formelsammlung" aus todo.org (nicht öffentlich) ganz
+beantwortet, und nicht erst für das Abitur: die
+[[file:iqb-formelsammlung-mathematik-naturwissenschaften-2024.pdf][IQB-Formelsammlung]] gilt
+an dieser Schule schon ab ihrem Jahrgang. Üben lohnt also jetzt. Dazu gehört die
+Dokumentationspflicht — zum Taschenrechnereinsatz gehören „zwingend die in den
+Taschenrechner einzugebenden Parameter und Werte". Ein richtiges Ergebnis ohne notierte
+Eingabe zählt nicht.
+
+*** Die Lehrwerke
+
+- Orientierungs- und Mittelstufe: /Lambacher Schweizer. Mathematik für Gymnasien/,
+  Ausgabe Schleswig-Holstein G9, Klett.
+- Oberstufe, ausgegeben wird es: /Mathematik/ von Bigalke/Köhler, Cornelsen — Band 1
+  Analysis, Band 2 Analytische Geometrie und Stochastik.
+
+Das ist der Band, den die Schülerin zu Hause hat, und der Grund, ihn gebraucht nachzukaufen,
+steht oben unter /Für die Schülerin/. Nur urteilt das Curriculum selbst hart über ihn: im
+grundlegenden Niveau habe sich sein Einsatz „nicht bewährt", und auch für das erhöhte
+Niveau heißt es, er sei „nur bedingt einsetzbar". Bewährt hätten sich stattdessen die
+/Arbeitsbücher Mathematik Oberstufe/ (Klett: Analysis I, Analysis II, Analytische
+Geometrie, Stochastik) und /Fundamente der Mathematik/, Allgemeine Ausgabe ab 2024
+(Cornelsen, Band 1 Analysis, Band 2 Analytische Geometrie und Stochastik); auf
+grundlegendem Niveau zusätzlich /Elemente der Mathematik/ (Westermann) und /Lambacher
+Schweizer Qualifikationsphase Grundkurs NRW/ (Klett 2015). Ausgegeben werden diese nicht.
+
+Konsequenz für den Kauf: Bigalke/Köhler Band 2 lohnt, weil die Schülerin daraus Aufgaben bekommt
+und ich dieselben Seiten sehen muss. Als Buch, aus dem /ich/ Stochastik nachlerne, taugt
+nach dem Urteil der Fachschaft eher ein Arbeitsbuch — oder weiter
+[[file:grinstead-snell-introduction-to-probability-2006.pdf][Grinstead & Snell]].
+
+*** Sekundarstufe I
+
+Lehrwerk ist /Lambacher Schweizer G9/, und zwar nicht nur daneben: jede Jahrgangstabelle
+von 7 bis 10 vermerkt, sie sei „an das Lehrwerk Lambacher Schweizer G9 angepasst". Die
+Kapitelfolge des Buches und die Reihenfolge des Curriculums sind also dieselbe — wer das
+Buch hat, hat den Jahresplan.
+
+Zwei Regeln für Klassenarbeiten, die über den Stoff hinausgehen:
+
+- Nach dem Erlass vom 04.06.2025 hat *jede* Klassenarbeit *jeder* Jahrgangsstufe einen
+  „Wiederholungsteil zu grundlegenden Kompetenzen". Die Fachschaft hat ihn am 05.06.2025
+  auf 20 bis 40 % der Bewertungseinheiten festgelegt, und *das Thema wird vorab
+  bekanntgegeben*. Ein knappes Drittel jeder Arbeit ist damit vorhersehbar Grundlagenstoff
+  — die Stelle, an der Üben am sichersten zahlt.
+- Ausreichend ab 50 % der Bewertungseinheiten; Gewichtung der Anforderungsbereiche
+  AFB II > AFB I > AFB III. Im 10. Jahrgang kommt der hilfsmittelfreie Teil hinzu, etwa ein
+  Drittel von Zeit und Punkten, ausdrücklich zur Vorbereitung auf die Oberstufenklausuren.
+
+Klasse 9 in der verbindlichen Reihenfolge: reelle Zahlen und Rechnen mit Wurzeln; Terme II
+— Produkte von Summen mit den binomischen Formeln; Satz des Pythagoras (Höhen- und
+Kathetensatz zur Differenzierung); quadratische Funktionen; quadratische Gleichungen
+(quadratische Ergänzung, Lösungsformel, Faktorisierung); Kreis; Körper (Kugel optional).
+Drei Wochenstunden, vier Leistungsnachweise. Das Curriculum empfiehlt, „Produkte von
+Summen" *vor* dem Satz des Pythagoras zu behandeln — aus gutem Grund, denn
+\((a+b)^2\) steckt in dessen Beweis.
+
+Damit liegt der häufigste Fehler des
+[[file:../didaktik/fehlerkatalog/fehlerkatalog.org][Fehlerkatalogs]] nicht irgendwo in der
+Mittelstufe, sondern als eigenes Kapitel im 9. Jahrgang dieser Schule.
+
+*** Was ich nicht gelesen habe
+
+Gelesen sind das Inhaltsverzeichnis, die allgemeinen Hinweise der Sekundarstufe I
+vollständig, die Jahrgangstabellen der Klassen 9 und 10, die Vereinbarungen der
+Sekundarstufe II vollständig, der E-Jahrgang und die Übersichtstabellen von Q1 und Q2
+beider Niveaus.
+
+Nur überflogen: die Jahrgangstabellen der Klassen 5 bis 8 und die ausführlichen
+Kompetenztabellen von Q1 und Q2. Dort stehen laut Vorbemerkung die Notations- und
+Sprachfestlegungen der Fachschaft in der Spalte „Hinweise und Bemerkungen" — nachzusehen,
+bevor ein Blatt eine Schreibweise einführt.
+
+Keine Lizenzangabe im Dokument. Es liegt öffentlich auf der Schulseite, ist aber ein
+internes Arbeitspapier; hier nur zum Eigengebrauch, nicht weitergeben.
+
+** Originalabituraufgaben
+
+Drei Quellen, drei verschiedene Zugänglichkeiten. Was davon im Repo liegt und wie es
+geholt wird, steht in [[file:../abituraufgaben/notiz.org][abituraufgaben/notiz.org]];
+hier nur, wo es herkommt.
+
+*** Gemeinsamer Abituraufgabenpool der Länder (IQB)
+
+[[https://www.iqb.hu-berlin.de/de/schule/aufgaben/sekii/abiturpruefungsaufgaben-mathematik/][Abiturprüfungsaufgaben
+Mathematik]]. Das sind die Aufgaben, die Schleswig-Holstein seit 2017 tatsächlich stellt
+— nicht Übungsmaterial, das so ähnlich aussieht. Frei, ohne Anmeldung, ohne Passwort,
+einzelne PDFs. Filterbar nach Prüfungsjahr (2017 bis 2026 plus Beispielaufgaben),
+Sachgebiet (Analysis, Analytische Geometrie beziehungsweise Lineare Algebra,
+Stochastik), Anforderungsniveau, Prüfungsteil (A ohne, B mit Hilfsmitteln) und
+digitalem Hilfsmittel (WTR oder MMS/CAS).
+
+Gezählt am 04.10.2026: *624 Aufgaben*, im Schnitt 220 kB, zusammen rund 134 MB. Davon
+328 im hilfsmittelfreien Teil A, 157 im Teil B für den WTR, 139 für CAS beziehungsweise
+MMS.
+
+*Keine Erwartungshorizonte.* Dort liegen ausschließlich Dateien =…_Aufgabe.pdf=; die
+Lösungen gehen an die Länder und nicht ins offene Netz. Wer Lösungen braucht, braucht
+eine zweite Quelle.
+
+Die Liste der Aufgaben ist paginiert und wird per htmx nachgeladen (=?page=N=, je zwölf
+Einträge) — im Browser bequem, für ein Skript etwas Arbeit. Das übernimmt
+=abituraufgaben/holen.sh=.
+
+*** Jahresveröffentlichung des Landes
+
+[[https://www.schleswig-holstein.de/DE/landesregierung/themen/bildung-hochschulen/zentrale-abschluesse/allg-zentralabitur/Zentralabitur_Pruefungsaufgangen][Prüfungsaufgaben
+zentral geprüfter Fächer]], je Jahr eine ZIP-Datei, derzeit 2022 bis 2026. Das alte
+Portal =za.schleswig-holstein.de= leitet nur noch hierher um.
+
+Mathematik ist darin genau *ein* PDF, und es enthält nur den *hilfsmittelfreien Teil* —
+diesen aber *mit Lösungen*. Das ist der entscheidende Unterschied zum IQB-Pool. Hinter
+jeder Aufgabe steht die erwartete Schülerleistung und eine Bewertungstabelle mit der
+Zuordnung der Punkte zu den Anforderungsbereichen I, II, III. Die Überschrift wechselt:
+2022 bis 2025 „Erwartete Schülerleistung", 2026 „Erwartungshorizont" — gemeint ist
+dasselbe.
+
+| Jahrgang | Seiten | HMF-Aufgaben |
+|----------+--------+--------------|
+| 2022     |     37 |            8 |
+| 2023     |     37 |            8 |
+| 2024     |     58 |           10 |
+| 2025     |     59 |           10 |
+| 2026     |     89 |           10 |
+
+Die Komplexaufgaben fehlen; die Seite begründet das mit Verwertungsrechten, die beim
+Land nicht liegen — dafür ist der IQB-Pool da.
+
+Zwei Regeln dazu aus dem Fachportal: die Aufgaben des Haupttermins der letzten drei
+Jahre /müssen/ veröffentlicht werden, und die Aufgaben des laufenden Abiturs dürfen erst
+nach Ablauf des Kalenderjahres als Übungsmaterial dienen.
+
+Nützlich ist der HMF-Teil schon jetzt: genau diese Form hat laut Fachcurriculum jede
+Klausur ab dem E-Jahrgang, 15 bis 30 Minuten lang.
+
+*** Verzeichnisse des IQSH
+
+[[https://fachportal.lernnetz.de/sh/faecher/mathematik/wissenswertes/zentrale-abschluesse.html][Zentrale
+Abschlüsse]] im Fachportal, fünf PDFs: hilfsmittelfrei, Analysis, Analysis CAS,
+Analytische Geometrie, Stochastik. Es sind *Verzeichnisse, keine Aufgaben* — Listen der
+SH-Aufgaben von 2011 bis 2019 mit Kennung und Stichwort (=2016-M-H4-Stochastik Placebo=,
+=2018-M-N4-Stochastik Alkohol=), dazu Spalten zu Punktzahl, Hypothesentest und
+Rechnernutzung.
+
+Die Dateien selbst liegen in AKIS, passwortgeschützt, Zugang über die
+Fachkonferenzleitung. Von außen nicht zu holen; über ihre Lehrkraft schon. Das sind
+die Aufgaben vor der Poolzeit, also die mit vollständiger Komplexaufgabe.
+
+*** Lösungen — nicht geprüft
+
+Verlagsbände mit Originalaufgaben /und/ ausführlichen Lösungen gibt es: STARK
+/Abiturprüfung Schleswig-Holstein — Mathematik/ und der Freiburger Verlag. Beides nur
+aus der Suche, nicht in der Hand gehabt; Ausgabe, Umfang und Qualität sind offen.
+
+** Weiteres
+
+Die Lehrpläne aller Bundesländer sind öffentlich zugänglich; für S-H über das Fachportal
+des Bildungsministeriums.
+
+* Herkunft
+
+Chats „Mathematikbücher für Abitur" (02.10.2026) und „Öffentliche Zugänglichkeit von
+Mathematik-Lehrplänen" (30.08.2026).
+
+Der Abschnitt /Originalabituraufgaben/ aus dem Chat „Wo finde ich Original-Abituraufgaben?"
+(04.10.2026). Alle drei Quellen an dem Tag selbst aufgerufen: der IQB-Pool durchgezählt,
+die ZIP-Dateien 2023, 2024 und 2026 geöffnet und das Stochastik-Verzeichnis gelesen. Die
+Angaben zu Seitenzahlen und Erwartungshorizonten stammen aus den Dateien, nicht aus einer
+Beschreibung.
+
+Das schulinterne Fachcurriculum am 04.10.2026 von der Website der Schule geladen, wo die
+Fachcurricula aller Fächer öffentlich liegen.
+
+Der Abschnitt zur Sekundarstufe I steht nur hier, weil eine Verwandte, 9. Klasse an
+derselben Schule, danach fragen ließ. Von ihr stammt auch die unabhängige Bestätigung des
+Lehrwerks: sie hat das Lambacher Schweizer.
+
+Alles Weitere vom 03.10.2026, ohne Chat: Würzburger Lehrstuhl, Taschenrechner-Handbuch,
+Fachanforderungen 2024, IQB-Formelsammlung, Stitz–Zeager und Grinstead & Snell.
+Ausgangsfrage war die nach einer „KMK-Musterformelsammlung"; beim Nachsehen fiel auf,
+dass die abgelegten Fachanforderungen seit Juni 2024 überholt waren.
+
+Der Chat vom 02.10.2026 ließ sich nicht wiederfinden — auf /moses/ gibt es für den Tag
+keine Sitzung zu diesem Material. Er lief auf einem anderen Gerät oder in der Web-App.

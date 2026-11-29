@@ -1,0 +1,49 @@
+#+title: Lernmethoden
+#+author: Axel Ramge
+
+Am besten belegt sind *aktives Abrufen* (Aufgaben lösen, Lernkarten) und *verteiltes
+Wiederholen* (Lernkasten), danach *gemischtes Üben* und *Selbsterklären* (Feynman).
+
+* Was sich nicht lohnt
+
+Vernetzte Notizen rechtfertigen den Aufwand für Schulmathematik kaum. Und Selbstschreiben
+hilft vor allem deshalb, weil es zum Abrufen zwingt — nicht wegen der Handschrift an
+sich. Dass die Schülerin schön und leserlich schreibt, ist ein Nebeneffekt, kein Wirkmechanismus.
+
+* Wie es in den Unterricht kommt
+
+Nicht als eigene Einheit — Lernmethoden bleiben abstrakt, wenn man sie nur erklärt.
+Besser jeweils fünf Minuten eingebaut: ihre Lernkarten als Leitner-Kartei führen und das
+mit dem Handballtraining begründen, wo sie längst weiß, dass kurze regelmäßige
+Einheiten mehr bringen als einmal Vollgas vor dem Spiel.
+
+* Die drei strategischen Fehler
+
+Aus einer unabhängigen Fehlerliste (Nachhilfe-Blogs und Fachportale, 03.10.2026), die
+neben Rechenfehlern auch Lernfehler nennt. Zwei davon sind hier längst beantwortet, der
+dritte ist neu.
+
+1. *Alte Wissenslücken ignorieren.* Die Oberstufenmathematik baut vollständig auf der
+   Mittelstufe auf. Das ist nicht nur richtig, es ist die Prämisse des ganzen
+   Curriculums (nicht öffentlich) — deshalb wird bei der Schülerin an den
+   Grundlagen gearbeitet, während im Unterricht Stochastik läuft.
+2. *Passives Lernen statt Rechnen.* Lösungen und Regeln durchlesen statt selbst zu
+   rechnen. Genau das Gegenteil von aktivem Abrufen, siehe oben.
+3. *Kein Training mit Originalaufgaben.* Geübt wird mit Schulbuchaufgaben; die echten
+   Abituraufgaben sind textlastiger und verlangen mehr Transfer. Wer nie eine echte
+   Altklausur unter Zeitdruck geschrieben hat, gerät in der Prüfung in Panik.
+
+Punkt 3 ist für die Schülerin im 11. Jahrgang noch nicht aktuell, gehört aber als späte Phase
+ins Curriculum — nicht erst im Abiturjahr daran denken.
+
+* Siehe auch
+
+- [[file:../feynman-methode/notiz.org][Feynman-Methode]]
+- [[file:../../hilfsmittel/lernkasten/notiz.org][Lernkasten]]
+- [[file:../../lernkarten/notiz.org][Lernkarten-IDs]]
+- [[file:../eltern-lernen/notiz.org][Merkblatt für Eltern]] — dasselbe für Eltern, eine Seite
+- [[file:../../literatur/literatur.org][Make It Stick]] — die Quelle dahinter, als PDF in =references/=
+
+* Herkunft
+
+Nachhilfe-Chat, 19.–22.09.2026.

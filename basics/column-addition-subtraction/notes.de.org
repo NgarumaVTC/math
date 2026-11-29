@@ -1,0 +1,103 @@
+#+title: Schriftlich plus und minus
+#+author: Axel Ramge
+
+Ein Merkzettel auf einer Seite zum schriftlichen Addieren und Subtrahieren. Es geht nicht
+darum, das Verfahren neu zu erklären, sondern um die Gewohnheiten, die Fehler verhindern:
+im Raster bleiben und die kleinen Ziffern immer an dieselbe Stelle schreiben. Kein Name
+auf dem Blatt, damit jede Schülerin es bekommen kann.
+
+* Aufbau
+
+1. *Addieren* an $6785 + 4648 = 11433$, auf Kästchen gezeichnet. Das Beispiel hat in
+   jeder Spalte einen Übertrag und ganz links einen, der zur neuen Ziffer wird.
+   Der Übertrag steht klein in der nächsten Spalte links, in einer eigenen Zeile direkt
+   über dem Strich, also genau dort, wo man als Nächstes rechnet.
+2. *Subtrahieren* an $6205 - 2738 = 3467$, durch Ergänzen: von unten nach oben
+   auffüllen („8 plus wie viel ist 15?“), der Übertrag steht klein über dem Strich in
+   der nächsten Spalte und wird zur unteren Ziffer gezählt. Dieselbe Stelle wie beim
+   Plus, deshalb dieselbe Zeichnung. Das Beispiel hat eine Null oben in der Mitte, um zu
+   zeigen, dass sie beim Ergänzen kein Sonderfall ist.
+3. *Nie umdrehen*: Wer von oben nach unten ergänzt (von 5 bis 8), bekommt $4533$. Die
+   Probe zeigt es.
+4. *Mit Komma* an $12{,}5 + 3{,}75 = 16{,}25$: Das Komma hat ein eigenes Kästchen in
+   einer eigenen, hinterlegten Spalte, die fehlende 0 ist grün ergänzt, und der
+   Übertrag springt über die Kommaspalte zu den Einern.
+5. *Tipps*: lieber Platz lassen als quetschen, Übertrag 2 bei drei Zahlen, Überschlag
+   mit „Ü“ wie im Heft, Probe beim Minus.
+
+Die goldene Regel steht schon in der Unterzeile des Titels: *je Kästchen eine Ziffer
+oder das Komma.* Das Schulheft setzt das Komma mit in das Kästchen der Einer („3,“);
+das Blatt gibt ihm absichtlich ein eigenes, damit nie zwei Zeichen in einem Kästchen
+stehen.
+
+* Übungsblatt
+
+=exercise-addition-subtraction.de.tex= — das Stundenblatt dazu, zwei Seiten, Lösungen rechts hinter
+der senkrechten Knickkante, 5-mm-Raster.
+
+- *A, Plus* — vier Rechnungen, schon untereinander in die Kästchen gesetzt, mit freier
+  Zeile für die Überträge. Steigend: ein Übertrag ($3476 + 2518$), Überträge in jeder
+  Spalte ($5839 + 2687$), Übertrag ganz links wird zur neuen Ziffer ($7465 + 3758$),
+  drei Zahlen mit Übertrag 2 ($467 + 385 + 299$).
+- *B, Minus durch Ergänzen* — vier Rechnungen, ebenso gesetzt: ohne Übertrag
+  ($8574 - 3261$), mit Überträgen ($7352 - 2816$), Nullen oben ($6030 - 2457$,
+  $9004 - 4568$). Dazu die Probe.
+- *C, Zugabe* — hinter der Sollbruchstelle, auf Seite 2: drei Kommaaufgaben, selbst
+  untereinander zu schreiben, mit Nullen auffüllen; $7 - 2{,}36$ braucht das
+  unsichtbare Komma aus [[file:../einheiten-umwandeln/notiz.org][Einheiten umwandeln]].
+
+In A und B sind die Zahlen vorgegeben, damit die Stunde mit dem Verfahren beginnt und
+nicht mit dem Abschreiben. In C schreibt sie selbst untereinander — das ist der Teil, an
+dem im Heft die Stellen verrutschen.
+
+Die vorgegebenen Rechnungen setzt =\rechnung= genau in die Kästchen des
+Hintergrundrasters: Das Bild merkt sich seine Lage auf der Seite (=remember picture=,
+zwei Läufe) und rastet auf das nächste Gitterkreuz ein. Das Raster aus =raster.tex=
+zählt von der *oberen* linken Blattecke; A4 ist 297 mm hoch, also kein Vielfaches von
+5 mm, und von unten gerechnet landen die Ziffern auf den Linien.
+
+* Ergänzen, nicht Entbündeln
+
+Es gibt zwei Verfahren für die schriftliche Subtraktion:
+
+- *Ergänzen* (Auffüllen): von der unteren Ziffer bis zur oberen zählen; reicht es nicht,
+  bis zur oberen plus 10, und der Übertrag 1 wandert klein in die nächste Spalte und
+  wird dort zur unteren Ziffer gezählt. Nichts wird durchgestrichen.
+- *Abziehen mit Entbündeln*: oben minus unten; reicht es nicht, beim linken Nachbarn
+  oben einen holen, dessen Ziffer durchstreichen und die neue klein darüber. An einer
+  Null muss man zwei Stellen weit holen ($0 \to 10 \to 9$) — dort passieren die Fehler.
+
+Die erste Fassung vom 19.11. nahm das Entbündeln, weil der Anamnese-Bogen einer Schülerin
+Übertragsziffern über den Ziffern zeigt. Axel rechnet selbst mit Ergänzen, und das
+Schulheft auf dem Foto vom 19.11.2026 (Kapitel 8 „Dezimalzahlen subtrahieren“) schreibt
+den Übertrag in die Zeile über dem Strich, unter die untere Zahl, ohne Durchstreichen.
+Deshalb jetzt Ergänzen, und Überträge stehen beim Plus und beim Minus an derselben
+Stelle. Ob eine zweite Schülerin in der Grundschule das Entbündeln gelernt hat, ist offen; wenn ja, ist
+der Wechsel selbst ein Thema für die Stunde.
+
+* Layout
+
+Kein Aufgabenblatt, deshalb weder =arbeitsblatt.tex= noch =loesung-unten.tex= und kein
+Seitenraster. Die Kästchen stehen nur unter den beiden Rechnungen, 7 mm groß, als
+Vorbild fürs Heft. Makros im Blatt: =\kaestchen{Spalten}{Zeilen}=,
+=\ziffer{Spalte}{Zeile}{…}=, =\komma{Spalte}{Zeile}=, =\klein{Spalte}{Zeile}{…}= für
+Überträge; gezählt wird von links unten. Ziffern und Komma sitzen auf einer gemeinsamen
+Grundlinie, damit das Komma unten im Kästchen steht.
+
+Falle: =grid= zeichnet ohne =step= im Zentimeterabstand, auch wenn =x= und =y= auf 7 mm
+stehen. Dann laufen die Linien quer durch die Ziffern. Deshalb =step=7mm= in
+=\kaestchen=.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 19.11.2026 auf Axels Wunsch: ein Merkzettel mit Tipps, etwa im Raster
+bleiben und den Übertrag immer klein an derselben Stelle schreiben. Anlass sind
+zwei Anamnese-Bögen (Subtraktion über die Null; Stellen beim
+Zusammenzählen verrutscht, 06.11.2026). Am selben Abend nach einem Foto aus dem
+Schulheft vom Entbündeln aufs Ergänzen umgestellt; danach auf Axels Hinweis das Raster
+berichtigt (je Kästchen ein Zeichen) und den Teil mit Komma ergänzt. Übungsblatt am
+selben Tag.

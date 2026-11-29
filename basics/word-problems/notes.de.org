@@ -1,0 +1,28 @@
+#+title: Sachaufgaben
+#+author: Axel Ramge
+
+Ein Merkblatt, ein Übungsblatt und ein Faltblatt mit Lernkarten zum Vorgehen bei
+Sachaufgaben: fünf Schritte, Hinweiswörter, typische Fallen. Stoff 5/6 und Handwerkszeug
+für jedes Thema. Kein Name einer Schülerin auf den Blättern; „Tim“ in der Übung ist
+erfunden.
+
+* Blätter
+
+- =word-problems.de.tex= :: Merkblatt, eine Seite.
+- =exercise-word-problems.de.tex= :: Einkauf mit überflüssiger Angabe, Rest und Uhrzeit, als
+  Zugabe ein Zaun.
+- =flashcards-word-problems.de.tex= :: 12 Karten; jede Frage trägt ihren Kontext.
+
+* Entscheidungen
+
+- *Ohne Dreisatz*: Der Dreisatz steht im Block 7/8/9. Die Aufgaben kommen mit den
+  Grundrechenarten aus.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 22.11.2026 auf Axels Wunsch als Teil der weiteren Grundlagen-Merkblätter für
+Klasse 6. Fußzeile über =lib/fusszeile.tex=.

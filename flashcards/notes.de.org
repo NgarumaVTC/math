@@ -1,0 +1,96 @@
+#+title: Lernkarten-IDs
+#+author: Axel Ramge
+
+Jede Lernkarte im Repo hat eine eigene, feste ID: =K0001=, =K0002= und so weiter. Die
+Schülerin schreibt sie klein auf ihre handgeschriebene Karte. So lässt sich jede
+eingezogene oder digitalisierte Karte eindeutig ihrer Quelle zuordnen.
+
+* Regeln
+
+- Die ID ist eine laufende Nummer und sagt nichts über das Thema.
+- Sie steht fest in der Quelle: =\karte{K0042}{G}{Frage}{Antwort}=. Zieht die Karte um, zieht
+  die ID mit.
+- Eine vergebene ID wird *nie* neu vergeben, auch nicht, wenn die Karte wegfällt. Solche
+  Karten stehen im Register als „eingezogen“.
+- Die Lernkarten bleiben Faltblätter zum Abschreiben. Ihre Fußzeile zeigt links die
+  Quelldatei, in der Mitte Hash und Datum, rechts statt der Seitenzahl den Bereich der IDs
+  auf dieser Seite.
+- Seit 24.11.2026 gibt es die Karten auch gedruckt zum Ausschneiden, A7 beidseitig, weil
+  das Abschreiben zu lange dauert: [[file:ausschneiden/notiz.org][ausschneiden/]]. Die
+  Faltblätter bleiben die Quelle; das Kartenblatt wird aus ihnen erzeugt.
+
+* Klasse
+
+Jede Karte trägt neben der ID die Klasse, ab der sie dran ist: =G= für die Grundschule
+(Klasse 1 bis 4), sonst =5= bis =13=. Sie steht in der Quelle als zweites Argument:
+=\karte{K0042}{G}{Frage}{Antwort}=.
+
+- *Quelle*: das schulinterne Fachcurriculum, weil nur dieses je Klasse festlegt; die Fachanforderungen
+  nennen Blöcke (5/6, 7/8/9, 10). Für =G= die
+  [[file:../curricula/grundschule/fachanforderungen-mathematik-primarstufe-2018.pdf][Fachanforderungen
+  Primarstufe 2018]], Jahrgang 3/4.
+- *Regel*: Die Klasse einer Karte ist die ihrer *spätesten Voraussetzung*. $-3^2$ braucht
+  negative Zahlen (7) und Potenzen (10), also 10.
+- *Stern*: =6*= heißt, das Thema steht in keinem Lehrplan im Repo und ist eigene
+  Einordnung. Das gilt für das neutrale Element und die Ingenieurmethode (K0142–K0155):
+  Der Begriff „neutrales Element“ kommt weder in den Fachanforderungen noch in den
+  KMK-Standards, den Leitfäden oder dem Fachcurriculum vor. Der Sache nach steckt es im
+  Erweitern von Brüchen, Klasse 6.
+
+| Klasse | Karten                                                                               |
+|--------+--------------------------------------------------------------------------------------|
+| G      | Grundrechenarten schriftlich, Punkt vor Strich, Einheiten, Diagramme, Sachaufgaben   |
+| 5      | Fachbegriffe, mehrstelliger Divisor, Einheiten mit Komma, Runden, Fläche und Volumen |
+| 6      | Dezimalzahlen, Komma beim Mal und Teilen, Teilbarkeit, Brüche, Mittelwert            |
+| 5*     | Wie Lernen funktioniert (Schülerkarten, K0216–K0229)                                 |
+| 6*     | Ingenieurmethode                                                                     |
+| 10     | alles mit Potenzen (K0071–K0077)                                                     |
+| L      | Lehrerkarten, keine Klassenstufe; gesetzt als „Lehrer“ (K0230–K0236)                 |
+
+Die Einordnung je Karte steht in =register.tsv=.
+
+* Neue Karten
+
+1. In der Quelle =\karte{}{6}{Frage}{Antwort}= schreiben: die erste Klammer bleibt leer,
+   die zweite ist die Klasse.
+2. =python3 flashcards/ids.py= trägt die ID ein und schreibt das Register.
+3. =python3 flashcards/ids.py --check= prüft, dass alles eindeutig und registriert
+   ist.
+
+=register.tsv= ist die Liste aller je vergebenen IDs mit Status, Datei und Frage. Sie wird
+vom Skript geschrieben. Das Layout steht in =lib/lernkarten.tex=.
+
+* Vergabe am 22.11.2026
+
+| IDs         | Blatt                             |
+|-------------+-----------------------------------|
+| K0001–K0016 | Rechenregeln (alte Nummer = ID)   |
+| K0017–K0059 | Grundlagen                        |
+| K0060–K0077 | Reihenfolge beim Rechnen          |
+| K0078–K0092 | Stellenwerte und Dezimalzahlen    |
+| K0093–K0108 | Teilbarkeit, ggT und kgV          |
+| K0109–K0128 | Brüche                            |
+| K0129–K0141 | Bruch und Dezimalzahl             |
+| K0142–K0155 | Ingenieurmethode                  |
+| K0156–K0169 | Fläche und Volumen                |
+| K0170–K0181 | Sachaufgaben                      |
+| K0182–K0190 | Diagramme und Mittelwert          |
+| K0191–K0203 | Einfache Prozente                 |
+| K0204–K0215 | Verhältnisse und Maßstab          |
+| K0216–K0236 | Wie Lernen funktioniert (28.11.)  |
+
+Von K0001–K0016 sind seit dem Auflösen von =grundlagen/rechenregeln= (22.11.2026) nur
+K0010 und K0011 aktiv; sie stehen jetzt auf dem eigenen Faltblatt
+=grundlagen/rechenreihenfolge/lernkarten-begriffe.tex=. Die übrigen sind eingezogen.
+
+* Offen
+
+Die bisherigen handgeschriebenen Karten einziehen und durch gedruckte ersetzen. Noch
+nicht begonnen.
+
+* Herkunft
+
+Angelegt am 22.11.2026 auf Axels Wunsch: je Karte eine eindeutige, für das ganze Mathe-Repo
+einheitliche ID als laufende Nummer, die Karten bleiben Faltblatt und Handschrift. Die
+Klasse je Karte ebenfalls am 22.11.2026 auf Axels Wunsch.
+Gedruckte Karten zum Ausschneiden am 24.11.2026 auf Axels Wunsch.

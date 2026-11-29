@@ -1,0 +1,81 @@
+# Mathematics — basics for school and vocational training
+
+Fact sheets, worksheets and flashcards for basic mathematics: whole numbers, written
+arithmetic, fractions, decimals, percentages, ratios, units, area and volume. Everything is
+typeset in LaTeX for A4 and meant to be printed.
+
+The material was written in German for one-to-one tutoring at a German grammar school
+(Gymnasium, Schleswig-Holstein, years 5–7), and that is the order it follows for now. It is
+meant for Ngaruma Vocational Training Centre (Kilimanjaro Region, Tanzania) as well: the
+basics are the same, only the timing differs. How the topics map onto VETA Level I, the
+primary school and the O-level syllabus is set out in
+[curricula/tanzania/notes.de.org](curricula/tanzania/notes.de.org).
+
+## Languages
+
+- **German** (`….de.tex`) is the original and the authoritative version.
+- **English** (`….en.tex`) is the translation, because English is the language of
+  instruction in Tanzania. Key terms carry their **Kiswahili** equivalent inline,
+  e.g. *fraction* (sehemu). There is no separate Kiswahili version.
+- An English file names the German version and the commit it was translated from, so a
+  translation that has fallen behind can be found. Kiswahili terms count as unchecked until
+  a native speaker has read them.
+
+No English versions exist yet. The notes next to each sheet (`notes.de.org`) are German.
+
+## Folders
+
+| Folder | Contents |
+|---|---|
+| `basics/` | fact sheets, worksheets and flashcards, years 5–7; `basics/book/` binds all fact sheets into one book |
+| `algebra/`, `calculus/`, `probability/` | notes and material beyond the basics |
+| `teaching/` | method notes: error catalogue (F1–F10), pace, learning methods |
+| `aids/` | teaching aids: memory game, letter tiles, Leitner box, calculator |
+| `flashcards/` | card register (fixed IDs K0001 …) and cut-out sheets generated from the fact sheets |
+| `curricula/` | summaries of curricula, German and Tanzanian |
+| `lib/` | shared LaTeX preamble and layouts |
+| `scripts/` | privacy check and publishing |
+| `www/` | list of PDFs released on the website |
+
+One folder per sheet: the `.tex` source, the built `.pdf`, and `notes.de.org` with origin
+and what happened when the sheet was used.
+
+## Building
+
+Requires TeX Live with `lualatex` and `latexmk`.
+
+```sh
+make                 # build every sheet
+make basics          # only the sheets under basics/
+make basics/fractions/fractions.de.pdf
+make test            # list embedded fonts — Latin Modern only
+make check-private   # nothing private in the working tree
+```
+
+The built PDFs are committed, so every sheet can be printed without building first.
+
+## Privacy
+
+This repository grew out of private tutoring notes. Names of pupils, their school and
+anything else that identifies them stay in a separate private repository.
+`scripts/check_private.py` refuses names, links into that repository and local paths. It
+runs as a pre-commit and pre-push hook; enable it once per clone with
+
+```sh
+git config core.hooksPath .githooks
+```
+
+The list of blocked words is not part of this repository. Without access to it the check
+fails instead of passing.
+
+## Kwa Kiswahili
+
+Karatasi za maelezo, mazoezi na kadi za kujifunzia hisabati ya msingi: namba nzima,
+sehemu, desimali, asilimia, uwiano, vipimo, eneo na ujazo. Toleo la Kijerumani ndilo la
+asili. Toleo la Kiingereza litakuwa na maneno muhimu kwa Kiswahili ndani ya maandishi.
+*(Tafsiri hii bado haijakaguliwa na mzungumzaji wa Kiswahili.)*
+
+## Licence
+
+© 2026 Axel Ramge. [CC BY-SA 4.0](LICENSE): copy, adapt and translate freely, with
+attribution and under the same licence.

@@ -1,0 +1,43 @@
+#+title: Division durch Null
+#+author: Axel Ramge
+
+Die Division durch Null ist nicht verboten, sondern leer: es gibt keine Zahl, die die
+Probe erfüllt. Das ist der Unterschied zu den Rechenregeln, die reine Konvention sind.
+
+* Der Zugang über die Probe
+
+Die Schülerin kennt die Probe: \(12 : 3 = 4\), weil \(4 \cdot 3 = 12\). Also:
+
+#+begin_quote
+\(12 : 0 = \;?\) — Probe: \(? \cdot 0 = 12\).
+Aber \(5 \cdot 0 = 0\), \(100 \cdot 0 = 0\), jede Zahl mal 0 ergibt 0.
+Es gibt keine Zahl, die passt.
+#+end_quote
+
+Anschaulich auch so: „Wie oft kannst du 0 von 12 wegnehmen, bis nichts übrig ist?" —
+man wird nie fertig.
+
+* Der Beweis
+
+Nach Definition gilt \(a : b = c\) genau dann, wenn \(c \cdot b = a\). Für \(b = 0\)
+heißt das \(c \cdot 0 = a\).
+
+- Fall \(a \neq 0\) :: \(c \cdot 0 = 0 \neq a\). Es gibt kein \(c\).
+- Fall \(a = 0\) :: \(c \cdot 0 = 0\) ist für *jedes* \(c\) erfüllt, das Ergebnis ist
+  nicht eindeutig.
+
+Eine Rechenoperation muss genau ein Ergebnis liefern. Deshalb bleibt die Division
+durch 0 undefiniert.
+
+* Didaktischer Hinweis
+
+\(0 : 0\) erst ansprechen, wenn die Schülerin selbst danach fragt — der Fall ist der schwierigere
+und lenkt vom Kern ab.
+
+Wichtig für die Abgrenzung: bei Punkt vor Strich ist die Regel Konvention, hier nicht.
+Dieser Unterschied ist der Grund, warum das Thema überhaupt aufkam.
+
+* Herkunft
+
+Chat „Division durch Null erklären", 29.09.2026. Steht auch auf Lernkarte K0011 in
+[[file:../rechenreihenfolge/notiz.org][grundlagen/rechenreihenfolge]].

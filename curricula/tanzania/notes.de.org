@@ -1,0 +1,93 @@
+#+title: Gymnasium Schleswig-Holstein und Tanzania – derselbe Stoff, andere Zeitpunkte
+#+author: Axel Ramge
+
+Das Material richtet sich vorerst nach dem Gymnasium in Schleswig-Holstein
+(Fachanforderungen Mathematik 2024, Klasse 5–7), weil dort heute unterrichtet wird. Die
+Annahme dahinter: Auszubildende einer tanzanischen Berufsschule (VTC, NVA Level I) müssen
+weitgehend dasselbe lernen, nur zu anderen Zeitpunkten und mit anderen Gewichten. Ein erster
+Abgleich vom 29.11.2026 stützt die Annahme; er steht unten, mit seinen Vorbehalten.
+
+* Abgleich
+
+„Gym. Kl.“ ist die Klasse, in der das Thema im Gymnasium unterrichtet wird. „VETA Level I“ nennt die Woche
+und das Modul im 36-Wochen-Plan für Motor Vehicle Mechanics. „Primar“ ist die Standard-Stufe
+der tanzanischen Primarschule nach dem Lehrplan von 2019, „O-Level“ die Form und
+Teilkompetenz im TIE-Lehrplan der Sekundarstufe von 2023.
+
+| Thema                                    | Gym. Kl. | VETA Level I        | Primar (2019)  | O-Level            |
+|------------------------------------------+----------+---------------------+----------------+--------------------|
+| Schriftlich rechnen, ganze Zahlen        | 5        | 1 (MATH 01)         | Std III–V      | Vorwissen          |
+| Rechenreihenfolge                        | 5        | 2                   | Std VII        | nicht genannt      |
+| Teilbarkeit, ggT/kgV                     | 5–6      | 3                   | Std V–VI       | Vorwissen          |
+| Brüche, Bruch und Dezimalzahl            | 6        | 4–7                 | Std V–VII      | Form I 1.1         |
+| Stellenwerte, Dezimalzahlen              | 5–6      | 6                   | Std V–VI       | Form I 1.1         |
+| Überschlag, Runden                       | 5        | –                   | –              | Form I 2.1         |
+| Prozente                                 | 6–7      | 8                   | Std VI         | Form I 1.1         |
+| Verhältnisse, Zuordnungen                | 7        | 9–10                | Std VII        | Form I 1.2, II 1.1 |
+| Zinsen                                   | 7        | 11–12               | Std VII        | Form I 1.2         |
+| Einheiten, Ingenieurmethode              | 5        | durchgehend         | Std III–VII    | –                  |
+| Flächen, Volumen                         | 5, 8, 9  | 23–31 (MATH 04)     | Std IV–VI      | –                  |
+| Diagramme, Mittelwert                    | 6        | –                   | Std VII        | Form IV 2.3        |
+| Stochastik                               | 6, 8     | –                   | –              | Form IV 2.2        |
+| Terme, Gleichungen, Ausklammern (*)      | 7–8      | 13–17 (MATH 02)     | Std V–VI       | Form I 2.2         |
+| Winkel, Dreiecke, Konstruktion (*)       | 6–7      | 18–21 (MATH 03)     | Std IV, VII    | Form I 3.1         |
+| Pythagoras (*)                           | 9        | 20                  | Std VII (?)    | Form II            |
+| Kreis: Umfang und Fläche (*)             | 6, 9     | 22, 24, 27          | Std VI         | Form III 2.1       |
+| Potenzen (*)                             | 10       | 32–33 (MATH 05)     | Std V (Quadr.) | Form II 2.2        |
+
+(*) Dazu gibt es noch kein Material.
+
+* Befund
+
+1. *Die Annahme trägt.* Jedes Thema des VETA-Levels I kommt im Gymnasium zwischen Klasse 5
+   und 10 vor. Umgekehrt fehlen in Level I nur Statistik und Stochastik; sie kommen in
+   O-Level Form IV.
+2. *Die Zeitpunkte liegen weit auseinander.* Level I packt Stoff der Gymnasialklassen 5 bis
+   10 in ein Jahr: Pythagoras und Kegel/Kugel stehen im Gymnasium in Klasse 9. Die Arithmetik
+   der Wochen 1–12 ist Stoff der Klassen 5–7, also das Gebiet, das die Grundlagen-Merkblätter
+   heute abdecken.
+3. *Die Gewichte sind anders.* VETA legt fast ein Drittel des Jahres auf Geometrie und Messen
+   (Wochen 18–31). Dort gibt es bisher nur das Merkblatt zu Flächen und Volumen. Für das
+   Gymnasium wird dieser Stoff ab Klasse 7 ohnehin fällig, neues Material nützt also beiden Seiten.
+
+* Vorbehalte
+
+- VETA Level I ist nur aus einem 36-Wochen-Selbstlernplan bekannt, der sich auf den „VETA
+  Revised Syllabus for Mathematics“ (Oktober 2013) beruft. Das Original liegt nicht vor;
+  welche Ausgabe die Schule nutzt, ist offen.
+- Ob der TIE-Lehrplan der Sekundarstufe an einer VTC gilt, ist offen (Repo
+  =NgarumaVTC/curricula=, =OVERVIEW.md=).
+- Die Spalten „Primar“ und „O-Level“ beruhen zum Teil auf Stichwortsuche im extrahierten Text,
+  nicht auf Zeile-für-Zeile-Lektüre. Std VII für Pythagoras ist nicht belegt.
+- Den neuen Primarlehrplan von 2023 (Std III–VI, nur Kiswahili) hat nur eine Stichwortsuche
+  geprüft. Laut der Auswertung der Level-I-Arbeit vom März 2026 fehlen darin Zinsen,
+  Multiplikation und Division von Brüchen, Verhältnisse und die Rechenreihenfolge;
+  Neuzugänge aus der sechsjährigen Primarschule bringen diesen Stoff dann nicht mit.
+
+* Offen
+
+** TODO VETA-Original besorgen und die Tabelle Zeile für Zeile belegen
+Welche Ausgabe des Mathematik-Lehrplans Level I nutzt die Schule heute?
+** TODO Jedes Blatt bekommt eine Zeile =Tanzania:= in seiner Notiz
+Mit VETA-Modul, Primarstufe und O-Level-Form, damit sich später aus dem Bestand eine
+Level-I-Reihenfolge zusammenstellen lässt.
+** TODO Lücken füllen, in der Reihenfolge des Gymnasiums
+Terme und Gleichungen (Kl. 7), Winkel und Dreiecke, Kreis, Pythagoras, Potenzen.
+** TODO Werkstatt-Beispiele prüfen
+Die Blätter spielen im deutschen Alltag. Für Tanzania eine Fassung mit TZS und
+Werkstattaufgaben (Kfz, Elektro, Maurer) prüfen, als eigene Bearbeitung, nicht nur als Übersetzung.
+
+* Herkunft
+
+Abgleich vom 29.11.2026 aus diesen Quellen, alle im Repo =NgarumaVTC/curricula=:
+- TIE, Mathematics Syllabus for Ordinary Secondary Education Form I–IV, 2023
+  (=sources/general-2023/=);
+- Mathematics Syllabus for Primary School Education Standard III–VII, 2019
+  (=sources/primary-2019/=) und Muhtasari wa Somo la Hisabati Darasa la III–VI, 2023
+  (=sources/primary-2023/=);
+- die Auswertung der Level-I-Arbeit vom März 2026 (=implementation/mathematics-level-I-2026-03.md=);
+- der 36-Wochen-Plan „VETA Mathematics Level I, Motor Vehicle Mechanics“
+  (=NVTCOnlineSchool/Axel_Tommy_Input/=).
+
+Die Klassenstufen des Gymnasiums richten sich nach den Fachanforderungen Mathematik
+Schleswig-Holstein 2024 und einem schulinternen Fachcurriculum (G9, Klasse 5–10).

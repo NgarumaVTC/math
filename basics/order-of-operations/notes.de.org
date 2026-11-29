@@ -1,0 +1,96 @@
+#+title: Reihenfolge beim Rechnen
+#+author: Axel Ramge
+
+Ein Merkblatt auf einer Seite zur Reihenfolge der Rechenarten, dazu zwei Übungsblätter
+und ein Faltblatt mit Lernkarten. Die obere Hälfte des Merkblatts kommt ohne Potenzen aus
+(Klammer vor Punkt vor Strich, gleichrangig von links nach rechts) und ist Stoff der
+Grundschule. Die untere Hälfte bringt die Potenzen und die Ausnahme Potenzturm und trägt
+den Vermerk „ab Klasse 10“. Kein Name auf den Blättern.
+
+* Ab Klasse 10 — woher
+
+Das schulinterne Fachcurriculum bringt „Potenz, Basis, Exponent, Potenzwert“ und die Potenzgesetze
+als erstes Thema von *Klasse 10*. Die Fachanforderungen führen Potenzen im Block 7/8/9 und
+überlassen die Verteilung der Schule. Bis zum 22.11.2026 stand hier „ab Klasse 10“, nach dem
+Landesrahmen; für die Schule war das zu früh.
+
+Punkt vor Strich, Klammern und Rechengesetze stehen dagegen schon in den Fachanforderungen
+der Grundschule für Klasse 4 (siehe [[file:../../curricula/grundschule/notiz.org][Curricula
+der Grundschule]]). Wer in Klasse 6 damit hängt, hat eine Grundschullücke.
+
+* Merkblatt
+
+=order-of-operations.de.tex=, eine Seite, durch eine gestrichelte Linie geteilt.
+
+Obere Hälfte:
+1. *Klammer vor Punkt vor Strich* als Stufen mit Nummer und Farbe; Klammer in Klammer
+   ($2 \cdot (10 - (3 + 4)) = 6$) und $3 + 4 \cdot 5 = 23$, nicht 35.
+2. *Gleichrangig: von links nach rechts*, je ein Beispiel für Punkt ($12 : 4 \cdot 3 =
+   9$) und Strich ($20 - 8 + 2 = 14$), mit dem falschen Ergebnis daneben.
+3. *Aufschreiben*: je Zeile ein Schritt, was dran ist unterstreichen, den Rest
+   unverändert abschreiben, $=$ an den Zeilenanfang; Beispiel $30 - (4 + 2) \cdot 3$.
+
+Untere Hälfte, „ab Klasse 10: mit Potenzen“:
+4. *Klammer vor Potenz vor Punkt vor Strich*, dieselben Stufen mit der Potenz an zweiter
+   Stelle.
+5. Was eine Potenz ist (Basis, Exponent) und $2 + 3^2 \cdot 4 = 38$.
+6. Der Exponent gilt nur für das, was direkt darunter steht: $2 \cdot 3^2 = 18$ gegen
+   $(2 \cdot 3)^2 = 36$, und $-3^2 = -9$ gegen $(-3)^2 = 9$ (F1 im
+   [[file:../../didaktik/fehlerkatalog/fehlerkatalog.org][Fehlerkatalog]]).
+7. *Ausnahme Potenzturm* als Warnkasten: von oben nach unten, $2^{3^2} = 512$.
+
+Die versteckten Klammern (Bruchstrich, Wurzel) fehlen absichtlich; sie gehören zur
+Bruchrechnung.
+
+* Übungsblätter
+
+Zwei Stundenblätter, weil ein Blatt höchstens drei Aufgaben hat und die beiden Hälften
+für verschiedene Klassen sind. Beide nach demselben Muster: erst *markieren*, was zuerst dran ist, dann
+*dieselben Terme ausrechnen*. Erkennen und Rechnen sind getrennt, damit der Fehler nicht
+im Rechnen gesucht wird, wenn er im Sehen lag. Lösungen hinter der senkrechten
+Knickkante, 5-mm-Raster.
+
+- =exercise-order-of-operations-a.de.tex=, ohne Potenzen: A markieren, B ausrechnen
+  ($7 + 3 \cdot 4$, $(7 + 3) \cdot 4$, $24 : 6 \cdot 2$, $18 - 6 + 4$,
+  $5 \cdot 4 - 12 : 3$, $40 - (12 - 2 \cdot 3)$), C als Zugabe Klammern setzen, bis das
+  Ergebnis stimmt; f) braucht zwei Klammern.
+- =exercise-order-of-operations-b.de.tex=, mit Potenzen: A markieren, B ausrechnen
+  ($4 + 2^3$, $(4 + 2)^3$, $3 \cdot 2^2$, $50 - 3 \cdot 4^2$, $-5^2$, $2^{2^3}$), C als
+  Zugabe Fehler finden. In C e) ist $3^{2^2} = 9^2 = 81$ zufällig richtig, aber falsch
+  gerechnet — $(3^2)^2 = 3^4$; die Lösung zeigt mit $2^{2^3}$, dass der Weg nicht trägt.
+
+* Lernkarten
+
+=flashcards-order-of-operations.de.tex=, 18 Karten auf zwei Seiten, Layout wie
+[[file:../lernkarten-grundlagen/notiz.org][Lernkarten: Grundlagen]]: zwei Abhakspalten
+„Schüler 1“ und „Schüler 2“, Frage links, Antwort rechts hinter der Knickkante,
+Zusatzinformationen mit „Zusatz:“ markiert. Wie dort trägt jede Frage ihren Kontext
+(„Reihenfolge beim Rechnen: …“), weil die Karte ohne Zwischenüberschrift gezogen wird.
+
+- Karten 1–11, *Klammer, Punkt, Strich*: warum es eine Abmachung gibt, KlaPuStri,
+  Punkt- und Strichrechnung, die Fallen $3 + 4 \cdot 5$, $12 : 4 \cdot 3$,
+  $20 - 8 + 2$, Klammer in Klammer, Punkt vor Strich auch in der Klammer, zwei
+  Punktrechnungen in einem Schritt, Aufschreiben.
+- Karten 12–18, *mit Potenzen, ab Klasse 10*: KlaPoPuStri, Basis, Exponent,
+  Potenzwert, $2 + 3^2 \cdot 4$, $3 \cdot 2^2$, $(4 + 2)^2$ (mit dem Hinweis auf
+  $(a + b)^2$), $-3^2$ gegen $(-3)^2$, Potenzturm.
+
+=flashcards-terms.de.tex= ist ein eigenes Faltblatt mit K0010 (Faktor, Summand, Minuend,
+Subtrahend und ihre Ergebnisse) und K0011 ($0 : 5$ gegen $5 : 0$), Klasse 5. Die beiden
+Karten stehen nicht auf dem Blatt oben, weil sich gedruckte Blätter sonst nicht mehr nach
+IDs sortieren lassen. Im Stapel kommt es vor K0017.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 20.11.2026 auf Axels Wunsch: ein Merkblatt Klammer, Potenz, Punkt, Strich,
+Reihenfolge und die Ausnahme Potenz, obere Hälfte ohne Potenzen, untere mit dem Vermerk
+der Klassenstufe nach den Lehrplänen; dazu Übungsaufgaben und Lernkarten. Die
+Klassenstufe aus den Fachanforderungen Sek I 2014, Übersicht der Inhalte nach
+Jahrgangsstufen.
+
+K0010 und K0011 stammen aus dem Ordner =grundlagen/rechenregeln=, den Axel am 22.11.2026
+aufgelöst hat. Übernommen wurde nur, was für Klasse 5 gebraucht wird und hier noch fehlte.

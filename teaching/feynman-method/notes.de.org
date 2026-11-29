@@ -1,0 +1,33 @@
+#+title: Feynman-Methode
+#+author: Axel Ramge
+
+Nicht die Lösung abfragen, sondern die Erklärung — und genau dort nachfragen, wo sie
+wackelt. Ich habe das selbst im Selbstversuch durchgespielt, mit Claude als Fragendem
+und mir als Schüler, um zu sehen, wie sich das anfühlt.
+
+* Ablauf
+
+1. Eine Aufgabe stellen, etwa aus Rechenregeln oder Prozentrechnung.
+2. Der Schüler löst sie *und erklärt dabei laut*, wie er vorgeht.
+3. Der Fragende greift gezielt die unsicheren Stellen auf — nicht die falschen
+   Ergebnisse, sondern die brüchigen Begründungen.
+
+Der Nutzen liegt im Schritt 2: wer erklären muss, merkt selbst, wo er nur ein Verfahren
+abspult, ohne es verstanden zu haben.
+
+* Ein Fund nebenbei: UPN als Übung
+
+Umgekehrte polnische Notation zwingt dazu, die Struktur eines Terms zu verstehen, bevor
+man tippt — beim algebraischen Rechner kann man blind abschreiben. Als /Ersatz/ taugt
+das für die Schülerin nicht, denn in Klausur und Abitur muss sie die normale Schreibweise lesen
+und schreiben.
+
+Als /Übung/ aber sehr wohl: einen Term in UPN-Reihenfolge übersetzen, also die
+Auswertungsreihenfolge explizit hinschreiben. Das ist Punkt vor Strich in Reinform und
+trifft damit genau ihre Lücke.
+
+* TODO Übungsblatt: Terme in Auswertungsreihenfolge übersetzen
+
+* Herkunft
+
+Chat „Feynman-Methode für Prozentrechnung üben", 23.09.2026.

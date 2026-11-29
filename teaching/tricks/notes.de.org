@@ -1,0 +1,70 @@
+#+title: Kniffe für die Stunde
+#+author: Axel Ramge
+
+Kleine Handgriffe für die Nachhilfestunde, die nichts mit dem Stoff zu tun haben und
+trotzdem über den Stoff entscheiden. Eine Sammlung, die wächst: je Kniff, was ich tue,
+wann, und was dabei herausgekommen ist. Aufgenommen wird nur, was in einer Stunde
+tatsächlich ausprobiert wurde.
+
+* Kurz raus, Augen zu, tief atmen
+
+*Wann:* Die Schülerin ist müde, gähnt, gibt sich aber Mühe. Weiterrechnen bringt dann
+wenig — die Mühe ist da, die Kraft nicht.
+
+*Was:* Nach etwa einer halben Stunde kurz an die frische Luft, in den Garten. Augen
+schließen, an etwas Schönes denken, tief einatmen. Ein, zwei Minuten, dann zurück an
+den Tisch.
+
+*Warum es wirkt:* Ehrlich gesagt ein billiger Trick, etwas Voodoo muss sein. Wirksam ist
+vermutlich weniger das Atmen als die Unterbrechung selbst: Ortswechsel, Licht, frische
+Luft, und ein kleines Ritual, das signalisiert, dass Müdigkeit erlaubt ist und kein
+Versagen. Passt zu dem, was [[file:../tempo/notiz.org][Tempo]] sagt: die Agenda kürzen, nicht
+durchziehen.
+
+** Erprobt
+
+Mit einer Schülerin der 6. Klasse in der Stunde am Mittwoch, 11.11.2026: Sie war müde, hat
+gegähnt, sich aber trotzdem Mühe gegeben. Nach einer halben Stunde kurz raus in den
+Garten, Augen zu, an etwas Schönes denken, tief einatmen.
+
+Hat Eindruck gemacht. Die Schülerin hat die Prozedur sofort übernommen und mit ihrem Bruder
+genauso gemacht, als sie ihm bei den Hausaufgaben geholfen hat — erzählt von der
+Mutter. Das ist mehr, als der Kniff versprechen sollte: die Schülerin hat nicht nur selbst
+etwas davon gehabt, sondern ihn als Werkzeug erkannt und weitergegeben, in der Rolle
+der Erklärenden. Genau das, was ich beim ersten Treffen angeregt hatte (siehe
+Anamnese (nicht öffentlich), „Erklären“).
+
+* Fragekarten aus dem Unterricht
+
+*Wann:* Von Anfang an. Gerade Schülerinnen, die im Unterricht nicht nachfragen, brauchen
+einen anderen Weg für ihre Fragen.
+
+*Was:* Die Schülerin bekommt einen Satz Karteikarten DIN A7. Immer wenn sie im Unterricht
+etwas nicht weiß, schreibt sie es als Frage auf eine Karte, und ich erkläre es ihr in der
+nächsten Stunde. Sie schreibt die Karte selbst. Dieselben Karten wandern danach in den
+[[file:../../hilfsmittel/lernkasten/notiz.org][Lernkasten]].
+
+*Warum es wirkt:* Die Frage geht nicht verloren, und sie muss sie nicht vor der Klasse
+stellen. Wer die Frage aufschreibt, hat sie schon halb formuliert — und die Stunde
+beginnt mit dem, was sie wirklich braucht, statt mit meinem Plan.
+
+** Erprobt
+
+Die Schülerin bekam am 11.11.2026 einen Satz Brunnen-Karteikarten A7 (Art.-Nr. 10-22 702 00);
+in der Stunde haben wir etliche Karten für einen Lernkasten ausgefüllt. Am 13.11.
+erzählte die Mutter, dass die Schülerin das System schon nutzt. Die Schülerin fragt im Unterricht nicht
+nach (siehe Anamnese (nicht öffentlich), Skala „frage ich nach“: 1),
+also genau der Fall, für den der Kniff gedacht ist.
+
+* Siehe auch
+
+- [[file:../tempo/notiz.org][Tempo]] — woran ich merke, dass es zu schnell geht
+- [[file:../lernmethoden/notiz.org][Lernmethoden]]
+
+* Herkunft
+
+Eigene Beobachtung aus der Stunde mit die Schülerin am 11.11.2026; die Weitergabe an den
+Bruder hat die Mutter berichtet. Notiert am 14.11.2026.
+
+Fragekarten: eigene Idee, ausgegeben an die Schülerin am 11.11.2026; dass sie sie nutzt, hat
+die Mutter am 13.11. berichtet. Notiert am 14.11.2026.

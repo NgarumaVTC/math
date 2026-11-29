@@ -1,0 +1,62 @@
+#+title: Einheiten umwandeln
+#+author: Axel Ramge
+
+Ein Merkblatt auf einer Seite und ein Übungsblatt dazu: Einheiten umwandeln mit 10, 100
+und 1000, indem das Komma wandert. Der Schwerpunkt liegt auf den drei Stellen, an denen
+es in Klasse 6 schiefgeht — das unsichtbare Komma hinter ganzen Zahlen, Nullen ergänzen,
+Nullen weglassen. Kein Name auf dem Blatt, damit jede Schülerin es bekommen kann.
+
+* Aufbau
+
+1. *Umrechnungszahlen* als Treppen: Länge (km bis mm), Gewicht (t bis mg), Volumen
+   (l und ml), Geld (€ und ct). Oben „mal“ nach rechts, unten „durch“ nach links.
+   Hektar und Ar fehlen absichtlich, ebenso hl und dl: weniger Einheiten, dafür sicher.
+   Geld steht dabei, weil Einkaufen für Kinder der bekannteste Fall ist.
+2. *Die Regel*: kleinere Einheit, größere Zahl. So viele Stellen, wie die
+   Umrechnungszahl Nullen hat.
+3. *Das unsichtbare Komma*: $25 = 25{,}0$. Ohne diesen Gedanken weiß man bei ganzen
+   Zahlen nicht, wo das Komma losläuft.
+4. *Nullen ergänzen*: je ein Beispiel nach rechts ($2{,}5$ km $= 2500$ m) und nach
+   links ($3$ g $= 0{,}003$ kg), mit Bögen für jeden Sprung und grünen ergänzten Nullen.
+5. *Nullen weglassen*: was weg darf (Nullen hinten hinter dem Komma, ein Komma am Ende,
+   Nullen ganz vorne) und was nie (Platzhalter-Nullen: $3{,}020 \ne 3{,}2$,
+   $0{,}05 \ne 0{,}5$).
+6. *Zwei Einheiten auf einmal*: $3$ kg $20$ g in einer Stellentafel. Die Gramm haben
+   drei Plätze, also $020$.
+7. *Zeit ist anders*: 60 statt 10. Hier wandert kein Komma; $90$ min $= 1{,}5$ h.
+
+Die Beispiele in 4, 6 und 7 sind die, an denen es im Anamnese-Bogen gehakt hat
+($3$ kg $20$ g als $0{,}320$ g, $90$ min als $100$ h).
+
+* Übungsblatt
+
+=exercise-unit-conversion.de.tex= — das Stundenblatt dazu, zwei Seiten, Lösungen rechts hinter der
+senkrechten Knickkante, 5-mm-Raster.
+
+- *A, nach rechts* — acht Umwandlungen in die kleinere Einheit. Gemischt: ganze Zahlen
+  mit unsichtbarem Komma ($4$ m, $6$ €) und Zahlen, bei denen Nullen ergänzt werden
+  ($3{,}5$ km, $0{,}25$ l); dazu $2{,}05$ m mit einer Platzhalter-Null.
+- *B, nach links* — acht Umwandlungen in die größere Einheit, mit führenden Nullen
+  ($8$ g $= 0{,}008$ kg) und Geld ($305$ ct).
+- *C, Zugabe* — hinter der Sollbruchstelle, auf Seite 2: richtig oder falsch, je ein Fall
+  zu Nullen weglassen, Platzhalter-Null, zwei Einheiten, Geld und Zeit.
+
+Die Zahlen sind andere als auf dem Merkblatt, damit nichts abgeschrieben wird. Seite 2
+trägt nur die Zugabe; lieber ein zweites Blatt als enge Lücken. Doppelseitig drucken.
+
+* Layout des Merkblatts
+
+Kein Aufgabenblatt und keine Lösungen, deshalb weder =arbeitsblatt.tex= noch
+=loesung-unten.tex=, also weder Knickkante noch Raster. Die Treppe (=\treppe=) und das
+wandernde Komma (=\komma=) sind TikZ-Makros im Blatt selbst. =\komma{Ziffern}{vorher}{nachher}=
+nimmt die Ziffern als Liste =Ziffer/Farbe= und die Kommastelle als Anzahl Ziffern davor.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 19.11.2026 auf Axels Wunsch für die Orientierungsstufe: ein Merkblatt mit
+Schwerpunkt auf 10, 100 und 1000 und dem Verschieben des Kommas. Hektar und Ar auf Axels
+Wunsch weggelassen, Tonne ergänzt. Übungsblatt am selben Tag ergänzt.

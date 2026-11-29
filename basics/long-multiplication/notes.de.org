@@ -1,0 +1,93 @@
+#+title: Schriftlich multiplizieren
+#+author: Axel Ramge
+
+Ein Merkblatt auf einer Seite zum schriftlichen Multiplizieren, ohne und mit Komma. Der
+Schwerpunkt liegt auf den zwei Stellen, an denen es schiefgeht: Teilprodukte, die beim
+Zusammenzählen verrutschen, und das Komma, das man vom Plus her unter das Komma setzen
+will. Gegenstück zum [[file:../schriftlich-plus-minus/notiz.org][Merkzettel schriftlich plus
+und minus]], mit denselben Kästchen und derselben goldenen Regel. Kein Name auf dem
+Blatt.
+
+* Aufbau
+
+1. *Ohne Komma* an $486 \cdot 35 = 17010$. Die Aufgabe steht in einer Zeile, der
+   Malpunkt hat ein eigenes Kästchen. Jede Ziffer des zweiten Faktors und ihr
+   Teilprodukt haben dieselbe Farbe ($3$ und $1458$ grünblau, $5$ und $2430$ violett),
+   und ein Rahmen verbindet die Ziffer mit der letzten Ziffer ihrer Zeile: Die steht
+   genau darunter. Beim Zusammenzählen gibt es zwei Überträge, klein über dem Strich wie
+   beim Plus.
+2. *Mit Komma* an $3{,}24 \cdot 1{,}05 = 3{,}402$: Kommas weglassen, $324 \cdot 105 =
+   34020$ rechnen — mit einer Zeile aus Nullen für die 0 im zweiten Faktor —,
+   Kommastellen zählen ($2 + 2 = 4$, die 0 hinter dem Komma zählt mit), von rechts
+   abzählen. Das Ergebnis steht noch einmal in Kästchen, das Komma in einem eigenen, mit
+   einer Klammer über den vier Stellen. Die 0 hinten fällt erst nach dem Komma-Setzen
+   weg, die 0 zwischen 4 und 2 bleibt. Dazu $0{,}3 \cdot 0{,}2 = 0{,}06$, wenn die
+   Ziffern nicht reichen.
+3. *Beim Mal nicht Komma unter Komma*: Warnkasten, weil das Plus-und-Minus-Blatt genau
+   das Gegenteil einübt.
+4. *Tipps*: längere Zahl nach vorn, Nullzeile bei einer 0 im zweiten Faktor, Einmaleins
+   am Rand statt raten. Der Überschlag steht nur noch als Verweis auf sein
+   [[file:../ueberschlag/notiz.org][eigenes Blatt]], für alle, die ihn schon geübt haben.
+
+* Übungsblatt
+
+=exercise-multiplication.de.tex= — das Stundenblatt dazu, zwei Seiten, Lösungen rechts hinter der
+senkrechten Knickkante, 5-mm-Raster. Die Aufgaben stehen schon in den Kästchen des
+Hintergrundrasters (wie bei =../column-addition-subtraction/exercise-addition-subtraction.de.tex=): die
+Aufgabe in einer Zeile, der Malpunkt in einem eigenen Kästchen, darunter der Strich, je
+Ziffer des zweiten Faktors eine getönte Zeile für die kleinen Überträge und eine für das
+Teilprodukt, eine getönte Zeile für die Überträge beim Plus und der Strich fürs Ergebnis. Die Teilprodukte schreibt die Schülerin selbst — wohin, ist genau
+die Übung.
+
+- *A, zweistellig* — $357 \cdot 24$, $649 \cdot 38$, $806 \cdot 47$ (0 im ersten
+  Faktor) und $735 \cdot 69$.
+- *B, dreistellig* — $428 \cdot 305 = 130540$ (Nullzeile) und
+  $263 \cdot 147 = 38661$.
+- *C, Zugabe* — hinter der Sollbruchstelle, auf Seite 2, ohne vorgegebene Kästchen:
+  $2{,}45 \cdot 3{,}2 = 7{,}84$, $1{,}25 \cdot 0{,}8 = 1$ (erst Komma, dann Nullen
+  streichen) und $0{,}7 \cdot 0{,}04 = 0{,}028$ (vorne auffüllen). Die Kommas sind nicht
+  ins Raster gesetzt, weil hier ohne Komma gerechnet wird (siehe Entscheidungen).
+
+Die Lösungen nennen Ergebnis und Teilprodukte, bei C die Rechnung ohne Komma und die
+Zahl der Kommastellen.
+
+* Entscheidungen
+
+- *Erste Ziffer zuerst.* Begonnen wird mit der vorderen Ziffer des zweiten Faktors,
+  jede weitere Zeile rückt nach rechts. So steht es in den üblichen Schulbüchern; die
+  Gegenrichtung (von hinten, nach links rückend) führt zum selben Bild, wird aber hier
+  nicht gezeigt, um nicht zu mischen.
+- *Mal-Überträge aufschreiben.* Sie stehen als deutlich kleine Ziffern in einer eigenen
+  Zeile direkt über ihrem Teilprodukt, in dessen Farbe und über der Spalte, in der sie
+  dazukommen. So bleibt je Kästchen ein Zeichen, und sie liegen nicht auf den
+  Überträgen des Zusammenzählens über dem Strich. „Merken“ steht nur noch als Tipp für
+  Profis, wenn es richtig flüssig läuft. Axels Wunsch vom 22.11.2026; vorher standen
+  die Überträge im Kopf.
+- *Ohne Komma in den Kästchen rechnen.* Bekäme das Komma im zweiten Faktor ($1{,}05$)
+  ein eigenes Kästchen, stünden 1 und 0 zwei Spalten auseinander, die Teilprodukte
+  rücken aber nur um eine. Die goldene Regel und das Rücken vertragen sich
+  nur, wenn erst ohne Komma gerechnet und das Komma im Ergebnis gesetzt wird.
+
+* Layout
+
+Kein Aufgabenblatt, deshalb weder =arbeitsblatt.tex= noch =loesung-unten.tex= und kein
+Seitenraster. Kästchen 7 mm, Makros wie im Merkzettel schriftlich plus und minus, dazu
+=\zahl{Spalte}{Zeile}{Farbe}{4,8,6}= für eine ganze Zeile Ziffern.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 19.11.2026 auf Axels Wunsch: ein Merkblatt Multiplikation ohne und mit
+Komma, mit Kästchen wie beim Plus und Minus. Anlass ist ein Anamnese-Bogen
+(06.11.2026: $346 \cdot 27$, Teilprodukte richtig, beim Zusammenzählen um eine Stelle
+verrutscht) und ein zweiter (17.11.2026: Verfahren mit zweistelligem Faktor nicht
+erkennbar). Andere Zahlen als auf beiden Bögen. Für das Komma-Beispiel auf Axels Wunsch
+$1{,}05$ statt $1{,}5$ als zweiter Faktor: Nullzeile, Null hinter dem Komma beim Zählen
+und eine Null mitten im Ergebnis, die bleiben muss.
+Übungsblatt am 20.11.2026. Überträge in der Rechnung am 22.11.2026.
+Am 23.11.2026 nach der Rückmeldung von Cornelia Ulrich: Ergebnis entsteht von hinten,
+Spruch „8 hin, 1 im Sinn“ ergänzt, Überschlag aus den Übungsaufgaben genommen, weil er
+für rechenschwache Kinder ein eigenes Thema ist.

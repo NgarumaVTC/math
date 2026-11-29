@@ -1,0 +1,77 @@
+% Übungsblatt b zu Stellenwerte und Dezimalzahlen: runden, mal und durch 10, 100, 1000,
+% Fehler finden. Aufgaben links, Lösungen hinter der Knickkante, 5-mm-Raster. Kein Name.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+
+\newcommand{\paar}[4]{%
+  \makebox[52mm][l]{\textbf{\color{akzent}#1}\enspace $#2$}%
+  \makebox[52mm][l]{\textbf{\color{akzent}#3}\enspace $#4$}\par\vspace{3mm}}
+
+\begin{document}
+
+\blattkopf{Stellenwerte und Dezimalzahlen}{Übung b --- runden, Komma verschieben}
+\zeitplan{runden/10 min, Komma verschieben/10 min, Fehler finden/Zugabe}
+
+\merkkasten{%
+  \textbf{Runden:} Ziffer rechts der Rundungsstelle: 0 bis 4 ab, 5 bis 9 auf.\\[1mm]
+  \textbf{Mal 10, 100, 1000:} Komma nach rechts. \textbf{Durch:} Komma nach links.
+  So viele Stellen, wie die Zahl Nullen hat.}
+
+\aufgabe{A}{\textbf{Runden.} a) bis c) auf Zehntel, d) bis f) auf Hundertstel.
+  \par\vspace{3mm}
+  \paar{a)}{3{,}46 \approx}{b)}{8{,}04 \approx}
+  \vspace{4mm}
+  \paar{c)}{2{,}96 \approx}{d)}{5{,}128 \approx}
+  \vspace{4mm}
+  \paar{e)}{0{,}994 \approx}{f)}{7{,}995 \approx}
+  \vspace{4mm}}{0}{\raggedright
+  \textbf{A)}\\
+  a) $3{,}5$ \qquad b) $8{,}0$\\
+  c) $3{,}0$ \qquad d) $5{,}13$\\
+  e) $0{,}99$ \qquad f) $8{,}00$\\[1mm]
+  {\color{grauton}c), f): Das Aufrunden läuft über mehrere Stellen. Die Nullen bleiben
+  stehen.}}
+
+\vspace{2mm}
+\aufgabe{B}{\textbf{Komma verschieben.}\par\vspace{3mm}
+  \paar{a)}{2{,}5 \cdot 10 =}{b)}{0{,}38 \cdot 100 =}
+  \vspace{4mm}
+  \paar{c)}{1{,}2 \cdot 1000 =}{d)}{47 : 10 =}
+  \vspace{4mm}
+  \paar{e)}{3{,}6 : 100 =}{f)}{5 : 1000 =}
+  \vspace{4mm}}{0}{\raggedright
+  \textbf{B)}\\
+  a) $25$ \qquad b) $38$\\
+  c) $1200$ \qquad d) $4{,}7$\\
+  e) $0{,}036$ \qquad f) $0{,}005$\\[1mm]
+  {\color{grauton}c), e), f): Leere Plätze mit 0 füllen.}}
+
+\sollbruchstelle
+\vspace{2mm}
+
+\aufgabe{C}{\textbf{Fehler finden.} Jede Zeile ist falsch. Streich sie durch und schreib
+  sie richtig daneben.\par\vspace{3mm}
+  a) \enspace $4{,}2 \cdot 10 = 4{,}20$\par\vspace{9mm}
+  b) \enspace $6{,}5 : 10 = 6{,}05$\par\vspace{9mm}
+  c) \enspace $2{,}97$ auf Zehntel gerundet: $2{,}10$\par\vspace{9mm}
+  d) \enspace $0{,}5 < 0{,}45$, weil $5 < 45$\par\vspace{9mm}}{0}{\raggedright
+  \textbf{C)}\\
+  a) $4{,}2 \cdot 10 = 42$\\
+  {\color{grauton}Eine 0 anhängen ändert den Wert hinter dem Komma nicht.}\\[1mm]
+  b) $6{,}5 : 10 = 0{,}65$\\
+  {\color{grauton}Das Komma wandert, es kommt keine 0 hinein.}\\[1mm]
+  c) $2{,}97 \approx 3{,}0$\\[1mm]
+  d) $0{,}50 > 0{,}45$}
+
+\end{document}

@@ -1,0 +1,97 @@
+#+title: Curricula der Sekundarstufe
+#+author: Axel Ramge
+
+Was in Schleswig-Holstein am Gymnasium von Klasse 5 bis zum Abitur dran ist, samt den
+Erläuterungen, die das Land dazu herausgibt. Einen Lehrplan je Jahrgang gibt es nicht:
+die Fachanforderungen gliedern nur in *5/6, 7/8/9, 10* und in der Oberstufe in
+*Einführungsjahr, Q1, Q2*. Was genau in welchem Schuljahr kommt, legt das schulinterne
+Fachcurriculum (SiFC) der jeweiligen Schule fest. Die Grundschule steht in
+[[file:../primary/notes.de.org][Curricula der Grundschule]], der Gesamtbogen in
+[[file:../uebersicht-kl1-abitur/notiz.org][Überblick Klasse 1 bis Abitur]].
+
+* Die Dokumente
+
+| Datei                                                     | Was                                                        | Stand     | Seiten |
+|-----------------------------------------------------------+------------------------------------------------------------+-----------+--------|
+| [[file:../../literatur/fachanforderungen-mathematik-sek-2024.pdf][../../literatur/fachanforderungen-mathematik-sek-2024.pdf]] | Fachanforderungen Sek I und II, verbindlich, aktuell       | Juni 2024 |     88 |
+| [[file:fachanforderungen-mathematik-sek-2014.pdf][fachanforderungen-mathematik-sek-2014.pdf]]                 | Vorgänger, gilt auslaufend weiter                          | 2014      |     80 |
+| [[file:leitfaden-mathematik-sek1-2015.pdf][leitfaden-mathematik-sek1-2015.pdf]]                        | Leitfaden zu den Fachanforderungen 2014, nur Sek I         | Feb. 2015 |     96 |
+| [[file:fachanforderungen-allgemeiner-teil-2024.pdf][fachanforderungen-allgemeiner-teil-2024.pdf]]               | Allgemeiner Teil, für alle Fächer und Stufen               | 2024      |     12 |
+| [[file:kmk-bildungsstandards-mathematik-esa-msa-2022.pdf][kmk-bildungsstandards-mathematik-esa-msa-2022.pdf]]         | KMK-Standards Erster und Mittlerer Schulabschluss          | Juni 2022 |     22 |
+| [[file:kmk-bildungsstandards-mathematik-abitur-2012.pdf][kmk-bildungsstandards-mathematik-abitur-2012.pdf]]          | KMK-Standards Allgemeine Hochschulreife                    | Okt. 2012 |     73 |
+| [[file:iqsh-verabredungsaspekte-sifc-sekundarstufe.pdf][iqsh-verabredungsaspekte-sifc-sekundarstufe.pdf]]           | IQSH: die neun Aspekte, die ein SiFC regeln muss           | 2024      |      2 |
+| [[file:iqsh-ueberfachliche-kompetenzen.pdf][iqsh-ueberfachliche-kompetenzen.pdf]]                       | IQSH: Auszug „Überfachliche Kompetenzen"                   | 2024      |      2 |
+| [[file:iqsh-schriftliche-abiturpruefung-mathematik-ab-2024.pdf][iqsh-schriftliche-abiturpruefung-mathematik-ab-2024.pdf]]   | IQSH-Vortrag: schriftliches Abitur eA ab 2024              | —         |     32 |
+
+Die Fachanforderungen 2024 liegen schon in =literatur/= und sind dort besprochen; die
+heruntergeladene Fassung war byte-gleich und wurde nicht doppelt abgelegt.
+
+* Welche Fassung gilt
+
+Die Fachanforderungen 2024 gelten „ab dem Schuljahr 2024/25 aufwachsend für die
+jeweilige Jahrgangsstufe, in der das Fach beginnt"; die von 2014 „treten
+jahrgangsstufenweise außer Kraft". Mathematik beginnt in der Sek I mit Klasse 5. Wer
+2024/25 oder später in die 5. Klasse kam, lernt also nach 2024 — im Schuljahr 2026/27 die
+Klassen 5 bis 7. Wer früher eingeschult wurde, ist in der Sek I noch beim Rahmen von 2014.
+
+Zu den Fachanforderungen 2024 gibt es für die Sekundarstufe noch *keinen* Leitfaden; der
+von 2015 gehört zur Fassung 2014. Seine Unterrichtsbeispiele (Themenstränge, der Satz des
+Pythagoras als Beispiel für gemeinsames Lernen) taugen trotzdem.
+
+* Verteilung auf die Jahrgänge
+
+Aus Abschnitt II.3 und III.3 der Fachanforderungen 2024 (S. 44–45 und 74), verbindlicher
+Rahmen für Gemeinschaftsschule und Gymnasium (G9):
+
+** Klasse 5/6
+Natürliche Zahlen, positive Bruchzahlen, Dezimalzahlen. Grundgrößen, Fläche des
+Rechtecks, Volumen des Quaders. Einfache Zuordnungen in Tabellen und Diagrammen.
+Einfache Figuren und Körper, Symmetrie, Konstruktionen. Einfache Statistik und
+Kombinatorik, einstufige Zufallsexperimente. Die Fachschaft entscheidet, ob als erste
+Zahlbereichserweiterung die Bruchzahlen oder die ganzen Zahlen kommen.
+
+** Klasse 7/8/9
+Ganze, rationale, reelle Zahlen; Prozente und Zinsen; Quadratwurzel; Potenzen. Flächen an
+n-Ecken, einfacher Kreis, Körper, Sachaufgaben, Strahlensätze oder zentrische Streckung.
+Variablen und Terme, Funktionen; proportional, antiproportional, Dreisatz; lineare
+Gleichungen, Gleichungssysteme und Funktionen; quadratische Funktionen und Gleichungen.
+Dreiecke, Vierecke, Kreis, Kongruenzsätze, Abbildungsgeometrie, Flächensätze am
+rechtwinkligen Dreieck. Häufigkeit, Wahrscheinlichkeit, mehrstufige Zufallsexperimente,
+beschreibende Statistik.
+
+** Klasse 10
+Trigonometrie und trigonometrische Funktionen, Kreis und Kreissektor, Vertiefung Körper,
+Ähnlichkeit. Exponentialfunktionen, Exponentialgleichungen, Logarithmen.
+
+** Einführungsjahr (verbindlich)
+Differenzialrechnung, Extrem- und Wendepunkte. Vektoren in $\mathbb R^2$ und
+$\mathbb R^3$, Geraden und ihre Lage. Grundbegriffe der Stochastik, bedingte
+Wahrscheinlichkeit.
+
+** Q1 und Q2 (verschiebbar innerhalb der Qualifikationsphase)
+Q1: Integralrechnung, e-Funktion; Skalar- und Vektorprodukt, Ebenen, Lagebeziehungen,
+Abstände; Zufallsgröße, Erwartungswert, Streuung, Binomial-, hypergeometrische und
+Normalverteilung. Q2: Funktionenscharen, Vertiefungen; Signifikanztest, Schätzen von
+Wahrscheinlichkeiten.
+
+Die Fassung 2014 hat dieselbe Gliederung und zusätzlich eine eigene Tabelle für den
+achtjährigen Bildungsgang (G8).
+
+* Erläuterungen, die nicht als PDF vorliegen
+
+- Die IQSH-Seite [[https://fachportal.lernnetz.de/sh/faecher/mathematik/fachanforderungen/sifc.html][„Erläuterungen zum Schulinternen Fachcurriculum der Sekundarstufe"]] ist
+  reines HTML: wie ein SiFC aussehen kann, mit einer Beispiel-Unterrichtseinheit für den
+  Anfang von Klasse 5. Die beiden kleinen IQSH-PDFs oben sind dort verlinkt.
+- Die IQSH-„Handreichung Mathematik" ist eine Folge von Webseiten
+  ([[https://fachportal.lernnetz.de/sh/themen/handreichung-mathematik/erste-unterseite.html][fachportal.lernnetz.de]]), kein Dokument.
+- Das Rahmenkonzept 2024/25 des Ministeriums gilt für alle Fächer und ist nicht
+  mathematikspezifisch; nicht geholt.
+
+* Herkunft
+
+Geholt am 08.11.2026 von der IQSH-Seite
+[[https://fachportal.lernnetz.de/sh/faecher/mathematik/fachanforderungen.html][Fachanforderungen Mathematik]], die alle hier liegenden Landesdokumente und die
+Verweise auf die KMK-Standards ([[https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-ESA-MSA-Mathe.pdf][ESA/MSA]], [[https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2012/2012_10_18-Bildungsstandards-Mathe-Abi.pdf][Abitur]]) führt. Die beiden SiFC-PDFs
+stammen von der SiFC-Seite, der Abiturvortrag aus dem Ordner „Fachfortbildung" des
+Fachportals. Die Zusammenfassung oben ist aus den Fachanforderungen 2024 gelesen, mit
+=pdftotext -layout=.

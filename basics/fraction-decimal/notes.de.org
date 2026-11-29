@@ -1,0 +1,28 @@
+#+title: Bruch und Dezimalzahl
+#+author: Axel Ramge
+
+Ein Merkblatt, ein Übungsblatt und ein Faltblatt mit Lernkarten zum Umwandeln zwischen
+Bruch und Dezimalzahl, Stoff 5/6. Es verbindet [[file:../bruchrechnung/notiz.org][Brüche]]
+und [[file:../stellenwerte-dezimalzahlen/notiz.org][Dezimalzahlen]]. Kein Name auf den
+Blättern.
+
+* Blätter
+
+- =fraction-decimal.de.tex= :: Merkblatt, eine Seite.
+- =exercise-fraction-decimal.de.tex= :: in Bruch, in Dezimalzahl, als Zugabe ordnen.
+- =flashcards-fraction-decimal.de.tex= :: 13 Karten; jede Frage trägt ihren Kontext.
+
+* Entscheidungen
+
+- *Vorerst ohne Prozent*: Das schulinterne Fachcurriculum bringt einfache Prozente (25, 50,
+  75 %) schon in Klasse 6. Sie haben seit dem 22.11.2026 ein eigenes Blatt:
+  [[file:../prozente-einfach/notiz.org][Einfache Prozente]].
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 22.11.2026 auf Axels Wunsch als Teil der weiteren Grundlagen-Merkblätter für
+Klasse 6. Fußzeile über =lib/fusszeile.tex=.

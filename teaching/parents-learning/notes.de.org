@@ -1,0 +1,37 @@
+#+title: Merkblatt für Eltern: Wie Kinder am besten lernen
+#+author: Axel Ramge
+
+Eine Seite für Eltern: die Ideen aus /Make It Stick/ in einfachen Worten, und was Eltern
+konkret tun können — sich erklären lassen, wenig selbst erklären, keine Hausaufgaben
+machen, täglich kurz Lernkarten, Mühe loben. Damit sie verstehen, warum die Stunden und
+Blätter so gebaut sind, und zu Hause in dieselbe Richtung ziehen.
+
+* Wie es geschrieben ist
+
+- *Für alle Eltern*, ohne Namen. Weder geduzt noch gesiezt: das Blatt spricht von „Eltern“
+  und „dem Kind“, damit es für jede Familie passt.
+- *Kurze, klare Sätze.* Nicht alle Eltern sprechen gut Deutsch.
+- *Gemischt üben*, aber „jede Stunde hat ein Thema im Mittelpunkt“: Das beantwortet die
+  naheliegende Elternbitte, ein Thema gründlich zu machen, ohne dem Buch zu widersprechen.
+- *Schlechte Noten*: über das Gefühl reden, nicht über die Aufgaben — wie bei den
+  Klassenarbeiten vom 23.11.2026 festgelegt.
+- Ein Abschnitt „Was weniger hilft“ ist herausgefallen; er wiederholte die fünf Ideen.
+  Übrig ist nur der Satz zu den Lerntypen. „Abschreiben“ steht bewusst nicht als nutzlos
+  darin: Die Lernkarten werden abgeschrieben, und das wirkt, weil es zum Abrufen zwingt
+  (siehe [[file:../lernmethoden/notiz.org][lernmethoden]]).
+
+* Quellen
+
+- Brown, Roediger, McDaniel: /Make It Stick/ (2014), in
+  [[file:../../literatur/literatur.org][references]]. Kapitel 2–4 und 8 für die fünf
+  Ideen; Lob für Mühe statt Begabung nach Dweck, Kapitel 7 (S. 181 f.); Schlaf und
+  Gedächtnis S. 63 und 73, dort nur als „scheint zu helfen“.
+- Für Schülerinnen dasselbe als Lernkarten: [[file:../../grundlagen/lernen/notiz.org][grundlagen/lernen]].
+
+* Erprobt
+
+Noch nicht ausgegeben.
+
+* Herkunft
+
+Angelegt am 28.11.2026 auf Axels Wunsch, Anlass eine WhatsApp-Nachricht von der Mutter einer Schülerin, die darum bat, in der Stunde /ein/ Thema zu behandeln.

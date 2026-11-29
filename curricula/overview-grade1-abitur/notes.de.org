@@ -1,0 +1,38 @@
+#+title: Überblick Klasse 1 bis Abitur
+#+author: Axel Ramge
+
+Eine Querformatseite, acht Stufen gegen die fünf Leitideen. Dient dazu, ihre Lücken
+im Gesamtzusammenhang zu verorten: was wann dran war und was worauf aufbaut.
+
+* Der gelbe Pfad
+
+Die Spalte „Daten & Zufall" ist hervorgehoben, weil dort ihr aktuelles Thema liegt.
+Der Weg dorthin:
+
+Brüche (Kl. 5–6) → Prozent (Kl. 7) → Baumdiagramm und Pfadregeln (Kl. 7–8) →
+Vierfeldertafel und bedingte Wahrscheinlichkeit (Kl. 9–11) → Zufallsgrößen und
+Binomialverteilung (Kl. 12–13)
+
+Das erklärt, warum die Arbeit an den Brüchen keine Rückwärtsbewegung ist, sondern die
+Voraussetzung für das, was gerade im Unterricht läuft.
+
+* Einschränkung
+
+Grobüberblick nach KMK-Bildungsstandards und den Fachanforderungen Schleswig-Holstein
+(2. Auflage, Juni 2024).
+Die genaue Verteilung auf die Jahrgänge legt das Fachcurriculum der jeweiligen Schule
+fest — das ist nicht dasselbe. Nachgesehen am 04.10.2026: das
+schulinterne
+Fachcurriculum ihrer Schule liegt im Repo, besprochen in
+[[file:../../literatur/literatur.org][literatur]]. Es bestätigt den gelben Pfad und schärft
+sein oberes Ende: Vierfeldertafel und bedingte Wahrscheinlichkeit sind im E-Jahrgang
+verbindlich, Zufallsgrößen dort nur optional, Binomialverteilung erst im Q1.
+
+Komplexe Zahlen kommen im regulären Unterricht in S-H nicht vor, auch nicht im Abitur;
+der Zahlbereich endet bei den reellen Zahlen (Kl. 9, \(\sqrt2\) als irrationale Zahl).
+Ausnahmen höchstens in Wahlkursen oder an beruflichen Gymnasien mit Technikschwerpunkt.
+
+* Herkunft
+
+Nachhilfe-Chat (22.09.2026) und „Mathematik-Lehrplan Schleswig-Holstein Gymnasium"
+(13.09.2026), Komplexe Zahlen aus dem Chat vom 27.09.2026.

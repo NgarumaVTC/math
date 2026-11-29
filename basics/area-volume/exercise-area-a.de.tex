@@ -1,0 +1,75 @@
+% Übungsblatt a zu Fläche und Volumen: Rechteck, Flächeneinheiten, als Zugabe eine
+% zusammengesetzte Figur. Aufgaben links, Lösungen hinter der Knickkante, 5-mm-Raster.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+
+\newcommand{\paar}[4]{%
+  \makebox[52mm][l]{\textbf{\color{akzent}#1}\enspace $#2$}%
+  \makebox[52mm][l]{\textbf{\color{akzent}#3}\enspace $#4$}\par\vspace{3mm}}
+
+% Kästchen für das Vergleichszeichen.
+\newcommand{\luecke}{\tikz[baseline=0pt]\draw[line width=0.5pt] (0,-0.8mm) rectangle (3.8mm,3mm);}
+
+\begin{document}
+
+\blattkopf{Fläche und Volumen}{Übung a --- Rechteck und Flächeneinheiten}
+\zeitplan{Rechteck/10 min, Einheiten/15 min, zusammengesetzte Figur/Zugabe}
+
+\merkkasten{%
+  \textbf{Umfang} $= 2 \cdot$ Länge $+\ 2 \cdot$ Breite. \quad
+  \textbf{Fläche} $=$ Länge $\cdot$ Breite.\\[1mm]
+  Flächeneinheiten: von Stufe zu Stufe \textbf{100}, das Komma rückt um 2 Stellen.}
+
+\aufgabe{A}{\textbf{Berechne Umfang und Fläche des Rechtecks.}\par\vspace{3mm}
+  a) \enspace Länge 8 cm, Breite 5 cm\par\vspace{13mm}
+  b) \enspace Länge 12 m, Breite 7 m\par\vspace{13mm}
+  c) \enspace Länge 2,5 dm, Breite 4 dm\par\vspace{13mm}}{0}{\raggedright
+  \textbf{A)}\\
+  a) Umfang 26 cm, Fläche $40\text{ cm}^2$\\[1mm]
+  b) Umfang 38 m, Fläche $84\text{ m}^2$\\[1mm]
+  c) Umfang 13 dm, Fläche $10\text{ dm}^2$}
+
+\vspace{2mm}
+\aufgabe{B}{\textbf{Wandle um.}\par\vspace{3mm}
+  \paar{a)}{3\text{ m}^2 = \underline{\phantom{0000}}\text{ dm}^2}{b)}{5\text{ dm}^2 = \underline{\phantom{0000}}\text{ cm}^2}
+  \vspace{3mm}
+  \paar{c)}{2\text{ ha} = \underline{\phantom{0000}}\text{ a}}{d)}{700\text{ cm}^2 = \underline{\phantom{0000}}\text{ dm}^2}
+  \vspace{3mm}
+  \paar{e)}{4{,}5\text{ m}^2 = \underline{\phantom{0000}}\text{ dm}^2}{f)}{350\text{ a} = \underline{\phantom{0000}}\text{ ha}}
+  \vspace{3mm}}{0}{\raggedright
+  \textbf{B)}\\
+  a) 300 \qquad b) 500\\
+  c) 200 \qquad d) 7\\
+  e) 450 \qquad f) 3,5}
+
+\sollbruchstelle
+\vspace{2mm}
+
+\aufgabe{C}{\textbf{Eine Figur aus Rechtecken.} Aus einem Rechteck, 10 m lang und 6 m
+  breit, fehlt in einer Ecke ein Stück, 4 m lang und 2 m breit. Berechne Fläche und
+  Umfang.\par\vspace{2mm}
+  \begin{tikzpicture}[x=5mm,y=5mm]
+    \draw[akzent,fill=akzent!12,line width=0.8pt] (0,0) -- (10,0) -- (10,4) -- (6,4) -- (6,6) -- (0,6) -- cycle;
+    \node[font=\scriptsize,below] at (5,0) {10 m};
+    \node[font=\scriptsize,left] at (0,3) {6 m};
+    \node[font=\scriptsize,above] at (8,4) {4 m};
+    \node[font=\scriptsize,right] at (6,5) {2 m};
+  \end{tikzpicture}\par\vspace{3mm}}{0}{\raggedright
+  \textbf{C)}\\
+  Fläche: $60 - 8 = 52\text{ m}^2$\\[1mm]
+  Umfang: $10 + 4 + 4 + 2 + 6 + 6 = 32$ m\\[1mm]
+  {\color{grauton}Der Umfang ist so groß wie beim vollen Rechteck: Die Ecke wird nur
+  nach innen geklappt.}}
+
+\end{document}

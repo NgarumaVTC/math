@@ -1,0 +1,36 @@
+#+title: Asymptote und Tangente
+#+author: Axel Ramge
+
+Die Tangente *berührt* den Graphen an einer bestimmten Stelle, die Asymptote *nähert
+sich* ihm weit draußen an, ohne eine feste Berührstelle zu haben.
+
+* Ein Bild pro Begriff
+
+- Tangente :: Lineal an einen Ball. Du legst ein Lineal so an die Kurve, dass es an
+  genau einem Punkt anliegt und dort in dieselbe Richtung zeigt wie die Kurve. Die
+  Frage dahinter: /Wie steil ist die Kurve genau hier?/
+- Asymptote :: Weg zur Wand, bei dem man jedes Mal nur die Hälfte geht. Man kommt
+  immer näher, erreicht sie aber nie. Die Frage dahinter: /Wohin läuft die Kurve, wenn
+  ich ganz weit hinausgehe?/
+
+* Zum Zeigen
+
+\(y = x^2\) mit Tangente bei \(x = 1\): die Gerade liegt bei \((1 \mid 1)\) an, links
+und rechts entfernt sich die Parabel wieder.
+
+\(y = \frac{1}{x}\): je größer \(x\), desto näher an der \(x\)-Achse — \(0{,}1\),
+\(0{,}01\), \(0{,}001\) — aber nie 0. Die \(x\)-Achse ist die Asymptote.
+
+Die Wertetabelle zu \(\frac{1}{x}\) ist der stärkste Moment, weil die Schülerin das „immer
+näher, nie erreicht" selbst ausrechnet.
+
+* TODO Arbeitsblatt mit Wertetabelle zu 1/x
+
+* Randnotiz, nicht für die Schülerin
+
+Beide Faustregeln haben Ausnahmen: eine Tangente kann den Graphen schneiden (etwa im
+Wendepunkt), ein Graph kann seine Asymptote kreuzen. Jetzt noch weglassen.
+
+* Herkunft
+
+Chat „Asymptote und Tangente unterscheiden", 30.09.2026.

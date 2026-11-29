@@ -1,0 +1,15 @@
+#+title: Vorlagen
+#+author: Axel Ramge
+
+Quellfassungen von Material, das in der Claude-Web-App entstanden ist. Sie liegen
+hier, damit der Inhalt nicht verloren geht, wenn sich die Fassung im Web ändert.
+Zum Setzen dienen sie als Vorlage, nicht als Endprodukt — gebaut wird aus den
+=.tex=-Dateien im jeweiligen Stoffgebiet.
+
+| Datei                       | Herkunft                                                        |
+|--------------------------------+--------------------------------------------------------------|
+| tree-diagram-banana.dc.de.html | Artifact „Ereignisbaum BANANA", Design-Canvas, Stand 2026-10-02 |
+
+Gesetzte Fassung: [[file:../stochastik/ereignisbaum-banana/][stochastik/ereignisbaum-banana]]
+
+Link zum Artifact: https://claude.ai/artifact/HxG61kFEmxSiDpXVm9n1Fs

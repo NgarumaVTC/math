@@ -1,0 +1,78 @@
+#+title: Lernkarten zum Ausschneiden
+#+author: Axel Ramge
+
+Die Lernkarten gedruckt statt abgeschrieben: DIN A7 quer (105 × 74 mm), acht je A4-Bogen,
+beidseitig. Vorn die Frage mit ID, Klasse und dem zugehörigen Merkblatt, hinten die
+Antwort mit der ID. Sie passen in den [[file:../../hilfsmittel/lernkasten/notiz.org][Lernkasten]].
+
+* Was drauf ist
+
+Alle aktiven Karten der Klassen G, 5, 6 und 6* aus den Faltblättern in
+=basics/*/lernkarten-*.tex=, Stand 24.11.2026: 194 Karten auf 25 Bögen
+(50 Seiten). Die Karten mit Potenzen (Klasse 10, K0071–K0077) fehlen.
+
+Das Merkblatt ist das Stoffblatt im selben Ordner wie das Faltblatt. Ausnahmen, im Skript
+festgehalten: =lernkarten-begriffe= gehört zu „Reihenfolge beim Rechnen“, und
+=lernkarten-grundlagen= wird nach Zwischenüberschrift auf „Einheiten umwandeln“ und die
+drei Blätter zum schriftlichen Rechnen verteilt. Für Ordner ohne Merkblatt steht der
+Titel im Skript (=lernen= → „Wie Lernen funktioniert“).
+
+Seit 28.11.2026 auch die Schülerkarten der Klasse 5* (K0216–K0229, Lernen lernen).
+
+* Lehrerkarten
+
+Die Lehrerkarten (Klasse =L=, K0230–K0236) stehen nicht auf dem Schülerblatt, sondern
+auf einem eigenen Bogen =teacher-cards-cut-out.de.tex=, im selben Lauf erzeugt. Vorn steht
+„Lehrer“ statt einer Klasse. Er ist nicht in =www/release.list=.
+
+* Erzeugen und bauen
+
+=flashcards-cut-out.de.tex= und =teacher-cards-cut-out.de.tex= sind erzeugt, nicht von Hand geschrieben. Nach jeder
+Änderung an einer Karte:
+
+#+begin_src sh
+python3 flashcards/cut_out.py
+make flashcards/cut-out/flashcards-cut-out.de.pdf
+make flashcards/cut-out/teacher-cards-cut-out.de.pdf
+#+end_src
+
+Layout: [[file:../../lib/karteikarten.tex][lib/karteikarten.tex]]. Passt eine Frage
+oder Antwort nicht auf die Karte, meldet das Log „Karte K…: zu hoch“.
+
+Keine Fußzeile: Die Karten füllen das ganze Blatt. Den Stand verrät nur die ID.
+
+* Drucken
+
+Nur über =kal-drucker=, die maßkalibrierte Queue; sonst sitzen die Schnittlinien nicht.
+Beidseitig über die lange Kante; die Rückseiten sind dafür gespiegelt.
+
+*Falle:* =kal-drucker= ist eine Raw-Queue und übergeht =-P=; mit =-P 1-2= kommt das
+ganze PDF heraus (so passiert am 24.11.2026, Auftrag abgebrochen). Seiten deshalb vorher
+mit =qpdf= herausschneiden:
+
+#+begin_src sh
+nix shell nixpkgs#qpdf -c qpdf flashcards-cut-out.de.pdf --pages . 1-2 -- probebogen.pdf
+lp -d kal-drucker -o sides=two-sided-long-edge probebogen.pdf
+nix shell nixpkgs#qpdf -c qpdf flashcards-cut-out.de.pdf --pages . 3-50 -- rest.pdf
+lp -d kal-drucker -o sides=two-sided-long-edge rest.pdf
+#+end_src
+
+Erst den Probebogen gegen das Licht halten: Die Kalibrierung ist an der Vorderseite
+gemessen, ob die Rückseite deckungsgleich sitzt, ist offen.
+
+Geschnitten wird an den grauen Linien der Vorderseite; die äußeren Kanten sind die
+Blattkante.
+
+* Erprobt
+
+Gedruckt am 24.11.2026 über =kal-drucker=, beidseitig. Erster Probebogen: oben und an den
+Seiten passgenau, die Merkblattzeile der unteren Reihe aber abgeschnitten (stand 5 mm über
+der Kartenkante, nur etwa 1 mm sichtbar). Auf 10 mm angehoben; zweiter Probebogen passte,
+danach der Rest gedruckt. Ein
+zweiter vollständiger Satz für eine zweite Schülerin am selben Tag. Ob die Schülerin mit den Karten lernt, ist noch offen.
+
+* Herkunft
+
+Angelegt am 24.11.2026 auf Axels Wunsch: Das Abschreiben der Lernkarten dauert zu lange,
+deshalb zum Ausschneiden auf kal-drucker, mit dem Merkblatt auf der Fragenseite. Format A7
+beidseitig und die Auswahl Klasse G bis 6 von Axel am selben Tag.

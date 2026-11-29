@@ -1,0 +1,45 @@
+#+title: Bruchrechnung
+#+author: Axel Ramge
+
+Merkblatt auf zwei Seiten, drei Übungsblätter und ein Faltblatt mit Lernkarten. Stoff
+5/6, nur mit Zahlen. Zwei der zehn häufigsten Oberstufenfehler liegen hier (F2 und F5),
+beide sind auf den Blättern als Falle ausgewiesen. Kein Name auf den Blättern.
+
+* Blätter
+
+- =fractions.de.tex= :: Merkblatt. Seite 1: Anteil, erweitern, kürzen, gemischte Zahlen,
+  vergleichen. Seite 2: die vier Rechenarten und eine Übersicht.
+- =exercise-fractions-a.de.tex= :: erweitern, kürzen, als Zugabe gemischte Zahlen.
+- =exercise-fractions-b.de.tex= :: plus und minus, als Zugabe gemischte Zahlen.
+- =exercise-fractions-c.de.tex= :: mal und geteilt, als Zugabe Fehler finden (F2, F5).
+- =flashcards-fractions.de.tex= :: 20 Karten; jede Frage trägt ihren Kontext.
+
+* Was ein Blatt abdecken muss
+
+- Ganze Zahl mal Bruch :: \(3 \cdot \frac15 = \frac35\), nicht \(\frac{3}{15}\).
+  Zugang: die 3 als \(\frac31\) schreiben, dann Zähler mal Zähler, Nenner mal Nenner.
+- Addieren :: Hauptnenner bilden, nur die Zähler addieren. Nenner werden nie addiert.
+- Kürzen :: nur Faktoren, nie einzelne Summanden. /Durch Summen kürzen nur die Dummen./
+  Das Blatt braucht beide Fälle *nebeneinander*, sonst bleibt es ein Verbot ohne
+  Bedingung:
+  - \(\frac{2x+8}{2} = x+4\) — Ausklammern hilft, \(\frac{2(x+4)}{2}\), dann kürzen.
+  - \(\frac{3+x}{x}\) — hier geht gar nichts, das \(x\) ist kein Faktor des Zählers.
+
+  Wer nur den ersten Fall sieht, lernt „man darf kürzen"; wer nur den zweiten sieht,
+  lernt „man darf nicht". Erst das Paar lehrt, woran man es erkennt.
+
+* Entscheidungen
+
+- *Nur Zahlen*: Die Beispiele mit $x$ oben sind für die Oberstufe gedacht. In Klasse 6
+  zeigt das Paar $\frac{2 \cdot 5}{2}$ gegen $\frac{2 + 5}{2}$ denselben Unterschied.
+- Anschluss an [[file:../teilbarkeit/notiz.org][Teilbarkeit]]: der ggT ist das Werkzeug
+  zum Kürzen, das kgV liefert den Hauptnenner.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+[[file:../../didaktik/fehlerkatalog/fehlerkatalog.org][Fehlerkatalog]], Plätze 9 und 6.
+Blätter angelegt am 22.11.2026 auf Axels Wunsch. Fußzeile über =lib/fusszeile.tex=.

@@ -1,0 +1,87 @@
+#+title: Lernkarten: Grundlagen
+#+author: Axel Ramge
+
+Ein Faltblatt mit 43 Lernkarten zu den vier Merkblättern der Grundlagen:
+[[file:../einheiten-umwandeln/notiz.org][Einheiten umwandeln]],
+[[file:../schriftlich-plus-minus/notiz.org][schriftlich plus und minus]],
+[[file:../schriftlich-mal/notiz.org][mal]] und
+[[file:../schriftlich-teilen/notiz.org][teilen]]. Es ist ein Blatt für den Lehrer, keine
+Schnittvorlage: Die Schülerinnen schreiben die Karten mit der Hand ab, weil das
+Abschreiben selbst schon Abrufen ist — wie bei den
+[[file:../rechenreihenfolge/notiz.org][Lernkarten zur Reihenfolge beim Rechnen]].
+
+* Aufbau
+
+Vier Seiten, eine Tabelle über alle Seiten, der Kopf wiederholt sich. Je Zeile eine
+Karte:
+
+| Spalte    | Inhalt                                                    |
+|-----------+-----------------------------------------------------------|
+| Schüler 1 | Kästchen zum Abhaken                                      |
+| Schüler 2 | Kästchen zum Abhaken                                      |
+| Nr.       | laufende Nummer, 1 bis 43                                 |
+| Frage     | Vorderseite der Karte, so knapp wie möglich               |
+| Antwort   | Rückseite, rechts hinter der senkrechten Knickkante       |
+
+Zusatzinformationen in den Antworten beginnen mit einem blauen „Zusatz:“ und stehen in
+Grau. Sie können mit auf die Karte, müssen aber nicht.
+
+- *Einheiten umwandeln* (1–12): die Treppen für Länge, Gewicht, Volumen und Geld; mal
+  oder durch, wohin das Komma rückt; Nullen und Stellen; das unsichtbare Komma; Nullen
+  ergänzen, weglassen, nie weglassen; zwei Einheiten auf einmal; Zeit.
+- *Plus und minus* (13–23): goldene Regel, untereinander schreiben, Übertrag (auch 2),
+  Ergänzen, Übertrag beim Minus, die 0 oben, der Umdreh-Fehler, Probe, Komma,
+  Überschlag.
+- *Mal* (24–31): Aufgabe in eine Zeile, Teilprodukte unter ihre Ziffer, Überträge klein
+  aufschreiben, Nullzeile, Komma (Stellen zählen, nicht Komma unter Komma, vorne auffüllen,
+  Überschlag).
+- *Teilen* (32–43): Dividend, Divisor, Quotient; die vier Schritte; die Reihe des
+  Divisors bis $10 \cdot$ als Kontrolle; Anfang, Rest prüfen, die 0 im Ergebnis,
+  Nullen anhängen, Komma in der ersten und in der zweiten Zahl, zweistelliger Divisor,
+  Probe.
+
+Die Beispiele stammen aus den Merkblättern, damit Karte und Blatt dasselbe zeigen. Die
+Begriffe Dividend und Quotient stehen nicht auf dem Merkblatt Teilen; Karte 32 ergänzt
+sie, weil das Merkblatt mit „Divisor“ arbeitet.
+
+* Entscheidungen
+
+- *Schüler 1, Schüler 2* statt Namen: Das Blatt liegt in =common/= und kann für jede
+  Schülerin genommen werden; auf dem Papier steht kein Name.
+- *Faltblatt statt Karten*: Der Lehrer knickt die Antworten nach hinten und fragt ab;
+  die Kästchen halten fest, welche Karten schon geschrieben oder sicher sind — was ein
+  Haken bedeutet, legt man in der Stunde fest.
+- *Kein Raster*: kein Aufgabenblatt, deshalb weder =arbeitsblatt.tex= noch
+  =loesung-unten.tex=. Die Knickkante zeichnet das Blatt selbst (=shipout/background=);
+  ihre Lage =\knickx= ergibt sich aus Rand und Spaltenbreiten und muss bei jeder
+  Änderung der Spalten nachgerechnet werden.
+
+- *Jede Frage trägt ihren Kontext*: Auf der Karte fehlt die Zwischenüberschrift, und
+  gezogen wird gemischt. Deshalb beginnt eine Frage, die ohne Abschnitt mehrdeutig
+  wäre, mit „Schriftlich mal:“, „Einheiten umwandeln:“ usw. Nachgezogen am
+  20.11.2026, nachdem Axel Karte 25 („Mit welcher Ziffer fange ich an …“) ohne den
+  Bezug aufs Malnehmen unverständlich fand.
+
+* IDs
+
+Seit dem 22.11.2026 trägt jede Karte statt der Nummer eine feste ID, hier K0017 bis K0059
+(siehe [[file:../../lernkarten/notiz.org][Lernkarten-IDs]]). Die Nummern in dieser Notiz sind
+die alten: Karte $n$ ist K(n + 16), die geänderte Karte 26 also K0042.
+
+* Layout
+
+=longtable= mit ausdrücklichen Abständen in =@{…}=. Makros: =\karte{Frage}{Antwort}=
+(Kästchen, Nummer, Linie), =\zusatz{…}=, =\thema{…}= für die Zwischenüberschriften.
+Falle: Die Nummernzelle braucht =\leavevmode= vor =\stepcounter=, sonst beginnt die
+=p=-Zelle mit einer leeren Zeile und die Nummer rutscht eine Zeile tiefer.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 20.11.2026 auf Axels Wunsch: Lernkarten zu den vier Merkblättern vom
+19.11.2026, „vollumfänglich“, als Faltblatt mit Frage links und Antwort rechts, mit
+gekennzeichneten Zusatzinformationen und zwei Abhakspalten „Schüler 1“ und „Schüler 2“.
+Karte 26 am 22.11.2026 auf Axels Wunsch geändert: Überträge aufschreiben, merken erst später.

@@ -1,0 +1,31 @@
+#+title: Einfache Prozente
+#+author: Axel Ramge
+
+Ein Merkblatt, ein Übungsblatt und ein Faltblatt mit Lernkarten zu den einfachen Prozenten:
+Prozent als Bruch und Dezimalzahl, Prozentstreifen, Prozent von einer Zahl und der Schritt
+vom Anteil zur Prozentzahl. Kein Name auf den Blättern.
+
+* Warum schon Klasse 6
+
+Das schulinterne Fachcurriculum nennt in Klasse 6 „Einfache Prozente wie 25 %, 50 %, 75 %“ (Thema 1.2), Prozente
+bei den Dezimalzahlen (4.1) und „Anteile, Prozente, Häufigkeiten“ (5.1). Die eigentliche
+Prozentrechnung mit Grundwert, Prozentwert und Prozentsatz kommt in Klasse 7 und gehört zu
+[[file:../prozentrechnung/notiz.org][Prozentrechnung]]. Sie fehlt hier absichtlich; gerechnet
+wird über den Bruch.
+
+* Blätter
+
+- =percent-basics.de.tex= :: Merkblatt, eine Seite.
+- =exercise-percent-basics.de.tex= :: Tabelle Prozent, Bruch, Dezimalzahl; Prozent von einer
+  Zahl; als Zugabe drei Sachaufgaben.
+- =flashcards-percent-basics.de.tex= :: 13 Karten, Klasse 6.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Angelegt am 22.11.2026 auf Axels Wunsch, nachdem sich im schulinternen Fachcurriculum gezeigt hat,
+dass einfache Prozente zu Klasse 6 gehören. Prozentstreifen nach Axels Vorschlag; auch die
+Fachanforderungen 2024 nennen ihn.

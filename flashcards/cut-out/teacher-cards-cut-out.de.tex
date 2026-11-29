@@ -1,0 +1,73 @@
+% Lehrerkarten zum Ausschneiden, A7 beidseitig. ERZEUGT von
+% flashcards/cut_out.py aus den Lernkarten-Faltblättern; nicht von Hand
+% ändern, sondern die Faltblätter und dann das Skript neu laufen lassen.
+\documentclass[11pt]{article}
+\input{praeambel}
+\input{karteikarten}
+% aus basics/units-engineering-method/flashcards-engineering-method.de.tex
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{eins}{HTML}{2E7D32}
+% Einheit, weggekürzte Einheit (Strich mit TikZ, das Paket cancel zieht line10 herein).
+\newcommand{\e}[1]{\,\text{#1}}
+\newcommand{\streich}[1]{\tikz[baseline=(s.base)]{\node[inner sep=0.3pt] (s) {#1};
+  \draw[warnung,line width=0.7pt] (s.south west) -- (s.north east);}}
+\newcommand{\weg}[1]{\,\streich{#1}}
+\newcommand{\eins}[2]{\textcolor{eins}{\dfrac{#1}{#2}}}
+
+\begin{document}
+
+% ---- basics/order-of-operations/flashcards-terms.de.tex
+
+% ---- basics/flashcards-basics/flashcards-basics.de.tex
+
+% ---- basics/order-of-operations/flashcards-order-of-operations.de.tex
+
+% ---- basics/place-value-decimals/flashcards-place-value.de.tex
+
+% ---- basics/divisibility/flashcards-divisibility.de.tex
+
+% ---- basics/fractions/flashcards-fractions.de.tex
+
+% ---- basics/fraction-decimal/flashcards-fraction-decimal.de.tex
+
+% ---- basics/units-engineering-method/flashcards-engineering-method.de.tex
+
+% ---- basics/area-volume/flashcards-area-volume.de.tex
+
+% ---- basics/word-problems/flashcards-word-problems.de.tex
+
+% ---- basics/charts-mean/flashcards-charts.de.tex
+
+% ---- basics/percent-basics/flashcards-percent-basics.de.tex
+
+% ---- basics/ratios/flashcards-ratios.de.tex
+
+% ---- basics/learning/flashcards-learning.de.tex
+\merkblatt{Wie Lernen funktioniert}
+\karte{K0230}{L}{Make It Stick: Die \textbf{drei Grundstrategien} — und was ihnen gemeinsam
+ist?}{%
+  \textbf{Abrufen} statt Wiederlesen, \textbf{verteilt} statt am Stück, \textbf{gemischt}
+  statt geblockt. Alle drei fühlen sich schlechter an, als sie wirken.\zusatz{S.~201–207.}}
+\karte{K0231}{L}{Erwünschte Erschwernis: Wann wird sie \textbf{unerwünscht}?}{%
+  Wenn der Lernenden das \textbf{Vorwissen} fehlt, um sie zu bewältigen
+  (Bjork).\zusatz{S.~98 f. Hier: erst die Lücke unten schließen, dann mischen.}}
+\karte{K0232}{L}{Üben am Stück: Warum halten Lernende es für \textbf{besser}?}{%
+  In der Übung steigt die Leistung sichtbar. Dass der Gewinn aus dem
+  \textbf{Kurzzeitgedächtnis} kommt und schnell verfällt, merken sie
+  nicht.\zusatz{S.~204.}}
+\karte{K0233}{L}{Rückmeldung: \textbf{sofort} oder \textbf{später}?}{%
+  \textbf{Leicht verzögert} ist für das Behalten besser. Sofortige Korrektur wirkt wie
+  Stützräder: man verlässt sich auf sie.\zusatz{S.~39 f.}}
+\karte{K0234}{L}{Kurztests: Wie sehen \textbf{gute} aus?}{%
+  \textbf{Häufig}, vorhersehbar, wenig steht auf dem Spiel — und sie greifen auf
+  \textbf{älteren Stoff} zurück.\zusatz{S.~227 f.}}
+\karte{K0235}{L}{Darstellung: Wonach richtet sie sich, wenn \textbf{nicht nach dem
+Lerntyp}?}{%
+  Nach dem \textbf{Stoff}: Geometrie anschaulich, Begriffe sprachlich. Passt die
+  Darstellung zum Stoff, lernen alle besser.\zusatz{S.~145 f.}}
+\karte{K0236}{L}{Transparenz: Was muss ich den Schülerinnen über das Lernen
+\textbf{sagen}?}{%
+  \textbf{Warum} es schwer sein soll und dass sich das Durchhalten lohnt. Dafür sind die
+  Schülerkarten da.\zusatz{S.~225 und 228.}}
+
+\end{document}

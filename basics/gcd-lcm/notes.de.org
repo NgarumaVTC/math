@@ -1,0 +1,31 @@
+#+title: ggT und kgV
+#+author: Axel Ramge
+
+Zwei Blätter: Teiler und Vielfache durch Aufschreiben, dann Primfaktorzerlegung als
+schnelleres Verfahren. Der Zweck steht vorne drauf, damit das Rechnen nicht zweckfrei
+wirkt — ggT zum Kürzen, kgV für den Hauptnenner.
+
+* Aufbau
+
+- Blatt 1 :: Teiler und Vielfache auflisten, ggT und kgV ablesen; dann Kürzen; zwei
+  Anwendungsaufgaben (Busse im Takt, Päckchen gleich aufteilen).
+- Blatt 2 :: Primzahlen einkreisen, Primfaktorzerlegung, ggT und kgV daraus, und die
+  Probe \(\mathrm{ggT} \cdot \mathrm{kgV} = a \cdot b\).
+
+Die Probe am Ende ist didaktisch der Kern: sie gibt der Schülerin ein Mittel, ihre Ergebnisse
+selbst zu prüfen, statt auf die Lösung hinten zu schauen.
+
+* Layout
+
+Aufgaben links, Lösungen rechts, senkrechte Knickkante. Die Makros dafür liegen in
+=lib/arbeitsblatt.tex= und werden mit dem Prüfblatt des Fehlerkatalogs geteilt.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Herkunft
+
+Chat „ggT und kgV ermitteln und anwenden", 27.09.2026. Das damals erzeugte
+=ggT_kgV_Arbeitsblatt.pdf= war nie im Repo; rekonstruiert aus dem Erzeugungscode im
+Chatverlauf.
