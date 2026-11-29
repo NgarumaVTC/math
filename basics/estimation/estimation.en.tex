@@ -1,0 +1,81 @@
+% translation-of: estimation.de.tex @ d6aa60e
+% Lesson sheet: estimating as a topic of its own. A only rounding off, B multiplying with
+% round numbers, C checking an answer by estimating, without working it out exactly. Only
+% multiplication, following the sheet on long multiplication. One rounding rule only: to
+% the first digit (one significant figure). The German mark "Ü" becomes "Est.".
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+
+% A gap of width #1.
+\newcommand{\luecke}[1]{\rule[-0.5ex]{#1}{0.4pt}}
+% A line of exercise B: label, task, prepared estimate.
+\newcommand{\ueberschlagzeile}[2]{%
+  \makebox[6mm][l]{#1}\makebox[24mm][l]{$#2$}%
+  Est. \ \luecke{15mm} $\times$ \luecke{15mm} $=$ \luecke{24mm}\par\vspace{6mm}}
+% A line of exercise C: label, task, three answers to choose from.
+\newcommand{\wahlzeile}[5]{%
+  \makebox[6mm][l]{#1}\makebox[28mm][l]{$#2$}%
+  \makebox[20mm][c]{$#3$}\makebox[20mm][c]{$#4$}\makebox[20mm][c]{$#5$}\par
+  \vspace{2mm}\hspace*{6mm}Est. \ \luecke{50mm}\par\vspace{5mm}}
+
+\begin{document}
+\blattkopf{Estimating}{working roughly --- so that you notice whether your answer can be right}
+\zeitplan{rounding off/5 min, estimating/10 min, can that be right?/5 min}
+
+\merkkasten{%
+  An \textbf{estimate}\sw{makadirio} is a rough calculation with round numbers. We write
+  \textbf{Est.} in front of it.\\[1.5mm]
+  \textbf{1. Round off to the first digit} (one significant figure). Look at the digit
+  behind it: \textbf{5 or more} rounds up, otherwise down.\quad
+  $486 \to 500$, \enspace $35 \to 40$\\[1.5mm]
+  \textbf{2. Multiply the first digits, add the zeros.}\\
+  Est.~$500 \times 40$: \enspace $5 \times 4 = 20$, plus the \textbf{three} zeros:
+  \enspace $20{,}000$\\[1.5mm]
+  \textbf{3. Compare.} The exact answer must be close:
+  $486 \times 35 = 17{,}010$ fits.}
+
+\aufgabe{A}{\textbf{Rounding off.} Round off to the first digit.\par\vspace{5mm}
+  \begin{tabular}{@{}l@{\ }l@{\hspace{7mm}}l@{\ }l@{\hspace{7mm}}l@{\ }l@{}}
+    a) $47 \to$ & \luecke{13mm} & b) $82 \to$ & \luecke{13mm} & c) $315 \to$ & \luecke{13mm}\\[6mm]
+    d) $768 \to$ & \luecke{13mm} & e) $4260 \to$ & \luecke{13mm} & f) $1950 \to$ & \luecke{13mm}
+  \end{tabular}\par\vspace{3mm}}{0}{\raggedright
+  \textbf{A)}\\
+  a) $50$ \quad b) $80$ \quad c) $300$\\
+  d) $800$ \quad e) $4000$ \quad f) $2000$\\
+  {\color{grauton}In f) the 9 decides: $1950$ becomes $2000$.}}
+
+\aufgabe{B}{\textbf{Estimating.} Round off both numbers and work with the round
+  numbers.\par\vspace{5mm}
+  \ueberschlagzeile{a)}{312 \times 48}
+  \ueberschlagzeile{b)}{689 \times 21}
+  \ueberschlagzeile{c)}{58 \times 73}
+  \ueberschlagzeile{d)}{4120 \times 19}}{0}{\raggedright
+  \textbf{B)}\\
+  a) Est. $300 \times 50 = 15{,}000$\\
+  b) Est. $700 \times 20 = 14{,}000$\\
+  c) Est. $60 \times 70 = 4200$\\
+  d) Est. $4000 \times 20 = 80{,}000$}
+
+\aufgabe{C}{\textbf{Can that be right?} Only one of the three answers is right. Do not
+  work it out exactly: estimate and circle the answer that fits.\par\vspace{5mm}
+  \wahlzeile{a)}{392 \times 51}{1999}{19{,}992}{199{,}920}
+  \wahlzeile{b)}{618 \times 29}{1792}{17{,}922}{179{,}220}
+  \wahlzeile{c)}{4.9 \times 2.1}{1.029}{10.29}{102.9}}{0}{\raggedright
+  \textbf{C)}\\
+  a) Est. $400 \times 50 = 20{,}000$,\\ so $19{,}992$\\[1mm]
+  b) Est. $600 \times 30 = 18{,}000$,\\ so $17{,}922$\\[1mm]
+  c) Est. $5 \times 2 = 10$,\\ so $10.29$\\
+  {\color{grauton}An estimate also finds a point in the wrong place.}}
+
+\end{document}
