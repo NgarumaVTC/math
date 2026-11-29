@@ -1,0 +1,58 @@
+% translation-of: flashcards-ratios.de.tex @ d6aa60e
+% Flashcards on ratio and scale. Folding sheet: questions on the left, answers on the right, two tick
+% columns "Learner 1" and "Learner 2", no name. Every question carries its context. Same
+% IDs as the German cards.
+% The hiking map 1 : 25,000 becomes a district map 1 : 50,000.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\kartenluft
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Flashcards: Ratio and Scale}\par\vspace{1mm}
+{\small A template for copying: question on the front, answer on the back, ID and year
+small in a corner of the front. What follows \textbf{\color{akzent}Note} may go on the
+card, but need not.}\par\vspace{3mm}
+
+\begin{karten}
+
+\karte{K0204}{6}{What does the \textbf{ratio} $2 : 3$ mean?}{%
+  For \textbf{2 parts} of one thing there are \textbf{3 parts} of the other.\zusatz{Read: ``two to three''.}}
+
+\karte{K0205}{6}{Ratio $2 : 3$: how many parts are there altogether?}{%
+  $2 + 3 = \mathbf{5}$ parts}
+
+\karte{K0206}{6}{Ratio $2 : 3$: what fraction of the whole is the first kind?}{%
+  $\mathbf{\dfrac{2}{5}}$ \quad not $\dfrac{2}{3}$\zusatz{The denominator is the number of all the parts.}}
+
+\karte{K0207}{6}{How do I simplify a ratio?}{%
+  Divide \textbf{both numbers} by the same number, as with a fraction.\newline $6 : 9 = 2 : 3$}
+
+\karte{K0208}{6}{Is the ratio $2 : 3$ the same as $3 : 2$?}{%
+  \textbf{No.} The first number belongs to the first word.}
+
+\karte{K0209}{6}{Ratio: how do I share an amount?}{%
+  1.\ Count all the parts.\newline 2.\ Amount divided by the parts: one part.\newline 3.\ Multiply by the numbers of the ratio.}
+
+\karte{K0210}{6}{Ratio: share 20 sweets in the ratio $2 : 3$?}{%
+  5 parts, one part is 4: \ \textbf{8 and 12}\zusatz{Check: $8 + 12 = 20$.}}
+
+\karte{K0211}{6}{Ratio when mixing: concentrate to water $1 : 4$, how much water for 2 cups of concentrate?}{%
+  $1 : 4 = 2 : 8$, so \textbf{8 cups}.}
+
+\karte{K0212}{5}{What does the \textbf{scale} $1 : 100$ mean?}{%
+  1 cm on the plan is \textbf{100 cm} in reality, that is 1 m.}
+
+\karte{K0213}{5}{Scale $1 : 100$: 3 cm on the plan. How long in reality?}{%
+  $3 \times 100\text{ cm} = 300\text{ cm} = \mathbf{3\text{ m}}$}
+
+\karte{K0214}{5}{Scale $1 : 100$: 5 m in reality. How long on the plan?}{%
+  $500\text{ cm} \div 100 = \mathbf{5\text{ cm}}$}
+
+\karte{K0215}{5}{Scale $1 : 50{,}000$: 4 cm on the map. How far in reality?}{%
+  $200{,}000\text{ cm} = 2000\text{ m} = \mathbf{2\text{ km}}$}
+
+\end{karten}
+
+\end{document}

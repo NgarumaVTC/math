@@ -1,0 +1,78 @@
+% translation-of: flashcards-engineering-method.de.tex @ d6aa60e
+% Flashcards on the engineering method. Folding sheet: questions on the left, answers on the right, two tick
+% columns "Learner 1" and "Learner 2", no name. Every question carries its context. Same
+% IDs as the German cards.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\kartenluft
+\renewcommand{\arraystretch}{1.2}  % German 1.42; English is a little longer
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{eins}{HTML}{2E7D32}
+% Einheit, weggekürzte Einheit (Strich mit TikZ, das Paket cancel zieht line10 herein).
+\newcommand{\e}[1]{\,\text{#1}}
+\newcommand{\streich}[1]{\tikz[baseline=(s.base)]{\node[inner sep=0.3pt] (s) {#1};
+  \draw[warnung,line width=0.7pt] (s.south west) -- (s.north east);}}
+\newcommand{\weg}[1]{\,\streich{#1}}
+\newcommand{\eins}[2]{\textcolor{eins}{\dfrac{#1}{#2}}}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Flashcards: the Engineering Method}\par\vspace{1mm}
+{\small A template for copying: question on the front, answer on the back, ID and year
+small in a corner of the front. What follows \textbf{\color{akzent}Note} may go on the
+card, but need not.}\par\vspace{3mm}
+
+\begin{karten}
+
+\thema{The disguised 1}
+
+\karte{K0142}{6*}{What is 1 called with respect to multiplication?}{%
+  The \textbf{identity element} of multiplication: it changes nothing when multiplying.\newline $1 \times 7 = 7$}
+
+\karte{K0143}{6*}{What is 0 called with respect to addition?}{%
+  The \textbf{identity element} of addition: it changes nothing when adding.\newline $0 + 7 = 7$}
+
+\karte{K0144}{6*}{Engineering method: what is a \textbf{disguised 1}?}{%
+  A fraction with \textbf{the same amount on top and below}.\newline $\dfrac{1000\e{g}}{1\e{kg}} = 1$\zusatz{1000 g and 1 kg weigh exactly the same.}}
+
+\karte{K0145}{6*}{Engineering method: why does the value not change when converting?}{%
+  Because I only \textbf{multiply by 1}.\zusatz{The number looks different, the amount stays the same.}}
+
+\karte{K0146}{6*}{Engineering method: which three steps?}{%
+  1.\ Write down the number with its unit.\newline 2.\ Multiply by the right 1.\newline 3.\ Cancel the old unit and work it out.}
+
+\karte{K0147}{6*}{Engineering method: where does the old unit go, where the new one?}{%
+  The \textbf{old one below}, the \textbf{new one on top}.\zusatz{Then the old one stands once on top and once below and drops out.}}
+
+\karte{K0148}{6*}{Engineering method: how do I notice that the fraction is upside down?}{%
+  The old unit \textbf{does not cancel}, it stands on top twice.\newline Then turn the fraction over.}
+
+\thema{Converting}
+
+\karte{K0149}{6*}{Engineering method: 2.5 t to kg?}{%
+  $2.5\weg{t} \times \dfrac{1000\e{kg}}{1\weg{t}} = \mathbf{2500\e{kg}}$}
+
+\karte{K0150}{6*}{Engineering method: 750 g to kg?}{%
+  $750\weg{g} \times \dfrac{1\e{kg}}{1000\weg{g}} = \mathbf{0.75\e{kg}}$}
+
+\karte{K0151}{6*}{Engineering method: 90 min to h?}{%
+  $90\weg{min} \times \dfrac{1\e{h}}{60\weg{min}} = \mathbf{1.5\e{h}}$}
+
+\karte{K0152}{6*}{Engineering method: 3 km to cm, over two steps?}{%
+  $3\weg{km} \times \dfrac{1000\weg{m}}{1\weg{km}} \times \dfrac{100\e{cm}}{1\weg{m}} = \mathbf{300{,}000\e{cm}}$\zusatz{A 1 of its own for each step.}}
+
+\thema{With percentages}
+
+\karte{K0153}{6*}{Engineering method: which 1 is hidden in percent?}{%
+  $1 = \mathbf{100\,\%}$\zusatz{As a fraction also $\dfrac{100\,\%}{1}$ or $\dfrac{1}{100\,\%}$.}}
+
+\karte{K0154}{6*}{Engineering method: $\dfrac{3}{4}$ as a percentage?}{%
+  $\dfrac{3}{4} \times 100\,\% = \mathbf{75\,\%}$}
+
+\karte{K0155}{6*}{Engineering method: 40\,\% as a decimal?}{%
+  $40\,\streich{\%} \times \dfrac{1}{100\,\streich{\%}} = \mathbf{0.4}$}
+
+\end{karten}
+
+\end{document}

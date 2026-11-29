@@ -1,0 +1,65 @@
+% translation-of: flashcards-place-value.de.tex @ d6aa60e
+% Flashcards on place value and decimals. Folding sheet: questions on the left, answers on the right, two tick
+% columns "Learner 1" and "Learner 2", no name. Every question carries its context. Same
+% IDs as the German cards.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Flashcards: Place Value and Decimals}\par\vspace{1mm}
+{\small A template for copying: question on the front, answer on the back, ID and year
+small in a corner of the front. What follows \textbf{\color{akzent}Note} may go on the
+card, but need not.}\par\vspace{3mm}
+
+\begin{karten}
+
+\karte{K0078}{6}{Decimals: what are the places around the point called, from left to right?}{%
+  Th, H, T, O, \textbf{point}, t, h, th:\newline thousands, hundreds, tens, ones, tenths, hundredths, thousandths}
+
+\karte{K0079}{6}{Place value table: what happens to the value when a digit moves one place to the left?}{%
+  It becomes \textbf{10 times as big}.\zusatz{One place to the right: a tenth of it.}}
+
+\karte{K0080}{6}{What is the value of the 6 in $12.06$?}{%
+  6 \textbf{hundredths} $= 0.06$}
+
+\karte{K0081}{6}{How do you read the decimal $3.25$?}{%
+  ``three point \textbf{two five}''\zusatz{Not ``three point twenty-five'': after the point, each digit stands on its own.}}
+
+\karte{K0082}{6}{Decimals: why is $3.05$ not the same as $3.5$?}{%
+  The 0 keeps the tenths place free.\newline $3.05$: 5 hundredths. \ $3.5$: 5 tenths.}
+
+\karte{K0083}{6}{Decimals: which zero may be left out?}{%
+  Zeros \textbf{at the very end} after the point: $2.50 = 2.5$.\zusatz{After rounding off it stays: it shows the accuracy.}}
+
+\karte{K0084}{6}{How do I compare two decimals?}{%
+  \textbf{Point under point}, fill up with zeros at the end, from the left place by place. The first digit that differs decides.}
+
+\karte{K0085}{6}{Decimals: which is bigger, $3.7$ or $3.65$?}{%
+  $\mathbf{3.7}$, because $3.70 > 3.65$.\zusatz{After the point, more digits do not mean more value.}}
+
+\karte{K0086}{5}{Rounding off: how do I see whether to round up or down?}{%
+  From the digit \textbf{just right} of the rounding place:\newline 0 to 4 round down, 5 to 9 round up.}
+
+\karte{K0087}{6}{Round off $3.746$ to hundredths?}{%
+  $\mathbf{3.75}$, the 6 rounds up.}
+
+\karte{K0088}{6}{Round off $2.96$ to tenths?}{%
+  $\mathbf{3.0}$\zusatz{The 9 becomes 10, that runs into the ones. The 0 stays.}}
+
+\karte{K0089}{6}{Decimal times 10, 100, 1000: where and how far does the point move?}{%
+  To the \textbf{right}, as many places as the number has zeros.\newline $3.75 \times 100 = 375$}
+
+\karte{K0090}{6}{Decimal divided by 10, 100, 1000: where and how far does the point move?}{%
+  To the \textbf{left}, as many places as the number has zeros.\newline $3.75 \div 10 = 0.375$}
+
+\karte{K0091}{6}{Moving the point: a place is missing. What now?}{%
+  Fill up with \textbf{zeros}.\newline $0.6 \times 1000 = 600$ \qquad $5 \div 1000 = 0.005$}
+
+\karte{K0092}{6}{Where is the point in a whole number?}{%
+  Invisible, after the last digit: $42 = 42.0$.}
+
+\end{karten}
+
+\end{document}

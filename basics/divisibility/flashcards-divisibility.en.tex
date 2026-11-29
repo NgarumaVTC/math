@@ -1,0 +1,68 @@
+% translation-of: flashcards-divisibility.de.tex @ d6aa60e
+% Flashcards on divisibility, HCF and LCM. Folding sheet: questions on the left, answers on the right, two tick
+% columns "Learner 1" and "Learner 2", no name. Every question carries its context. Same
+% IDs as the German cards.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Flashcards: Divisibility, HCF and LCM}\par\vspace{1mm}
+{\small A template for copying: question on the front, answer on the back, ID and year
+small in a corner of the front. What follows \textbf{\color{akzent}Note} may go on the
+card, but need not.}\par\vspace{3mm}
+
+\begin{karten}
+
+\karte{K0093}{6}{What is a \textbf{factor} of a number?}{%
+  A number that divides it \textbf{without a remainder}.\newline Factors of 12: 1, 2, 3, 4, 6, 12}
+
+\karte{K0094}{6}{What is a \textbf{multiple} of a number?}{%
+  An answer from its times table.\newline Multiples of 12: 12, 24, 36, \ldots}
+
+\karte{K0095}{G}{Divisibility: how can I see that a number divides by 2?}{%
+  The last digit is \textbf{even}: 0, 2, 4, 6 or 8.}
+
+\karte{K0096}{G}{Divisibility: how can I see that a number divides by 5?}{%
+  The last digit is \textbf{0 or 5}.}
+
+\karte{K0097}{G}{Divisibility: how can I see that a number divides by 10?}{%
+  The last digit is \textbf{0}.}
+
+\karte{K0098}{6}{Divisibility: how can I see that a number divides by 4?}{%
+  The last \textbf{two} digits divide by 4.\newline 1316: $16 \div 4 = 4$}
+
+\karte{K0099}{6}{What is the \textbf{digit sum} of a number?}{%
+  The sum of all its digits.\newline 471: $4 + 7 + 1 = 12$}
+
+\karte{K0100}{6}{Divisibility: how can I see that a number divides by 3?}{%
+  The \textbf{digit sum} divides by 3.\zusatz{The last digit says nothing: 13 does not divide by 3.}}
+
+\karte{K0101}{6}{Divisibility: how can I see that a number divides by 9?}{%
+  The \textbf{digit sum} divides by 9.\newline 2835: $2 + 8 + 3 + 5 = 18$\zusatz{What divides by 9 also divides by 3.}}
+
+\karte{K0102}{6}{What is a \textbf{prime number}?}{%
+  A number with \textbf{exactly two} factors: 1 and itself.\newline 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, \ldots}
+
+\karte{K0103}{6}{Prime numbers: is 1 a prime number?}{%
+  \textbf{No}, it has only one factor.\zusatz{2 is the only even prime number.}}
+
+\karte{K0104}{6}{How do I write a number as a product of prime factors?}{%
+  Always divide by the \textbf{smallest prime number} that works, until a prime number is left.\newline $60 = 2 \times 2 \times 3 \times 5$}
+
+\karte{K0105}{6}{What does \textbf{HCF} stand for, and what do I need it for?}{%
+  \textbf{highest common factor}.\newline For \textbf{simplifying} fractions.}
+
+\karte{K0106}{6}{How do I find the HCF of 24 and 36?}{%
+  The prime factors that \textbf{both} have:\newline $24 = 2 \times 2 \times 2 \times 3$, \ $36 = 2 \times 2 \times 3 \times 3$\newline HCF $= 2 \times 2 \times 3 = \mathbf{12}$}
+
+\karte{K0107}{6}{What does \textbf{LCM} stand for, and what do I need it for?}{%
+  \textbf{lowest common multiple}.\newline For the \textbf{common denominator} when adding and subtracting fractions.}
+
+\karte{K0108}{6}{How do I find the LCM of 12 and 18?}{%
+  Go through the multiples of the \textbf{bigger} number until the smaller one divides it:\newline 18 no, \textbf{36} yes.}
+
+\end{karten}
+
+\end{document}

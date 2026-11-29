@@ -1,0 +1,67 @@
+% translation-of: flashcards-area-volume.de.tex @ d6aa60e
+% Flashcards on area and volume. Folding sheet: questions on the left, answers on the right, two tick
+% columns "Learner 1" and "Learner 2", no name. Every question carries its context. Same
+% IDs as the German cards.
+% Without the are (a): hectare and m^2, as used in Tanzania.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Flashcards: Area and Volume}\par\vspace{1mm}
+{\small A template for copying: question on the front, answer on the back, ID and year
+small in a corner of the front. What follows \textbf{\color{akzent}Note} may go on the
+card, but need not.}\par\vspace{3mm}
+
+\begin{karten}
+
+\thema{Rectangle and units of area}
+
+\karte{K0156}{G}{What is the \textbf{perimeter} of a shape?}{%
+  The length of the \textbf{way once round the outside}.}
+
+\karte{K0157}{5}{Rectangle: how do I work out the perimeter?}{%
+  $2 \times$ length $+\ 2 \times$ width\newline 8 cm and 5 cm: $16 + 10 = 26$ cm}
+
+\karte{K0158}{5}{Rectangle: how do I work out the area?}{%
+  \textbf{Length times width}\newline $8\text{ cm} \times 5\text{ cm} = 40\text{ cm}^2$\zusatz{First bring both sides to the same unit.}}
+
+\karte{K0159}{5}{Rectangle: how does the unit show whether perimeter or area is meant?}{%
+  Perimeter: \textbf{cm}, a length.\newline Area: \textbf{cm²}, small squares.}
+
+\karte{K0160}{5}{Units of area from big to small?}{%
+  km², ha, m², dm², cm², mm²}
+
+\karte{K0161}{5}{Units of area: what is the conversion number?}{%
+  From m² down, from step to step always \textbf{100}; the point moves by \textbf{2 places}.\newline $3\text{ m}^2 = 300\text{ dm}^2$\zusatz{1 dm² is a square of 10 by 10 squares of 1 cm².}}
+
+\karte{K0162}{5}{What does the unit of area ha mean?}{%
+  ha: \textbf{hectare}, $1\text{ ha} = 10{,}000\text{ m}^2$, a square of 100 m by 100 m.\zusatz{$1\text{ km}^2 = 100\text{ ha}$.}}
+
+\thema{Cuboid and units of volume}
+
+\karte{K0163}{5}{What is the \textbf{volume} of a solid?}{%
+  How much \textbf{fits into it}.}
+
+\karte{K0164}{5}{Cuboid: how do I work out the volume?}{%
+  \textbf{Length times width times height}\newline $5 \times 4 \times 3 = 60\text{ cm}^3$}
+
+\karte{K0165}{5}{Cuboid: how do I work out the surface area?}{%
+  All 6 faces; 2 of each are the same.\newline $2 \times (5 \times 4 + 5 \times 3 + 4 \times 3) = 94\text{ cm}^2$}
+
+\karte{K0166}{5}{Cube with edge 4 cm: volume and surface area?}{%
+  Volume: $4 \times 4 \times 4 = 64\text{ cm}^3$\newline Surface area: $6 \times 16 = 96\text{ cm}^2$}
+
+\karte{K0167}{5}{Units of volume from big to small?}{%
+  m³, dm³, cm³, mm³}
+
+\karte{K0168}{5}{Units of volume: what is the conversion number?}{%
+  From step to step always \textbf{1000}; the point moves by \textbf{3 places}.\newline $2\text{ m}^3 = 2000\text{ dm}^3$}
+
+\karte{K0169}{5}{Volume: how much is 1 litre in dm³?}{%
+  $1\text{ l} = \mathbf{1\text{ dm}^3}$\zusatz{$1\text{ ml} = 1\text{ cm}^3$, \ $1\text{ m}^3 = 1000$ l.}}
+
+\end{karten}
+
+\end{document}

@@ -1,0 +1,603 @@
+% Flashcards zum Ausschneiden, A7 beidseitig. ERZEUGT von
+% flashcards/cut_out.py aus den Lernkarten-Faltblättern; nicht von Hand
+% ändern, sondern die Faltblätter und dann das Skript neu laufen lassen.
+\documentclass[11pt]{article}
+\input{praeambel}
+\input{karteikarten}
+% aus basics/units-engineering-method/flashcards-engineering-method.en.tex
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{eins}{HTML}{2E7D32}
+% Einheit, weggekürzte Einheit (Strich mit TikZ, das Paket cancel zieht line10 herein).
+\newcommand{\e}[1]{\,\text{#1}}
+\newcommand{\streich}[1]{\tikz[baseline=(s.base)]{\node[inner sep=0.3pt] (s) {#1};
+  \draw[warnung,line width=0.7pt] (s.south west) -- (s.north east);}}
+\newcommand{\weg}[1]{\,\streich{#1}}
+\newcommand{\eins}[2]{\textcolor{eins}{\dfrac{#1}{#2}}}
+
+\begin{document}
+
+% ---- basics/order-of-operations/flashcards-terms.en.tex
+\merkblatt{Order of Operations}
+\karte{K0010}{5}{What are the numbers called in $\times$, $+$ and $-$?}{%
+  factor $\times$ factor $=$ \textbf{product}\sw{zao} \newline
+    addend $+$ addend $=$ \textbf{sum}\sw{jumla} \newline
+    minuend $-$ subtrahend $=$ \textbf{difference}\sw{tofauti}}
+\karte{K0011}{5}{Zero in division: $0 \div 5$ and $5 \div 0$?}{%
+  $0 \div 5 = \mathbf{0}$ \newline
+    $5 \div 0 = $ \textbf{not defined}, never divide by 0}
+
+% ---- basics/flashcards-basics/flashcards-basics.en.tex
+\merkblatt{Converting Units}
+\karte{K0017}{G}{Units of length from big to small --- with the conversion numbers?}{%
+  km \;$\xrightarrow{1000}$\; m \;$\xrightarrow{10}$\; dm \;$\xrightarrow{10}$\;
+  cm \;$\xrightarrow{10}$\; mm
+  \zusatz{1 m $=$ 100 cm $=$ 1000 mm.}}
+\karte{K0018}{G}{Units of mass from big to small --- with the conversion numbers?}{%
+  t \;$\xrightarrow{1000}$\; kg \;$\xrightarrow{1000}$\; g \;$\xrightarrow{1000}$\; mg
+  \zusatz{For mass it is always 1000.}}
+\karte{K0019}{G}{Units of volume --- conversion number?}{%
+  1 l $=$ 1000 ml
+  \zusatz{1 l is the volume of a cube with 10 cm edges: 1 dm³.}}
+\karte{K0020}{5}{Converting to the \textbf{smaller} unit: multiply or divide? Where does the point move?}{%
+  \textbf{Multiply}, the point moves to the \textbf{right}.\newline
+  Smaller unit, bigger number: 4 m $=$ 400 cm.}
+\karte{K0021}{5}{Converting to the \textbf{bigger} unit: multiply or divide? Where does the point move?}{%
+  \textbf{Divide}, the point moves to the \textbf{left}.\newline
+  Bigger unit, smaller number: 750 g $=$ 0.75 kg.}
+\karte{K0022}{5}{Converting units: how many places does the point move?}{%
+  As many as the conversion number has zeros:\newline
+  10 $\to$ 1 place, \ 100 $\to$ 2, \ 1000 $\to$ 3.
+  \zusatz{Over several steps, add up the zeros. km to cm: 1000, 10, 10, so
+  $3 + 1 + 1 = 5$ places: 2 km $=$ 200,000 cm.}}
+\karte{K0023}{5}{Where is the decimal point in the number 25?}{%
+  Invisible, after the last digit: $25 = 25.0$.\newline
+  That is where it starts when converting.}
+\karte{K0024}{5}{Converting units: the point jumps over the edge of the number --- what now?}{%
+  Fill in a \textbf{0} for every empty place.\newline
+  2.5 km $=$ 2500 m \qquad 3 g $=$ 0.003 kg
+  \zusatz{There is always something in front of the point, at least a 0.}}
+\karte{K0025}{5}{Which zeros in a number may go?}{%
+  Zeros at the very end after the point: \ 2.500 $=$ 2.5\newline
+  a point at the very end: \ 2500. $=$ 2500\newline
+  zeros at the very front: \ 0500 $=$ 500}
+\karte{K0026}{5}{Which zeros in a number may \textbf{never} go?}{%
+  Zeros between digits and between the point and a digit --- they keep places free.
+  \newline
+  3.020 $=$ 3.02, but $\neq$ 3.2 \quad $0.05 \neq 0.5$ \quad $3020 \neq 320$}
+\karte{K0027}{5}{3 kg 20 g --- in g and in kg?}{%
+  3020 g $=$ 3.02 kg.\newline
+  The grams have three places, because 1 kg $=$ 1000 g. 20 fills only two, so a 0 goes
+  in front: \ 3 kg \textbf{0}20 g.
+  \zusatz{Wrong would be 3.2 kg or 0.320 g.}}
+\karte{K0028}{5}{Time: conversion numbers? What is different?}{%
+  1 h $=$ 60 min, \ 1 min $=$ 60 s. With 60 instead of 10, 100, 1000 --- \textbf{no}
+  moving point.\newline
+  90 min $=$ 60 min $+$ 30 min $=$ 1 h 30 min $=$ 1.5 h
+  \zusatz{0.5 h $=$ 30 min, \ 0.25 h $=$ 15 min. \ 1 h 30 min is 1.5 h,
+  \emph{not} 1.30 h. \ 1 day $=$ 24 h.}}
+\merkblatt{Column Addition and Subtraction}
+\karte{K0029}{G}{Written methods: the golden rule for the squares?}{%
+  \textbf{One} sign per square: a digit, the point or an operation sign.
+  \zusatz{Better leave a column empty than squeeze two signs into one square.}}
+\karte{K0030}{G}{Column addition and subtraction: how do I write the numbers under each other?}{%
+  \textbf{Ones under ones}, lined up on the right. In a subtraction the bigger number on
+  top.\newline
+  We work \textbf{from the right}, column by column.}
+\karte{K0031}{G}{Column addition: where does the carried digit go?}{%
+  Small, into the \textbf{next column on the left}, in the row \textbf{just above the
+  line} --- where you work next.
+  \zusatz{On the far left it becomes a new digit below: $6785 + 4648 = 11{,}433$.}}
+\karte{K0032}{G}{Column addition: can you carry more than 1?}{%
+  Yes, with three or more numbers: $9 + 8 + 7 = 24$ --- 4 below, \textbf{2} small in the
+  next column.}
+\karte{K0033}{G}{Column subtraction: the top digit is too small. What now?}{%
+  \textbf{Borrow} from the column on the left: cross out its digit and write it one less
+  above it; put a small 1 in front of your digit.\newline
+  $2 - 6$: borrow, $12 - 6 = 6$.}
+\karte{K0034}{G}{Column subtraction: after borrowing, which digit do I use in the next column?}{%
+  The \textbf{new} one, written above the crossed-out digit.\newline
+  $7352 - 2816$: the 5 became 4, so $4 - 1 = 3$.}
+\karte{K0035}{G}{Column subtraction: the digit I want to borrow from is a 0. What now?}{%
+  Borrow \textbf{from further left} first: the 0 becomes 10, then it lends 1 and becomes 9.
+  \newline
+  $6205 - 2738 = 3467$
+  \zusatz{The 2 becomes 1, the 0 becomes 9, the 5 becomes 15.}}
+\karte{K0036}{G}{The most common mistake in column subtraction?}{%
+  \textbf{Turning it round}: in $2 - 6$ taking $6 - 2 = 4$ instead of borrowing.
+  \newline Always top minus bottom.
+  \zusatz{In $7352 - 2816$ that would give 5544. The check finds it.}}
+\karte{K0037}{G}{How do I check a column subtraction?}{%
+  Answer \textbf{plus} bottom number $=$ top number.\newline
+  $3467 + 2738 = 6205$}
+\karte{K0038}{6}{Column addition and subtraction with decimals --- what to watch?}{%
+  \textbf{Point under point}, the point in its own square.\newline
+  Fill empty places at the end with 0: $12.5 + 3.75 \to 12.50 + 3.75 = 16.25$.
+  \newline The point in the answer in the same column.
+  \zusatz{The carried 1 jumps over the point column to the ones. \
+  A whole number? Invisible point: $7 - 2.36 = 7.00 - 2.36 = 4.64$.}}
+\karte{K0039}{G}{What is an estimate?}{%
+  A rough calculation with rounded numbers first, with ``Est.'' in front:\newline
+  Est. $6800 + 4600 = 11{,}400$. The answer must be close.
+  \zusatz{An estimate finds slipped places, forgotten zeros and a wrong point ---
+  in every operation.}}
+\merkblatt{Long Multiplication}
+\karte{K0040}{G}{Long multiplication: how do I write the sum down?}{%
+  The numbers \textbf{under each other}, ones under ones, the sign $\times$ on the left,
+  a line below.
+  \zusatz{Longer number on top: $486 \times 35$ gives two rows, $35 \times 486$ three.}}
+\karte{K0041}{G}{Long multiplication: which digit do I start with, and where does each row go?}{%
+  With the \textbf{ones digit} of the bottom number. For the tens digit, first a
+  \textbf{placeholder 0}, then the product to its left.\newline
+  $486 \times 35$: \ 2430, \ then 14580, \ together 17,010.}
+\karte{K0042}{G}{Long multiplication: where do the carries go?}{%
+  \textbf{Write them small}, in their own row just above the product, over the next
+  column: $6 \times 5 = 30$, write 0, the 3 small above.
+  \zusatz{Keep them in your head only when it runs smoothly. Times tables not sure?
+  Work it out in the margin, do not guess.}}
+\karte{K0043}{G}{Long multiplication: there is a 0 in the bottom number. What now?}{%
+  Its row is all zeros --- you may leave it empty. But the next row gets one more
+  \textbf{placeholder 0}.
+  \zusatz{$428 \times 305$: \ 2140, \ (0000), \ 128,400. Without the two placeholders
+  the hundreds row slips.}}
+\karte{K0044}{6}{Long multiplication with decimals --- how?}{%
+  1.\ \textbf{Leave out} the points and work it out.\newline
+  2.\ Add up the \textbf{decimal places} of both numbers.\newline
+  3.\ Count that many places \textbf{from the right} in the answer, put the point.\newline
+  $3.24 \times 1.05$: \ $324 \times 105 = 34{,}020$, \ $2 + 2 = 4$ places:
+  $3.4020 = 3.402$
+  \zusatz{Zeros after the point count too. Drop the 0 at the end only \emph{after}
+  placing the point.}}
+\karte{K0045}{6}{Long multiplication: must the points be under each other?}{%
+  \textbf{No.} Point under point is only for adding and subtracting.\newline
+  When multiplying: leave the points out, count the places at the end.}
+\karte{K0046}{6}{Multiplying decimals: there are not enough digits for the decimal places. What now?}{%
+  Fill with \textbf{0} in front.\newline
+  $0.3 \times 0.2$: \ $3 \times 2 = 6$, 2 places: $0.06$}
+\karte{K0047}{6}{Multiplying decimals: how do I check that the point is right?}{%
+  With an estimate: $3.24 \times 1.05$, \ Est. $3 \times 1 = 3$.\newline
+  So $3.402$ --- not $34.02$ and not $0.3402$.}
+\merkblatt{Long Division}
+\karte{K0048}{5}{What are the numbers in $2736 \div 6 = 456$ called?}{%
+  \textbf{dividend} $\div$ \textbf{divisor} $=$ \textbf{quotient}
+  \zusatz{The divisor is the number you divide \emph{by}. In the layout it stands in
+  front of the bracket.}}
+\karte{K0049}{G}{The four steps of long division?}{%
+  \textbf{divide --- multiply --- subtract --- bring down}\newline
+  and again from the start, until no digit is left.
+  \zusatz{You do not write minus signs, the line is enough.}}
+\karte{K0050}{G}{Long division: what do I write in the margin first?}{%
+  The \textbf{times table of the divisor}, $1 \times$ to $10 \times$, by adding:
+  6, 12, 18, \ldots, 60.\newline
+  Then look it up instead of guessing: the biggest number in the table that fits. Its
+  row gives the answer digit and the product.}
+\karte{K0051}{G}{Long division: why the table in the margin up to $10 \times$?}{%
+  As a \textbf{check}: $10 \times$ divisor is the divisor with a 0
+  ($10 \times 6 = 60$).\newline
+  If the last row is wrong, there is a mistake in it: add again from the top.
+  \zusatz{A mistake when adding travels into every row after it.}}
+\karte{K0052}{G}{Long division: the divisor does not go into the first digit. What now?}{%
+  Take the next digit too: $2736 \div 6$ \ $\to$ \ 6 does not go into 2, so 27.
+  \newline The answer starts above the 7.
+  \zusatz{With decimals there is at least a 0 in front of the point: $6 \div 8 = 0.75$.}}
+\karte{K0053}{G}{Long division: how do I notice that the answer digit is wrong?}{%
+  The remainder must be \textbf{smaller than the divisor} --- otherwise the digit was too
+  small: one row down.\newline
+  The remainder is \textbf{never negative} --- otherwise it was too big: one row up.}
+\karte{K0054}{G}{Long division: after bringing down, the divisor does not go. What now?}{%
+  A \textbf{0 in the answer}, then bring down the next digit.\newline
+  $4236 \div 6 = 706$, not 76.
+  \zusatz{The rule: every digit you bring down puts exactly one digit in the answer,
+  right above it. The estimate notices too: Est. $4200 \div 6 = 700$.}}
+\karte{K0055}{6}{Long division: no digit left, but a remainder. What now?}{%
+  \textbf{Add zeros}: $7 = 7.00$. First the point in the answer, then go on.
+  \newline $7 \div 4 = 1.75$
+  \zusatz{As many zeros as needed until the remainder is 0. If it never stops
+  ($1 \div 3 = 0.333\ldots$), round off after two or three places.}}
+\karte{K0056}{6}{Long division: a point in the \textbf{first} number, the dividend?}{%
+  When bringing down goes past the point: \textbf{first the point} in the answer,
+  straight above the point, in its own square.\newline
+  $7.35 \div 3 = 2.45$}
+\karte{K0057}{6}{Long division: a point in the \textbf{second} number, the divisor?}{%
+  Move the point in \textbf{both} numbers the same number of places to the right, until
+  the divisor has none.\newline
+  $4.8 \div 0.6 = 48 \div 6 = 8$ \qquad $4.2 \div 0.07 = 420 \div 7 = 60$
+  \zusatz{The answer does not change, both numbers are multiplied by 10 the same number
+  of times. A place missing? Add a 0.}}
+\karte{K0058}{5}{Long division: a two-digit divisor --- what is different?}{%
+  Nothing in the method. The table helps most here:\newline
+  $378 \div 27$: \ 27, 54, 81, 108, \ldots \ $\to$ \ 14
+  \zusatz{By adding the table is quickly done, always $+\,27$.}}
+\karte{K0059}{G}{How do I check a long division?}{%
+  Answer \textbf{times} divisor $=$ first number.\newline
+  $456 \times 6 = 2736$ \qquad $1.75 \times 4 = 7$}
+
+% ---- basics/order-of-operations/flashcards-order-of-operations.en.tex
+\merkblatt{Order of Operations}
+\karte{K0060}{G}{Why is there a fixed order of operations?}{%
+  It is an \textbf{agreement}, so that everybody gets the same answer.
+  \zusatz{Without it $3 + 4 \times 5$ would have two answers: 23 and 35.}}
+\karte{K0061}{G}{Order of operations, without powers?}{%
+  \textbf{Brackets, then times and divide, then plus and minus.}
+  \zusatz{In short: BODMAS without the O.}}
+\karte{K0062}{G}{BODMAS: which operations are D and M, which A and S?}{%
+  D and M: \ $\div$ \ and \ $\times$ \ (divide and multiply)\newline
+  A and S: \ $+$ \ and \ $-$ \ (add and subtract)
+  \zusatz{D and M have equal rank, and so have A and S.}}
+\karte{K0063}{G}{$3 + 4 \times 5 = \;?$}{%
+  $3 + 20 = \mathbf{23}$ \quad not 35
+  \zusatz{35 would be $(3 + 4) \times 5$ --- that needs the brackets.}}
+\karte{K0064}{G}{Order of operations: only $\times\div$ or only $+-$ --- what first?}{%
+  \textbf{From left to right}, as when reading.
+  \zusatz{The D in BODMAS does not come before the M.}}
+\karte{K0065}{G}{$12 \div 4 \times 3 = \;?$}{%
+  $3 \times 3 = \mathbf{9}$ \quad not $12 \div 12 = 1$}
+\karte{K0066}{G}{$20 - 8 + 2 = \;?$}{%
+  $12 + 2 = \mathbf{14}$ \quad not $20 - 10 = 10$
+  \zusatz{The minus belongs to the 8. If you work out $8 + 2$ first, you subtract the 2 as well.}}
+\karte{K0067}{G}{Brackets inside brackets --- which do I work out first?}{%
+  The \textbf{inner} ones.\newline
+  $2 \times (10 - (3 + 4)) = 2 \times (10 - 7) = 2 \times 3 = 6$}
+\karte{K0068}{G}{Inside brackets, do times and divide also come before plus and minus?}{%
+  Yes, inside brackets the same rules hold.\newline
+  $40 - (12 - 2 \times 3) = 40 - (12 - 6) = 40 - 6 = 34$}
+\karte{K0069}{G}{$5 \times 4 - 12 \div 3$ --- may I work out both $\times\div$ parts in one step?}{%
+  Yes. The minus separates them, they do not disturb each other:\newline
+  $20 - 4 = 16$}
+\karte{K0070}{G}{How do I write down a calculation with several steps?}{%
+  \textbf{One step per line}, every line starts with $=$.\newline
+  Underline what comes next; copy everything else unchanged.
+  \zusatz{Then a mistake stands in exactly the line where it happened, and can be found.}}
+
+% ---- basics/place-value-decimals/flashcards-place-value.en.tex
+\merkblatt{Place Value and Decimals}
+\karte{K0078}{6}{Decimals: what are the places around the point called, from left to right?}{%
+  Th, H, T, O, \textbf{point}, t, h, th:\newline thousands, hundreds, tens, ones, tenths, hundredths, thousandths}
+\karte{K0079}{6}{Place value table: what happens to the value when a digit moves one place to the left?}{%
+  It becomes \textbf{10 times as big}.\zusatz{One place to the right: a tenth of it.}}
+\karte{K0080}{6}{What is the value of the 6 in $12.06$?}{%
+  6 \textbf{hundredths} $= 0.06$}
+\karte{K0081}{6}{How do you read the decimal $3.25$?}{%
+  ``three point \textbf{two five}''\zusatz{Not ``three point twenty-five'': after the point, each digit stands on its own.}}
+\karte{K0082}{6}{Decimals: why is $3.05$ not the same as $3.5$?}{%
+  The 0 keeps the tenths place free.\newline $3.05$: 5 hundredths. \ $3.5$: 5 tenths.}
+\karte{K0083}{6}{Decimals: which zero may be left out?}{%
+  Zeros \textbf{at the very end} after the point: $2.50 = 2.5$.\zusatz{After rounding off it stays: it shows the accuracy.}}
+\karte{K0084}{6}{How do I compare two decimals?}{%
+  \textbf{Point under point}, fill up with zeros at the end, from the left place by place. The first digit that differs decides.}
+\karte{K0085}{6}{Decimals: which is bigger, $3.7$ or $3.65$?}{%
+  $\mathbf{3.7}$, because $3.70 > 3.65$.\zusatz{After the point, more digits do not mean more value.}}
+\karte{K0086}{5}{Rounding off: how do I see whether to round up or down?}{%
+  From the digit \textbf{just right} of the rounding place:\newline 0 to 4 round down, 5 to 9 round up.}
+\karte{K0087}{6}{Round off $3.746$ to hundredths?}{%
+  $\mathbf{3.75}$, the 6 rounds up.}
+\karte{K0088}{6}{Round off $2.96$ to tenths?}{%
+  $\mathbf{3.0}$\zusatz{The 9 becomes 10, that runs into the ones. The 0 stays.}}
+\karte{K0089}{6}{Decimal times 10, 100, 1000: where and how far does the point move?}{%
+  To the \textbf{right}, as many places as the number has zeros.\newline $3.75 \times 100 = 375$}
+\karte{K0090}{6}{Decimal divided by 10, 100, 1000: where and how far does the point move?}{%
+  To the \textbf{left}, as many places as the number has zeros.\newline $3.75 \div 10 = 0.375$}
+\karte{K0091}{6}{Moving the point: a place is missing. What now?}{%
+  Fill up with \textbf{zeros}.\newline $0.6 \times 1000 = 600$ \qquad $5 \div 1000 = 0.005$}
+\karte{K0092}{6}{Where is the point in a whole number?}{%
+  Invisible, after the last digit: $42 = 42.0$.}
+
+% ---- basics/divisibility/flashcards-divisibility.en.tex
+\merkblatt{Divisibility, HCF and LCM}
+\karte{K0093}{6}{What is a \textbf{factor} of a number?}{%
+  A number that divides it \textbf{without a remainder}.\newline Factors of 12: 1, 2, 3, 4, 6, 12}
+\karte{K0094}{6}{What is a \textbf{multiple} of a number?}{%
+  An answer from its times table.\newline Multiples of 12: 12, 24, 36, \ldots}
+\karte{K0095}{G}{Divisibility: how can I see that a number divides by 2?}{%
+  The last digit is \textbf{even}: 0, 2, 4, 6 or 8.}
+\karte{K0096}{G}{Divisibility: how can I see that a number divides by 5?}{%
+  The last digit is \textbf{0 or 5}.}
+\karte{K0097}{G}{Divisibility: how can I see that a number divides by 10?}{%
+  The last digit is \textbf{0}.}
+\karte{K0098}{6}{Divisibility: how can I see that a number divides by 4?}{%
+  The last \textbf{two} digits divide by 4.\newline 1316: $16 \div 4 = 4$}
+\karte{K0099}{6}{What is the \textbf{digit sum} of a number?}{%
+  The sum of all its digits.\newline 471: $4 + 7 + 1 = 12$}
+\karte{K0100}{6}{Divisibility: how can I see that a number divides by 3?}{%
+  The \textbf{digit sum} divides by 3.\zusatz{The last digit says nothing: 13 does not divide by 3.}}
+\karte{K0101}{6}{Divisibility: how can I see that a number divides by 9?}{%
+  The \textbf{digit sum} divides by 9.\newline 2835: $2 + 8 + 3 + 5 = 18$\zusatz{What divides by 9 also divides by 3.}}
+\karte{K0102}{6}{What is a \textbf{prime number}?}{%
+  A number with \textbf{exactly two} factors: 1 and itself.\newline 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, \ldots}
+\karte{K0103}{6}{Prime numbers: is 1 a prime number?}{%
+  \textbf{No}, it has only one factor.\zusatz{2 is the only even prime number.}}
+\karte{K0104}{6}{How do I write a number as a product of prime factors?}{%
+  Always divide by the \textbf{smallest prime number} that works, until a prime number is left.\newline $60 = 2 \times 2 \times 3 \times 5$}
+\karte{K0105}{6}{What does \textbf{HCF} stand for, and what do I need it for?}{%
+  \textbf{highest common factor}.\newline For \textbf{simplifying} fractions.}
+\karte{K0106}{6}{How do I find the HCF of 24 and 36?}{%
+  The prime factors that \textbf{both} have:\newline $24 = 2 \times 2 \times 2 \times 3$, \ $36 = 2 \times 2 \times 3 \times 3$\newline HCF $= 2 \times 2 \times 3 = \mathbf{12}$}
+\karte{K0107}{6}{What does \textbf{LCM} stand for, and what do I need it for?}{%
+  \textbf{lowest common multiple}.\newline For the \textbf{common denominator} when adding and subtracting fractions.}
+\karte{K0108}{6}{How do I find the LCM of 12 and 18?}{%
+  Go through the multiples of the \textbf{bigger} number until the smaller one divides it:\newline 18 no, \textbf{36} yes.}
+
+% ---- basics/fractions/flashcards-fractions.en.tex
+\merkblatt{Fractions}
+\karte{K0109}{6}{Fraction: what do the numerator and the denominator say?}{%
+  \textbf{Denominator}: into how many equal parts the whole is cut.\newline \textbf{Numerator}: how many parts I take.\zusatz{Numerator on top, denominator down below.}}
+\karte{K0110}{6}{Fraction: what does an \textbf{equivalent fraction} mean?}{%
+  Numerator and denominator multiplied by \textbf{the same} number.\newline $\dfrac{2}{3} = \dfrac{8}{12}$\zusatz{The value stays the same.}}
+\karte{K0111}{6}{Fraction: what does \textbf{simplifying} mean?}{%
+  Dividing numerator and denominator by \textbf{the same} number.\newline $\dfrac{18}{24} = \dfrac{3}{4}$\zusatz{With the HCF it takes one step.}}
+\karte{K0112}{6}{Simplifying a fraction: may I cancel the 2 in $\dfrac{2 + 5}{2}$?}{%
+  \textbf{No.} Simplify only with times: $\dfrac{2 + 5}{2} = \dfrac{7}{2}$.\zusatz{In $\dfrac{2 \times 5}{2} = 5$ the 2 may go, it is a factor.}}
+\karte{K0113}{6}{What is a \textbf{mixed number}?}{%
+  Wholes and a fraction: $2\dfrac{3}{4} = 2 + \dfrac{3}{4}$}
+\karte{K0114}{6}{How does a mixed number become a fraction?}{%
+  \textbf{Wholes times denominator, plus numerator}; the denominator stays.\newline $2\dfrac{3}{4} = \dfrac{2 \times 4 + 3}{4} = \dfrac{11}{4}$}
+\karte{K0115}{6}{How does a fraction like $\dfrac{17}{5}$ become a mixed number?}{%
+  Numerator divided by denominator; the remainder becomes the new numerator.\newline $17 \div 5 = 3$ remainder $2$, so $3\dfrac{2}{5}$}
+\karte{K0116}{6}{How do I compare two fractions?}{%
+  Bring them to \textbf{the same denominator}, then compare the numerators.\newline $\dfrac{3}{4} = \dfrac{9}{12} < \dfrac{10}{12} = \dfrac{5}{6}$}
+\karte{K0117}{6}{What is the \textbf{common denominator} of two fractions?}{%
+  The \textbf{LCM} of the denominators.\newline $\dfrac{1}{4}$ and $\dfrac{1}{6}$: common denominator 12}
+\karte{K0118}{6}{Adding and subtracting fractions with the \textbf{same} denominator?}{%
+  Work with the numerators, \textbf{the denominator stays}.\newline $\dfrac{2}{7} + \dfrac{3}{7} = \dfrac{5}{7}$}
+\karte{K0119}{6}{Adding and subtracting fractions with \textbf{different} denominators?}{%
+  First change to the \textbf{common denominator}, then work with the numerators.\newline $\dfrac{1}{4} + \dfrac{1}{6} = \dfrac{3}{12} + \dfrac{2}{12} = \dfrac{5}{12}$}
+\karte{K0120}{6}{Fractions: $\dfrac{1}{2} + \dfrac{1}{3} = \;?$}{%
+  $\dfrac{3}{6} + \dfrac{2}{6} = \mathbf{\dfrac{5}{6}}$ \quad not $\dfrac{2}{5}$\zusatz{Never add the denominators.}}
+\karte{K0121}{6}{How do I multiply two fractions?}{%
+  \textbf{Numerator times numerator, denominator times denominator.}\newline $\dfrac{2}{3} \times \dfrac{3}{4} = \dfrac{6}{12} = \dfrac{1}{2}$\zusatz{No common denominator needed. Simplifying first saves work.}}
+\karte{K0122}{6}{Whole number times fraction: $3 \times \dfrac{1}{5} = \;?$}{%
+  $\mathbf{\dfrac{3}{5}}$ \quad not $\dfrac{3}{15}$\zusatz{The 3 is $\dfrac{3}{1}$, it goes into the numerator only.}}
+\karte{K0123}{6}{Fraction: what is the \textbf{reciprocal}?}{%
+  Numerator and denominator swapped.\newline The reciprocal of $\dfrac{2}{5}$ is $\dfrac{5}{2}$, of $4$ it is $\dfrac{1}{4}$.}
+\karte{K0124}{6}{How do I divide by a fraction?}{%
+  \textbf{Times the reciprocal.}\newline $\dfrac{3}{4} \div \dfrac{2}{5} = \dfrac{3}{4} \times \dfrac{5}{2} = \dfrac{15}{8} = 1\dfrac{7}{8}$}
+\karte{K0125}{6}{How do I divide a fraction by a whole number?}{%
+  Multiply by the number's reciprocal.\newline $\dfrac{2}{3} \div 4 = \dfrac{2}{3} \times \dfrac{1}{4} = \dfrac{1}{6}$}
+\karte{K0126}{6}{Adding and subtracting mixed numbers --- how?}{%
+  Work with \textbf{wholes and fractions separately}.\newline $2\dfrac{1}{2} + 1\dfrac{1}{3} = 3\dfrac{5}{6}$\zusatz{If the fraction is too small when subtracting, change to a fraction first.}}
+\karte{K0127}{6}{Multiplying and dividing mixed numbers --- how?}{%
+  First \textbf{change to a fraction}.\newline $1\dfrac{1}{2} \times \dfrac{2}{3} = \dfrac{3}{2} \times \dfrac{2}{3} = 1$}
+\karte{K0128}{6}{Fractions: for which operations do I need a common denominator?}{%
+  Only for \textbf{adding and subtracting}. Not for multiplying and dividing.}
+
+% ---- basics/fraction-decimal/flashcards-fraction-decimal.en.tex
+\merkblatt{Fractions and Decimals}
+\karte{K0129}{6}{Decimal to fraction: where does the denominator come from?}{%
+  From the number of \textbf{places after the point}:\newline 1 place: 10, \ 2 places: 100, \ 3 places: 1000.}
+\karte{K0130}{6}{$0.35$ as a simplified fraction?}{%
+  $\dfrac{35}{100} = \mathbf{\dfrac{7}{20}}$}
+\karte{K0131}{6}{$2.5$ as a mixed number?}{%
+  $2\dfrac{5}{10} = \mathbf{2\dfrac{1}{2}}$}
+\karte{K0132}{6}{Fraction to decimal: which two ways are there?}{%
+  1. \textbf{Equivalent fraction} with 10, 100 or 1000 below.\newline 2. \textbf{Divide}: numerator divided by denominator.}
+\karte{K0133}{6}{What does the fraction line mean as an operation sign?}{%
+  \textbf{Divided by}: $\dfrac{3}{8} = 3 \div 8$}
+\karte{K0134}{6}{$\dfrac{3}{4}$ as a decimal, with an equivalent fraction?}{%
+  $\dfrac{75}{100} = \mathbf{0.75}$}
+\karte{K0135}{6}{$\dfrac{3}{8}$ as a decimal, by dividing?}{%
+  $3.000 \div 8 = \mathbf{0.375}$}
+\karte{K0136}{G}{Decimals of $\dfrac{1}{2}$, $\dfrac{1}{4}$, $\dfrac{3}{4}$?}{%
+  $0.5$, \ $0.25$, \ $0.75$}
+\karte{K0137}{6}{Decimals of $\dfrac{1}{5}$, $\dfrac{2}{5}$, $\dfrac{1}{10}$?}{%
+  $0.2$, \ $0.4$, \ $0.1$}
+\karte{K0138}{G}{Decimal of $\dfrac{1}{8}$?}{%
+  $0.125$}
+\karte{K0139}{6}{Decimals of $\dfrac{1}{3}$ and $\dfrac{2}{3}$?}{%
+  $0.\overline{3}$ and $0.\overline{6}$\zusatz{Rounded off: 0.33 and 0.67.}}
+\karte{K0140}{6}{What is a \textbf{recurring} decimal?}{%
+  One whose digits repeat for ever.\newline $0.333\ldots = 0.\overline{3}$\zusatz{The bar stands over what repeats.}}
+\karte{K0141}{6}{How do I compare a fraction with a decimal?}{%
+  Write both \textbf{the same way}, most easily as decimals.\newline $\dfrac{3}{5} = 0.60 > 0.58$}
+
+% ---- basics/units-engineering-method/flashcards-engineering-method.en.tex
+\merkblatt{Converting Units: the Engineering Method}
+\karte{K0142}{6*}{What is 1 called with respect to multiplication?}{%
+  The \textbf{identity element} of multiplication: it changes nothing when multiplying.\newline $1 \times 7 = 7$}
+\karte{K0143}{6*}{What is 0 called with respect to addition?}{%
+  The \textbf{identity element} of addition: it changes nothing when adding.\newline $0 + 7 = 7$}
+\karte{K0144}{6*}{Engineering method: what is a \textbf{disguised 1}?}{%
+  A fraction with \textbf{the same amount on top and below}.\newline $\dfrac{1000\e{g}}{1\e{kg}} = 1$\zusatz{1000 g and 1 kg weigh exactly the same.}}
+\karte{K0145}{6*}{Engineering method: why does the value not change when converting?}{%
+  Because I only \textbf{multiply by 1}.\zusatz{The number looks different, the amount stays the same.}}
+\karte{K0146}{6*}{Engineering method: which three steps?}{%
+  1.\ Write down the number with its unit.\newline 2.\ Multiply by the right 1.\newline 3.\ Cancel the old unit and work it out.}
+\karte{K0147}{6*}{Engineering method: where does the old unit go, where the new one?}{%
+  The \textbf{old one below}, the \textbf{new one on top}.\zusatz{Then the old one stands once on top and once below and drops out.}}
+\karte{K0148}{6*}{Engineering method: how do I notice that the fraction is upside down?}{%
+  The old unit \textbf{does not cancel}, it stands on top twice.\newline Then turn the fraction over.}
+\karte{K0149}{6*}{Engineering method: 2.5 t to kg?}{%
+  $2.5\weg{t} \times \dfrac{1000\e{kg}}{1\weg{t}} = \mathbf{2500\e{kg}}$}
+\karte{K0150}{6*}{Engineering method: 750 g to kg?}{%
+  $750\weg{g} \times \dfrac{1\e{kg}}{1000\weg{g}} = \mathbf{0.75\e{kg}}$}
+\karte{K0151}{6*}{Engineering method: 90 min to h?}{%
+  $90\weg{min} \times \dfrac{1\e{h}}{60\weg{min}} = \mathbf{1.5\e{h}}$}
+\karte{K0152}{6*}{Engineering method: 3 km to cm, over two steps?}{%
+  $3\weg{km} \times \dfrac{1000\weg{m}}{1\weg{km}} \times \dfrac{100\e{cm}}{1\weg{m}} = \mathbf{300{,}000\e{cm}}$\zusatz{A 1 of its own for each step.}}
+\karte{K0153}{6*}{Engineering method: which 1 is hidden in percent?}{%
+  $1 = \mathbf{100\,\%}$\zusatz{As a fraction also $\dfrac{100\,\%}{1}$ or $\dfrac{1}{100\,\%}$.}}
+\karte{K0154}{6*}{Engineering method: $\dfrac{3}{4}$ as a percentage?}{%
+  $\dfrac{3}{4} \times 100\,\% = \mathbf{75\,\%}$}
+\karte{K0155}{6*}{Engineering method: 40\,\% as a decimal?}{%
+  $40\,\streich{\%} \times \dfrac{1}{100\,\streich{\%}} = \mathbf{0.4}$}
+
+% ---- basics/area-volume/flashcards-area-volume.en.tex
+\merkblatt{Area and Volume}
+\karte{K0156}{G}{What is the \textbf{perimeter} of a shape?}{%
+  The length of the \textbf{way once round the outside}.}
+\karte{K0157}{5}{Rectangle: how do I work out the perimeter?}{%
+  $2 \times$ length $+\ 2 \times$ width\newline 8 cm and 5 cm: $16 + 10 = 26$ cm}
+\karte{K0158}{5}{Rectangle: how do I work out the area?}{%
+  \textbf{Length times width}\newline $8\text{ cm} \times 5\text{ cm} = 40\text{ cm}^2$\zusatz{First bring both sides to the same unit.}}
+\karte{K0159}{5}{Rectangle: how does the unit show whether perimeter or area is meant?}{%
+  Perimeter: \textbf{cm}, a length.\newline Area: \textbf{cm²}, small squares.}
+\karte{K0160}{5}{Units of area from big to small?}{%
+  km², ha, m², dm², cm², mm²}
+\karte{K0161}{5}{Units of area: what is the conversion number?}{%
+  From m² down, from step to step always \textbf{100}; the point moves by \textbf{2 places}.\newline $3\text{ m}^2 = 300\text{ dm}^2$\zusatz{1 dm² is a square of 10 by 10 squares of 1 cm².}}
+\karte{K0162}{5}{What does the unit of area ha mean?}{%
+  ha: \textbf{hectare}, $1\text{ ha} = 10{,}000\text{ m}^2$, a square of 100 m by 100 m.\zusatz{$1\text{ km}^2 = 100\text{ ha}$.}}
+\karte{K0163}{5}{What is the \textbf{volume} of a solid?}{%
+  How much \textbf{fits into it}.}
+\karte{K0164}{5}{Cuboid: how do I work out the volume?}{%
+  \textbf{Length times width times height}\newline $5 \times 4 \times 3 = 60\text{ cm}^3$}
+\karte{K0165}{5}{Cuboid: how do I work out the surface area?}{%
+  All 6 faces; 2 of each are the same.\newline $2 \times (5 \times 4 + 5 \times 3 + 4 \times 3) = 94\text{ cm}^2$}
+\karte{K0166}{5}{Cube with edge 4 cm: volume and surface area?}{%
+  Volume: $4 \times 4 \times 4 = 64\text{ cm}^3$\newline Surface area: $6 \times 16 = 96\text{ cm}^2$}
+\karte{K0167}{5}{Units of volume from big to small?}{%
+  m³, dm³, cm³, mm³}
+\karte{K0168}{5}{Units of volume: what is the conversion number?}{%
+  From step to step always \textbf{1000}; the point moves by \textbf{3 places}.\newline $2\text{ m}^3 = 2000\text{ dm}^3$}
+\karte{K0169}{5}{Volume: how much is 1 litre in dm³?}{%
+  $1\text{ l} = \mathbf{1\text{ dm}^3}$\zusatz{$1\text{ ml} = 1\text{ cm}^3$, \ $1\text{ m}^3 = 1000$ l.}}
+
+% ---- basics/word-problems/flashcards-word-problems.en.tex
+\merkblatt{Word Problems}
+\karte{K0170}{G}{Word problem: which five steps do I go through?}{%
+  1.\ find the question \ 2.\ write out the facts \ 3.\ set up the calculation \ 4.\ calculate and check \ 5.\ answer sentence}
+\karte{K0171}{G}{Word problem: what do I start with?}{%
+  With the \textbf{question}: what should come out? Underline it.}
+\karte{K0172}{G}{Word problem: must I use every number in the text?}{%
+  \textbf{No.} Some facts are not needed.\zusatz{Your age rarely helps when shopping.}}
+\karte{K0173}{G}{Word problem: what do I do with different units?}{%
+  Convert to \textbf{the same unit} before calculating.\newline 1.5 m and 40 cm: 150 cm and 40 cm}
+\karte{K0174}{G}{Word problem: how do I check whether my answer can be right?}{%
+  With an \textbf{estimate}: work it out roughly and compare.}
+\karte{K0175}{G}{What belongs in an answer sentence?}{%
+  A \textbf{whole sentence} that answers the question, with the \textbf{unit}.\zusatz{The school gets TZS 10,000 change.}}
+\karte{K0176}{G}{Word problem: which words point to adding?}{%
+  together, altogether, in total, more than, the sum}
+\karte{K0177}{G}{Word problem: which words point to subtracting?}{%
+  left over, less than, difference, how much is missing, change}
+\karte{K0178}{G}{Word problem: which words point to multiplying?}{%
+  each, every, per, three times as much, times as many}
+\karte{K0179}{G}{Word problem: which words point to dividing?}{%
+  share, share out, equal groups, half, a third}
+\karte{K0180}{G}{Word problem: what do I do with a remainder when dividing?}{%
+  Think about what it \textbf{means}.\newline 58 learners, 9 per minibus: 6 remainder 4, so \textbf{7 minibuses}.}
+\karte{K0181}{G}{Word problem with clock times: 7:45 plus 1 h 25 min?}{%
+  \textbf{9:10}\zusatz{First up to the full hour: 7:45 plus 15 min is 8:00, then another 1 h 10 min.}}
+
+% ---- basics/charts-mean/flashcards-charts.en.tex
+\merkblatt{Charts and the Mean}
+\karte{K0182}{G}{Chart: what do I look at first?}{%
+  \textbf{Title, axes, scale}: what is it about, what is on the axes, how much is one square worth?}
+\karte{K0183}{G}{Chart: what is the \textbf{scale}?}{%
+  The division of the axis.\zusatz{It does not always go up in ones, often in fives or tens.}}
+\karte{K0184}{G}{What does a \textbf{bar chart} show?}{%
+  Values as upright bars, good for \textbf{comparing}.}
+\karte{K0185}{G}{What is a \textbf{horizontal bar chart}?}{%
+  Like a bar chart, only \textbf{lying down}.\zusatz{Handy for long names.}}
+\karte{K0186}{G}{What is a \textbf{line graph} used for?}{%
+  To show how something changes \textbf{over time}, for example the temperature.}
+\karte{K0187}{6}{What is the \textbf{mean}?}{%
+  The value everybody would have if the total were \textbf{shared out evenly}.}
+\karte{K0188}{6}{How do I work out the mean?}{%
+  \textbf{Add up} all the values, divide by \textbf{how many} there are.\newline $(4 + 7 + 6 + 3) \div 4 = 5$}
+\karte{K0189}{6}{Mean: where must it lie?}{%
+  Between the \textbf{smallest and the biggest} value.\zusatz{It need not be one of the values.}}
+\karte{K0190}{6}{Mean of 12, 8, 15, 10, 5?}{%
+  $50 \div 5 = \mathbf{10}$}
+
+% ---- basics/percent-basics/flashcards-percent-basics.en.tex
+\merkblatt{Simple Percentages}
+\karte{K0191}{6}{What does \textbf{percent} mean?}{%
+  \textbf{``Out of a hundred''.}\newline $1\,\% = \dfrac{1}{100} = 0.01$}
+\karte{K0192}{6}{Percent: how much is 100\,\%?}{%
+  \textbf{The whole}, that is $1$.}
+\karte{K0193}{6}{What is a \textbf{percentage strip}?}{%
+  A strip for the whole: percentages from 0 to 100 on top, the amount below.\zusatz{With TZS 8,000, under 25\,\% stands 2,000 and under 75\,\% stands 6,000.}}
+\karte{K0194}{6}{Percent as a fraction: 50\,\%, 25\,\%, 75\,\%?}{%
+  $\dfrac{1}{2}$, \ $\dfrac{1}{4}$, \ $\dfrac{3}{4}$}
+\karte{K0195}{6}{Percent as a fraction: 20\,\%, 10\,\%, 1\,\%?}{%
+  $\dfrac{1}{5}$, \ $\dfrac{1}{10}$, \ $\dfrac{1}{100}$}
+\karte{K0196}{6}{Percent as a decimal: 75\,\%, 20\,\%, 1\,\%?}{%
+  $0.75$, \ $0.2$, \ $0.01$}
+\karte{K0197}{6}{How do I work out a percentage of a number?}{%
+  First \textbf{into a fraction}, then work it out.\newline 25\,\% of 80: $80 \div 4 = 20$}
+\karte{K0198}{6}{Percent: 50\,\% of 18?}{%
+  A half: $18 \div 2 = \mathbf{9}$}
+\karte{K0199}{6}{Percent: 10\,\% of 70?}{%
+  A tenth: $70 \div 10 = \mathbf{7}$}
+\karte{K0200}{6}{Percent: 75\,\% of 40?}{%
+  A quarter is 10, three quarters are $3 \times 10 = \mathbf{30}$.}
+\karte{K0201}{6}{Percent: 6 out of 24 is what percentage?}{%
+  $\dfrac{6}{24} = \dfrac{1}{4} = \mathbf{25\,\%}$}
+\karte{K0202}{6}{Percent: 3 out of 5 is what percentage?}{%
+  $\dfrac{3}{5} = \dfrac{60}{100} = \mathbf{60\,\%}$\zusatz{Make the denominator 100.}}
+\karte{K0203}{6}{Percent: is 25\,\% always the same amount?}{%
+  \textbf{No.} 25\,\% of TZS 800 is TZS 200, of TZS 8,000 it is TZS 2,000.\zusatz{Always look at what the percentage is of.}}
+
+% ---- basics/ratios/flashcards-ratios.en.tex
+\merkblatt{Ratio and Scale}
+\karte{K0204}{6}{What does the \textbf{ratio} $2 : 3$ mean?}{%
+  For \textbf{2 parts} of one thing there are \textbf{3 parts} of the other.\zusatz{Read: ``two to three''.}}
+\karte{K0205}{6}{Ratio $2 : 3$: how many parts are there altogether?}{%
+  $2 + 3 = \mathbf{5}$ parts}
+\karte{K0206}{6}{Ratio $2 : 3$: what fraction of the whole is the first kind?}{%
+  $\mathbf{\dfrac{2}{5}}$ \quad not $\dfrac{2}{3}$\zusatz{The denominator is the number of all the parts.}}
+\karte{K0207}{6}{How do I simplify a ratio?}{%
+  Divide \textbf{both numbers} by the same number, as with a fraction.\newline $6 : 9 = 2 : 3$}
+\karte{K0208}{6}{Is the ratio $2 : 3$ the same as $3 : 2$?}{%
+  \textbf{No.} The first number belongs to the first word.}
+\karte{K0209}{6}{Ratio: how do I share an amount?}{%
+  1.\ Count all the parts.\newline 2.\ Amount divided by the parts: one part.\newline 3.\ Multiply by the numbers of the ratio.}
+\karte{K0210}{6}{Ratio: share 20 sweets in the ratio $2 : 3$?}{%
+  5 parts, one part is 4: \ \textbf{8 and 12}\zusatz{Check: $8 + 12 = 20$.}}
+\karte{K0211}{6}{Ratio when mixing: concentrate to water $1 : 4$, how much water for 2 cups of concentrate?}{%
+  $1 : 4 = 2 : 8$, so \textbf{8 cups}.}
+\karte{K0212}{5}{What does the \textbf{scale} $1 : 100$ mean?}{%
+  1 cm on the plan is \textbf{100 cm} in reality, that is 1 m.}
+\karte{K0213}{5}{Scale $1 : 100$: 3 cm on the plan. How long in reality?}{%
+  $3 \times 100\text{ cm} = 300\text{ cm} = \mathbf{3\text{ m}}$}
+\karte{K0214}{5}{Scale $1 : 100$: 5 m in reality. How long on the plan?}{%
+  $500\text{ cm} \div 100 = \mathbf{5\text{ cm}}$}
+\karte{K0215}{5}{Scale $1 : 50{,}000$: 4 cm on the map. How far in reality?}{%
+  $200{,}000\text{ cm} = 2000\text{ m} = \mathbf{2\text{ km}}$}
+
+% ---- basics/learning/flashcards-learning.en.tex
+\merkblatt{How Learning Works}
+\karte{K0216}{5*}{Learning: what helps more --- \textbf{reading} it again or \textbf{testing}
+myself?}{%
+  \textbf{Testing.} Reading again feels good, because everything looks familiar --- but
+  little of it sticks.}
+\karte{K0217}{5*}{Worksheets: why is the answer \textbf{behind the fold}?}{%
+  So that you \textbf{try first yourself} and then look. Remembering is the actual
+  learning.}
+\karte{K0218}{5*}{Flashcards: I did not know a card. Is that bad?}{%
+  \textbf{No} --- if you look it up afterwards. Exactly the hard searching in your head
+  makes the knowledge stick.}
+\karte{K0219}{5*}{Test: cramming \textbf{everything at once} the evening before --- good?}{%
+  It helps for the next day, then it is gone. Better \textbf{short and often}, spread over
+  many days.}
+\karte{K0220}{5*}{Learning: \textbf{when} do I revise something new?}{%
+  At \textbf{growing intervals}: tomorrow, in a few days, in a week, in a month.\zusatz{A
+  little forgetting is good: finding it again makes it stronger.}}
+\karte{K0221}{5*}{Flashcards: I knew a card twice. Throw it away?}{%
+  \textbf{Do not throw it away}, only test it less often --- one compartment further in
+  the Leitner box.}
+\karte{K0222}{5*}{Worksheets: why are the exercises \textbf{mixed}?}{%
+  In the test you must \textbf{recognise} which kind of problem it is. You practise that
+  only when it is mixed, not ten of the same in a row.}
+\karte{K0223}{5*}{Learning: I have read the answer and understood it. \textbf{Can} I do it
+now?}{%
+  \textbf{Maybe not.} Understanding is not being able. Test: work the problem out yourself
+  without the model.}
+\karte{K0224}{5*}{New material: why should I \textbf{try} before it is explained?}{%
+  If you have puzzled over it first, you understand and \textbf{keep} the explanation
+  better --- even if your try was wrong.}
+\karte{K0225}{5*}{Learning: how do I remember new things \textbf{better}?}{%
+  Connect it with something I already know; explain it \textbf{in my own words}; find a
+  picture or example for it.}
+\karte{K0226}{5*}{After the lesson: which \textbf{three questions} do I ask myself?}{%
+  What went well? What did not? What do I practise next?}
+\karte{K0227}{5*}{Learning: am I a ``visual'' or an ``auditory'' \textbf{learner}?}{%
+  Learning styles are \textbf{not supported by evidence}. The best way to learn something
+  depends on the \textbf{material}, not on you: geometry is drawn, words are spoken.}
+\karte{K0228}{5*}{Maths: are you \textbf{gifted} for it --- or not?}{%
+  Ability is \textbf{not fixed}. Effort when learning changes the brain. Mistakes show
+  where to go on.}
+\karte{K0229}{5*}{Learning feels \textbf{hard}. Am I doing something wrong?}{%
+  Usually the opposite: what comes \textbf{easily} is soon forgotten. Effort is a sign
+  that learning is happening.}
+
+\end{document}

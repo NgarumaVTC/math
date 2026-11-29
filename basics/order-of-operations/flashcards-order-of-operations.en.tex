@@ -1,0 +1,104 @@
+% translation-of: flashcards-order-of-operations.de.tex @ d6aa60e
+% Flashcards on the order of operations (BODMAS). Folding sheet: questions on the left, answers on the right, two tick
+% columns "Learner 1" and "Learner 2", no name. Every question carries its context. Same
+% IDs as the German cards.
+% The German mnemonic (KlaPuStri) becomes BODMAS, as in Tanzania.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Flashcards: Order of Operations}\par\vspace{1mm}
+{\small A template for copying: question on the front, answer on the back, ID and year
+small in a corner of the front. What follows \textbf{\color{akzent}Note} may go on the
+card, but need not.}\par\vspace{3mm}
+
+\begin{karten}
+
+% ====================================================================================
+\thema{Brackets, times and divide, plus and minus}
+
+\karte{K0060}{G}{Why is there a fixed order of operations?}{%
+  It is an \textbf{agreement}, so that everybody gets the same answer.
+  \zusatz{Without it $3 + 4 \times 5$ would have two answers: 23 and 35.}}
+
+\karte{K0061}{G}{Order of operations, without powers?}{%
+  \textbf{Brackets, then times and divide, then plus and minus.}
+  \zusatz{In short: BODMAS without the O.}}
+
+\karte{K0062}{G}{BODMAS: which operations are D and M, which A and S?}{%
+  D and M: \ $\div$ \ and \ $\times$ \ (divide and multiply)\newline
+  A and S: \ $+$ \ and \ $-$ \ (add and subtract)
+  \zusatz{D and M have equal rank, and so have A and S.}}
+
+\karte{K0063}{G}{$3 + 4 \times 5 = \;?$}{%
+  $3 + 20 = \mathbf{23}$ \quad not 35
+  \zusatz{35 would be $(3 + 4) \times 5$ --- that needs the brackets.}}
+
+\karte{K0064}{G}{Order of operations: only $\times\div$ or only $+-$ --- what first?}{%
+  \textbf{From left to right}, as when reading.
+  \zusatz{The D in BODMAS does not come before the M.}}
+
+\karte{K0065}{G}{$12 \div 4 \times 3 = \;?$}{%
+  $3 \times 3 = \mathbf{9}$ \quad not $12 \div 12 = 1$}
+
+\karte{K0066}{G}{$20 - 8 + 2 = \;?$}{%
+  $12 + 2 = \mathbf{14}$ \quad not $20 - 10 = 10$
+  \zusatz{The minus belongs to the 8. If you work out $8 + 2$ first, you subtract the 2 as well.}}
+
+\karte{K0067}{G}{Brackets inside brackets --- which do I work out first?}{%
+  The \textbf{inner} ones.\newline
+  $2 \times (10 - (3 + 4)) = 2 \times (10 - 7) = 2 \times 3 = 6$}
+
+\karte{K0068}{G}{Inside brackets, do times and divide also come before plus and minus?}{%
+  Yes, inside brackets the same rules hold.\newline
+  $40 - (12 - 2 \times 3) = 40 - (12 - 6) = 40 - 6 = 34$}
+
+\karte{K0069}{G}{$5 \times 4 - 12 \div 3$ --- may I work out both $\times\div$ parts in one step?}{%
+  Yes. The minus separates them, they do not disturb each other:\newline
+  $20 - 4 = 16$}
+
+\karte{K0070}{G}{How do I write down a calculation with several steps?}{%
+  \textbf{One step per line}, every line starts with $=$.\newline
+  Underline what comes next; copy everything else unchanged.
+  \zusatz{Then a mistake stands in exactly the line where it happened, and can be found.}}
+
+% ====================================================================================
+\thema{With powers \enspace{\normalsize\mdseries later (Form II)}}
+
+\karte{K0071}{10}{Order of operations, with powers?}{%
+  \textbf{BODMAS: brackets, orders (powers), division and multiplication, addition and subtraction.}
+  \zusatz{Powers come before $\times$, because a power is itself repeated multiplying.}}
+
+\karte{K0072}{10}{What does $2^3$ mean? What are the parts called?}{%
+  $2^3 = 2 \times 2 \times 2 = 8$\newline
+  2 is the \textbf{base}, 3 the \textbf{index} (exponent), 8 the \textbf{value of the power}.
+  \zusatz{$2^3$ is not $2 \times 3 = 6$.}}
+
+\karte{K0073}{10}{$2 + 3^2 \times 4 = \;?$}{%
+  $2 + 9 \times 4 = 2 + 36 = \mathbf{38}$}
+
+\karte{K0074}{10}{$3 \times 2^2 = \;?$}{%
+  $3 \times 4 = \mathbf{12}$ \quad not $6^2 = 36$\newline
+  The index belongs only to what stands \textbf{directly below} it.
+  \zusatz{If it is meant for both, you need brackets: $(3 \times 2)^2 = 36$.}}
+
+\karte{K0075}{10}{$(4 + 2)^2 = \;?$}{%
+  $6^2 = \mathbf{36}$ \quad not $4^2 + 2^2 = 20$\newline
+  First the brackets, then the power.
+  \zusatz{The same mistake comes back later with letters: $(a + b)^2$ is \emph{not} $a^2 + b^2$.}}
+
+\karte{K0076}{10}{$-3^2$ and $(-3)^2$ --- what is the difference?}{%
+  $-3^2 = -(3 \times 3) = \mathbf{-9}$\newline
+  $(-3)^2 = (-3) \times (-3) = \mathbf{9}$\newline
+  Without brackets the minus does not stand below the power.}
+
+\karte{K0077}{10}{Order of operations: is there an exception to ``equal rank from left to right''?}{%
+  Yes, the \textbf{power tower}: from the top down.\newline
+  $2^{3^2} = 2^9 = \mathbf{512}$ \quad not $8^2 = 64$
+  \zusatz{Rare. Otherwise ``equal rank from left to right'' always holds.}}
+
+\end{karten}
+
+\end{document}
