@@ -10,6 +10,8 @@ Training Centre (Kilimanjaro, Tanzania) dienen: Die Grundlagen sind dieselben, n
 Zeitpunkte nicht. Den Abgleich mit VETA Level I, Primarschule und O-Level hält
 [curricula/tanzania/notes.de.org](curricula/tanzania/notes.de.org) fest.
 
+Die fertigen Blätter stehen als PDF unter https://math.ngarumavtc.org/.
+
 Die englische [README.md](README.md) ist ausführlicher und gilt für Bauen, Ordner und
 Datenschutz. Kurz:
 

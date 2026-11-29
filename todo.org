@@ -30,14 +30,13 @@ Vorschlag: =basics/fractions/fractions.de.tex=, weil Brüche in VETA Level I die
 füllen.
 
 * Umzug vom 29.11.2026
-** TODO GitHub-Repo NgarumaVTC/math anlegen, zuerst privat
-Öffentlich erst auf ausdrückliches OK.
-** TODO GitHub Pages unter math.ngarumavtc.org
-Workflow =.github/workflows/pages.yml= liegt bereit. Reihenfolge: DNS-Zone ngarumavtc.org bei
-Hetzner anlegen (Nameserver zeigen schon dorthin, Zone fehlt: SERVFAIL); Domain in der
-Organisation verifizieren (TXT =_github-pages-challenge-ngarumavtc=); Repo öffentlich;
-Pages auf „GitHub Actions“; CNAME =math → ngarumavtc.github.io.=; eigene Domain im Repo
-eintragen, HTTPS erzwingen; =www.ramge-pm.de/math/= dorthin weiterleiten.
+** DONE GitHub-Repo und Pages
+Seit 29.11.2026 öffentlich, Pages über GitHub Actions unter https://math.ngarumavtc.org/
+(HTTPS erzwungen, Domain in der Organisation verifiziert). DNS-Zone ngarumavtc.org bei
+Hetzner (Cloud-API): TXT =_github-pages-challenge-ngarumavtc=, CNAME =math → ngarumavtc.github.io.=
+** TODO =www.ramge-pm.de/math/= auf https://math.ngarumavtc.org/ weiterleiten
+Im homelab-Repo, nginx auf kurt. Die öffentlichen Dateinamen sind gleich geblieben, also
+=/math/<datei>= → =https://math.ngarumavtc.org/<datei>= 1:1.
 ** TODO Impressum und Datenschutz für die Pages-Seite
 Verlinkt vorerst auf ramge-pm.de. Die Datenschutzerklärung dort nennt GitHub als
 Hoster nicht.

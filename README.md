@@ -57,7 +57,7 @@ The built PDFs are committed, so every sheet can be printed without building fir
 ## Website
 
 The PDFs listed in `www/release.list` are published with GitHub Pages by
-`.github/workflows/pages.yml`, planned under **math.ngarumavtc.org**. The workflow builds
+`.github/workflows/pages.yml` at **https://math.ngarumavtc.org/**. The workflow builds
 nothing; it copies the committed PDFs and generates the index page
 (`scripts/publish.sh site build/www`). Locally, `scripts/publish.sh check` runs the same
 selection through the full privacy check.
