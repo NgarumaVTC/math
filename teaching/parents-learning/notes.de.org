@@ -32,6 +32,17 @@ Blätter so gebaut sind, und zu Hause in dieselbe Richtung ziehen.
 
 Noch nicht ausgegeben.
 
+* Englische Fassung
+
+=parents-learning.en.tex= ist eine Bearbeitung, keine Übersetzung (29.11.2026):
+- „Eltern“ heißt durchgehend /parents and guardians/ (Swahili /wazazi na walezi/). Viele
+  Lernende in Ngaruma sind Waisen und leben bei Verwandten oder Betreuern. Ein Satz am
+  Anfang nennt ausdrücklich Großmutter, Tante, ältere Geschwister, Sponsor und Mentor.
+- „das Kind“ wird /the learner/, damit es auch für VTC-Auszubildende passt.
+- „ich“ (der Nachhilfelehrer) wird „we“ (die Lehrkräfte), „Nachhilfe“ wird /our lessons/.
+- Einfaches Englisch, weil es für die meisten Lesenden Zweitsprache ist.
+- Swahili-Wörter sind eigene Vorschläge (Glossar, Quelle „Vorschlag“) und ungeprüft.
+
 * Herkunft
 
 Angelegt am 28.11.2026 auf Axels Wunsch, Anlass eine WhatsApp-Nachricht von der Mutter einer Schülerin, die darum bat, in der Stunde /ein/ Thema zu behandeln.
