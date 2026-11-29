@@ -10,7 +10,7 @@ vom Anteil zur Prozentzahl. Kein Name auf den Blättern.
 Das schulinterne Fachcurriculum nennt in Klasse 6 „Einfache Prozente wie 25 %, 50 %, 75 %“ (Thema 1.2), Prozente
 bei den Dezimalzahlen (4.1) und „Anteile, Prozente, Häufigkeiten“ (5.1). Die eigentliche
 Prozentrechnung mit Grundwert, Prozentwert und Prozentsatz kommt in Klasse 7 und gehört zu
-[[file:../prozentrechnung/notiz.org][Prozentrechnung]]. Sie fehlt hier absichtlich; gerechnet
+[[file:../percentages/notes.de.org][Prozentrechnung]]. Sie fehlt hier absichtlich; gerechnet
 wird über den Bruch.
 
 * Blätter

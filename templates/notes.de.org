@@ -10,6 +10,6 @@ Zum Setzen dienen sie als Vorlage, nicht als Endprodukt — gebaut wird aus den
 |--------------------------------+--------------------------------------------------------------|
 | tree-diagram-banana.dc.de.html | Artifact „Ereignisbaum BANANA", Design-Canvas, Stand 2026-10-02 |
 
-Gesetzte Fassung: [[file:../stochastik/ereignisbaum-banana/][stochastik/ereignisbaum-banana]]
+Gesetzte Fassung: [[file:../probability/tree-diagram-banana/][probability/tree-diagram-banana]]
 
 Link zum Artifact: https://claude.ai/artifact/HxG61kFEmxSiDpXVm9n1Fs

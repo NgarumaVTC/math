@@ -38,11 +38,11 @@ ins Curriculum — nicht erst im Abiturjahr daran denken.
 
 * Siehe auch
 
-- [[file:../feynman-methode/notiz.org][Feynman-Methode]]
-- [[file:../../hilfsmittel/lernkasten/notiz.org][Lernkasten]]
-- [[file:../../lernkarten/notiz.org][Lernkarten-IDs]]
-- [[file:../eltern-lernen/notiz.org][Merkblatt für Eltern]] — dasselbe für Eltern, eine Seite
-- [[file:../../literatur/literatur.org][Make It Stick]] — die Quelle dahinter, als PDF in =references/=
+- [[file:../feynman-method/notes.de.org][Feynman-Methode]]
+- [[file:../../aids/leitner-box/notes.de.org][Lernkasten]]
+- [[file:../../flashcards/notes.de.org][Lernkarten-IDs]]
+- [[file:../parents-learning/notes.de.org][Merkblatt für Eltern]] — dasselbe für Eltern, eine Seite
+- [[file:../../references/references.de.org][Make It Stick]] — die Quelle dahinter, als PDF in =references/=
 
 * Herkunft
 

@@ -3,7 +3,7 @@
 
 Die Lernkarten gedruckt statt abgeschrieben: DIN A7 quer (105 × 74 mm), acht je A4-Bogen,
 beidseitig. Vorn die Frage mit ID, Klasse und dem zugehörigen Merkblatt, hinten die
-Antwort mit der ID. Sie passen in den [[file:../../hilfsmittel/lernkasten/notiz.org][Lernkasten]].
+Antwort mit der ID. Sie passen in den [[file:../../aids/leitner-box/notes.de.org][Lernkasten]].
 
 * Was drauf ist
 

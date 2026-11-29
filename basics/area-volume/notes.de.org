@@ -3,7 +3,7 @@
 
 Ein Merkblatt, zwei Übungsblätter und ein Faltblatt mit Lernkarten zu Rechteck und Quader
 samt ihren Einheiten, Stoff 5/6. Es ergänzt
-[[file:../einheiten-umwandeln/notiz.org][Einheiten umwandeln]] um Flächen- und
+[[file:../unit-conversion/notes.de.org][Einheiten umwandeln]] um Flächen- und
 Raumeinheiten. Kein Name auf den Blättern.
 
 * Blätter

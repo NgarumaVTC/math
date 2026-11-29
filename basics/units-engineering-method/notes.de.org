@@ -4,8 +4,8 @@
 Ein Merkblatt auf einer Seite, ein Übungsblatt und ein Faltblatt mit Lernkarten: Jede
 Umrechnung ist ein Malnehmen mit einer verkleideten 1,
 die alte Einheit kürzt sich weg. Es ergänzt das Kommaschieben aus
-[[file:../einheiten-umwandeln/notiz.org][Einheiten umwandeln]] und braucht die
-[[file:../bruchrechnung/notiz.org][Brüche]]. Kein Name auf dem Blatt.
+[[file:../unit-conversion/notes.de.org][Einheiten umwandeln]] und braucht die
+[[file:../fractions/notes.de.org][Brüche]]. Kein Name auf dem Blatt.
 
 * Aufbau
 
@@ -22,7 +22,7 @@ die alte Einheit kürzt sich weg. Es ergänzt das Kommaschieben aus
 - =exercise-engineering-method.de.tex= :: A die passende 1 wählen, B umrechnen (auch über zwei
   Stufen), C als Zugabe Prozent.
 - =flashcards-engineering-method.de.tex= :: 14 Karten, K0142 bis K0155, die letzten drei mit
-  Prozent. IDs siehe [[file:../../lernkarten/notiz.org][Lernkarten-IDs]].
+  Prozent. IDs siehe [[file:../../flashcards/notes.de.org][Lernkarten-IDs]].
 
 * Entscheidungen
 

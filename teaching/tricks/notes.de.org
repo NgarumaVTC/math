@@ -18,7 +18,7 @@ den Tisch.
 *Warum es wirkt:* Ehrlich gesagt ein billiger Trick, etwas Voodoo muss sein. Wirksam ist
 vermutlich weniger das Atmen als die Unterbrechung selbst: Ortswechsel, Licht, frische
 Luft, und ein kleines Ritual, das signalisiert, dass Müdigkeit erlaubt ist und kein
-Versagen. Passt zu dem, was [[file:../tempo/notiz.org][Tempo]] sagt: die Agenda kürzen, nicht
+Versagen. Passt zu dem, was [[file:../pace/notes.de.org][Tempo]] sagt: die Agenda kürzen, nicht
 durchziehen.
 
 ** Erprobt
@@ -42,7 +42,7 @@ einen anderen Weg für ihre Fragen.
 *Was:* Die Schülerin bekommt einen Satz Karteikarten DIN A7. Immer wenn sie im Unterricht
 etwas nicht weiß, schreibt sie es als Frage auf eine Karte, und ich erkläre es ihr in der
 nächsten Stunde. Sie schreibt die Karte selbst. Dieselben Karten wandern danach in den
-[[file:../../hilfsmittel/lernkasten/notiz.org][Lernkasten]].
+[[file:../../aids/leitner-box/notes.de.org][Lernkasten]].
 
 *Warum es wirkt:* Die Frage geht nicht verloren, und sie muss sie nicht vor der Klasse
 stellen. Wer die Frage aufschreibt, hat sie schon halb formuliert — und die Stunde
@@ -58,8 +58,8 @@ also genau der Fall, für den der Kniff gedacht ist.
 
 * Siehe auch
 
-- [[file:../tempo/notiz.org][Tempo]] — woran ich merke, dass es zu schnell geht
-- [[file:../lernmethoden/notiz.org][Lernmethoden]]
+- [[file:../pace/notes.de.org][Tempo]] — woran ich merke, dass es zu schnell geht
+- [[file:../learning-methods/notes.de.org][Lernmethoden]]
 
 * Herkunft
 

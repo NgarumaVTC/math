@@ -57,8 +57,8 @@ viel geschafft zu haben, unwiderlegt.
 
 * Siehe auch
 
-- [[file:../kniffe/notiz.org][Kniffe]] — kurz raus, Augen zu, tief atmen: wenn die Kraft fehlt, nicht die Mühe
-- [[file:../lernmethoden/notiz.org][Lernmethoden]] — aktives Abrufen, verteiltes
+- [[file:../tricks/notes.de.org][Kniffe]] — kurz raus, Augen zu, tief atmen: wenn die Kraft fehlt, nicht die Mühe
+- [[file:../learning-methods/notes.de.org][Lernmethoden]] — aktives Abrufen, verteiltes
   Wiederholen; beides braucht Zeit, die eine volle Agenda nicht lässt
 - Könnensliste (nicht öffentlich)
 

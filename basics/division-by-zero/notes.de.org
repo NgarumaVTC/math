@@ -40,4 +40,4 @@ Dieser Unterschied ist der Grund, warum das Thema überhaupt aufkam.
 * Herkunft
 
 Chat „Division durch Null erklären", 29.09.2026. Steht auch auf Lernkarte K0011 in
-[[file:../rechenreihenfolge/notiz.org][grundlagen/rechenreihenfolge]].
+[[file:../order-of-operations/notes.de.org][basics/order-of-operations]].

@@ -24,7 +24,7 @@ Die genaue Verteilung auf die Jahrgänge legt das Fachcurriculum der jeweiligen 
 fest — das ist nicht dasselbe. Nachgesehen am 04.10.2026: das
 schulinterne
 Fachcurriculum ihrer Schule liegt im Repo, besprochen in
-[[file:../../literatur/literatur.org][literatur]]. Es bestätigt den gelben Pfad und schärft
+[[file:../../references/references.de.org][references]]. Es bestätigt den gelben Pfad und schärft
 sein oberes Ende: Vierfeldertafel und bedingte Wahrscheinlichkeit sind im E-Jahrgang
 verbindlich, Zufallsgrößen dort nur optional, Binomialverteilung erst im Q1.
 

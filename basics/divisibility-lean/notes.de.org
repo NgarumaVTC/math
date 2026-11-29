@@ -4,7 +4,7 @@
 Ein Merkblatt, das „extra scharf“ ist: der Euklidische Algorithmus, die
 Primfaktorzerlegung sowie ggT und kgV aus den Primfaktoren, als Programm in Lean 4. Dazu
 ein kurzer Beweis, dass der Euklidische Algorithmus wirklich den ggT liefert. Es ergänzt
-das Merkblatt [[file:../teilbarkeit/notiz.org][Teilbarkeit, ggT und kgV]] und steht im Buch
+das Merkblatt [[file:../divisibility/notes.de.org][Teilbarkeit, ggT und kgV]] und steht im Buch
 direkt dahinter.
 
 * Entscheidungen
@@ -15,7 +15,7 @@ direkt dahinter.
   warum Euklid durch Abziehen bei 0 endlos liefe. Außerdem erlaubt Lean echte Beweise.
 - *Euklid zuerst, dann die Zerlegung*: Euklid ist der kürzere Weg zum ggT, und das kgV
   folgt dann aus der Probe $\mathrm{ggT} \cdot \mathrm{kgV} = a \cdot b$ (Blatt 2 in
-  [[file:../ggt-kgv/notiz.org][ggt-kgv]]). Die Zerlegung kommt danach als zweiter Weg.
+  [[file:../gcd-lcm/notes.de.org][ggt-kgv]]). Die Zerlegung kommt danach als zweiter Weg.
   Euklid steht in zwei Fassungen da: erst durch Abziehen, das kann man in Klasse 6
   nachrechnen, dann mit dem Rest.
 - *Das =if= ohne Namen*: Lean merkt sich die Bedingung von selbst, und =omega= findet sie.

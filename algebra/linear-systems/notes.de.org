@@ -27,7 +27,7 @@ das ist, was sie eben im Kopf getan hat.
 
 Zwei Handytarife, jeweils Grundgebühr plus Preis pro Gigabyte. Die Frage „Ab wann lohnt
 sich welcher?" ist der Schnittpunkt zweier Geraden — damit wird der Übergang zu
-[[file:../../analysis/funktionen/][analysis/funktionen]] sichtbar.
+[[file:../../calculus/functions/][calculus/functions]] sichtbar.
 
 * TODO Arbeitsblatt: Bäcker, dann Handytarife, dann ein Fall ohne Lösung
 

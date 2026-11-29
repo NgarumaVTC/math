@@ -2,13 +2,13 @@
 #+author: Axel Ramge
 
 Ein Faltblatt mit 43 Lernkarten zu den vier Merkblättern der Grundlagen:
-[[file:../einheiten-umwandeln/notiz.org][Einheiten umwandeln]],
-[[file:../schriftlich-plus-minus/notiz.org][schriftlich plus und minus]],
-[[file:../schriftlich-mal/notiz.org][mal]] und
-[[file:../schriftlich-teilen/notiz.org][teilen]]. Es ist ein Blatt für den Lehrer, keine
+[[file:../unit-conversion/notes.de.org][Einheiten umwandeln]],
+[[file:../column-addition-subtraction/notes.de.org][schriftlich plus und minus]],
+[[file:../long-multiplication/notes.de.org][mal]] und
+[[file:../long-division/notes.de.org][teilen]]. Es ist ein Blatt für den Lehrer, keine
 Schnittvorlage: Die Schülerinnen schreiben die Karten mit der Hand ab, weil das
 Abschreiben selbst schon Abrufen ist — wie bei den
-[[file:../rechenreihenfolge/notiz.org][Lernkarten zur Reihenfolge beim Rechnen]].
+[[file:../order-of-operations/notes.de.org][Lernkarten zur Reihenfolge beim Rechnen]].
 
 * Aufbau
 
@@ -65,7 +65,7 @@ sie, weil das Merkblatt mit „Divisor“ arbeitet.
 * IDs
 
 Seit dem 22.11.2026 trägt jede Karte statt der Nummer eine feste ID, hier K0017 bis K0059
-(siehe [[file:../../lernkarten/notiz.org][Lernkarten-IDs]]). Die Nummern in dieser Notiz sind
+(siehe [[file:../../flashcards/notes.de.org][Lernkarten-IDs]]). Die Nummern in dieser Notiz sind
 die alten: Karte $n$ ist K(n + 16), die geänderte Karte 26 also K0042.
 
 * Layout

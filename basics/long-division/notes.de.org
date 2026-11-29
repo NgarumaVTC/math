@@ -2,8 +2,8 @@
 #+author: Axel Ramge
 
 Ein Merkblatt auf drei Seiten zur schriftlichen Division, ohne und mit Komma — das
-vierte nach [[file:../schriftlich-plus-minus/notiz.org][plus und minus]] und
-[[file:../schriftlich-mal/notiz.org][mal]], mit denselben Kästchen und derselben goldenen
+vierte nach [[file:../column-addition-subtraction/notes.de.org][plus und minus]] und
+[[file:../long-multiplication/notes.de.org][mal]], mit denselben Kästchen und derselben goldenen
 Regel: je Kästchen eine Ziffer, das Komma oder ein Rechenzeichen. Gegen
 Flüchtigkeitsfehler steht neben jeder Rechnung eine Nebenrechnung mit den Vielfachen des
 Divisors. Kein Name auf dem Blatt.
@@ -84,7 +84,7 @@ sagt das ausdrücklich.
   geprüft; wenn ja, ist das Blatt anzupassen.
 - *Einstelliger Divisor in den ersten Beispielen.* Schriftliche Division in der Grundschule
   geht in S-H nur durch einstellige Zahlen (siehe
-  [[file:../../curricula/grundschule/notiz.org][Curricula der Grundschule]]); der
+  [[file:../../curricula/primary/notes.de.org][Curricula der Grundschule]]); der
   zweistellige Divisor ist Stoff der Orientierungsstufe und steht deshalb als letztes
   Beispiel.
 

@@ -19,4 +19,4 @@ häufigste überhaupt.
 
 * Herkunft
 
-[[file:../../didaktik/fehlerkatalog/fehlerkatalog.org][Fehlerkatalog]], Plätze 1, 2, 3 und 7.
+[[file:../../teaching/error-catalogue/error-catalogue.de.org][Fehlerkatalog]], Plätze 1, 2, 3 und 7.

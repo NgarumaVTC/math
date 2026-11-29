@@ -7,24 +7,27 @@ die Fachanforderungen gliedern nur in *5/6, 7/8/9, 10* und in der Oberstufe in
 *Einführungsjahr, Q1, Q2*. Was genau in welchem Schuljahr kommt, legt das schulinterne
 Fachcurriculum (SiFC) der jeweiligen Schule fest. Die Grundschule steht in
 [[file:../primary/notes.de.org][Curricula der Grundschule]], der Gesamtbogen in
-[[file:../uebersicht-kl1-abitur/notiz.org][Überblick Klasse 1 bis Abitur]].
+[[file:../overview-grade1-abitur/notes.de.org][Überblick Klasse 1 bis Abitur]].
 
 * Die Dokumente
 
 | Datei                                                     | Was                                                        | Stand     | Seiten |
 |-----------------------------------------------------------+------------------------------------------------------------+-----------+--------|
-| [[file:../../literatur/fachanforderungen-mathematik-sek-2024.pdf][../../literatur/fachanforderungen-mathematik-sek-2024.pdf]] | Fachanforderungen Sek I und II, verbindlich, aktuell       | Juni 2024 |     88 |
-| [[file:fachanforderungen-mathematik-sek-2014.pdf][fachanforderungen-mathematik-sek-2014.pdf]]                 | Vorgänger, gilt auslaufend weiter                          | 2014      |     80 |
-| [[file:leitfaden-mathematik-sek1-2015.pdf][leitfaden-mathematik-sek1-2015.pdf]]                        | Leitfaden zu den Fachanforderungen 2014, nur Sek I         | Feb. 2015 |     96 |
-| [[file:fachanforderungen-allgemeiner-teil-2024.pdf][fachanforderungen-allgemeiner-teil-2024.pdf]]               | Allgemeiner Teil, für alle Fächer und Stufen               | 2024      |     12 |
-| [[file:kmk-bildungsstandards-mathematik-esa-msa-2022.pdf][kmk-bildungsstandards-mathematik-esa-msa-2022.pdf]]         | KMK-Standards Erster und Mittlerer Schulabschluss          | Juni 2022 |     22 |
-| [[file:kmk-bildungsstandards-mathematik-abitur-2012.pdf][kmk-bildungsstandards-mathematik-abitur-2012.pdf]]          | KMK-Standards Allgemeine Hochschulreife                    | Okt. 2012 |     73 |
-| [[file:iqsh-verabredungsaspekte-sifc-sekundarstufe.pdf][iqsh-verabredungsaspekte-sifc-sekundarstufe.pdf]]           | IQSH: die neun Aspekte, die ein SiFC regeln muss           | 2024      |      2 |
-| [[file:iqsh-ueberfachliche-kompetenzen.pdf][iqsh-ueberfachliche-kompetenzen.pdf]]                       | IQSH: Auszug „Überfachliche Kompetenzen"                   | 2024      |      2 |
-| [[file:iqsh-schriftliche-abiturpruefung-mathematik-ab-2024.pdf][iqsh-schriftliche-abiturpruefung-mathematik-ab-2024.pdf]]   | IQSH-Vortrag: schriftliches Abitur eA ab 2024              | —         |     32 |
+| fachanforderungen-mathematik-sek-2024.pdf                 | Fachanforderungen Sek I und II, verbindlich, aktuell       | Juni 2024 |     88 |
+| fachanforderungen-mathematik-sek-2014.pdf                 | Vorgänger, gilt auslaufend weiter                          | 2014      |     80 |
+| leitfaden-mathematik-sek1-2015.pdf                        | Leitfaden zu den Fachanforderungen 2014, nur Sek I         | Feb. 2015 |     96 |
+| fachanforderungen-allgemeiner-teil-2024.pdf               | Allgemeiner Teil, für alle Fächer und Stufen               | 2024      |     12 |
+| kmk-bildungsstandards-mathematik-esa-msa-2022.pdf         | KMK-Standards Erster und Mittlerer Schulabschluss          | Juni 2022 |     22 |
+| kmk-bildungsstandards-mathematik-abitur-2012.pdf          | KMK-Standards Allgemeine Hochschulreife                    | Okt. 2012 |     73 |
+| iqsh-verabredungsaspekte-sifc-sekundarstufe.pdf           | IQSH: die neun Aspekte, die ein SiFC regeln muss           | 2024      |      2 |
+| iqsh-ueberfachliche-kompetenzen.pdf                       | IQSH: Auszug „Überfachliche Kompetenzen"                   | 2024      |      2 |
+| iqsh-schriftliche-abiturpruefung-mathematik-ab-2024.pdf   | IQSH-Vortrag: schriftliches Abitur eA ab 2024              | —         |     32 |
 
-Die Fachanforderungen 2024 liegen schon in =literatur/= und sind dort besprochen; die
-heruntergeladene Fassung war byte-gleich und wurde nicht doppelt abgelegt.
+Die Fachanforderungen 2024 sind in
+[[file:../../references/references.de.org][references]] besprochen.
+Die PDFs selbst sind fremdes Material und liegen nicht in diesem Repo; sie stehen auf den
+Seiten des Bildungsministeriums Schleswig-Holstein, des IQSH und der KMK.
+
 
 * Welche Fassung gilt
 

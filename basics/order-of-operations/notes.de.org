@@ -15,7 +15,7 @@ als erstes Thema von *Klasse 10*. Die Fachanforderungen führen Potenzen im Bloc
 Landesrahmen; für die Schule war das zu früh.
 
 Punkt vor Strich, Klammern und Rechengesetze stehen dagegen schon in den Fachanforderungen
-der Grundschule für Klasse 4 (siehe [[file:../../curricula/grundschule/notiz.org][Curricula
+der Grundschule für Klasse 4 (siehe [[file:../../curricula/primary/notes.de.org][Curricula
 der Grundschule]]). Wer in Klasse 6 damit hängt, hat eine Grundschullücke.
 
 * Merkblatt
@@ -36,7 +36,7 @@ Untere Hälfte, „ab Klasse 10: mit Potenzen“:
 5. Was eine Potenz ist (Basis, Exponent) und $2 + 3^2 \cdot 4 = 38$.
 6. Der Exponent gilt nur für das, was direkt darunter steht: $2 \cdot 3^2 = 18$ gegen
    $(2 \cdot 3)^2 = 36$, und $-3^2 = -9$ gegen $(-3)^2 = 9$ (F1 im
-   [[file:../../didaktik/fehlerkatalog/fehlerkatalog.org][Fehlerkatalog]]).
+   [[file:../../teaching/error-catalogue/error-catalogue.de.org][Fehlerkatalog]]).
 7. *Ausnahme Potenzturm* als Warnkasten: von oben nach unten, $2^{3^2} = 512$.
 
 Die versteckten Klammern (Bruchstrich, Wurzel) fehlen absichtlich; sie gehören zur
@@ -62,7 +62,7 @@ Knickkante, 5-mm-Raster.
 * Lernkarten
 
 =flashcards-order-of-operations.de.tex=, 18 Karten auf zwei Seiten, Layout wie
-[[file:../lernkarten-grundlagen/notiz.org][Lernkarten: Grundlagen]]: zwei Abhakspalten
+[[file:../flashcards-basics/notes.de.org][Lernkarten: Grundlagen]]: zwei Abhakspalten
 „Schüler 1“ und „Schüler 2“, Frage links, Antwort rechts hinter der Knickkante,
 Zusatzinformationen mit „Zusatz:“ markiert. Wie dort trägt jede Frage ihren Kontext
 („Reihenfolge beim Rechnen: …“), weil die Karte ohne Zwischenüberschrift gezogen wird.

@@ -16,7 +16,7 @@ eingezogene oder digitalisierte Karte eindeutig ihrer Quelle zuordnen.
   Quelldatei, in der Mitte Hash und Datum, rechts statt der Seitenzahl den Bereich der IDs
   auf dieser Seite.
 - Seit 24.11.2026 gibt es die Karten auch gedruckt zum Ausschneiden, A7 beidseitig, weil
-  das Abschreiben zu lange dauert: [[file:ausschneiden/notiz.org][ausschneiden/]]. Die
+  das Abschreiben zu lange dauert: [[file:cut-out/notes.de.org][flashcards/cut-out/]]. Die
   Faltblätter bleiben die Quelle; das Kartenblatt wird aus ihnen erzeugt.
 
 * Klasse
@@ -27,8 +27,8 @@ Jede Karte trägt neben der ID die Klasse, ab der sie dran ist: =G= für die Gru
 
 - *Quelle*: das schulinterne Fachcurriculum, weil nur dieses je Klasse festlegt; die Fachanforderungen
   nennen Blöcke (5/6, 7/8/9, 10). Für =G= die
-  [[file:../curricula/grundschule/fachanforderungen-mathematik-primarstufe-2018.pdf][Fachanforderungen
-  Primarstufe 2018]], Jahrgang 3/4.
+  Fachanforderungen
+  Primarstufe 2018, Jahrgang 3/4.
 - *Regel*: Die Klasse einer Karte ist die ihrer *spätesten Voraussetzung*. $-3^2$ braucht
   negative Zahlen (7) und Potenzen (10), also 10.
 - *Stern*: =6*= heißt, das Thema steht in keinem Lehrplan im Repo und ist eigene

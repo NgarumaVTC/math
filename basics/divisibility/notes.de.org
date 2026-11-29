@@ -3,8 +3,8 @@
 
 Ein Merkblatt, zwei Übungsblätter und ein Faltblatt mit Lernkarten: Teilbarkeitsregeln,
 Primzahlen, Primfaktoren, ggT und kgV. Das Thema bereitet das Kürzen und den Hauptnenner
-der [[file:../bruchrechnung/notiz.org][Bruchrechnung]] vor. Das ältere Übungsmaterial in
-[[file:../ggt-kgv/notiz.org][ggt-kgv]] bleibt und lässt sich zusätzlich nehmen. Kein Name
+der [[file:../fractions/notes.de.org][Bruchrechnung]] vor. Das ältere Übungsmaterial in
+[[file:../gcd-lcm/notes.de.org][ggt-kgv]] bleibt und lässt sich zusätzlich nehmen. Kein Name
 auf den Blättern.
 
 * Blätter
@@ -14,7 +14,7 @@ auf den Blättern.
 - =exercise-divisibility-b.de.tex= :: Primfaktoren, ggT und kgV, als Zugabe zwei Sachaufgaben.
 - =flashcards-divisibility.de.tex= :: 16 Karten; jede Frage trägt ihren Kontext.
 
-Dazu gehört das Merkblatt [[file:../teilbarkeit-lean/notiz.org][ggT und Primfaktoren in Lean]], „extra scharf“:
+Dazu gehört das Merkblatt [[file:../divisibility-lean/notes.de.org][ggT und Primfaktoren in Lean]], „extra scharf“:
 Euklid und Primfaktorzerlegung als Programm in Lean.
 
 * Entscheidungen

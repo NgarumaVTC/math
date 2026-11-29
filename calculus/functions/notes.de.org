@@ -17,11 +17,11 @@ Umformung durch Ausmultiplizieren.
 * TODO Was gehört noch hierher
 
 Begriffsklärung Funktion/Abbildung steht in
-[[file:../../grundlagen/grundbegriffe/notiz.org][grundlagen/grundbegriffe]].
-Der Übergang von [[file:../../algebra/lineare-gleichungssysteme/notiz.org][linearen
+[[file:../../basics/basic-terms/notes.de.org][basics/basic-terms]].
+Der Übergang von [[file:../../algebra/linear-systems/notes.de.org][linearen
 Gleichungssystemen]] über zwei Handytarife zum Schnittpunkt zweier Geraden gehört
 hierher.
 
 * Herkunft
 
-[[file:../../didaktik/fehlerkatalog/fehlerkatalog.org][Fehlerkatalog]], Platz 4.
+[[file:../../teaching/error-catalogue/error-catalogue.de.org][Fehlerkatalog]], Platz 4.

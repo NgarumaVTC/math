@@ -32,7 +32,7 @@ beide sind auf den Blättern als Falle ausgewiesen. Kein Name auf den Blättern.
 
 - *Nur Zahlen*: Die Beispiele mit $x$ oben sind für die Oberstufe gedacht. In Klasse 6
   zeigt das Paar $\frac{2 \cdot 5}{2}$ gegen $\frac{2 + 5}{2}$ denselben Unterschied.
-- Anschluss an [[file:../teilbarkeit/notiz.org][Teilbarkeit]]: der ggT ist das Werkzeug
+- Anschluss an [[file:../divisibility/notes.de.org][Teilbarkeit]]: der ggT ist das Werkzeug
   zum Kürzen, das kgV liefert den Hauptnenner.
 
 * Erprobt
@@ -47,5 +47,5 @@ Bewusst abweichend vom Original: Merkhilfe „numerator on top, denominator down
 
 * Herkunft
 
-[[file:../../didaktik/fehlerkatalog/fehlerkatalog.org][Fehlerkatalog]], Plätze 9 und 6.
+[[file:../../teaching/error-catalogue/error-catalogue.de.org][Fehlerkatalog]], Plätze 9 und 6.
 Blätter angelegt am 22.11.2026 auf Axels Wunsch. Fußzeile über =lib/fusszeile.tex=.

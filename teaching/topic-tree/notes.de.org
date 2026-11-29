@@ -2,7 +2,7 @@
 #+author: Axel Ramge
 
 Notiz an mich selbst, kein Material für die Schülerin. Der
-[[file:../../curricula/uebersicht-kl1-abitur/notiz.org][Überblick Klasse 1 bis Abitur]]
+[[file:../../curricula/overview-grade1-abitur/notes.de.org][Überblick Klasse 1 bis Abitur]]
 sagt, /wann/ was dran ist, aber nicht, /was wovon trägt/. Diese Notiz sortiert dieselben
 Bereiche nach Tragfähigkeit: Wurzeln, Stamm, Äste, Blätter. Nutzen ist vor allem
 diagnostisch — wenn etwas klemmt, liegt die Ursache fast immer weiter unten.
@@ -120,7 +120,7 @@ Was davon sitzt, ist in der Könnensliste (nicht öffentlich) zu sehen.
 
 Eigene Einteilung, entstanden im Gespräch am 04.10.2026 aus der Frage, welche Bereiche
 des Curriculums tragen und welche man zur Not stehen lassen kann. Stoffbestand aus
-[[file:../../curricula/uebersicht-kl1-abitur/notiz.org][Überblick Klasse 1 bis Abitur]]
+[[file:../../curricula/overview-grade1-abitur/notes.de.org][Überblick Klasse 1 bis Abitur]]
 und damit aus den Fachanforderungen Schleswig-Holstein (2024); die Zuordnung zu Wurzel,
 Stamm, Ast und Blatt ist meine, keine Quelle sagt das so. Die Deckung mit dem
 Fehlerkatalog ist nachträglich geprüft, nicht konstruiert.

@@ -4,7 +4,7 @@
 Ein Stundenblatt, das den Überschlag für sich einführt, statt ihn beim schriftlichen
 Rechnen vorauszusetzen. Es zerlegt ihn in drei Schritte: runden, mit runden Zahlen
 malnehmen, ein Ergebnis damit prüfen. Schließt an das
-[[file:../schriftlich-mal/notiz.org][Merkblatt schriftlich multiplizieren]] an und nimmt
+[[file:../long-multiplication/notes.de.org][Merkblatt schriftlich multiplizieren]] an und nimmt
 im Merkkasten dessen Beispiel $486 \cdot 35$ auf. Kein Name auf dem Blatt.
 
 * Aufbau

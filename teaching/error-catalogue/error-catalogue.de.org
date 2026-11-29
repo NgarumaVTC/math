@@ -154,7 +154,7 @@ auf Oberstufe.
 
 *Was das für die Priorität heißt:* beide Listen setzen \((a+b)^2\) ganz oben — hier
 F10 auf Platz 1, dort Platz 2 von sieben. Das Arbeitsblatt zu
-[[file:../../algebra/terme-und-potenzen/notiz.org][Termen und Potenzen]] ist damit
+[[file:../../algebra/terms-powers/notes.de.org][Termen und Potenzen]] ist damit
 mindestens so dringend wie das zur Bruchrechnung, obwohl das Curriculum die Brüche
 zuerst vorsieht.
 
@@ -165,7 +165,7 @@ Praktikerkonsens — nicht über Häufigkeiten.
 
 Die drei „strategischen Fehler" derselben Liste sind keine Rechenfehler und stehen
 deshalb nicht hier, sondern in
-[[file:../lernmethoden/notiz.org][didaktik/lernmethoden]].
+[[file:../learning-methods/notes.de.org][teaching/learning-methods]].
 
 * Für den Unterricht
 

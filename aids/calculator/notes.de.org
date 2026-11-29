@@ -27,9 +27,8 @@ Bestätigung, keine offene Entscheidung mehr. Siehe todo.org (nicht öffentlich)
 
 * Handbuch
 
-Die Bedienungsanleitung des fx-87DE X liegt in
-[[file:../../literatur/casio-fx-87de-x-991de-x-bedienungsanleitung.pdf][literatur/]], samt
-[[file:../../literatur/literatur.org][Notiz]] dazu. Festgehalten ist dort vor allem, dass der
+Zur Bedienungsanleitung des fx-87DE X gibt es eine
+[[file:../../references/references.de.org][Notiz]]. Festgehalten ist dort vor allem, dass der
 Verteilungsmodus (Binomial, Poisson, Normal) schon im fx-87DE X steckt und nicht erst im
 fx-991DE X — für die Stochastik der Oberstufe genügt also der WTR.
 

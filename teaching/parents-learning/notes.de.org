@@ -18,15 +18,15 @@ Blätter so gebaut sind, und zu Hause in dieselbe Richtung ziehen.
 - Ein Abschnitt „Was weniger hilft“ ist herausgefallen; er wiederholte die fünf Ideen.
   Übrig ist nur der Satz zu den Lerntypen. „Abschreiben“ steht bewusst nicht als nutzlos
   darin: Die Lernkarten werden abgeschrieben, und das wirkt, weil es zum Abrufen zwingt
-  (siehe [[file:../lernmethoden/notiz.org][lernmethoden]]).
+  (siehe [[file:../learning-methods/notes.de.org][learning-methods]]).
 
 * Quellen
 
 - Brown, Roediger, McDaniel: /Make It Stick/ (2014), in
-  [[file:../../literatur/literatur.org][references]]. Kapitel 2–4 und 8 für die fünf
+  [[file:../../references/references.de.org][references]]. Kapitel 2–4 und 8 für die fünf
   Ideen; Lob für Mühe statt Begabung nach Dweck, Kapitel 7 (S. 181 f.); Schlaf und
   Gedächtnis S. 63 und 73, dort nur als „scheint zu helfen“.
-- Für Schülerinnen dasselbe als Lernkarten: [[file:../../grundlagen/lernen/notiz.org][grundlagen/lernen]].
+- Für Schülerinnen dasselbe als Lernkarten: [[file:../../basics/learning/notes.de.org][basics/learning]].
 
 * Erprobt
 

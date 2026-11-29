@@ -16,8 +16,8 @@ der Stunde in einem Zug.
 * Woher der Umfang kommt
 
 Nicht geschätzt, sondern abgelesen aus den
-[[file:../../literatur/fachanforderungen-mathematik-sek-2024.pdf][Fachanforderungen
-Mathematik Sek II]], 2. überarbeitete Auflage, Kiel, Juni 2024. Als verbindliche Themen
+Fachanforderungen
+Mathematik Sek II, 2. überarbeitete Auflage, Kiel, Juni 2024. Als verbindliche Themen
 der Leitidee „Daten und Zufall" stehen dort: Bernoulli-Experiment, Bernoulli-Kette,
 Fakultät und Binomialkoeffizient, Binomialverteilung mit Erwartungswert und
 Standardabweichung, Sigma-Regeln, Ziehen mit und ohne Zurücklegen, hypergeometrische
@@ -27,7 +27,7 @@ Verteilung, Normalverteilung. Die wörtlichen Stellen sind im Heft eingerückt g
 
 Das Heft entstand am 03.10.2026 aus der Fassung von *2014* — die seit Juni 2024 nicht
 mehr gilt. Aufgefallen ist das erst, als für eine andere Frage die
-[[file:../../literatur/literatur.org][Formelsammlung]] gesucht wurde.
+[[file:../../references/references.de.org][Formelsammlung]] gesucht wurde.
 
 Der Unterschied ist nicht kosmetisch. 2014 stand dort, die Normalverteilung solle
 „lediglich der Approximation von Binomialverteilungen dienen", normalverteilte
@@ -62,7 +62,7 @@ Unterschied zwischen Anwenden und Erklären ist.
 Das war kein Zufall, sondern die Probe darauf, ob das Repo zusammenhängt:
 
 - Die *Zufallsgröße* im ersten Abschnitt ist die Punktsumme zweier Buchstabensteine aus
-  [[file:../ereignisbaum-banana/notiz.org][Ereignisbaum BANANA]]. Die Fachanforderungen
+  [[file:../tree-diagram-banana/notes.de.org][Ereignisbaum BANANA]]. Die Fachanforderungen
   verlangen ausdrücklich einen Einstieg mit einer Zufallsgröße, die *nicht* binomial
   oder hypergeometrisch verteilt ist — und genau das ist sie.
 - Die *hypergeometrische Verteilung* rechnet dasselbe Blatt noch einmal: \(P(AA) =
@@ -86,7 +86,7 @@ Das war kein Zufall, sondern die Probe darauf, ob das Repo zusammenhängt:
   Normalverteilungsabschnitt die Näherung um den Faktor 500 verbessert.
 - Der Abschnitt *Taschenrechner* ist seit dem 03.10.2026 auf das tatsächliche Gerät
   geschrieben: Die Schülerin hat einen Casio fx-991DE X, ich inzwischen auch. Die Angaben
-  stammen aus der [[file:../../literatur/casio-fx-87de-x-991de-x-bedienungsanleitung.pdf][Bedienungsanleitung]],
+  stammen aus der Bedienungsanleitung,
   nicht aus dem Gedächtnis — die erste Fassung nannte die Menüpunkte falsch
   („Binomial P.D" statt „Binomial-Dichte") und suggerierte mit =binompdf(n,p,k)= einen
   Funktionsaufruf, den es auf dem Gerät nicht gibt.
@@ -97,7 +97,7 @@ Das war kein Zufall, sondern die Probe darauf, ob das Repo zusammenhängt:
 
 - Fachanforderungen Mathematik Sek II, S-H, 2. Auflage Juni 2024 — Umfang und Abgrenzung
 - Grinstead & Snell, /Introduction to Probability/ — Hintergrund, siehe
-  [[file:../../literatur/literatur.org][literatur]]. Löst OpenStax /Introductory
+  [[file:../../references/references.de.org][references]]. Löst OpenStax /Introductory
   Statistics/ ab: dort sind Binomial- und hypergeometrische Verteilung als „(Optional)"
   markiert und die Moivre-Laplace-Näherung steht nur als historische Randnotiz.
 

@@ -11,7 +11,7 @@ Merkblatt; die Zusammenfassung des Buchs steht in den nicht öffentlichen Notize
 
 - =flashcards-learning.de.tex= :: K0216–K0236. Seite 1 Schülerkarten (Klasse =5*=), Seite 2
   Lehrerkarten (Klasse =L=, gesetzt als „Lehrer“). Die Lehrerkarten nennen im Zusatz die
-  Seite der englischen Ausgabe in [[file:../../literatur/][references/]].
+  Seite der englischen Ausgabe in [[file:../../references/][references/]].
 
 * Warum 21 und nicht 30
 
@@ -28,7 +28,7 @@ Lernen lernen steht in keinem Lehrplan im Repo, also =5*=; die Schülerkarten si
 Fünft- und Sechstklässlerinnen geschrieben, in der Du-Form. Lehrerkarten haben keine
 Klassenstufe und tragen =L=. Weil alle übrigen Karten im Repo ohnehin Schülerkarten
 sind, braucht nur die Lehrerkarte ein eigenes Zeichen. Die Schülerkarten kommen
-mit aufs [[file:../../lernkarten/ausschneiden/notiz.org][Kartenblatt zum Ausschneiden]], die
+mit aufs [[file:../../flashcards/cut-out/notes.de.org][Kartenblatt zum Ausschneiden]], die
 Lehrerkarten nicht.
 
 * Erprobt

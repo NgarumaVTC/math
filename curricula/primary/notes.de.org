@@ -4,16 +4,19 @@
 Was in Schleswig-Holstein bis zum Ende der 4. Klasse dran ist. Gebraucht als Maßstab für
 Lücken: wer in der Orientierungsstufe hängt, hängt oft an etwas aus Klasse 3 oder 4, und
 dann hilft der Blick hierher mehr als einer ins Lehrwerk der 6. Klasse. Die Sekundarstufe
-steht in [[file:../../literatur/fachanforderungen-mathematik-sek-2024.pdf][den Fachanforderungen Sek I/II]], der Gesamtbogen in
-[[file:../uebersicht-kl1-abitur/notiz.org][Überblick Klasse 1 bis Abitur]].
+steht in den Fachanforderungen Sek I/II, der Gesamtbogen in
+[[file:../overview-grade1-abitur/notes.de.org][Überblick Klasse 1 bis Abitur]].
 
 * Die drei Dokumente
 
 | Datei                                                    | Was                                                   | Stand     |
 |----------------------------------------------------------+-------------------------------------------------------+-----------|
-| [[file:fachanforderungen-mathematik-primarstufe-2018.pdf][fachanforderungen-mathematik-primarstufe-2018.pdf]]       | Lehrplan S-H, verbindlich, 60 Seiten                   | Aug. 2018 |
-| [[file:leitfaden-mathematik-primarstufe-2019.pdf][leitfaden-mathematik-primarstufe-2019.pdf]]               | Leitfaden dazu, Lernumgebungen und Beispiele, 56 Seiten | März 2019 |
-| [[file:kmk-bildungsstandards-mathematik-primarbereich-2022.pdf][kmk-bildungsstandards-mathematik-primarbereich-2022.pdf]] | KMK-Standards Ende Klasse 4, länderübergreifend, 18 Seiten | Juni 2022 |
+| fachanforderungen-mathematik-primarstufe-2018.pdf       | Lehrplan S-H, verbindlich, 60 Seiten                   | Aug. 2018 |
+| leitfaden-mathematik-primarstufe-2019.pdf               | Leitfaden dazu, Lernumgebungen und Beispiele, 56 Seiten | März 2019 |
+| kmk-bildungsstandards-mathematik-primarbereich-2022.pdf | KMK-Standards Ende Klasse 4, länderübergreifend, 18 Seiten | Juni 2022 |
+
+Die PDFs selbst sind fremdes Material und liegen nicht in diesem Repo; sie stehen auf den
+Seiten des Bildungsministeriums Schleswig-Holstein, des IQSH und der KMK.
 
 Die Fachanforderungen gliedern in die *Eingangsphase* (Klasse 1 und 2) und dann
 Jahrgangsstufe 3 und 4. Vier

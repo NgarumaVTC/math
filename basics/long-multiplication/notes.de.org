@@ -4,7 +4,7 @@
 Ein Merkblatt auf einer Seite zum schriftlichen Multiplizieren, ohne und mit Komma. Der
 Schwerpunkt liegt auf den zwei Stellen, an denen es schiefgeht: Teilprodukte, die beim
 Zusammenzählen verrutschen, und das Komma, das man vom Plus her unter das Komma setzen
-will. Gegenstück zum [[file:../schriftlich-plus-minus/notiz.org][Merkzettel schriftlich plus
+will. Gegenstück zum [[file:../column-addition-subtraction/notes.de.org][Merkzettel schriftlich plus
 und minus]], mit denselben Kästchen und derselben goldenen Regel. Kein Name auf dem
 Blatt.
 
@@ -27,7 +27,7 @@ Blatt.
    das Gegenteil einübt.
 4. *Tipps*: längere Zahl nach vorn, Nullzeile bei einer 0 im zweiten Faktor, Einmaleins
    am Rand statt raten. Der Überschlag steht nur noch als Verweis auf sein
-   [[file:../ueberschlag/notiz.org][eigenes Blatt]], für alle, die ihn schon geübt haben.
+   [[file:../estimation/notes.de.org][eigenes Blatt]], für alle, die ihn schon geübt haben.
 
 * Übungsblatt
 

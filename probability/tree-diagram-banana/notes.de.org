@@ -25,4 +25,4 @@ Noch nicht eingesetzt.
 
 Chat „Ereignisbaum mit Scrabblesteinen", 02.10.2026. Entstanden, weil die Schülerin englische
 Scrabblesteine geschenkt bekam. Quellfassung als Design-Canvas in
-[[file:../../vorlagen/][vorlagen/]].
+[[file:../../templates/][templates/]].

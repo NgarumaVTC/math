@@ -44,7 +44,7 @@ der senkrechten Knickkante, 5-mm-Raster.
   $9004 - 4568$). Dazu die Probe.
 - *C, Zugabe* — hinter der Sollbruchstelle, auf Seite 2: drei Kommaaufgaben, selbst
   untereinander zu schreiben, mit Nullen auffüllen; $7 - 2{,}36$ braucht das
-  unsichtbare Komma aus [[file:../einheiten-umwandeln/notiz.org][Einheiten umwandeln]].
+  unsichtbare Komma aus [[file:../unit-conversion/notes.de.org][Einheiten umwandeln]].
 
 In A und B sind die Zahlen vorgegeben, damit die Stunde mit dem Verfahren beginnt und
 nicht mit dem Abschreiben. In C schreibt sie selbst untereinander — das ist der Teil, an

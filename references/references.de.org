@@ -24,12 +24,12 @@ Alles andere erzeugt Abweichungen in Notation und Bezeichnungen, die beim Üben 
 ** Mathe Spickzettel A6 Pro
 
 Gedruckte Formelkarten im Format A6. Ergänzt die
-[[file:../lernkarten/notiz.org][selbst geschriebenen Lernkarten]], ersetzt
+[[file:../flashcards/notes.de.org][selbst geschriebenen Lernkarten]], ersetzt
 sie aber nicht: der Nutzen der eigenen Karten liegt im Abschreiben selbst, das ist
 aktives Abrufen. Die gekauften sind Nachschlagewerk, die eigenen sind Lernmittel.
-Siehe [[file:../didaktik/lernmethoden/notiz.org][didaktik/lernmethoden]].
+Siehe [[file:../teaching/learning-methods/notes.de.org][teaching/learning-methods]].
 
-Passt zum [[file:../hilfsmittel/lernkasten/notiz.org][Lernkasten]], falls das Format
+Passt zum [[file:../aids/leitner-box/notes.de.org][Lernkasten]], falls das Format
 mit den handgeschriebenen Karten zusammengeht — A6 ist größer als die üblichen
 Karteikarten A7, das ist beim Kauf des Kastens zu bedenken.
 
@@ -67,7 +67,7 @@ taugt und von anderen Lehrenden als dem Autor eingesetzt wird.
 
 ** Der Goldstandard
 
-[[file:stitz-zeager-precalculus-2013.pdf][Stitz, Zeager: /Precalculus/]], 3. korrigierte
+Stitz, Zeager: /Precalculus/, 3. korrigierte
 Auflage 2013, CC BY-NC-SA 3.0, 1094 Seiten. Das einzige Buch, das zugleich AIM-zugelassen
 ist, Algebra bis Trigonometrie in einem Band abdeckt, offen lizenziert ist und mit Sätzen
 und Beweisen statt Kochrezepten arbeitet.
@@ -100,7 +100,7 @@ weitergeben will, baut auf den beiden oben auf.
 
 * Stochastik: Grinstead & Snell
 
-[[file:grinstead-snell-introduction-to-probability-2006.pdf][/Introduction to Probability/]],
+/Introduction to Probability/,
 Grinstead und Snell, Fassung vom 4. Juli 2006 nach der 2. Auflage (AMS 2003), GNU FDL,
 518 Seiten. Auf der AIM-Liste unter /Probability/ — der Kategorie, in der das deutsche
 Fach liegt. Behandelt den Lehrplanstoff als Kernmathematik: hypergeometrische Verteilung
@@ -147,18 +147,18 @@ Zwei Dinge daran sind für hier brauchbar:
 - Die **Literaturübersichten** sortieren Fachdidaktik nach Stoffgebiet — dieselbe
   Gliederung, der dieses Repo folgt. Nützlich, wenn zu einem Gebiet die Frage
   auftaucht, /warum/ ein Fehler systematisch auftritt und nicht nur, /dass/ er
-  auftritt. Ergänzt damit [[file:../didaktik/fehlerkatalog/fehlerkatalog.org][den Fehlerkatalog]],
+  auftritt. Ergänzt damit [[file:../teaching/error-catalogue/error-catalogue.de.org][den Fehlerkatalog]],
   dessen Rangfolge bislang aus einer einzelnen Quelle stammt.
 - Die **Forscheraufgaben** des Co-Sinus-Programms (Satz des Pythagoras, Pascalsches
   Dreieck, magische Quadrate, geometrische Körper). Das Pascalsche Dreieck greift
-  direkt in [[file:../stochastik/lehrerheft/notiz.org][stochastik/lehrerheft]], wo die
+  direkt in [[file:../probability/teacher-booklet/notes.de.org][probability/teacher-booklet]], wo die
   Binomialverteilung von Grund auf aufgebaut wird.
 
 Einschränkung: der Lehrstuhl richtet sich an Lehrkräfte im Klassenverband. Die
 Forscheraufgaben liegen überwiegend in der Mittel- und Unterstufe, und die
 realitätsbezogenen Materialien rechnen mit Gruppenarbeit über mehrere Stunden. Für
 Nachhilfe zu zweit ist daraus eher der didaktische Hintergrund zu holen als ein
-fertiges Blatt. Siehe [[file:../didaktik/tempo/notiz.org][didaktik/tempo]].
+fertiges Blatt. Siehe [[file:../teaching/pace/notes.de.org][teaching/pace]].
 
 Ich habe nur die Übersichtsseite gesehen, nicht die einzelnen Materialien geöffnet.
 Umfang, Lizenz und Eignung sind damit nicht geprüft.
@@ -167,10 +167,10 @@ Umfang, Lizenz und Eignung sind damit nicht geprüft.
 
 Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel: /Make It Stick. The Science of
 Successful Learning/, Belknap Press of Harvard University Press 2014,
-ISBN 978-0-674-72901-8, 328 S. Liegt als
-[[file:brown-roediger-mcdaniel-make-it-stick-2014.pdf][PDF]] hier.
+ISBN 978-0-674-72901-8, 328 S. Das PDF liegt
+nicht in diesem Repo.
 
-Die empirische Grundlage dessen, was in [[file:../didaktik/lernmethoden/notiz.org][didaktik/lernmethoden]]
+Die empirische Grundlage dessen, was in [[file:../teaching/learning-methods/notes.de.org][teaching/learning-methods]]
 steht: Abrufen statt Wiederlesen, verteilt wiederholen, gemischt üben. Kapitel 8 fasst
 alles als Tipps zusammen, getrennt nach Lernenden, Lehrenden und Ausbildern.
 
@@ -182,14 +182,14 @@ Einstellungsvoraussetzung (nicht öffentlich).
 
 * Gerätehandbuch Taschenrechner
 
-[[file:casio-fx-87de-x-991de-x-bedienungsanleitung.pdf][Casio fx-87DE X / fx-991DE X — Bedienungsanleitung]],
+Casio fx-87DE X / fx-991DE X — Bedienungsanleitung,
 58 Seiten, deutsch (CASIO, RJA532713-001V01). Deckt beide Modelle in einem Heft ab;
 Funktionen, die nur das fx-991DE X hat, sind dort einzeln gekennzeichnet.
 
 Das Heft gilt für den Gerätetyp, der in Schleswig-Holstein Standard ist — siehe
-[[file:../hilfsmittel/taschenrechner/notiz.org][hilfsmittel/taschenrechner]]. Gebraucht
+[[file:../aids/calculator/notes.de.org][aids/calculator]]. Gebraucht
 wird es für den Abschnitt /Taschenrechner/ im
-[[file:../stochastik/lehrerheft/notiz.org][Lehrerheft Stochastik]]: dort stehen die
+[[file:../probability/teacher-booklet/notes.de.org][Lehrerheft Stochastik]]: dort stehen die
 Funktionen bisher unter ihren Rechenbezeichnungen, nicht unter den Menünamen des Geräts.
 
 Was die Anleitung dazu festlegt (S. 38–40, „Berechnungen von Verteilungen"):
@@ -219,24 +219,24 @@ beide Modelle ab, es gilt also unverändert — der Verteilungsmodus ist bei bei
 derselbe. Zusätzlich hat nur das fx-991DE X die Funktionen P, Q, R für die
 Standardnormalverteilung im Statistikmodus; für den Stoff der Fachanforderungen werden
 sie nicht gebraucht, weil =Kumul. Normal-V= im Verteilungsmodus dasselbe leistet.
-Siehe [[file:../hilfsmittel/taschenrechner/notiz.org][hilfsmittel/taschenrechner]].
+Siehe [[file:../aids/calculator/notes.de.org][aids/calculator]].
 
 * Amtliche Grundlagen
 
 ** Fachanforderungen Mathematik Sekundarstufe (2024)
 
-[[file:fachanforderungen-mathematik-sek-2024.pdf][Im Repo]]. Ministerium für Allgemeine
+Ministerium für Allgemeine
 und Berufliche Bildung, Wissenschaft, Forschung und Kultur des Landes Schleswig-Holstein,
 Kiel, Juni 2024, 2. überarbeitete Auflage, 88 Seiten. Gelten „ab dem Schuljahr 2024/25
 aufwachsend", also für ihren Jahrgang.
 
 Die Fassung von 2014 ist gelöscht. Was sich geändert hat und was das für das Lehrerheft
-bedeutete, steht dort: [[file:../stochastik/lehrerheft/notiz.org][stochastik/lehrerheft]].
+bedeutete, steht dort: [[file:../probability/teacher-booklet/notes.de.org][probability/teacher-booklet]].
 Die Git-Historie behält die alte Datei.
 
 ** Mathematisch-naturwissenschaftliche Formelsammlung (IQB, 2024)
 
-[[file:iqb-formelsammlung-mathematik-naturwissenschaften-2024.pdf][Im Repo]]. Institut zur
+Institut zur
 Qualitätsentwicklung im Bildungswesen, Stand 14.02.2024, 71 Seiten, für den gemeinsamen
 Abituraufgabenpool der Länder. In der schriftlichen Abiturprüfung auf erhöhtem Niveau ist
 laut Fachanforderungen „ausschließlich" dieses Dokument zugelassen; im Unterricht
@@ -282,7 +282,7 @@ umgekehrtem Baumdiagramm und Satz von Bayes, schließlich stochastische Unabhän
 im Q1, die Normalverteilung auf erhöhtem Niveau ebenfalls im Q1 („Stochastik 2"), auf
 grundlegendem Niveau später.
 
-Für [[file:../stochastik/lehrerheft/notiz.org][stochastik/lehrerheft]] heißt das: der Teil
+Für [[file:../probability/teacher-booklet/notes.de.org][probability/teacher-booklet]] heißt das: der Teil
 zur Vierfeldertafel und zum inversen Baumdiagramm trifft genau den laufenden Stoff, der
 Aufbau der Binomialverteilung liegt ein Jahr vor der Zeit. Als eigene Lücke zu schließen
 bleibt er richtig, als Stundenstoff ist er es noch nicht.
@@ -310,13 +310,13 @@ Das ist der Ansatz aus Curriculum (nicht öffentlich) in der Fassung der
 Fachschaft: Bruch- und Prozentrechnung hängen an der Wahrscheinlichkeitsrechnung, Terme
 und binomische Formeln stehen ganz oben ohne Zuordnung zu einem einzelnen Thema. Die
 Reihenfolge, die
-[[file:../didaktik/fehlerkatalog/fehlerkatalog.org][der Fehlerkatalog]] aus den
+[[file:../teaching/error-catalogue/error-catalogue.de.org][der Fehlerkatalog]] aus den
 Fehlerhäufigkeiten gewonnen hat, stimmt damit überein.
 
 *** Taschenrechner und Formelsammlung
 
 Beides steht fest, und beides bestätigt, was in
-[[file:../hilfsmittel/taschenrechner/notiz.org][hilfsmittel/taschenrechner]] steht:
+[[file:../aids/calculator/notes.de.org][aids/calculator]] steht:
 
 - Der Rechner wird im Lauf der 7. Klasse angeschafft, die Fachschaft empfiehlt den *Casio
   Classwiz fx-991DE X* — genau ihr Gerät. Durchweg ist von WTR die Rede; von CAS oder
@@ -333,7 +333,7 @@ Beides steht fest, und beides bestätigt, was in
 
 Damit ist die Frage „Welche Formelsammlung" aus todo.org (nicht öffentlich) ganz
 beantwortet, und nicht erst für das Abitur: die
-[[file:iqb-formelsammlung-mathematik-naturwissenschaften-2024.pdf][IQB-Formelsammlung]] gilt
+IQB-Formelsammlung gilt
 an dieser Schule schon ab ihrem Jahrgang. Üben lohnt also jetzt. Dazu gehört die
 Dokumentationspflicht — zum Taschenrechnereinsatz gehören „zwingend die in den
 Taschenrechner einzugebenden Parameter und Werte". Ein richtiges Ergebnis ohne notierte
@@ -359,7 +359,7 @@ Schweizer Qualifikationsphase Grundkurs NRW/ (Klett 2015). Ausgegeben werden die
 Konsequenz für den Kauf: Bigalke/Köhler Band 2 lohnt, weil die Schülerin daraus Aufgaben bekommt
 und ich dieselben Seiten sehen muss. Als Buch, aus dem /ich/ Stochastik nachlerne, taugt
 nach dem Urteil der Fachschaft eher ein Arbeitsbuch — oder weiter
-[[file:grinstead-snell-introduction-to-probability-2006.pdf][Grinstead & Snell]].
+Grinstead & Snell.
 
 *** Sekundarstufe I
 
@@ -388,7 +388,7 @@ Summen" *vor* dem Satz des Pythagoras zu behandeln — aus gutem Grund, denn
 \((a+b)^2\) steckt in dessen Beweis.
 
 Damit liegt der häufigste Fehler des
-[[file:../didaktik/fehlerkatalog/fehlerkatalog.org][Fehlerkatalogs]] nicht irgendwo in der
+[[file:../teaching/error-catalogue/error-catalogue.de.org][Fehlerkatalogs]] nicht irgendwo in der
 Mittelstufe, sondern als eigenes Kapitel im 9. Jahrgang dieser Schule.
 
 *** Was ich nicht gelesen habe
@@ -408,9 +408,8 @@ internes Arbeitspapier; hier nur zum Eigengebrauch, nicht weitergeben.
 
 ** Originalabituraufgaben
 
-Drei Quellen, drei verschiedene Zugänglichkeiten. Was davon im Repo liegt und wie es
-geholt wird, steht in [[file:../abituraufgaben/notiz.org][abituraufgaben/notiz.org]];
-hier nur, wo es herkommt.
+Drei Quellen, drei verschiedene Zugänglichkeiten. Die Aufgaben selbst liegen nicht in
+diesem Repo; hier steht nur, wo sie herkommen.
 
 *** Gemeinsamer Abituraufgabenpool der Länder (IQB)
 
