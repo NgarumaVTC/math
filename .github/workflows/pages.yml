@@ -1,0 +1,40 @@
+# Publishes the released PDFs (www/release.list) and a generated index.html to GitHub Pages.
+#
+# Nothing is built here: the PDFs are committed, built locally with make. The check for
+# private content (scripts/check_private.py) needs a blocklist that is not public, so it
+# runs locally as pre-commit and pre-push hook, not here.
+name: Pages
+
+on:
+  push:
+    branches: [main]
+    paths: ["www/release.list", "scripts/publish.sh", "**/*.pdf", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils qpdf
+      - name: Stage site
+        run: scripts/publish.sh site build/www
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/www
+      - id: deployment
+        uses: actions/deploy-pages@v4

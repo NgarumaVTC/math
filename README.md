@@ -54,6 +54,14 @@ make check-private   # nothing private in the working tree
 
 The built PDFs are committed, so every sheet can be printed without building first.
 
+## Website
+
+The PDFs listed in `www/release.list` are published with GitHub Pages by
+`.github/workflows/pages.yml`, planned under **math.ngarumavtc.org**. The workflow builds
+nothing; it copies the committed PDFs and generates the index page
+(`scripts/publish.sh site build/www`). Locally, `scripts/publish.sh check` runs the same
+selection through the full privacy check.
+
 ## Privacy
 
 This repository grew out of private tutoring notes. Names of pupils, their school and
