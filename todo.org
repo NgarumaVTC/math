@@ -18,6 +18,13 @@ liefert für Swahili keine Beschriftungen und keine Silbentrennung.
 ** TODO =make check-translations=
 Meldet jede =….en.tex=, deren =translation-of=-Commit älter ist als der letzte Commit der
 deutschen Vorlage.
+** TODO Eltern-Merkblatt als Bearbeitung, nicht als Übersetzung
+=teaching/parents-learning/=: Englisch für „Eltern“ durchgehend „parents and guardians“
+(Swahili „wazazi na walezi“), weil viele Lernende in Ngaruma Waisen sind und bei
+Verwandten oder Betreuern leben. Für VTC-Auszubildende im Text auch „anyone who supports a
+learner at home“ (Sponsor, Mentor). Die deutsche Fassung bleibt bei „Eltern“. Im
+=translation-of=-Kopf und in =notes.de.org= vermerken, dass die Fassung bewusst abweicht.
+(Entschieden 29.11.2026.)
 ** TODO Erstes Blatt übersetzen
 Vorschlag: =basics/fractions/fractions.de.tex=, weil Brüche in VETA Level I die Wochen 4–7
 füllen.
