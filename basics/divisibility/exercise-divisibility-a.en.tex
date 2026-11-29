@@ -1,0 +1,81 @@
+% translation-of: exercise-divisibility-a.de.tex @ d6aa60e
+% Worksheet a on divisibility: the divisibility tests, digit sum, as an extra filling in
+% digits. Exercises on the left, answers behind the fold, 5 mm grid. No name.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+
+\newcommand{\paar}[4]{%
+  \makebox[52mm][l]{\textbf{\color{akzent}#1}\enspace $#2$}%
+  \makebox[52mm][l]{\textbf{\color{akzent}#3}\enspace $#4$}\par\vspace{3mm}}
+
+% Kästchen für das Vergleichszeichen.
+\newcommand{\luecke}{\tikz[baseline=0pt]\draw[line width=0.5pt] (0,-0.8mm) rectangle (3.8mm,3mm);}
+
+\begin{document}
+\blattkopf{Divisibility}{Exercise a --- the tests}
+\zeitplan{tests/15 min, digit sum/10 min, filling in digits/extra}
+
+\merkkasten{%
+  \textbf{2, 5, 10:} last digit. \quad \textbf{4:} last two digits.\\[1mm]
+  \textbf{3, 9:} digit sum, that is add up all the digits.}
+
+\aufgabe{A}{\textbf{Which numbers divide it without a remainder?} Tick, without long
+  division.\par\vspace{3mm}
+  \renewcommand{\arraystretch}{1.45}
+  \begin{tabular}{|c|*{6}{p{8mm}|}}
+  \hline
+  & \centering 2 & \centering 3 & \centering 4 & \centering 5 & \centering 9 & \centering\arraybackslash 10 \\ \hline
+  126 & & & & & & \\ \hline
+  135 & & & & & & \\ \hline
+  240 & & & & & & \\ \hline
+  316 & & & & & & \\ \hline
+  945 & & & & & & \\ \hline
+  1008 & & & & & & \\ \hline
+  \end{tabular}\par\vspace{3mm}}{0}{\raggedright
+  \textbf{A)}\\
+  126: 2, 3, 9\\
+  135: 3, 5, 9\\
+  240: 2, 3, 4, 5, 10\\
+  316: 2, 4\\
+  945: 3, 5, 9\\
+  1008: 2, 3, 4, 9}
+
+\vspace{2mm}
+\aufgabe{B}{\textbf{Digit sum.} Work it out. Does the number divide by 3? By 9?
+  \par\vspace{3mm}
+  \paar{a)}{738}{b)}{514}
+  \vspace{10mm}
+  \paar{c)}{2046}{d)}{9171}
+  \vspace{10mm}}{0}{\raggedright
+  \textbf{B)}\\
+  a) 18: by 3 and 9\\
+  b) 10: by neither\\
+  c) 12: only by 3\\
+  d) 18: by 3 and 9\\[1mm]
+  {\color{grauton}What divides by 9 also divides by 3.}}
+
+\sollbruchstelle
+\vspace{2mm}
+
+\aufgabe{C}{\textbf{Fill in the digit.} Which digits fit in the gap? Find all of them.
+  \par\vspace{3mm}
+  a) \enspace $4\,\rule{3mm}{0.4pt}\,2$ should divide by 3.\par\vspace{9mm}
+  b) \enspace $5\,\rule{3mm}{0.4pt}\,7$ should divide by 9.\par\vspace{9mm}
+  c) \enspace $13\,\rule{3mm}{0.4pt}$ should divide by 4.\par\vspace{9mm}}{0}{\raggedright
+  \textbf{C)}\\
+  a) 0, 3, 6, 9\\
+  b) 6, so 567\\
+  c) 2 or 6: 132, 136}
+
+\end{document}

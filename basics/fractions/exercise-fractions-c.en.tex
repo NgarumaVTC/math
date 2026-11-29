@@ -1,0 +1,74 @@
+% translation-of: exercise-fractions-c.de.tex @ d6aa60e
+% Worksheet c on fractions: multiplying and dividing, as an extra finding mistakes (F2, F5).
+% Exercises on the left, answers behind the fold, 5 mm grid. No name.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+
+\newcommand{\paar}[4]{%
+  \makebox[52mm][l]{\textbf{\color{akzent}#1}\enspace $#2$}%
+  \makebox[52mm][l]{\textbf{\color{akzent}#3}\enspace $#4$}\par\vspace{3mm}}
+
+% Kästchen für das Vergleichszeichen.
+\newcommand{\luecke}{\tikz[baseline=0pt]\draw[line width=0.5pt] (0,-0.8mm) rectangle (3.8mm,3mm);}
+
+\begin{document}
+\blattkopf{Fractions}{Exercise c --- multiplying and dividing}
+\zeitplan{multiplying/10 min, dividing/15 min, finding mistakes/extra}
+
+\merkkasten{%
+  \textbf{Multiply:} numerator times numerator, denominator times denominator. No common
+  denominator.\\[1mm]
+  \textbf{Divide:} times the reciprocal. Simplify the answer.}
+
+\aufgabe{A}{\textbf{Multiply.}\par\vspace{3mm}
+  \paar{a)}{3 \times \dfrac{1}{5} =}{b)}{\dfrac{2}{3} \times \dfrac{3}{4} =}
+  \vspace{13mm}
+  \paar{c)}{\dfrac{5}{6} \times \dfrac{3}{10} =}{d)}{4 \times \dfrac{3}{8} =}
+  \vspace{13mm}}{0}{\raggedright
+  \textbf{A)}\\
+  a) $\dfrac{3}{5}$\\[1mm]
+  b) $\dfrac{6}{12} = \dfrac{1}{2}$\\[1mm]
+  c) $\dfrac{15}{60} = \dfrac{1}{4}$\\[1mm]
+  d) $\dfrac{12}{8} = 1\dfrac{1}{2}$}
+
+\vspace{2mm}
+\aufgabe{B}{\textbf{Divide.}\par\vspace{3mm}
+  \paar{a)}{\dfrac{3}{4} \div \dfrac{2}{5} =}{b)}{\dfrac{2}{3} \div 4 =}
+  \vspace{15mm}
+  \paar{c)}{\dfrac{5}{8} \div \dfrac{5}{4} =}{d)}{6 \div \dfrac{3}{4} =}
+  \vspace{15mm}}{0}{\raggedright
+  \textbf{B)}\\
+  a) $\dfrac{3}{4} \times \dfrac{5}{2} = \dfrac{15}{8} = 1\dfrac{7}{8}$\\[1mm]
+  b) $\dfrac{2}{3} \times \dfrac{1}{4} = \dfrac{2}{12} = \dfrac{1}{6}$\\[1mm]
+  c) $\dfrac{5}{8} \times \dfrac{4}{5} = \dfrac{20}{40} = \dfrac{1}{2}$\\[1mm]
+  d) $6 \times \dfrac{4}{3} = \dfrac{24}{3} = 8$}
+
+\sollbruchstelle
+\vspace{2mm}
+
+\aufgabe{C}{\textbf{Find the mistake.} Every calculation is wrong. Cross it out and work
+  it out correctly.\par\vspace{2mm}
+  a) \enspace $3 \times \dfrac{1}{5} = \dfrac{3}{15}$\par\vspace{6mm}
+  b) \enspace $\dfrac{2 + 5}{2} = 5$\par\vspace{6mm}
+  c) \enspace $\dfrac{1}{2} + \dfrac{1}{3} = \dfrac{2}{5}$\par\vspace{6mm}
+  d) \enspace $\dfrac{2}{3} \div \dfrac{4}{5} = \dfrac{2}{3} \times \dfrac{4}{5}$
+  \par\vspace{6mm}}{0}{\raggedright
+  \textbf{C)}\\
+  a) $\dfrac{3}{5}$ \ {\color{grauton}The 3 goes into the numerator only.}\\[1mm]
+  b) $\dfrac{7}{2}$ \ {\color{grauton}Never simplify out of a sum.}\\[1mm]
+  c) $\dfrac{5}{6}$ \ {\color{grauton}Never add the denominators.}\\[1mm]
+  d) $\dfrac{2}{3} \times \dfrac{5}{4} = \dfrac{10}{12} = \dfrac{5}{6}$\\
+  {\color{grauton}The second fraction is turned over.}}
+
+\end{document}
