@@ -56,6 +56,16 @@
           text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
   \end{tikzpicture}\par}
 
+% Der fette Kasten: für das eine, was gar nicht geht. Dicker Rand, getönter Grund,
+% Titel groß. Sparsam verwenden, sonst verliert er seine Wirkung.
+\newcommand{\verbot}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,fill=warnung!10,line width=2pt,rounded corners=1.5mm,inner sep=3.5mm,
+          text width=\linewidth-9mm,align=left]
+      {{\color{warnung}\Large\bfseries #1}\par\vspace{2mm}#2};
+  \end{tikzpicture}\par}
+
+
 % ------------------------------------------------------------------------------------
 % Bausteine für die Rechnungen im Kästchenpapier, wie in schriftlich-plus-minus und
 % schriftlich-mal. Eine Einheit ist ein Kästchen (7 mm), gezählt wird mit Spalte und
@@ -333,6 +343,18 @@ auch: Ü $4200 : 6 = 700$, nicht $70$.}
 \vspace{1mm}
 {\small\color{grauton} Wie viele Nullen? So viele, bis der Rest 0 ist. Hört es nie auf,
 etwa bei $1 : 3 = 0{,}333\ldots$, nach zwei oder drei Stellen runden.}
+
+% ====================================================================================
+\Needspace{55mm}
+\block{Durch 0 teilen}{der eine Fall, in dem keine Reihe hilft}
+
+\verbot{$5 : 0$ \enspace Nicht definiert. Praktisch: Verboten!}{%
+Teilen fragt: \emph{Welche Zahl mal 0 gibt 5?} Keine --- jede Zahl mal 0 ist 0. Die
+Reihe der 0 zeigt es: $0, 0, 0, \ldots, 0$, auch die zehnte Zeile ist 0, und keine
+kommt je an die 5 heran. Bei $0 : 0$ ist es umgekehrt: Da passt \emph{jede} Zahl, es
+gibt nicht die eine Antwort. Darum hat Teilen durch 0 \textbf{kein Ergebnis} --- weder 0
+noch 1 noch „unendlich“.\par\vspace{1.5mm}
+Umgekehrt ist alles in Ordnung: \enspace $0 : 5 = 0$, denn $0 \cdot 5 = 0$.}
 
 % ====================================================================================
 \Needspace{100mm}

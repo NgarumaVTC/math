@@ -50,6 +50,16 @@
           text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
   \end{tikzpicture}\par}
 
+% The bold box: for the one thing that never works. Thick border, tinted ground, large
+% title. Use sparingly, or it loses its force.
+\newcommand{\verbot}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,fill=warnung!10,line width=2pt,rounded corners=1.5mm,inner sep=3.5mm,
+          text width=\linewidth-9mm,align=left]
+      {{\color{warnung}\Large\bfseries #1}\par\vspace{2mm}#2};
+  \end{tikzpicture}\par}
+
+
 % ------------------------------------------------------------------------------------
 % Building blocks in squared paper, as in the other written-method sheets. One square is
 % 7 mm, column and row counted from bottom left.
@@ -325,6 +335,18 @@ $4200 \div 6 = 700$, not $70$.}
 \vspace{1mm}
 {\small\color{grauton} How many zeros? As many as you need until the remainder is 0. If it
 never stops, like $1 \div 3 = 0.333\ldots$, round off after two or three places.}
+
+% ====================================================================================
+\Needspace{55mm}
+\block{Dividing by 0}{the one case no table can help with}
+
+\verbot{$5 \div 0$ \enspace Undefined. In practice: forbidden!}{%
+Dividing asks: \emph{Which number times 0 gives 5?} None --- every number times 0 is
+0\sw{sifuri}. The table of 0 shows it: $0, 0, 0, \ldots, 0$, the tenth row is 0 as
+well, and none of them ever reaches 5. With $0 \div 0$ it is the other way round:
+\emph{every} number fits, so there is no single answer. That is why dividing by 0
+\textbf{has no answer} --- not 0, not 1, not ``infinity''.\par\vspace{1.5mm}
+The other way round is fine: \enspace $0 \div 5 = 0$, because $0 \times 5 = 0$.}
 
 % ====================================================================================
 \Needspace{100mm}
