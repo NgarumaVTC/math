@@ -1,4 +1,4 @@
-# Publishes the released PDFs (www/release.list) and a generated index.html to GitHub Pages.
+# Publishes the released PDFs and HTML pages (www/release.list) and a generated index.html to GitHub Pages.
 #
 # Nothing is built here: the PDFs are committed, built locally with make. The check for
 # private content (scripts/check_private.py) needs a blocklist that is not public, so it
@@ -8,7 +8,7 @@ name: Pages
 on:
   push:
     branches: [main]
-    paths: ["www/release.list", "scripts/publish.sh", "**/*.pdf", ".github/workflows/pages.yml"]
+    paths: ["www/release.list", "scripts/publish.sh", "**/*.pdf", "**/*.html", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:

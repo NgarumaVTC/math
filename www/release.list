@@ -11,9 +11,12 @@
 # English file: optional. Then the English PDF next to the source (….en.pdf) is published
 # under this name, and the English index links to it instead of the German one.
 #
-# Quelle: gebautes PDF in diesem Repo mit gleichnamiger .tex daneben; scripts/publish.sh
-# lehnt alles andere ab.
-# Zielname: Kleinbuchstaben, Ziffern, Bindestriche, Umlaute umschrieben, endet auf .pdf.
+# Quelle: gebautes PDF in diesem Repo mit gleichnamiger .tex daneben, oder eine
+# eigenständige, committete HTML-Seite (….de.html, englisch ….en.html). HTML darf nichts
+# von fremden Servern laden und muss eine Content-Security-Policy mit default-src 'none'
+# tragen. scripts/publish.sh lehnt alles andere ab.
+# Zielname: Kleinbuchstaben, Ziffern, Bindestriche, Umlaute umschrieben, endet wie die
+# Quelle auf .pdf oder .html.
 # Er ist der öffentliche Link und bleibt deshalb stabil, auch wenn die Quelle umzieht.
 
 [Buch|Book] Alle Merkblätter der Grundlagen in einem Band, nach Lehrplan geordnet.	All fact sheets of the basics in one volume, in curriculum order.

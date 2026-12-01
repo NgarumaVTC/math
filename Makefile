@@ -120,7 +120,7 @@ WWW_PUBLISH ?= www-publish
 
 check-public:
 	@$(WWW) validate
-	@$(MAKE) $(WWW_PDFS)
+	@$(MAKE) $(filter %.pdf,$(WWW_PDFS))
 	@$(WWW) check
 
 www-stage: check-public
