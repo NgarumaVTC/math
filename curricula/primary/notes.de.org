@@ -1,5 +1,8 @@
 #+title: Curricula der Grundschule
 #+author: Axel Ramge
+#+LATEX_COMPILER: lualatex
+#+LATEX_HEADER: \usepackage{unicode-math}
+#+LATEX_HEADER: \setmathfont{Latin Modern Math}
 
 Was in Schleswig-Holstein bis zum Ende der 4. Klasse dran ist. Gebraucht als Maßstab für
 Lücken: wer in der Orientierungsstufe hängt, hängt oft an etwas aus Klasse 3 oder 4, und
