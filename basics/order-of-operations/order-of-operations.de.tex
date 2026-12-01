@@ -1,6 +1,6 @@
 % Merkblatt: In welcher Reihenfolge wird gerechnet?
-% Obere Hälfte ohne Potenzen (Klammer, Punkt, Strich, gleichrangig von links nach
-% rechts) — Stoff der Grundschule, Klasse 4. Untere Hälfte mit Potenzen und der
+% Seite 1 ohne Potenzen (Klammer, Punkt, Strich, gleichrangig von links nach rechts,
+% die Rechengesetze) — Stoff der Grundschule, Klasse 4. Seite 2 mit Potenzen und der
 % Ausnahme Potenzturm, ab Klasse 10: Das schulinterne Fachcurriculum bringt Potenzen
 % in Klasse 10; die Fachanforderungen S-H führen sie im Block 7/8/9.
 %
@@ -63,7 +63,6 @@ bekommen.}\par
 
 % ====================================================================================
 % Obere Hälfte: ohne Potenzen.
-\begin{minipage}[t][136mm][t]{\linewidth}
 \block{Klammer vor Punkt vor Strich}{kurz: KlaPuStri}
 
 \begin{center}
@@ -99,6 +98,41 @@ bekommen.}\par
   {\small\color{grauton} nicht $20 - 10 = 10$.}
 \end{tabular}
 
+\block{Rechengesetze}{keine Abmachung --- das gilt immer}
+
+Bei \textbf{Plus} und \textbf{Mal} darf man Zahlen vertauschen und Klammern versetzen,
+das Ergebnis bleibt dasselbe. Man nimmt die Reihenfolge, die sich leichter rechnet. Für
+alle Zahlen $a$, $b$, $c$:\par\vspace{2mm}
+
+\begin{tabular}{@{}p{30mm}p{62mm}p{70mm}@{}}
+  {\footnotesize\color{grauton}Gesetz} & {\footnotesize\color{grauton}Regel} &
+  {\footnotesize\color{grauton}Rechenvorteil}\\[1mm]
+  \textbf{Vertauschen}\newline{\footnotesize\color{grauton}Kommutativgesetz} &
+  $a + b = b + a$\newline $a \cdot b = b \cdot a$ &
+  $4 \cdot 17 \cdot 25 = 4 \cdot 25 \cdot 17$\newline $= 100 \cdot 17 = 1700$\\[2.5mm]
+  \textbf{Verbinden}\newline{\footnotesize\color{grauton}Assoziativgesetz} &
+  $(a + b) + c = a + (b + c)$\newline $(a \cdot b) \cdot c = a \cdot (b \cdot c)$ &
+  $(37 + 18) + 2 = 37 + (18 + 2) = 57$\newline
+  {\small\color{grauton}darum ohne Klammern: $37 + 18 + 2$}\\[2.5mm]
+  \textbf{Verteilen}\newline{\footnotesize\color{grauton}Distributivgesetz} &
+  $a \cdot (b + c) = a \cdot b + a \cdot c$\newline $(b + c) : a = b : a + c : a$\newline
+  {\small\color{grauton}ebenso mit Minus} &
+  $7 \cdot 98 = 7 \cdot 100 - 7 \cdot 2 = 686$\newline
+  $84 : 4 = 80 : 4 + 4 : 4 = 21$\newline
+  {\small\color{grauton}rückwärts, Ausklammern:}\newline $17 \cdot 3 + 17 \cdot 7 = 17 \cdot 10 = 170$
+\end{tabular}
+
+\vspace{2mm}
+\achtung{Nicht bei Minus und Geteilt.}{Dort darf man weder vertauschen noch Klammern
+versetzen: \ $(20 - 8) - 2 = 10$, aber $20 - (8 - 2) = 14$; \ $(48 : 4) : 2 = 6$, aber
+$48 : (4 : 2) = 24$. Darum dort: \textbf{von links nach rechts}. Und verteilen nur, wenn
+die Summe \emph{vor} dem Geteilt steht: \ $12 : (2 + 4) = 2$, nicht
+$12 : 2 + 12 : 4 = 9$.}
+
+\vspace{1.5mm}
+Was man doch darf: eine Zahl \textbf{samt dem Zeichen davor} verschieben. \
+$20 - 8 + 2 = 20 + 2 - 8 = 14$, \ $12 : 4 \cdot 3 = 12 \cdot 3 : 4 = 9$.
+
 \block{Aufschreiben}{damit man den Fehler findet}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
@@ -114,7 +148,7 @@ bekommen.}\par
   \zeile{= \dran{30 - 18}}
   \zeile{= 12}
 \end{tabular}
-\end{minipage}
+\newpage
 
 % ====================================================================================
 % Trennlinie: ab hier Potenzen.

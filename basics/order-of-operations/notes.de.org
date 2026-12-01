@@ -1,10 +1,10 @@
 #+title: Reihenfolge beim Rechnen
 #+author: Axel Ramge
 
-Ein Merkblatt auf einer Seite zur Reihenfolge der Rechenarten, dazu zwei Übungsblätter
-und ein Faltblatt mit Lernkarten. Die obere Hälfte des Merkblatts kommt ohne Potenzen aus
-(Klammer vor Punkt vor Strich, gleichrangig von links nach rechts) und ist Stoff der
-Grundschule. Die untere Hälfte bringt die Potenzen und die Ausnahme Potenzturm und trägt
+Ein Merkblatt auf zwei Seiten zur Reihenfolge der Rechenarten und zu den Rechengesetzen,
+dazu zwei Übungsblätter und ein Faltblatt mit Lernkarten. Seite 1 des Merkblatts kommt
+ohne Potenzen aus (Klammer vor Punkt vor Strich, gleichrangig von links nach rechts,
+Vertauschen, Verbinden, Verteilen) und ist Stoff der Grundschule. Seite 2 bringt die Potenzen und die Ausnahme Potenzturm und trägt
 den Vermerk „ab Klasse 10“. Kein Name auf den Blättern.
 
 * Ab Klasse 10 — woher
@@ -20,24 +20,34 @@ der Grundschule]]). Wer in Klasse 6 damit hängt, hat eine Grundschullücke.
 
 * Merkblatt
 
-=order-of-operations.de.tex=, eine Seite, durch eine gestrichelte Linie geteilt.
+=order-of-operations.de.tex=, zwei Seiten: vorn ohne, hinten mit Potenzen.
 
-Obere Hälfte:
+Seite 1:
 1. *Klammer vor Punkt vor Strich* als Stufen mit Nummer und Farbe; Klammer in Klammer
    ($2 \cdot (10 - (3 + 4)) = 6$) und $3 + 4 \cdot 5 = 23$, nicht 35.
 2. *Gleichrangig: von links nach rechts*, je ein Beispiel für Punkt ($12 : 4 \cdot 3 =
    9$) und Strich ($20 - 8 + 2 = 14$), mit dem falschen Ergebnis daneben.
-3. *Aufschreiben*: je Zeile ein Schritt, was dran ist unterstreichen, den Rest
+3. *Rechengesetze* — „keine Abmachung, das gilt immer“, im Gegensatz zur Reihenfolge
+   oben. Tabelle Gesetz | Regel | Rechenvorteil: Vertauschen (Kommutativgesetz,
+   $4 \cdot 17 \cdot 25$), Verbinden (Assoziativgesetz, $(37 + 18) + 2$), Verteilen
+   (Distributivgesetz, $7 \cdot 98$, $84 : 4$, rückwärts Ausklammern). Warnkasten: nicht
+   bei Minus und Geteilt — das ist der Grund für „von links nach rechts“ in Block 2 —,
+   und verteilen nur, wenn die Summe vor dem Geteilt steht ($12 : (2 + 4) \neq
+   12 : 2 + 12 : 4$). Dazu, was man doch darf: eine Zahl samt Zeichen davor verschieben.
+   Steht hier und nicht in den Kapiteln zum schriftlichen Rechnen, weil es die andere
+   Hälfte von Block 2 ist und Merkblätter Wissen an einer Stelle bündeln. (Ergänzt
+   1.12.2026; dafür wurde aus der einen Seite eine zweite.)
+4. *Aufschreiben*: je Zeile ein Schritt, was dran ist unterstreichen, den Rest
    unverändert abschreiben, $=$ an den Zeilenanfang; Beispiel $30 - (4 + 2) \cdot 3$.
 
-Untere Hälfte, „ab Klasse 10: mit Potenzen“:
-4. *Klammer vor Potenz vor Punkt vor Strich*, dieselben Stufen mit der Potenz an zweiter
+Seite 2, „ab Klasse 10: mit Potenzen“:
+5. *Klammer vor Potenz vor Punkt vor Strich*, dieselben Stufen mit der Potenz an zweiter
    Stelle.
-5. Was eine Potenz ist (Basis, Exponent) und $2 + 3^2 \cdot 4 = 38$.
-6. Der Exponent gilt nur für das, was direkt darunter steht: $2 \cdot 3^2 = 18$ gegen
+6. Was eine Potenz ist (Basis, Exponent) und $2 + 3^2 \cdot 4 = 38$.
+7. Der Exponent gilt nur für das, was direkt darunter steht: $2 \cdot 3^2 = 18$ gegen
    $(2 \cdot 3)^2 = 36$, und $-3^2 = -9$ gegen $(-3)^2 = 9$ (F1 im
    [[file:../../teaching/error-catalogue/error-catalogue.de.org][Fehlerkatalog]]).
-7. *Ausnahme Potenzturm* als Warnkasten: von oben nach unten, $2^{3^2} = 512$.
+8. *Ausnahme Potenzturm* als Warnkasten: von oben nach unten, $2^{3^2} = 512$.
 
 Die versteckten Klammern (Bruchstrich, Wurzel) fehlen absichtlich; sie gehören zur
 Bruchrechnung.
@@ -97,6 +107,11 @@ Reihenfolge und die Ausnahme Potenz, obere Hälfte ohne Potenzen, untere mit dem
 der Klassenstufe nach den Lehrplänen; dazu Übungsaufgaben und Lernkarten. Die
 Klassenstufe aus den Fachanforderungen Sek I 2014, Übersicht der Inhalte nach
 Jahrgangsstufen.
+
+Am 1.12.2026 um die Rechengesetze ergänzt, auf Axels Wunsch: Das Assoziativgesetz stand
+nirgends im Buch, und es gehört an die Seite von „gleichrangig von links nach rechts“
+statt verteilt in die Kapitel zum schriftlichen Rechnen. Kommutativ- und
+Distributivgesetz gleich mit. Die Potenzen rückten dafür auf eine eigene Seite.
 
 K0010 und K0011 stammen aus dem Ordner =grundlagen/rechenregeln=, den Axel am 22.11.2026
 aufgelöst hat. Übernommen wurde nur, was für Klasse 5 gebraucht wird und hier noch fehlte.
