@@ -78,10 +78,20 @@ vom Skript geschrieben. Das Layout steht in =lib/lernkarten.tex=.
 | K0191–K0203 | Einfache Prozente                 |
 | K0204–K0215 | Verhältnisse und Maßstab          |
 | K0216–K0236 | Wie Lernen funktioniert (28.11.)  |
+| K0237–K0247 | Rechengesetze (1.12.)             |
 
 Von K0001–K0016 sind seit dem Auflösen von =grundlagen/rechenregeln= (22.11.2026) nur
 K0010 und K0011 aktiv; sie stehen jetzt auf dem eigenen Faltblatt
 =grundlagen/rechenreihenfolge/lernkarten-begriffe.tex=. Die übrigen sind eingezogen.
+
+* Neue Karten zu einem alten Thema
+
+Kommen zu einem Thema, das schon Karten hat, später welche dazu, bekommen sie ein
+*eigenes Faltblatt* im Ordner des Merkblatts und nicht einen Platz im alten. Jedes Faltblatt
+deckt so einen geschlossenen Bereich von IDs ab, die gedruckten Blätter lassen sich nach
+IDs sortieren und die alten Blätter bleiben gültig. Beispiele: =flashcards-terms= (K0010,
+K0011) und =flashcards-laws= (K0237–K0247), beide bei „Reihenfolge beim Rechnen“. Auf
+den Karten zum Ausschneiden spielt es keine Rolle, dort trägt jede Karte ID und Merkblatt.
 
 * Offen
 

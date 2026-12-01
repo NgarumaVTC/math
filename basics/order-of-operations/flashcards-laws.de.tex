@@ -1,0 +1,76 @@
+% Lernkarten zu den Rechengesetzen: Vertauschen, Verbinden, Verteilen, wo sie nicht gelten,
+% und die Rechenvorteile vom Merkblatt. Eigenes Faltblatt, damit die Blätter nach IDs
+% sortiert bleiben: Die Karten kamen am 1.12.2026 dazu, lange nach K0060–K0077, und
+% stehen im Stapel hinter K0236. Faltblatt für den Lehrer: Fragen links, Antworten
+% rechts, an der gestrichelten Linie nach hinten knicken. Hintergrund in notes.de.org.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+
+\begin{document}
+
+{\color{akzent}\LARGE\bfseries Lernkarten: Rechengesetze}\par\vspace{1mm}
+{\small Vertauschen, Verbinden, Verteilen --- und wo sie nicht gelten.
+Vorlage zum Abschreiben: Frage auf die Vorderseite, Antwort auf die Rückseite,
+ID und Klasse klein in eine Ecke der Vorderseite.
+Was hinter \textbf{\color{akzent}Zusatz} steht, kann mit auf die Karte, muss aber
+nicht.}\par\vspace{3mm}
+
+\begin{karten}
+
+% ====================================================================================
+\thema{Rechengesetze}
+
+\karte{K0237}{G}{Rechengesetze und die Reihenfolge beim Rechnen (KlaPuStri): Was davon ist
+  eine Abmachung?}{%
+  Nur die \textbf{Reihenfolge} ist eine Abmachung.\newline
+  Die Rechengesetze gelten \textbf{immer} --- man kann sie nicht anders vereinbaren.}
+
+\karte{K0238}{G}{Was sagt das Vertauschungsgesetz (Kommutativgesetz)?}{%
+  $a + b = b + a$ \qquad $a \cdot b = b \cdot a$\newline
+  Bei Plus und Mal darf man die Zahlen \textbf{vertauschen}.}
+
+\karte{K0239}{G}{Was sagt das Verbindungsgesetz (Assoziativgesetz)?}{%
+  $(a + b) + c = a + (b + c)$\newline
+  $(a \cdot b) \cdot c = a \cdot (b \cdot c)$\newline
+  Bei Plus und Mal darf man die \textbf{Klammern versetzen}.
+  \zusatz{Darum braucht man bei nur Plus oder nur Mal gar keine Klammern:
+  $37 + 18 + 2$.}}
+
+\karte{K0240}{G}{Was sagt das Verteilungsgesetz (Distributivgesetz)?}{%
+  $a \cdot (b + c) = a \cdot b + a \cdot c$\newline
+  $(b + c) : a = b : a + c : a$\newline
+  Ebenso mit Minus.}
+
+\karte{K0241}{G}{Rechengesetze: Darf ich auch bei Minus und Geteilt vertauschen und Klammern
+  versetzen?}{%
+  \textbf{Nein.}\newline
+  $(20 - 8) - 2 = 10$, \ aber $20 - (8 - 2) = 14$\newline
+  Darum gilt dort: von links nach rechts.}
+
+\karte{K0242}{G}{Rechengesetze: Darf ich in $20 - 8 + 2$ die Zahlen umstellen?}{%
+  Ja, aber jede Zahl \textbf{samt dem Zeichen davor}:\newline
+  $20 + 2 - 8 = 14$
+  \zusatz{Ebenso bei Punktrechnung: $12 : 4 \cdot 3 = 12 \cdot 3 : 4 = 9$.}}
+
+\karte{K0243}{G}{Geschickt rechnen mit dem Vertauschungsgesetz: $4 \cdot 17 \cdot 25 = \;?$}{%
+  $4 \cdot 25 \cdot 17 = 100 \cdot 17 = \mathbf{1700}$}
+
+\karte{K0244}{G}{Geschickt rechnen mit dem Verteilungsgesetz: $7 \cdot 98 = \;?$}{%
+  $7 \cdot 100 - 7 \cdot 2 = 700 - 14 = \mathbf{686}$}
+
+\karte{K0245}{G}{Geschickt rechnen mit dem Verteilungsgesetz: $84 : 4 = \;?$}{%
+  $80 : 4 + 4 : 4 = 20 + 1 = \mathbf{21}$}
+
+\karte{K0246}{G}{Was ist Ausklammern? Beispiel $17 \cdot 3 + 17 \cdot 7$}{%
+  Das Verteilungsgesetz \textbf{rückwärts}:\newline
+  $17 \cdot 3 + 17 \cdot 7 = 17 \cdot (3 + 7) = 17 \cdot 10 = \mathbf{170}$}
+
+\karte{K0247}{G}{Verteilungsgesetz: Ist $12 : (2 + 4) = 12 : 2 + 12 : 4$?}{%
+  \textbf{Nein.} \ $12 : (2 + 4) = 12 : 6 = \mathbf{2}$, \ nicht $6 + 3 = 9$.\newline
+  Verteilen geht nur, wenn die Summe \textbf{vor} dem Geteilt steht.}
+
+\end{karten}
+
+\end{document}

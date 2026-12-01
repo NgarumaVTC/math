@@ -90,6 +90,13 @@ Subtrahend und ihre Ergebnisse) und K0011 ($0 : 5$ gegen $5 : 0$), Klasse 5. Die
 Karten stehen nicht auf dem Blatt oben, weil sich gedruckte Blätter sonst nicht mehr nach
 IDs sortieren lassen. Im Stapel kommt es vor K0017.
 
+=flashcards-laws.de.tex= ist das dritte Faltblatt, K0237–K0247, Klasse G: Rechengesetz
+oder Abmachung, die drei Gesetze mit Namen, dass Vertauschen und Verbinden bei Minus und
+Geteilt nicht gelten, Umstellen samt Zeichen, die Rechenvorteile vom Merkblatt
+($4 \cdot 17 \cdot 25$, $7 \cdot 98$, $84 : 4$), Ausklammern und die Falle
+$12 : (2 + 4)$. Eigenes Blatt aus demselben Grund wie die Begriffe: Die Karten kamen am
+1.12.2026 dazu, lange nach K0060–K0077.
+
 * Erprobt
 
 Noch nicht eingesetzt.
