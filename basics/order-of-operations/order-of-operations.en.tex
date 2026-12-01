@@ -1,6 +1,7 @@
-% translation-of: order-of-operations.de.tex @ d6aa60e
-% Fact sheet: in which order do we calculate? Upper half without powers (brackets,
-% times and divide, plus and minus, equal rank from left to right). Lower half with
+% translation-of: order-of-operations.de.tex @ 98be913
+% Fact sheet: in which order do we calculate? Page 1 without powers (brackets,
+% times and divide, plus and minus, equal rank from left to right, the laws of
+% arithmetic). Page 2 with
 % powers (indices), which come in Form II in Tanzania. In English the rule is BODMAS, as
 % used in Tanzania; the sheet adds the common BODMAS trap (D is not before M).
 % Fact sheet without exercises or answers: no fold line, no grid.
@@ -58,7 +59,6 @@
 answer.}\sw{mpangilio wa kufanya hesabu}\par
 
 % ====================================================================================
-\begin{minipage}[t][136mm][t]{\linewidth}
 \block{Brackets before times and divide before plus and minus}{BODMAS without the O}
 
 \begin{center}
@@ -95,6 +95,42 @@ answer.}\sw{mpangilio wa kufanya hesabu}\par
   {\small\color{grauton} not $20 - 10 = 10$. A before S does not hold either.}
 \end{tabular}
 
+\block{Laws of arithmetic}{not an agreement --- always true}
+
+With \textbf{plus} and \textbf{times} you may swap numbers and move brackets; the
+answer stays the same. Take the order that is easier to work out. For all numbers $a$,
+$b$, $c$:\par\vspace{2mm}
+
+\begin{tabular}{@{}p{30mm}p{62mm}p{70mm}@{}}
+  {\footnotesize\color{grauton}Law} & {\footnotesize\color{grauton}Rule} &
+  {\footnotesize\color{grauton}Shortcut}\\[1mm]
+  \textbf{Swapping}\newline{\footnotesize\color{grauton}commutative law} &
+  $a + b = b + a$\newline $a \times b = b \times a$ &
+  $4 \times 17 \times 25 = 4 \times 25 \times 17$\newline $= 100 \times 17 = 1700$\\[2.5mm]
+  \textbf{Grouping}\newline{\footnotesize\color{grauton}associative law} &
+  $(a + b) + c = a + (b + c)$\newline $(a \times b) \times c = a \times (b \times c)$ &
+  $(37 + 18) + 2 = 37 + (18 + 2) = 57$\newline
+  {\small\color{grauton}so no brackets: $37 + 18 + 2$}\\[2.5mm]
+  \textbf{Sharing out}\newline{\footnotesize\color{grauton}distributive law} &
+  $a \times (b + c) = a \times b + a \times c$\newline
+  $(b + c) \div a = b \div a + c \div a$\newline
+  {\small\color{grauton}the same with minus} &
+  $7 \times 98 = 7 \times 100 - 7 \times 2 = 686$\newline
+  $84 \div 4 = 80 \div 4 + 4 \div 4 = 21$\newline
+  {\small\color{grauton}backwards, factorising:}\newline $17 \times 3 + 17 \times 7 = 17 \times 10 = 170$
+\end{tabular}
+
+\vspace{2mm}
+\achtung{Not with minus and divide.}{There you may neither swap nor move brackets: \
+$(20 - 8) - 2 = 10$, but $20 - (8 - 2) = 14$; \ $(48 \div 4) \div 2 = 6$, but
+$48 \div (4 \div 2) = 24$. That is why: \textbf{from left to right}. And share out only
+when the sum stands \emph{before} the divide: \ $12 \div (2 + 4) = 2$, not
+$12 \div 2 + 12 \div 4 = 9$.}
+
+\vspace{1.5mm}
+What you may do: move a number \textbf{together with the sign in front of it}. \
+$20 - 8 + 2 = 20 + 2 - 8 = 14$, \ $12 \div 4 \times 3 = 12 \times 3 \div 4 = 9$.
+
 \block{Writing it down}{so that you find the mistake}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
@@ -110,7 +146,7 @@ answer.}\sw{mpangilio wa kufanya hesabu}\par
   \zeile{= \dran{30 - 18}}
   \zeile{= 12}
 \end{tabular}
-\end{minipage}
+\newpage
 
 % ====================================================================================
 \begin{tikzpicture}
