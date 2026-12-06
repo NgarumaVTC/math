@@ -1,0 +1,64 @@
+% translation-of: flashcards-ratios.de.tex @ d6aa60e
+% Kadi za kujifunzia: uwiano na skeli (Lernkarten Verhältnis und Maßstab). Frage englisch,
+% Antwort Kiswahili mit \sema; dieselben IDs wie die deutschen Karten. Am Ende
+% Vokabelkarten aus der Begriffsliste.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\input{begriffe}
+\kartenluft
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Uwiano na skeli}\par
+{\large\color{grauton}Flashcards: Ratio and scale}\par\vspace{1mm}
+{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
+(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
+andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
+Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+
+\begin{karten}
+
+\karte{K0204}{6}{What does the \textbf{ratio} $2 : 3$ mean?}{%
+  Kwa \textbf{vipande 2} vya kitu kimoja kuna \textbf{vipande 3} vya kitu kingine.\sema{Two to three.}\zusatz{Soma: ``mbili kwa tatu''.}}
+
+\karte{K0205}{6}{Ratio $2 : 3$: how many parts are there altogether?}{%
+  Vipande $2 + 3 = \mathbf{5}$\sema{Five parts altogether.}}
+
+\karte{K0206}{6}{Ratio $2 : 3$: what fraction of the whole is the first kind?}{%
+  $\mathbf{\dfrac{2}{5}}$ \quad si $\dfrac{2}{3}$\sema{Two fifths of the whole.}\zusatz{Asili ni idadi ya vipande vyote.}}
+
+\karte{K0207}{6}{How do I simplify a ratio?}{%
+  Gawanya \textbf{namba zote mbili} kwa namba ileile, kama kwa sehemu.\newline $6 : 9 = 2 : 3$\sema{Divide both numbers by the same number.}}
+
+\karte{K0208}{6}{Is the ratio $2 : 3$ the same as $3 : 2$?}{%
+  \textbf{Hapana.} Namba ya kwanza ni ya neno la kwanza.\sema{The order matters.}}
+
+\karte{K0209}{6}{Ratio: how do I share an amount?}{%
+  1.\ Hesabu vipande vyote.\newline 2.\ Kiasi kugawanya kwa vipande: kipande kimoja.\newline 3.\ Zidisha kwa namba za uwiano.\sema{Count the parts, find one part, multiply.}}
+
+\karte{K0210}{6}{Ratio: share 20 sweets in the ratio $2 : 3$?}{%
+  Vipande 5, kipande kimoja ni 4: \ \textbf{8 na 12}\sema{Eight sweets and twelve sweets.}\zusatz{Hakiki: $8 + 12 = 20$.}}
+
+\karte{K0211}{6}{Ratio when mixing: concentrate to water $1 : 4$, how much water for 2 cups of concentrate?}{%
+  $1 : 4 = 2 : 8$, kwa hiyo \textbf{vikombe 8}.\sema{Eight cups of water.}}
+
+\karte{K0212}{5}{What does the \textbf{scale} $1 : 100$ mean?}{%
+  cm 1 kwenye mchoro ni \textbf{cm 100} halisi, yaani m 1.\sema{One centimetre on the plan is one metre in reality.}}
+
+\karte{K0213}{5}{Scale $1 : 100$: 3 cm on the plan. How long in reality?}{%
+  $3 \times 100\text{ cm} = 300\text{ cm} = \mathbf{3\text{ m}}$\sema{Three metres.}}
+
+\karte{K0214}{5}{Scale $1 : 100$: 5 m in reality. How long on the plan?}{%
+  $500\text{ cm} \div 100 = \mathbf{5\text{ cm}}$\sema{Five centimetres on the plan.}}
+
+\karte{K0215}{5}{Scale $1 : 50{,}000$: 4 cm on the map. How far in reality?}{%
+  $200{,}000\text{ cm} = 2000\text{ m} = \mathbf{2\text{ km}}$\sema{Two kilometres.}}
+
+\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+
+\wortkarten{ratio, part, share-in-ratio, proportion, scale, altogether}
+
+\end{karten}
+
+\end{document}

@@ -107,6 +107,8 @@ profit	asilimia	Gewinn	profit	faida		LP2019
 loss	asilimia	Verlust	loss	hasara		LP2019		
 simple-interest	asilimia	Zinsen	simple interest	riba rahisi		VETA		
 ratio	asilimia	Verhältnis	ratio	uwiano	$2 : 3$	VETA, LP2019		
+share-in-ratio	asilimia	im Verhältnis aufteilen	share in the ratio	gawanya kwa uwiano	$20$ in $2 : 3$	Vorschlag		
+part	asilimia	Teil	part	kipande		Vorschlag		Plural vipande; used for parts so that sehemu stays fraction.
 proportion	asilimia	Proportionalität	proportion	uwiano sawa	$2 : 3 = 4 : 6$	VETA		
 rate	asilimia	Größe je Einheit	rate	kiwango kwa kipimo	TZS\,500/kg	VETA		
 scale	asilimia	Maßstab	scale	skeli	$1 : 100$	Vorschlag		

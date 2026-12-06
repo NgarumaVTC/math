@@ -20,6 +20,20 @@ Klasse 6. Der Dreisatz kommt in Klasse 7 und fehlt hier absichtlich: Gerechnet w
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 nach dem Muster von [[file:../fractions/notes.de.org][Brüche]] umgebaut.
+
+- =ratios.sw.tex= :: Merkblatt auf Kiswahili, zwei Musterbeispiele mit englischer Aufgabe
+  (aufteilen, Karte). Teile = /vipande/, Plan = /mchoro/, Karte = /ramani/. Neu in der
+  Begriffsliste: part (/kipande/), share in the ratio.
+- =exercise-ratios.sw.tex= :: Stufe 2, Wortleiste im Merkkasten; „Simplify as far as you
+  can“ heißt „Simplify fully“.
+- =flashcards-ratios.sw.tex= :: Frage englisch, Antwort Kiswahili mit „Sema“, dazu 6
+  Vokabelkarten.
+
+Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =exercise-ratios.en.tex=, =flashcards-ratios.en.tex=, =ratios.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
