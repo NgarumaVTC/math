@@ -56,6 +56,13 @@ Tanzania benutzt und dafür übersetzt werden soll: jeder darf es kopieren, bear
 übersetzen, muss den Namen nennen und Bearbeitungen unter derselben Lizenz weitergeben.
 Die Lizenz gilt für das Buch, nicht für das Repo — das bleibt privat.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 kam =basics-book.sw.tex= dazu: die 16 Swahili-Merkblätter in derselben
+Reihenfolge, Titel, Impressum und Inhaltsverzeichnis auf Kiswahili, am Ende als Teil IV die
+ganze Begriffsliste (=\begriffstabelle=). Satzspiegel 12/12 mm statt 14/12, weil vier
+Merkblätter mit Kiswahili so eng gesetzt sind. 32 Seiten. Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =basics-book.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.

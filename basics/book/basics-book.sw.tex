@@ -1,0 +1,148 @@
+% translation-of: basics-book.de.tex @ d6aa60e
+% Kitabu: die Swahili-Merkblätter der Grundlagen (….sw.tex), in der Reihenfolge des
+% Lehrplans, am Ende die ganze Begriffsliste als Teil IV (Msamiati). Jedes Kapitel ist ein
+% unverändertes Merkblatt und baut weiterhin als eigenes PDF; das Buch definiert \imbuch.
+% Satzspiegel 12/12 mm, weil vier Merkblätter mit Kiswahili so eng gesetzt sind; sonst
+% liefe ein einseitiges Blatt im Buch auf eine zweite Seite.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+% Type area at least as large as on every single sheet, so that no one-page sheet runs
+% onto a second page in the book.
+\usepackage[top=12mm,bottom=12mm,left=18mm,right=18mm]{geometry}
+% Everything the sheets load.
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,decorations.pathreplacing}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{fancyvrb}
+\usepackage{longtable}
+\input{chili}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\input{begriffe}
+\usepackage[hidelinks,bookmarksopen,bookmarksopenlevel=0,
+  pdftitle={Hisabati ya Msingi},pdfauthor={Axel Ramge},
+  pdfsubject={Karatasi za maelezo, Kiswahili na istilahi za Kiingereza}]{hyperref}
+
+\def\imbuch{}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+
+% Footer: on the left the chapter instead of the source file, in the middle the state of
+% the fact sheet (not of the book), so that a printed page can be replaced on its own.
+\newcommand{\kapiteltitel}{}
+\newcommand{\kapitelstand}{\gitstand}
+\fancyfoot[L]{\footnotesize\kapiteltitel}
+\fancyfoot[C]{\footnotesize\texttt{\kapitelstand}}
+
+% Contents: parts without number, chapters with dotted leaders.
+\makeatletter
+\renewcommand{\l@part}[2]{%
+  \addpenalty{-\@highpenalty}\vskip 5mm plus 1mm
+  {\color{akzent}\large\bfseries #1\hfil}\par\nobreak\vskip 1.5mm}
+\renewcommand{\l@section}{\@dottedtocline{1}{0pt}{2em}}
+\makeatother
+
+\newcounter{kapitel}
+\newcommand{\teil}[2]{%
+  \clearpage
+  \phantomsection
+  \addcontentsline{toc}{part}{\texorpdfstring{Sehemu #1\quad #2}{Sehemu #1: #2}}}
+% \kapitel{title}{path without .tex, relative to this folder}
+\newcommand{\kapitel}[2]{%
+  \clearpage
+  \stepcounter{kapitel}%
+  \phantomsection
+  \addcontentsline{toc}{section}{\protect\numberline{\thekapitel}#1}%
+  \renewcommand{\kapiteltitel}{\thekapitel\quad #1}%
+  \renewcommand{\kapitelstand}{\gitstandvon{#2}}%
+  \begingroup\input{#2}\endgroup}
+
+\begin{document}
+
+% --- Titelseite -------------------------------------------------------------------
+\thispagestyle{empty}
+\vspace*{60mm}
+{\color{akzent}\fontsize{34}{40}\selectfont\bfseries Hisabati ya Msingi}\par
+\vspace{2mm}
+{\color{grauton}\Large\itshape Basic Mathematics}\par
+\vspace{4mm}
+{\color{akzent}\hrule height 0.8pt}
+\vspace{4mm}
+{\Large Karatasi za maelezo, kwa Kiswahili na istilahi za Kiingereza}\par
+\vspace{2mm}
+{\large\color{grauton} Thamani ya tarakimu, njia za kuandika, sehemu, asilimia, vipimo na
+maswali ya hadithi}\par
+\vfill
+{\Large Axel Ramge}\par
+\vspace{20mm}
+
+% --- Impressum ------------------------------------------------------------------------
+\clearpage
+\thispagestyle{empty}
+\vspace*{\fill}
+{\small
+\textbf{Hisabati ya Msingi. Karatasi za maelezo}\par\vspace{3mm}
+© 2026 Axel Ramge\par\vspace{3mm}
+Imetafsiriwa na kurekebishwa kutoka toleo la asili la Kijerumani \emph{Mathe-Grundlagen.
+Merkblätter für die Klassen 5 und 6}. Njia za kuandika zinafuata njia zinazofundishwa
+Tanzania; mifano inatumia shilingi za Tanzania na maisha ya kila siku. Maelezo yako kwa
+Kiswahili; istilahi zina neno la Kiingereza kando yake, kwa sababu mitihani iko kwa
+Kiingereza. \begriffstatus\par\vspace{3mm}
+Kazi hii iko chini ya leseni ya Creative Commons Attribution-ShareAlike 4.0 International
+(CC BY-SA 4.0). Ni ruhusa kuinakili, kuisambaza, kuirekebisha na kuitafsiri, hata kwa
+biashara, mwandishi akitajwa, leseni ikitajwa na mabadiliko yakionyeshwa. Marekebisho
+lazima yasambazwe chini ya leseni ileile.\par\vspace{2mm}
+Leseni: \url{https://creativecommons.org/licenses/by-sa/4.0/}\par\vspace{3mm}
+Utajo unaopendekezwa: \emph{Axel Ramge, ``Hisabati ya Msingi. Karatasi za maelezo'',
+CC BY-SA 4.0.}\par\vspace{3mm}
+Vyanzo: \url{https://github.com/NgarumaVTC/math} \quad PDF:
+\url{https://math.ngarumavtc.org/}\par\vspace{3mm}
+{\color{grauton} Imepangwa kwa Lua\LaTeX{} katika Latin Modern, toleo la Unicode la
+Computer Modern ya Donald E. Knuth. Hali: \texttt{\gitstand}.}\par}
+
+% --- Yaliyomo ----------------------------------------------------------------------
+\clearpage
+\renewcommand{\kapiteltitel}{Yaliyomo}
+{\color{akzent}\LARGE\bfseries Yaliyomo}\par\vspace{1mm}
+{\color{akzent}\hrule height 0.8pt}\vspace{2mm}
+\makeatletter\@starttoc{toc}\makeatother
+
+\teil{I}{Namba na kukokotoa}
+\kapitel{Thamani ya tarakimu na desimali}{../place-value-decimals/place-value-decimals.sw}
+\kapitel{Kujumlisha na kutoa kwa safu}{../column-addition-subtraction/column-addition-subtraction.sw}
+\kapitel{Kuzidisha kwa safu}{../long-multiplication/long-multiplication.sw}
+\kapitel{Kugawanya kwa njia ndefu}{../long-division/long-division.sw}
+\kapitel{Mpangilio wa kufanya hesabu}{../order-of-operations/order-of-operations.sw}
+\kapitel{Kugawanyika, KKS na KDS}{../divisibility/divisibility.sw}
+\kapitel{Kali zaidi: KKS katika Lean}{../divisibility-lean/divisibility-lean.sw}
+
+\teil{II}{Sehemu na asilimia}
+\kapitel{Sehemu}{../fractions/fractions.sw}
+\kapitel{Sehemu na desimali}{../fraction-decimal/fraction-decimal.sw}
+\kapitel{Asilimia rahisi}{../percent-basics/percent-basics.sw}
+\kapitel{Uwiano na skeli}{../ratios/ratios.sw}
+
+\teil{III}{Vipimo na maswali ya hadithi}
+\kapitel{Kubadilisha vipimo}{../unit-conversion/unit-conversion.sw}
+\kapitel{Kali zaidi: njia ya wahandisi}{../units-engineering-method/units-engineering-method.sw}
+\kapitel{Eneo na ujazo}{../area-volume/area-volume.sw}
+\kapitel{Grafu na wastani}{../charts-mean/charts-mean.sw}
+\kapitel{Maswali ya hadithi}{../word-problems/word-problems.sw}
+
+% Teil IV: die ganze Begriffsliste, aus basics/glossary/glossary.tsv.
+\teil{IV}{Msamiati}
+\stepcounter{kapitel}%
+\phantomsection
+\addcontentsline{toc}{section}{\protect\numberline{\thekapitel}Msamiati wa Hisabati}%
+\renewcommand{\kapiteltitel}{\thekapitel\quad Msamiati wa Hisabati}%
+\renewcommand{\kapitelstand}{\gitstandvon{../glossary/glossary.sw}}%
+{\color{akzent}\LARGE\bfseries Msamiati wa Hisabati}\par
+{\large\color{grauton}Kiswahili\enspace\textperiodcentered\enspace English\enspace
+  \textperiodcentered\enspace Deutsch}\par\vspace{2mm}
+{\small\color{grauton}\begriffstatus\par}
+\begriffstabelle
+
+\end{document}
