@@ -78,6 +78,19 @@ Seitenraster. Kästchen 7 mm, Makros wie im Merkzettel schriftlich plus und minu
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 nach dem Muster von [[file:../fractions/notes.de.org][Brüche]] umgebaut, auf
+Grundlage der englischen Fassung (tansanisches Verfahren: Einerziffer zuerst, Platzhalter-Null).
+
+- =long-multiplication.sw.tex= :: Merkblatt auf Kiswahili. Platzhalter-Null = /sifuri ya
+  kushika nafasi/, Nachkommastellen = /nafasi za desimali/ (beide neu in der Begriffsliste).
+  „Diese Zeile darfst du weglassen“ heißt „ni sahihi kuuruka mstari huo“ (es ist richtig,
+  sie auszulassen), „die Null darf weg“ heißt „ondoa 0“ (SMCP). Verdichtet, damit einseitig.
+- =exercise-multiplication.sw.tex= :: Stufe 2, einfaches Englisch mit Wortleiste.
+
+Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =exercise-multiplication.en.tex=, =long-multiplication.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.

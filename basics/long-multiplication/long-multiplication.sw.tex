@@ -1,0 +1,187 @@
+% translation-of: long-multiplication.de.tex @ d6aa60e
+% Karatasi ya maelezo: kuzidisha kwa safu (Merkblatt schriftliches Multiplizieren),
+% Kiswahili mit englischen Fachwörtern. Angepasst wie die englische Fassung: Zahlen
+% untereinander, Einerziffer der unteren Zahl zuerst, Platzhalter-Null (wie in Tanzania).
+% Dezimalzahlen: Punkte weglassen, Nachkommastellen zählen. Verdichtet (\small), damit einseitig. Ohne „may“/-weza: „die Null am Ende
+% fällt weg“, „diese Zeile auslassen ist richtig“. Musterbeispiele englisch („Work out …“).
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=12mm,bottom=12mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{decorations.pathreplacing}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\input{begriffe}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{neu}{HTML}{2E7D32}
+\definecolor{erste}{HTML}{0F766E}    % ones digit of the bottom number and its row
+\definecolor{zweite}{HTML}{7E3A8F}   % tens (or hundreds) digit and its row
+
+\setlist[enumerate]{leftmargin=5mm,itemsep=1.2mm,topsep=0pt,parsep=0pt}
+\setlist[itemize]{leftmargin=5mm,itemsep=1.2mm,topsep=0pt,parsep=0pt}
+
+\newcommand{\block}[2]{%
+  \vspace{2mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{1.5mm}}
+
+\newcommand{\rechnung}[1]{{\large\color{black}#1}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+% One square is 7 mm; column and row are counted from bottom left.
+\newcommand{\kaestchen}[2]{\draw[linie,line width=0.4pt,step=7mm] (0,0) grid (#1,#2);}
+\newcommand{\ziffer}[3]{\node[font=\Large,inner sep=0pt,anchor=base] at ({#1+0.5},{#2+0.3}) {#3};}
+\newcommand{\klein}[3]{\node[font=\small\bfseries,text=akzent,inner sep=0pt]
+  at ({#1+0.5},{#2+0.5}) {#3};}
+% Carry from multiplying: small, in the colour of its row, in its own row just above.
+\newcommand{\uebertrag}[4]{\node[font=\footnotesize\bfseries,text=#3,inner sep=0pt]
+  at ({#1+0.5},{#2+0.45}) {#4};}
+% Several digits in a row from column #1: \zahl{column}{row}{colour}{4,8,6}
+\newcommand{\zahl}[4]{%
+  \foreach \z [count=\i from 0] in {#4} {\ziffer{#1+\i}{#2}{\textcolor{#3}{\z}}}}
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Kuzidisha kwa safu}\par
+{\large\color{grauton}Long multiplication}\par\vspace{1mm}
+{\small bila nukta na kwa nukta ya desimali ---
+\textbf{tarakimu moja, nukta au alama moja katika kila kisanduku}}\par
+
+\wortschatz{long-multiplication, product, carry, placeholder-zero, decimal-places,
+  decimal-point, times-tables, estimate, column-addition}
+
+% ------------------------------------------------------------------------------------
+\block{Bila nukta ya desimali}{\textit{Work out} \rechnung{$486 \times 35$}}
+
+\begin{tabular}{@{}p{58mm}p{110mm}@{}}
+  \vspace{0pt}
+  \begin{tikzpicture}[x=7mm,y=7mm]
+    \kaestchen{6}{8}
+    \zahl{3}{7}{black}{4,8,6}
+    \ziffer{0}{6}{$\times$}
+    \ziffer{4}{6}{\textcolor{zweite}{3}}\ziffer{5}{6}{\textcolor{erste}{5}}
+    \draw[black,line width=1pt] (0.15,6) -- (5.85,6);
+    \uebertrag{3}{5}{erste}{4}\uebertrag{4}{5}{erste}{3}
+    \zahl{2}{4}{erste}{2,4,3,0}
+    \uebertrag{2}{3}{zweite}{2}\uebertrag{3}{3}{zweite}{1}
+    \zahl{1}{2}{zweite}{1,4,5,8}\ziffer{5}{2}{\textcolor{neu}{0}}
+    \klein{2}{1}{1}\klein{3}{1}{1}
+    \draw[black,line width=1pt] (0.15,1) -- (5.85,1);
+    \zahl{1}{0}{black}{1,7,0,1,0}
+    \node[font=\scriptsize,text=erste,anchor=west] at (6.1,4.45) {$486 \times 5$};
+    \node[font=\scriptsize,text=zweite,anchor=west] at (6.1,2.45) {$486 \times 30$};
+  \end{tikzpicture}
+  &
+  \vspace{0pt}\small
+  \begin{enumerate}
+    \item \textbf{Namba moja chini ya nyingine,} mamoja chini ya mamoja, alama $\times$
+      kushoto. Mstari chini yake.
+    \item \textbf{Anza na tarakimu ya mamoja ya namba ya chini:}
+      $486 \times \textcolor{erste}{5}$, kutoka kulia kwenda kushoto.\newline
+      $6 \times 5 = 30$: \ andika 0, \textbf{\begriff{carry}}
+      {\footnotesize\bfseries\color{erste}3} ndogo juu ya safu inayofuata.\newline
+      $8 \times 5 = 40$, jumlisha {\footnotesize\bfseries\color{erste}3} ndogo $= 43$: \
+      andika 3, beba {\footnotesize\bfseries\color{erste}4}.\newline
+      $4 \times 5 = 20$, jumlisha {\footnotesize\bfseries\color{erste}4} $= 24$: \ imekwisha,
+      $\textcolor{erste}{2430}$.
+    \item \textbf{Kisha tarakimu ya makumi:} \textcolor{zweite}{3} maana yake ni 30. Kwa
+      hiyo kwanza andika \textbf{\begriff{placeholder-zero}} \textcolor{neu}{0} kwenye safu
+      ya mamoja, kisha $486 \times \textcolor{zweite}{3} = \textcolor{zweite}{1458}$
+      kushoto kwake, tena kwa namba ndogo za kubeba.
+    \item \textbf{Jumlisha mistari} kama \begriff{column-addition}. Namba ndogo za
+      kuzidisha hazihesabiwi! Ni zile za buluu juu ya mstari tu zinazohusika na
+      kujumlisha.
+  \end{enumerate}
+\end{tabular}
+
+% ------------------------------------------------------------------------------------
+\block{Kwa nukta ya desimali}{\textit{Work out} \rechnung{$3.24 \times 1.05$}}
+
+\begin{tabular}{@{}p{66mm}p{102mm}@{}}
+  \vspace{0pt}
+  \begin{tikzpicture}[x=7mm,y=7mm]
+    \kaestchen{6}{7}
+    \zahl{3}{6}{black}{3,2,4}
+    \ziffer{0}{5}{$\times$}
+    \ziffer{3}{5}{\textcolor{zweite}{1}}\ziffer{4}{5}{\textcolor{grauton}{0}}
+    \ziffer{5}{5}{\textcolor{erste}{5}}
+    \draw[black,line width=1pt] (0.15,5) -- (5.85,5);
+    \uebertrag{3}{4}{erste}{1}\uebertrag{4}{4}{erste}{2}
+    \zahl{2}{3}{erste}{1,6,2,0}
+    \zahl{1}{2}{zweite}{3,2,4}\ziffer{4}{2}{\textcolor{neu}{0}}\ziffer{5}{2}{\textcolor{neu}{0}}
+    \klein{2}{1}{1}
+    \draw[black,line width=1pt] (0.15,1) -- (5.85,1);
+    \zahl{1}{0}{black}{3,4,0,2,0}
+  \end{tikzpicture}
+  \par\vspace{3mm}
+  \begin{tikzpicture}[x=7mm,y=7mm]
+    \kaestchen{6}{1}
+    \ziffer{0}{0}{3}\ziffer{1}{0}{\textcolor{akzent}{\bfseries .}}
+    \ziffer{2}{0}{4}\ziffer{3}{0}{0}\ziffer{4}{0}{2}\ziffer{5}{0}{\textcolor{grauton}{0}}
+    \draw[decorate,decoration={brace,amplitude=1.5mm,mirror},akzent,line width=0.6pt]
+      (2.1,-0.15) -- (5.9,-0.15) node[midway,below=1.8mm,font=\scriptsize] {nafasi 4};
+    \node[anchor=west,font=\Large] at (6.15,0.42) {$= 3.402$};
+  \end{tikzpicture}
+  &
+  \vspace{0pt}\small
+  \begin{enumerate}
+    \item \textbf{Kwanza acha nukta} na kokotoa kama juu: $324 \times 105$.
+      \textcolor{grauton}{0} ya makumi inatoa mstari wa sifuri; ni sahihi kuuruka mstari
+      huo. \textcolor{zweite}{1} ni 100, kwa hiyo mstari wake unapata sifuri
+      \textbf{mbili} za kushika nafasi: \textcolor{zweite}{324}\textcolor{neu}{00}.
+      Jumla: $34{,}020$.
+    \item \textbf{Hesabu \begriff{decimal-places},} yaani tarakimu baada ya nukta:
+      $3.\underline{24}$ ina 2, \enspace $1.\underline{05}$ ina 2. \enspace Jumla
+      \textbf{4}. Sifuri baada ya nukta inahesabiwa pia.
+    \item \textbf{Katika jibu hesabu nafasi 4 kutoka kulia} na weka nukta hapo, katika
+      kisanduku chake: \enspace $3.4020$.
+    \item \textbf{Sasa ondoa 0 ya mwisho kabisa:} \enspace $3.402$. Sifuri kati ya 4 na 2
+      inabaki. Iondoe tu baada ya kuweka nukta; vinginevyo unahesabu vibaya.
+  \end{enumerate}
+  {\small\color{grauton} Tarakimu hazitoshi? Jaza 0 mbele:
+  $0.3 \times 0.2$: \enspace $3 \times 2 = 6$, nafasi mbili, kwa hiyo $0.06$.}
+\end{tabular}
+
+\vspace{3mm}
+\achtung{Hakuna nukta chini ya nukta katika kuzidisha.}{\small Nukta chini ya nukta ni kwa
+kujumlisha na kutoa tu. Katika kuzidisha, acha nukta na hesabu nafasi za desimali mwishoni.}
+
+% ------------------------------------------------------------------------------------
+\block{Vidokezo}{ili usikosee}
+
+\begin{tabular}{@{}p{84mm}p{84mm}@{}}
+  \vspace{0pt}\small
+  \begin{itemize}
+    \item \textbf{Namba ndefu juu.} $486 \times 35$ inatoa mistari miwili,
+      $35 \times 486$ mitatu.
+    \item \textbf{Usisahau kamwe sifuri ya kushika nafasi.} Bila hiyo mstari wa makumi
+      unasogea nafasi moja na jibu linakuwa dogo mno.
+    \item \textbf{Una shaka na \begriff{times-tables}?} Kokotoa haraka pembeni; usibahatishe.
+  \end{itemize}
+  &
+  \vspace{0pt}\small
+  \begin{itemize}
+    \item \textbf{Kadiria kwanza} (karatasi yake): $500 \times 40 = 20{,}000$. Jibu
+      $17{,}010$ linafaa, $1701$ halifai. Hata kwa desimali:
+      $3 \times 1 = 3$, kwa hiyo $3.402$ na si $34.02$.
+    \item \textbf{Kwa wataalamu:} ukishazoea vizuri, weka namba ndogo kichwani. Mpaka
+      hapo: \textbf{ziandike!}
+  \end{itemize}
+\end{tabular}
+
+\ifdefined\imbuch\else\end{document}\fi

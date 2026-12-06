@@ -27,6 +27,9 @@ column-subtraction	matendo	schriftliches Subtrahieren	column subtraction	kutoa k
 column	matendo	Spalte	column	safu		Vorschlag		VETA list uses safu for a column of a table.
 carry	matendo	Übertrag, übertragen	carry	beba		Vorschlag		Is beba (kubeba) the word teachers use for carrying?
 borrow	matendo	entbündeln (borgen)	borrow	kopa		Vorschlag		Is kopa (kukopa) the word teachers use for borrowing?
+long-multiplication	matendo	schriftliches Multiplizieren	long multiplication	kuzidisha kwa safu		Vorschlag		
+placeholder-zero	matendo	Platzhalter-Null	placeholder (zero)	sifuri ya kushika nafasi	$1458\mathbf{0}$	Vorschlag		
+times-tables	matendo	Einmaleins	times tables	jedwali la kuzidisha	$7 \times 8 = 56$	Vorschlag		
 difference	matendo	Differenz	difference	tofauti	$\mathbf{9 - 5} = 4$	VETA, LP2019		
 multiplication	matendo	Multiplikation	multiplication	kuzidisha	$\times$	VETA, LP2019		German books write a dot: 3 · 4. Tanzania writes 3 × 4.
 product	matendo	Produkt	product	zao	$\mathbf{3 \times 4} = 12$	VETA, LP2019		
@@ -77,6 +80,7 @@ third	sehemu	Drittel	third	theluthi	$\frac{1}{3}$	Vorschlag
 quarter	sehemu	Viertel	quarter	robo	$\frac{1}{4}$	Vorschlag		
 decimal	desimali	Dezimalzahl	decimal	desimali	$3.58$	VETA, LP2023		
 decimal-point	desimali	Komma	decimal point	nukta ya desimali	$3\mathbf{.}58$	VETA		Germany writes a comma: 3,58.
+decimal-places	desimali	Nachkommastellen	decimal places	nafasi za desimali	$3.\underline{24}$: 2	Vorschlag		
 tenths	desimali	Zehntel	tenths	sehemu za kumi	$0.1$	VETA		
 hundredths	desimali	Hundertstel	hundredths	sehemu za mia	$0.01$	VETA		
 thousandths	desimali	Tausendstel	thousandths	sehemu za elfu	$0.001$	VETA		
