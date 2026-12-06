@@ -93,6 +93,8 @@ Am 29.11.2026 übersetzt: =flashcards-basics.en.tex=. Englisch mit den Fachwört
 
 Bewusst abweichend vom Original: Karten zum schriftlichen Rechnen fragen die tanzanischen Verfahren ab (Borgen, Platzhalter-Null, Divisionsklammer); die Geld-Karte K0019 ist eine Volumen-Karte.
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 Angelegt am 20.11.2026 auf Axels Wunsch: Lernkarten zu den vier Merkblättern vom

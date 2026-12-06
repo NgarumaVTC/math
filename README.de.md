@@ -16,8 +16,9 @@ Die englische [README.md](README.md) ist ausführlicher und gilt für Bauen, Ord
 Datenschutz. Kurz:
 
 - **Deutsch** (`….de.tex`) ist das Original und maßgeblich.
-- **Englisch** (`….en.tex`) ist die Übersetzung, mit den Fachwörtern auf **Kiswahili**
-  inline. Eine eigene Swahili-Fassung gibt es nicht.
+- **Kiswahili** (`….sw.tex`) ist die Fassung für Tanzania: Erklärung auf Kiswahili, die
+  Fachwörter auch auf Englisch, die Übungen in Stufen bis zum Prüfungsenglisch. Noch
+  ungeprüft. Die englischen Fassungen sind seit 06.12.2026 gelöscht.
 - `make` baut alles, `make check-private` prüft auf Privates. Einmal je Klon:
   `git config core.hooksPath .githooks`.
 

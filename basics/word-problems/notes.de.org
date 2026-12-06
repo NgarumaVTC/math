@@ -45,6 +45,8 @@ Am 29.11.2026 übersetzt: =exercise-word-problems.en.tex=, =flashcards-word-prob
 
 Bewusst abweichend vom Original: Schule kauft Fußbälle in TZS statt Verein in Euro; Kleinbus statt Bus; tanzanische Namen.
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 Angelegt am 22.11.2026 auf Axels Wunsch als Teil der weiteren Grundlagen-Merkblätter für

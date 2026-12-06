@@ -131,6 +131,8 @@ Am 29.11.2026 übersetzt: =exercise-division.en.tex=, =long-division.en.tex=. En
 
 Bewusst abweichend vom Original: Divisionsklammer mit Ergebniszeile über der Zahl, wie in Tanzania gelehrt; das Merkblatt hat dadurch vier Seiten, die Übung drei.
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 Angelegt am 19.11.2026 auf Axels Wunsch („viermal darfst du raten“) als viertes Blatt

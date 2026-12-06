@@ -60,6 +60,8 @@ Ungeprüft.
 
 Am 29.11.2026 übersetzt: =exercise-engineering-method.en.tex=, =flashcards-engineering-method.en.tex=, =units-engineering-method.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 Angelegt am 22.11.2026 auf Axels Wunsch: Einheiten umwandeln mit der Ingenieurmethode, mit

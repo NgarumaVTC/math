@@ -69,6 +69,8 @@ Am 29.11.2026 übersetzt: =basics-book.en.tex=. Englisch mit den Fachwörtern au
 
 Bewusst abweichend vom Original: Titel „Basic Mathematics“, Swahili-Untertitel „Hisabati ya Msingi“; Impressum nennt die Anpassungen.
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 Am 26.11.2026 aus den vorhandenen Merkblättern zusammengestellt, mit Claude Code. Die

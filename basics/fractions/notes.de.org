@@ -69,6 +69,8 @@ Am 29.11.2026 übersetzt: =exercise-fractions-a.en.tex=, =exercise-fractions-b.e
 
 Bewusst abweichend vom Original: Merkhilfe „numerator on top, denominator down below“ statt „Zaunkönig über Nest“.
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 [[file:../../teaching/error-catalogue/error-catalogue.de.org][Fehlerkatalog]], Plätze 9 und 6.

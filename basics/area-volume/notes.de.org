@@ -45,6 +45,8 @@ Am 29.11.2026 übersetzt: =area-volume.en.tex=, =exercise-area-a.en.tex=, =exerc
 
 Bewusst abweichend vom Original: Ohne Ar: Flächeneinheiten von m² abwärts, dazu Hektar und km² in eigener Zeile. Aquarium wird Wasserbehälter.
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 Angelegt am 22.11.2026 auf Axels Wunsch als Teil der weiteren Grundlagen-Merkblätter für

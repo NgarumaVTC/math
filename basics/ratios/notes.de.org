@@ -40,6 +40,8 @@ Am 29.11.2026 übersetzt: =exercise-ratios.en.tex=, =flashcards-ratios.en.tex=, 
 
 Bewusst abweichend vom Original: Wanderkarte 1 : 25 000 wird Bezirkskarte 1 : 50 000; Geld in TZS.
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 Angelegt am 22.11.2026 auf Axels Wunsch, nachdem sich im schulinternen Fachcurriculum gezeigt hat,

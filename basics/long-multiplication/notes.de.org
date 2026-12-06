@@ -97,6 +97,8 @@ Am 29.11.2026 übersetzt: =exercise-multiplication.en.tex=, =long-multiplication
 
 Bewusst abweichend vom Original: Zahlen untereinander, zuerst mit der Einerziffer, Platzhalter-Null für die Zehnerzeile, wie in Tanzania gelehrt. Die Rechenrahmen der Übung sind dafür neu gezeichnet.
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 Angelegt am 19.11.2026 auf Axels Wunsch: ein Merkblatt Multiplikation ohne und mit

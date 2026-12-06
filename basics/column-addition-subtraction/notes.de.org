@@ -111,6 +111,8 @@ Am 29.11.2026 übersetzt: =column-addition-subtraction.en.tex=, =exercise-additi
 
 Bewusst abweichend vom Original: Subtraktion durch Borgen (decomposition) statt Ergänzen, wie in Tanzania gelehrt; neues Hauptbeispiel 7352 − 2816, das Borgen über die Null in einem eigenen Kasten. Übung B mit Platz über jeder Rechnung für die geborgten Werte.
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 Angelegt am 19.11.2026 auf Axels Wunsch: ein Merkzettel mit Tipps, etwa im Raster

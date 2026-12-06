@@ -38,6 +38,8 @@ Am 29.11.2026 übersetzt: =gcd-lcm.en.tex=. Englisch mit den Fachwörtern auf Ki
 
 Bewusst abweichend vom Original: Daladala statt Bus; Stifte und Hefte statt Süßigkeiten; F(n) und M(n) statt T(n) und V(n).
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 Chat „ggT und kgV ermitteln und anwenden", 27.09.2026. Das damals erzeugte

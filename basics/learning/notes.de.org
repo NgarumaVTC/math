@@ -47,6 +47,8 @@ should I try“ heißt „why is it good to try“. Ungeprüft.
 
 Am 29.11.2026 übersetzt: =flashcards-learning.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 Angelegt am 28.11.2026 auf Axels Wunsch. Inhalt aus Kapitel 8 des Buchs (S. 200–210 für

@@ -23,7 +23,7 @@ primary school and the O-level syllabus is set out in
   and the symbol. The sheets take their terms from there.
 - Kiswahili counts as unchecked until a Kiswahili teacher in Tanzania has checked it.
 
-Until they are replaced, the sheets in `basics/` also exist in English (….en.tex), with the key terms in Kiswahili. The written methods, money (TZS) and everyday examples are adapted to Tanzania; each folder's `notes.de.org` says where. The notes themselves are German.
+The English versions of `basics/` (….en.tex) were deleted on 6 December 2026; the Kiswahili versions replace them, and the website links to these. The written methods, money (TZS) and everyday examples are adapted to Tanzania; each folder's `notes.de.org` says where. The notes themselves are German.
 
 ## Folders
 

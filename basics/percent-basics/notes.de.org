@@ -43,6 +43,8 @@ Am 29.11.2026 übersetzt: =exercise-percent-basics.en.tex=, =flashcards-percent-
 
 Bewusst abweichend vom Original: Geld in TZS statt Euro (Beträge mal 100).
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 Angelegt am 22.11.2026 auf Axels Wunsch, nachdem sich im schulinternen Fachcurriculum gezeigt hat,

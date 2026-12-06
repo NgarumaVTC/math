@@ -59,6 +59,8 @@ Am 29.11.2026 übersetzt: =divisibility-lean.en.tex=. Englisch mit den Fachwört
 
 Bewusst abweichend vom Original: Bezeichner übersetzt (ggT → hcf, kgV → lcm, primfaktoren → primeFactors …); nach dem Übersetzen nicht erneut in Lean geprüft.
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 Angelegt am 29.11.2026 auf Axels Wunsch, zuerst als Haskell-Blatt (Commit =b8b4c92=). Am

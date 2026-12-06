@@ -37,7 +37,10 @@ Schülerinnen, ihre Schule, ihr Verein, Eltern, Termine, Abrechnung und fremdes 
     hinter dem englischen Wort.
   - Lernkarten: Frage englisch, Antwort Kiswahili plus ein englischer Satz zum Laut-Sagen;
     dazu Vokabelkarten Kiswahili → English.
-  - Die bestehenden `….en.tex` werden beim Umbau durch `….sw.tex` ersetzt, nicht gepflegt.
+  - Die englischen Fassungen der Grundlagen sind am 06.12.2026 gelöscht (Git-Historie).
+    `www/release.list` veröffentlicht unter dem „English file“ die `….sw.pdf`, wo es eine
+    gibt (`scripts/publish.sh`), sonst die `….en.pdf`; Englisch gibt es nur noch für
+    `teaching/parents-learning/` und `aids/dice-deck/`.
 - **Begriffsliste** `basics/glossary/glossary.tsv` ist die einzige Quelle aller Fachwörter
   (Kiswahili, Englisch, Deutsch, Zeichen). Nie ein Fachwort von Hand ein zweites Mal
   schreiben; fehlt eins, dort ergänzen. Erklärung in `basics/glossary/notes.de.org`.

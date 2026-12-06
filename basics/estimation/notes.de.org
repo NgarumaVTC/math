@@ -43,6 +43,8 @@ Am 29.11.2026 übersetzt: =estimation.en.tex=. Englisch mit den Fachwörtern auf
 
 Bewusst abweichend vom Original: „Est.“ statt „Ü“; gerundet auf eine geltende Ziffer (one significant figure).
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 Angelegt am 23.11.2026 auf Axels Wunsch, nach der Rückmeldung von Cornelia Ulrich zu den

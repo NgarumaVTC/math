@@ -74,6 +74,8 @@ Am 29.11.2026 übersetzt: =exercise-unit-conversion.en.tex=, =unit-conversion.en
 
 Bewusst abweichend vom Original: Ohne Geld-Treppe (Euro, Cent): Die Shilling wird ohne kleinere Einheit benutzt. In der Übung ersetzen Meter und Liter die Cent-Aufgaben.
 
+Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassungen (=….sw.tex=, siehe „Fassung für Tanzania“) ersetzt und stehen nur noch in der Git-Historie.
+
 * Herkunft
 
 Angelegt am 19.11.2026 auf Axels Wunsch für die Orientierungsstufe: ein Merkblatt mit
