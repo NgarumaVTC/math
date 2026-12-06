@@ -97,6 +97,7 @@ approximately	desimali	ungefähr	approximately	takribani	$\approx$	VETA
 estimate	desimali	schätzen, überschlagen	estimate	kadiria		VETA, LP2019		
 estimate-noun	desimali	Überschlag	estimate (noun)	makadirio		LP2019		
 convert	desimali	umwandeln	convert	badilisha	$\frac{1}{4} = 0.25$	VETA		
+conversion-number	vipimo	Umrechnungszahl	conversion number	namba ya kubadilisha	$1\text{ km} = 1000\text{ m}$	Vorschlag		
 percentage	asilimia	Prozent	percent, percentage	asilimia	$\%$	VETA, LP2023		
 percent-of	asilimia	Prozent von	percent of	asilimia ya	$25\,\%$ of $80$	VETA		
 percentage-strip	asilimia	Prozentstreifen	percentage strip	ukanda wa asilimia	$0\,\%$ \ldots $100\,\%$	Vorschlag		
@@ -203,6 +204,7 @@ first-then	maagizo	erst …, dann …	first …, then …	kwanza …, kisha …	
 bigger	maagizo	größer	bigger	kubwa zaidi		Vorschlag		
 correct	maagizo	richtig	correct, right	sahihi		VETA		
 wrong	maagizo	falsch	wrong, incorrect	si sahihi		VETA		
+true-false	maagizo	wahr oder falsch	true or false	kweli au si kweli		Vorschlag		
 cross-out	maagizo	durchstreichen	cross out	piga mstari juu yake		Vorschlag		
 mathematics	darasani	Mathematik	mathematics	hisabati		VETA		
 exercise	darasani	Aufgabe, Übung	exercise	zoezi		VETA		

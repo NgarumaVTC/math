@@ -55,6 +55,19 @@ nimmt die Ziffern als Liste =Ziffer/Farbe= und die Kommastelle als Anzahl Ziffer
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 nach dem Muster von [[file:../fractions/notes.de.org][Brüche]] umgebaut.
+
+- =unit-conversion.sw.tex= :: Merkblatt auf Kiswahili. „Darf weg / darf nie weg“ heißt
+  „ondoa / usiondoe kamwe“ (entferne / entferne nie). Zwei Musterbeispiele mit englischer
+  Aufgabe in einer Zeile mit der Rechenanweisung. Zweispaltige Teile in =\small=, damit
+  einseitig. Umrechnungszahl = /namba ya kubadilisha/ (neu in der Begriffsliste).
+- =exercise-unit-conversion.sw.tex= :: Stufe 2, Wortleiste im Merkkasten. In der Lösung
+  „it is correct to leave out zeros …“ statt „may go“.
+
+Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =exercise-unit-conversion.en.tex=, =unit-conversion.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.

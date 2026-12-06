@@ -1,0 +1,182 @@
+% translation-of: unit-conversion.de.tex @ d6aa60e
+% Karatasi ya maelezo: kubadilisha vipimo (Merkblatt Größen umrechnen), Kiswahili mit
+% englischen Fachwörtern. Mal und geteilt durch 10, 100, 1000: der Punkt wandert. Ohne
+% Geldtreppe (Schilling ohne kleinere Einheit), wie die englische Fassung. „May go / may never
+% go“ heißt „ondoa / usiondoe kamwe“ (entferne / entferne nie), SMCP. Zweispaltige Teile in
+% \small, damit das Blatt einseitig bleibt.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=12mm,bottom=12mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\input{begriffe}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{neu}{HTML}{2E7D32}
+
+% Blocküberschrift.
+\newcommand{\block}[2]{%
+  \vspace{4mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{1.5mm}}
+
+% Eine Treppe: Einheiten von groß nach klein, dazwischen die Umrechnungszahl.
+% Oben: nach rechts mal, unten: nach links durch.
+%   \treppe{Länge}{km,m,dm,cm,mm}{1000,10,10,10}
+\newcommand{\treppe}[3]{%
+  \begin{tikzpicture}[x=23mm,baseline=(e1.base)]
+    \foreach \e [count=\i] in {#2} {
+      \node[draw=akzent,rounded corners=1mm,minimum width=10mm,minimum height=7mm,
+            inner sep=1mm] (e\i) at (\i-1,0) {\strut\e};
+    }
+    \node[anchor=east,font=\small\bfseries,text=akzent] at ([xshift=-3mm]e1.west) {#1};
+    \foreach \f [count=\i] in {#3} {
+      \pgfmathtruncatemacro{\j}{\i+1}
+      \draw[-{Stealth[length=1.6mm]},akzent] ([yshift=1.3mm]e\i.east) --
+        node[above,font=\scriptsize,inner sep=1.5pt] {$\times\,\f$} ([yshift=1.3mm]e\j.west);
+      \draw[-{Stealth[length=1.6mm]},grauton] ([yshift=-1.3mm]e\j.west) --
+        node[below,font=\scriptsize,inner sep=1.5pt] {$\div\,\f$} ([yshift=-1.3mm]e\i.east);
+    }
+  \end{tikzpicture}}
+
+% Eine Zahl, deren Komma wandert. #1: Ziffern als Liste Ziffer/Farbe,
+% #2: Stelle des Kommas vorher (nach so vielen Ziffern), #3: Stelle nachher.
+\newcommand{\komma}[3]{%
+  \begin{tikzpicture}[x=4.8mm,baseline=0pt]
+    \foreach \z/\f [count=\i] in {#1} {
+      \node[anchor=base,text=\f,inner sep=0pt,font=\Large] at (\i,0) {\z};
+    }
+    \node[anchor=base,text=grauton!55,inner sep=0pt,font=\Large] at ({#2+0.5},-0.6mm) {.};
+    \node[anchor=base,text=akzent,inner sep=0pt,font=\Large\bfseries] at ({#3+0.5},-0.6mm) {.};
+    \ifnum#3>#2
+      \pgfmathtruncatemacro{\bis}{#3-1}
+      \foreach \k in {#2,...,\bis} {
+        \draw[-{Stealth[length=1.3mm]},akzent] ({\k+0.55},-1.2mm) to[bend right=70] ({\k+1.45},-1.2mm);
+      }
+    \else
+      \pgfmathtruncatemacro{\bis}{#2-1}
+      \foreach \k in {#3,...,\bis} {
+        \draw[-{Stealth[length=1.3mm]},akzent] ({\k+1.45},-1.2mm) to[bend left=70] ({\k+0.55},-1.2mm);
+      }
+    \fi
+  \end{tikzpicture}}
+
+% Ein Kasten am Rand, für das, was man leicht falsch macht.
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+\newcommand{\zneu}{neu}          % ergänzte Null
+\newcommand{\zalt}{black}        % Ziffer, die schon da war
+
+% Musterbeispiel: die Aufgabe auf Englisch, wie in der Prüfung.
+\newcommand{\mfano}[1]{{\color{akzent}\small\bfseries Mfano}\enspace\textit{#1}\par\vspace{1mm}}
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Kubadilisha vipimo}\par
+{\large\color{grauton}Converting units}\par\vspace{1mm}
+{\small mara au kugawanya kwa 10, 100 na 1000 --- nukta ya desimali inahama}\par
+
+\wortschatz{unit, convert, conversion-number, length, mass, capacity}
+
+\block{\Neno{conversion-number}}{kwenda kulia kipimo kinakuwa kidogo}
+
+\hspace*{18mm}\treppe{Urefu}{km,m,dm,cm,mm}{1000,10,10,10}\par\vspace{2.5mm}
+\hspace*{18mm}\treppe{Uzani}{t,kg,g,mg}{1000,1000,1000}\par\vspace{2.5mm}
+\hspace*{18mm}\treppe{Ujazo}{l,ml}{1000}\par\vspace{1mm}
+
+\block{Kanuni}{sifuri moja katika namba ya kubadilisha = nafasi moja}
+
+{\small\begin{tabular}{@{}p{78mm}p{78mm}@{}}
+  \textbf{Kwenda kipimo kidogo} (kulia):\newline
+  \emph{zidisha} --- nukta inahama \emph{kulia}. &
+  \textbf{Kwenda kipimo kikubwa} (kushoto):\newline
+  \emph{gawanya} --- nukta inahama \emph{kushoto}. \\[1mm]
+  Kipimo kidogo, namba \emph{kubwa}. &
+  Kipimo kikubwa, namba \emph{ndogo}. \\
+\end{tabular}}
+
+\vspace{2mm}
+\begin{tabular}{@{}lll@{}}
+  $\times\,10$ au $\div\,10$     & sifuri moja   & \textbf{nafasi 1} \\
+  $\times\,100$ au $\div\,100$   & sifuri mbili  & \textbf{nafasi 2} \\
+  $\times\,1000$ au $\div\,1000$ & sifuri tatu   & \textbf{nafasi 3} \\
+\end{tabular}
+
+\block{Nukta isiyoonekana}{kila namba nzima ina nukta}
+
+Nyuma ya kila namba nzima kuna nukta ya desimali --- huiandiki tu. Unapo\-badilisha
+\textcolor{grauton}{\small(convert)}, ikumbuke; hapo unajua nukta \emph{inaanzia} wapi.\par
+\vspace{1mm}\hspace*{8mm}$25 = 25.0$ \qquad $3 = 3.0$ \qquad $1000 = 1000.0$
+
+\block{Kujaza sifuri}{nukta ikiruka nje ya namba, kila nafasi tupu inapata 0}
+
+{\small\begin{tabular}{@{}p{78mm}p{78mm}@{}}
+  {\color{akzent}\small\bfseries Mfano}\enspace\textit{Convert $2.5$ km to m.}\enspace
+  $\times\,1000$, nafasi 3 kulia\par\vspace{2.5mm}
+  \komma{2/\zalt,5/\zalt,0/\zneu,0/\zneu}{1}{4}
+  \quad $= 2500$ m &
+  {\color{akzent}\small\bfseries Mfano}\enspace\textit{Convert $3$ g to kg.}\enspace
+  $\div\,1000$, nafasi 3 kushoto\par\vspace{2.5mm}
+  \komma{0/\zneu,0/\zneu,0/\zneu,3/\zalt}{4}{1}
+  \quad $= 0.003$ kg \\[2mm]
+  {\small Sifuri za kijani ndizo zilizojazwa.} &
+  {\small Daima kuna kitu mbele ya nukta: angalau 0.} \\
+\end{tabular}}
+
+\block{Kuondoa sifuri}{baadhi ondoa, baadhi kamwe}
+
+{\small\begin{tabular}{@{}p{78mm}p{78mm}@{}}
+  \textbf{Ondoa:}\par
+  sifuri za mwisho kabisa \emph{baada ya} nukta\par
+  \hspace*{4mm}$2.5\textcolor{grauton!55}{00}$ km $= 2.5$ km\par
+  nukta iliyo mwisho kabisa\par
+  \hspace*{4mm}$2500\textcolor{grauton!55}{.}$ m $= 2500$ m\par
+  sifuri za mbele kabisa, kabla ya tarakimu ya kwanza\par
+  \hspace*{4mm}$\textcolor{grauton!55}{0}500$ m $= 500$ m &
+  \textbf{Usiondoe kamwe:}\par
+  sifuri \emph{kati ya} tarakimu, na sifuri kati ya nukta na tarakimu. Zinashika
+  nafasi.\par
+  \hspace*{4mm}$3.020$ kg $= 3.02$ kg, lakini \emph{si} $3.2$ kg\par
+  \hspace*{4mm}$0.05$ \emph{si} $0.5$\par
+  \hspace*{4mm}$3020$ \emph{si} $320$ \\
+\end{tabular}}
+
+\block{Vipimo viwili kwa pamoja}{kila kipimo kina nafasi zake}
+
+\begin{tabular}{@{}p{40mm}p{116mm}@{}}
+  \renewcommand{\arraystretch}{1.3}%
+  \begin{tabular}[t]{@{}|c|c c c|@{}}
+    \hline
+    \textbf{kg} & \multicolumn{3}{c|}{\textbf{g}} \\
+    \hline
+    3 & \textcolor{neu}{0} & 2 & 0 \\
+    \hline
+  \end{tabular}
+  &
+  $3$ kg $20$ g: gramu zina nafasi \emph{tatu}, kwa sababu $1\text{ kg} = 1000$ g.
+  $20$ g zinajaza mbili tu, kwa hiyo $0$ inaingia mbele.\par\vspace{1mm}
+  $3$ kg $20$ g $= 3020$ g $= 3.020$ kg $= 3.02$ kg \\
+\end{tabular}
+
+\vspace{3mm}
+\achtung{Muda ni tofauti.}{\small Saa, dakika na sekunde zinafanya kazi kwa \textbf{60}, si kwa
+10, 100 au 1000. Hapa hakuna nukta inayohama.\newline
+$1\text{ h} = 60\text{ min}$, \enspace $1\text{ min} = 60\text{ s}$. \enspace
+$90\text{ min} = 60\text{ min} + 30\text{ min} = 1\text{ h}\ 30\text{ min} = 1.5\text{ h}$,
+kwa sababu nusu saa ni $0.5$ h.}
+
+\ifdefined\imbuch\else\end{document}\fi
