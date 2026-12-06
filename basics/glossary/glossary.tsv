@@ -56,6 +56,7 @@ commutative-law	sheria	Kommutativgesetz (Vertauschungsgesetz)	commutative law	sh
 associative-law	sheria	Assoziativgesetz (Verbindungsgesetz)	associative law	sheria ya kuunganisha	$(a + b) + c = a + (b + c)$	VETA		
 distributive-law	sheria	Distributivgesetz (Verteilungsgesetz)	distributive law	sheria ya usambazaji	$a(b + c) = ab + ac$	VETA		
 inverse-operation	sheria	Umkehraufgabe	inverse operation	tendo kinyume	$12 \div 3 = 4 \Leftrightarrow 4 \times 3 = 12$	Vorschlag		
+identity-element	sheria	neutrales Element	identity element	kipengele kisichobadilisha	$1 \times a = a$	Vorschlag		Literally: the element that does not change (anything).
 check	sheria	Probe machen, prüfen	check	hakiki		LP2019		
 variable	sheria	Variable	variable	kigeu	$x$	VETA		
 equation	sheria	Gleichung	equation	mlinganyo	$x + 3 = 7$	VETA, LP2019		
@@ -79,6 +80,7 @@ improper-fraction	sehemu	unechter Bruch	improper fraction	sehemu isiyo halisi	$\
 mixed-number	sehemu	gemischte Zahl	mixed number	namba mchanganyiko	$1\frac{3}{4}$	VETA		
 equivalent-fractions	sehemu	gleichwertige Brüche	equivalent fractions	sehemu zenye thamani sawa	$\frac{1}{2} = \frac{2}{4}$	VETA		
 simplify	sehemu	kürzen	simplify	rahisisha	$\frac{6}{8} = \frac{3}{4}$	VETA, LP2019		
+cancel	sehemu	kürzen, wegstreichen	cancel	futa	$\frac{2 \times 5}{2}$	Vorschlag		Used when the same factor or unit stands on top and below.
 expand-fraction	sehemu	erweitern	multiply top and bottom	zidisha kiasi na asili	$\frac{3}{4} = \frac{6}{8}$	Vorschlag		English has no single word for this.
 common-denominator	sehemu	gemeinsamer Nenner (Hauptnenner)	common denominator	asili moja	$\frac{1}{4} + \frac{2}{4}$	LP2019		LP2019: sehemu zenye asili moja. VETA list: denomineta ya pamoja.
 reciprocal	sehemu	Kehrwert	reciprocal	kinyume cha sehemu	$\frac{3}{4} \to \frac{4}{3}$	Vorschlag		
@@ -98,6 +100,7 @@ estimate	desimali	schätzen, überschlagen	estimate	kadiria		VETA, LP2019
 estimate-noun	desimali	Überschlag	estimate (noun)	makadirio		LP2019		
 convert	desimali	umwandeln	convert	badilisha	$\frac{1}{4} = 0.25$	VETA		
 conversion-number	vipimo	Umrechnungszahl	conversion number	namba ya kubadilisha	$1\text{ km} = 1000\text{ m}$	Vorschlag		
+engineering-method	vipimo	Ingenieursmethode (Einheiten umrechnen)	engineering method	njia ya wahandisi	$2.5\text{ t} \times \frac{1000\text{ kg}}{1\text{ t}}$	Vorschlag		
 percentage	asilimia	Prozent	percent, percentage	asilimia	$\%$	VETA, LP2023		
 percent-of	asilimia	Prozent von	percent of	asilimia ya	$25\,\%$ of $80$	VETA		
 percentage-strip	asilimia	Prozentstreifen	percentage strip	ukanda wa asilimia	$0\,\%$ \ldots $100\,\%$	Vorschlag		

@@ -40,6 +40,22 @@ die alte Einheit kürzt sich weg. Es ergänzt das Kommaschieben aus
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 nach dem Muster von [[file:../fractions/notes.de.org][Brüche]] umgebaut.
+
+- =units-engineering-method.sw.tex= :: Merkblatt auf Kiswahili. Neu in der Begriffsliste:
+  engineering method (/njia ya wahandisi/), identity element (/kipengele kisichobadilisha/,
+  „das Element, das nichts ändert“), cancel (/futa/). „You may always multiply by 1“ heißt
+  „ni sahihi daima kuzidisha kwa 1“ (es ist immer richtig), „you may turn it upside down“
+  heißt „ni sahihi pia kuigeuza“. Zwei Musterbeispiele mit englischer Aufgabe.
+- =exercise-engineering-method.sw.tex= :: Stufe 2, kurze Wortleiste im Merkkasten (sonst
+  rutscht die Zugabe auf die Rückseite). „The 1 may be disguised“ heißt „often looks different“.
+- =flashcards-engineering-method.sw.tex= :: Frage englisch, Antwort Kiswahili mit „Sema“,
+  dazu 6 Vokabelkarten.
+
+Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =exercise-engineering-method.en.tex=, =flashcards-engineering-method.en.tex=, =units-engineering-method.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.

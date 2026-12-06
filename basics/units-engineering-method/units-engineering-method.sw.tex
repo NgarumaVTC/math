@@ -1,0 +1,152 @@
+% translation-of: units-engineering-method.de.tex @ d6aa60e
+% Karatasi ya maelezo „extra scharf“: kubadilisha vipimo kwa njia ya wahandisi (Merkblatt
+% Ingenieursmethode), Kiswahili mit englischen Fachwörtern. Jede Umrechnung ist ein Mal mit
+% einer verkleideten 1, die alte Einheit fällt heraus. Unterer Teil mit Prozent. „You may
+% always multiply by 1“ heißt „ni sahihi daima“ (es ist immer richtig), SMCP. Zwei
+% Musterbeispiele mit englischer Aufgabe.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=13mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\input{chili}
+\setlength{\parindent}{0pt}
+\input{begriffe}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{eins}{HTML}{2E7D32}
+\definecolor{prozent}{HTML}{7E3A8F}
+
+\setlist[enumerate]{leftmargin=5mm,itemsep=0.8mm,topsep=0pt,parsep=0pt}
+
+\newcommand{\block}[2]{%
+  \vspace{2.5mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2mm}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+% Einheit, weggekürzte Einheit, die verkleidete 1 (grün).
+\newcommand{\e}[1]{\,\text{#1}}
+% Der Strich ist mit TikZ gezeichnet: Das Paket cancel zieht die Schrift line10 herein.
+\newcommand{\streich}[1]{\tikz[baseline=(s.base)]{\node[inner sep=0.3pt] (s) {#1};
+  \draw[warnung,line width=0.7pt] (s.south west) -- (s.north east);}}
+\newcommand{\weg}[1]{\,\streich{#1}}
+\newcommand{\eins}[2]{\textcolor{eins}{\dfrac{#1}{#2}}}
+
+% Musterbeispiel: die Aufgabe auf Englisch, wie in der Prüfung.
+\newcommand{\mfano}[1]{{\color{akzent}\small\bfseries Mfano}\enspace\textit{#1}\par\vspace{1mm}}
+
+\ifdefined\imbuch\else\begin{document}\fi
+\extrascharf
+
+{\color{akzent}\LARGE\bfseries Kubadilisha vipimo kwa njia ya wahandisi}\par
+{\large\color{grauton}Converting units: the engineering method}\par\vspace{1mm}
+{\small Tunazidisha kwa 1 tu, na kipimo kinatoka sahihi chenyewe. \textcolor{grauton}{Unahitaji:
+kurahisisha sehemu. Kama bado si imara, kifanyie mazoezi kwanza.}}\par
+
+\wortschatz{engineering-method, identity-element, unit, cancel, convert, percentage}
+
+\block{Namba mbili zisizobadilisha kitu}{zinaitwa \neno{identity-element}}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{1 katika kuzidisha:}\par\vspace{1mm}
+  $1 \times 7 = 7$ \qquad $1 \times 2.5 = 2.5$\par\vspace{1mm}
+  {\small 1 ni \textbf{\begriff{identity-element}} cha kuzidisha.}
+  &
+  \textbf{0 katika kujumlisha:}\par\vspace{1mm}
+  $0 + 7 = 7$ \qquad $0 + 2.5 = 2.5$\par\vspace{1mm}
+  {\small 0 ni \textbf{kipengele kisichobadilisha} cha kujumlisha.}
+\end{tabular}
+
+\vspace{1mm}
+Kwa hiyo ni sahihi \textbf{daima} kuzidisha kwa 1. Namba inabaki ileile.
+
+\block{1 ina sura nyingi}{kiasi kilekile juu na chini}
+
+\[
+  1 = \eins{2}{2} = \eins{100}{100} = \eins{1000\e{g}}{1\e{kg}} = \eins{1\e{kg}}{1000\e{g}}
+    = \eins{1000\e{kg}}{1\e{t}} = \eins{100\e{cm}}{1\e{m}} = \eins{60\e{min}}{1\e{h}}
+\]
+{\small\color{grauton}1000 g na 1 kg zina uzito sawa kabisa. Sehemu yenye kiasi kilekile
+juu na chini ni 1, kama $\frac{2}{2}$. Ni sahihi pia kuigeuza juu chini.}
+
+\block{Mapishi}{kwa hatua tatu}
+
+\begin{tabular}{@{}p{78mm}p{82mm}@{}}
+  \vspace{0pt}
+  \begin{enumerate}
+    \item \textbf{Andika:} namba pamoja na \begriff{unit}.
+    \item \textbf{Zidisha kwa 1 sahihi:} kipimo cha \emph{zamani} kinakwenda \emph{chini},
+      kipya \emph{juu}.
+    \item \textbf{\Begriff{cancel} na kokotoa:} kipimo cha zamani kiko mara moja juu na
+      mara moja chini; kinaondoka.
+  \end{enumerate}
+  &
+  \vspace{0pt}
+  \mfano{How many kilograms are 2.5 t?}
+  $2.5\weg{t} \times \textcolor{eins}{\dfrac{1000\e{kg}}{1\weg{t}}} = 2.5 \times
+  1000\e{kg} = \mathbf{2500\e{kg}}$
+\end{tabular}
+
+\block{Mifano zaidi}{daima mapishi yaleyale}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{Kutoka kidogo hadi kikubwa:}\par\vspace{1mm}
+  $750\weg{g} \times \textcolor{eins}{\dfrac{1\e{kg}}{1000\weg{g}}} =
+  \dfrac{750}{1000}\e{kg} = \mathbf{0.75\e{kg}}$
+  &
+  \textbf{Muda, bila kuhamisha nukta:}\par\vspace{1mm}
+  $90\weg{min} \times \textcolor{eins}{\dfrac{1\e{h}}{60\weg{min}}} =
+  \dfrac{90}{60}\e{h} = \mathbf{1.5\e{h}}$
+\end{tabular}
+
+\vspace{2mm}
+\textbf{Hatua kadhaa:} 1 kadhaa tu, moja baada ya nyingine.\par\vspace{1mm}
+$3\weg{km} \times \textcolor{eins}{\dfrac{1000\weg{m}}{1\weg{km}}} \times
+\textcolor{eins}{\dfrac{100\e{cm}}{1\weg{m}}} = 3 \times 1000 \times 100\e{cm} =
+\mathbf{300{,}000\e{cm}}$
+
+\vspace{2.5mm}
+\achtung{Juu chini?}{Kipimo kinakuambia:\enspace
+$750\e{g} \times \dfrac{1000\e{g}}{1\e{kg}}$ \enspace Hapa gramu ziko juu mara mbili,
+hakuna kinachoondoka. Kwa hiyo \textbf{geuza sehemu}.}
+
+\vspace{3mm}
+\begin{tikzpicture}
+  \draw[prozent,line width=1pt,dashed] (0,0) -- (\linewidth-1pt,0);
+  \node[fill=white,text=prozent,font=\bfseries,inner sep=2mm] at (0.5\linewidth-0.5pt,0)
+    {kwa asilimia};
+\end{tikzpicture}
+
+\vspace{-1mm}
+\block{Asilimia pia ni 1 iliyojificha}{asilimia maana yake ``kati ya mia''}
+
+\[
+  1 = 100\,\% = \eins{100\,\%}{1} = \eins{1}{100\,\%}
+\]
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \mfano{Write $\frac{3}{4}$ as a percentage.}
+  \textbf{Kuwa asilimia:} zidisha kwa $\textcolor{eins}{100\,\%}$.\par\vspace{1mm}
+  $\dfrac{3}{4} \times \textcolor{eins}{100\,\%} = \mathbf{75\,\%}$ \qquad
+  $0.25 \times \textcolor{eins}{100\,\%} = \mathbf{25\,\%}$
+  &
+  \textbf{Kutoka asilimia:} kwa 1 iliyogeuzwa.\par\vspace{1mm}
+  $40\,\streich{\%} \times \textcolor{eins}{\dfrac{1}{100\,\streich{\%}}} = \dfrac{40}{100} =
+  \mathbf{0.4}$
+\end{tabular}
+
+\ifdefined\imbuch\else\end{document}\fi

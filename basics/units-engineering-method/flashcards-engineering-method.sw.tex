@@ -1,0 +1,85 @@
+% translation-of: flashcards-engineering-method.de.tex @ d6aa60e
+% Kadi za kujifunzia: njia ya wahandisi (Lernkarten Ingenieursmethode). Frage englisch,
+% Antwort Kiswahili mit \sema; dieselben IDs wie die deutschen Karten. Am Ende
+% Vokabelkarten aus der Begriffsliste.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\input{begriffe}
+\kartenluft
+\renewcommand{\arraystretch}{1.2}  % German 1.42; English is a little longer
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{eins}{HTML}{2E7D32}
+% Einheit, weggekürzte Einheit (Strich mit TikZ, das Paket cancel zieht line10 herein).
+\newcommand{\e}[1]{\,\text{#1}}
+\newcommand{\streich}[1]{\tikz[baseline=(s.base)]{\node[inner sep=0.3pt] (s) {#1};
+  \draw[warnung,line width=0.7pt] (s.south west) -- (s.north east);}}
+\newcommand{\weg}[1]{\,\streich{#1}}
+\newcommand{\eins}[2]{\textcolor{eins}{\dfrac{#1}{#2}}}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Njia ya wahandisi}\par
+{\large\color{grauton}Flashcards: The engineering method}\par\vspace{1mm}
+{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
+(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
+andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
+Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+
+\begin{karten}
+
+\thema{1 iliyojificha}
+
+\karte{K0142}{6*}{What is 1 called with respect to multiplication?}{%
+  \textbf{Kipengele kisichobadilisha} cha kuzidisha: hakibadilishi kitu katika kuzidisha.\newline $1 \times 7 = 7$\sema{One is the identity element of multiplication.}}
+
+\karte{K0143}{6*}{What is 0 called with respect to addition?}{%
+  \textbf{Kipengele kisichobadilisha} cha kujumlisha: hakibadilishi kitu katika kujumlisha.\newline $0 + 7 = 7$\sema{Zero is the identity element of addition.}}
+
+\karte{K0144}{6*}{Engineering method: what is a \textbf{disguised 1}?}{%
+  Sehemu yenye \textbf{kiasi kilekile juu na chini}.\newline $\dfrac{1000\e{g}}{1\e{kg}} = 1$\sema{The same amount on top and below.}\zusatz{1000 g na 1 kg zina uzito sawa kabisa.}}
+
+\karte{K0145}{6*}{Engineering method: why does the value not change when converting?}{%
+  Kwa sababu ninazidisha \textbf{kwa 1} tu.\sema{Multiplying by one changes nothing.}\zusatz{Namba inaonekana tofauti, kiasi kinabaki kilekile.}}
+
+\karte{K0146}{6*}{Engineering method: which three steps?}{%
+  1.\ Andika namba pamoja na kipimo chake.\newline 2.\ Zidisha kwa 1 sahihi.\newline 3.\ Futa kipimo cha zamani na kokotoa.\sema{Write, multiply by one, cancel.}}
+
+\karte{K0147}{6*}{Engineering method: where does the old unit go, where the new one?}{%
+  Cha \textbf{zamani chini}, kipya \textbf{juu}.\sema{The old unit goes below, the new unit on top.}\zusatz{Hapo cha zamani kiko mara moja juu na mara moja chini, na kinaondoka.}}
+
+\karte{K0148}{6*}{Engineering method: how do I notice that the fraction is upside down?}{%
+  Kipimo cha zamani \textbf{hakifutiki}; kiko juu mara mbili.\newline Hapo geuza sehemu.\sema{If the old unit does not cancel, turn the fraction over.}}
+
+\thema{Kubadilisha}
+
+\karte{K0149}{6*}{Engineering method: 2.5 t to kg?}{%
+  $2.5\weg{t} \times \dfrac{1000\e{kg}}{1\weg{t}} = \mathbf{2500\e{kg}}$\sema{Two point five tonnes are two thousand five hundred kilograms.}}
+
+\karte{K0150}{6*}{Engineering method: 750 g to kg?}{%
+  $750\weg{g} \times \dfrac{1\e{kg}}{1000\weg{g}} = \mathbf{0.75\e{kg}}$\sema{Seven hundred and fifty grams are zero point seven five kilograms.}}
+
+\karte{K0151}{6*}{Engineering method: 90 min to h?}{%
+  $90\weg{min} \times \dfrac{1\e{h}}{60\weg{min}} = \mathbf{1.5\e{h}}$\sema{Ninety minutes are one and a half hours.}}
+
+\karte{K0152}{6*}{Engineering method: 3 km to cm, over two steps?}{%
+  $3\weg{km} \times \dfrac{1000\weg{m}}{1\weg{km}} \times \dfrac{100\e{cm}}{1\weg{m}} = \mathbf{300{,}000\e{cm}}$\sema{One disguised one for each step.}\zusatz{Kila hatua ina 1 yake.}}
+
+\thema{Kwa asilimia}
+
+\karte{K0153}{6*}{Engineering method: which 1 is hidden in percent?}{%
+  $1 = \mathbf{100\,\%}$\sema{One is one hundred percent.}\zusatz{Kama sehemu pia $\dfrac{100\,\%}{1}$ au $\dfrac{1}{100\,\%}$.}}
+
+\karte{K0154}{6*}{Engineering method: $\dfrac{3}{4}$ as a percentage?}{%
+  $\dfrac{3}{4} \times 100\,\% = \mathbf{75\,\%}$\sema{Three quarters are seventy-five percent.}}
+
+\karte{K0155}{6*}{Engineering method: 40\,\% as a decimal?}{%
+  $40\,\streich{\%} \times \dfrac{1}{100\,\streich{\%}} = \mathbf{0.4}$\sema{Forty percent is zero point four.}}
+
+\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+
+\wortkarten{engineering-method, identity-element, unit, cancel, conversion-number, percentage}
+
+\end{karten}
+
+\end{document}
