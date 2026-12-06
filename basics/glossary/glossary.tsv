@@ -150,8 +150,12 @@ height	maumbo	Höhe	height	kimo	$h$	VETA, LP2019
 perimeter	maumbo	Umfang	perimeter	mzingo	$P = 2l + 2w$	VETA, LP2023		
 area	maumbo	Flächeninhalt	area	eneo	$A = l \times w$	VETA, LP2023		
 volume	maumbo	Volumen (Rauminhalt)	volume	ujazo	$V = l \times w \times h$	VETA, LP2023		
+surface-area	maumbo	Oberfläche	surface area	eneo la uso	$\mathrm{cm}^2$	VETA		
+face	maumbo	Fläche (eines Körpers)	face	uso		Vorschlag		Plural nyuso.
+edge	maumbo	Kante	edge	ukingo		Vorschlag		Plural kingo.
 square-centimetre	maumbo	Quadratzentimeter	square centimetre	sentimita za mraba	cm$^2$	Vorschlag		
 cubic-centimetre	maumbo	Kubikzentimeter	cubic centimetre	sentimita za ujazo	cm$^3$	Vorschlag		
+hectare	maumbo	Hektar	hectare	hekta	$1\text{ ha} = 10{,}000\text{ m}^2$	Vorschlag		
 diameter	maumbo	Durchmesser	diameter	kipenyo	$d$	VETA		
 radius	maumbo	Radius	radius	nusu kipenyo	$r$	VETA		
 data	takwimu	Daten	data	takwimu		LP2019		

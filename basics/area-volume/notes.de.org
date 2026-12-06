@@ -24,6 +24,21 @@ Raumeinheiten. Kein Name auf den Blättern.
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 nach dem Muster von [[file:../fractions/notes.de.org][Brüche]] umgebaut.
+
+- =area-volume.sw.tex= :: Merkblatt auf Kiswahili. Formeln in Worten auf Kiswahili („Eneo =
+  urefu × upana“), grau dahinter auf Englisch, wie in der Prüfung. Beschriftungen der
+  Bilder auf Kiswahili. Neu in der Begriffsliste: surface area (/eneo la uso/, VETA), face
+  (/uso/), edge (/ukingo/), hectare (/hekta/).
+- =exercise-area-a.sw.tex= :: Stufe 1, Aufträge auf Kiswahili.
+- =exercise-area-b.sw.tex= :: Stufe 2, Wortleiste im Merkkasten.
+- =flashcards-area-volume.sw.tex= :: Frage englisch, Antwort Kiswahili mit „Sema“, dazu 10
+  Vokabelkarten.
+
+Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =area-volume.en.tex=, =exercise-area-a.en.tex=, =exercise-area-b.en.tex=, =flashcards-area-volume.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.

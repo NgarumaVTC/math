@@ -1,0 +1,73 @@
+% translation-of: flashcards-area-volume.de.tex @ d6aa60e
+% Kadi za kujifunzia: eneo na ujazo (Lernkarten Fläche und Volumen). Frage englisch, Antwort
+% Kiswahili mit \sema; dieselben IDs wie die deutschen Karten. Am Ende Vokabelkarten aus der
+% Begriffsliste.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\input{begriffe}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Eneo na ujazo}\par
+{\large\color{grauton}Flashcards: Area and volume}\par\vspace{1mm}
+{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
+(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
+andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
+Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+
+\begin{karten}
+
+\thema{Mstatili na vipimo vya eneo}
+
+\karte{K0156}{G}{What is the \textbf{perimeter} of a shape?}{%
+  Urefu wa \textbf{njia ya kuzunguka umbo mara moja kwa nje}.\sema{The perimeter is the way round the shape.}}
+
+\karte{K0157}{5}{Rectangle: how do I work out the perimeter?}{%
+  $2 \times$ urefu $+\ 2 \times$ upana\newline cm 8 na cm 5: $16 + 10 = 26$ cm\sema{Two times the length plus two times the width.}}
+
+\karte{K0158}{5}{Rectangle: how do I work out the area?}{%
+  \textbf{Urefu mara upana}\newline $8\text{ cm} \times 5\text{ cm} = 40\text{ cm}^2$\sema{Area is length times width.}\zusatz{Kwanza weka pande zote mbili katika kipimo kilekile.}}
+
+\karte{K0159}{5}{Rectangle: how does the unit show whether perimeter or area is meant?}{%
+  Mzingo: \textbf{cm}, urefu.\newline Eneo: \textbf{cm²}, miraba midogo.\sema{Perimeter in centimetres, area in square centimetres.}}
+
+\karte{K0160}{5}{Units of area from big to small?}{%
+  km², ha, m², dm², cm², mm²\sema{Square kilometre, hectare, square metre.}}
+
+\karte{K0161}{5}{Units of area: what is the conversion number?}{%
+  Kuanzia m² kwenda chini, kutoka ngazi hadi ngazi daima \textbf{100}; nukta inahama \textbf{nafasi 2}.\newline $3\text{ m}^2 = 300\text{ dm}^2$\sema{For units of area the conversion number is one hundred.}\zusatz{1 dm² ni mraba wa miraba 10 kwa 10 ya 1 cm².}}
+
+\karte{K0162}{5}{What does the unit of area ha mean?}{%
+  ha: \textbf{hekta}, $1\text{ ha} = 10{,}000\text{ m}^2$, mraba wa m 100 kwa m 100.\sema{One hectare is ten thousand square metres.}\zusatz{$1\text{ km}^2 = 100\text{ ha}$.}}
+
+\thema{Mche mstatili na vipimo vya ujazo}
+
+\karte{K0163}{5}{What is the \textbf{volume} of a solid?}{%
+  Kiasi \textbf{kinachoingia ndani yake}.\sema{Volume is how much fits into it.}}
+
+\karte{K0164}{5}{Cuboid: how do I work out the volume?}{%
+  \textbf{Urefu mara upana mara kimo}\newline $5 \times 4 \times 3 = 60\text{ cm}^3$\sema{Volume is length times width times height.}}
+
+\karte{K0165}{5}{Cuboid: how do I work out the surface area?}{%
+  Nyuso zote 6; kila mbili ni sawa.\newline $2 \times (5 \times 4 + 5 \times 3 + 4 \times 3) = 94\text{ cm}^2$\sema{Add the areas of all six faces.}}
+
+\karte{K0166}{5}{Cube with edge 4 cm: volume and surface area?}{%
+  Ujazo: $4 \times 4 \times 4 = 64\text{ cm}^3$\newline Eneo la uso: $6 \times 16 = 96\text{ cm}^2$\sema{The volume is sixty-four cubic centimetres.}}
+
+\karte{K0167}{5}{Units of volume from big to small?}{%
+  m³, dm³, cm³, mm³\sema{Cubic metre, cubic decimetre, cubic centimetre.}}
+
+\karte{K0168}{5}{Units of volume: what is the conversion number?}{%
+  Kutoka ngazi hadi ngazi daima \textbf{1000}; nukta inahama \textbf{nafasi 3}.\newline $2\text{ m}^3 = 2000\text{ dm}^3$\sema{For units of volume the conversion number is one thousand.}}
+
+\karte{K0169}{5}{Volume: how much is 1 litre in dm³?}{%
+  $1\text{ l} = \mathbf{1\text{ dm}^3}$\sema{One litre is one cubic decimetre.}\zusatz{$1\text{ ml} = 1\text{ cm}^3$, \ $1\text{ m}^3 = 1000$ l.}}
+
+\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+
+\wortkarten{perimeter, area, volume, surface-area, rectangle, cuboid, cube, face, edge, hectare}
+
+\end{karten}
+
+\end{document}
