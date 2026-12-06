@@ -1,0 +1,68 @@
+% translation-of: flashcards-fraction-decimal.de.tex @ d6aa60e
+% Kadi za kujifunzia: sehemu na desimali (Lernkarten Bruch und Dezimalzahl). Frage
+% englisch, Antwort Kiswahili mit \sema; dieselben IDs wie die deutschen Karten. Am Ende
+% Vokabelkarten aus der Begriffsliste.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\input{begriffe}
+\kartenluft
+\renewcommand{\arraystretch}{1.7}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Sehemu na desimali}\par
+{\large\color{grauton}Flashcards: Fractions and decimals}\par\vspace{1mm}
+{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
+(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
+andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
+Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+
+\begin{karten}
+
+\karte{K0129}{6}{Decimal to fraction: where does the denominator come from?}{%
+  Kutoka idadi ya \textbf{nafasi baada ya nukta}:\newline nafasi 1: 10, \ nafasi 2: 100, \ nafasi 3: 1000.\sema{Two decimal places give the denominator one hundred.}}
+
+\karte{K0130}{6}{$0.35$ as a simplified fraction?}{%
+  $\dfrac{35}{100} = \mathbf{\dfrac{7}{20}}$\sema{Zero point three five is seven twentieths.}}
+
+\karte{K0131}{6}{$2.5$ as a mixed number?}{%
+  $2\dfrac{5}{10} = \mathbf{2\dfrac{1}{2}}$\sema{Two point five is two and a half.}}
+
+\karte{K0132}{6}{Fraction to decimal: which two ways are there?}{%
+  1. \textbf{Sehemu yenye thamani sawa} yenye 10, 100 au 1000 chini.\newline 2. \textbf{Gawanya}: kiasi kugawanya kwa asili.\sema{Make the denominator one hundred, or divide.}}
+
+\karte{K0133}{6}{What does the fraction line mean as an operation sign?}{%
+  \textbf{Kugawanya kwa}: $\dfrac{3}{8} = 3 \div 8$\sema{The fraction line means divided by.}}
+
+\karte{K0134}{6}{$\dfrac{3}{4}$ as a decimal, with an equivalent fraction?}{%
+  $\dfrac{75}{100} = \mathbf{0.75}$\sema{Three quarters is zero point seven five.}}
+
+\karte{K0135}{6}{$\dfrac{3}{8}$ as a decimal, by dividing?}{%
+  $3.000 \div 8 = \mathbf{0.375}$\sema{Three divided by eight is zero point three seven five.}}
+
+\karte{K0136}{G}{Decimals of $\dfrac{1}{2}$, $\dfrac{1}{4}$, $\dfrac{3}{4}$?}{%
+  $0.5$, \ $0.25$, \ $0.75$\sema{A half is zero point five.}}
+
+\karte{K0137}{6}{Decimals of $\dfrac{1}{5}$, $\dfrac{2}{5}$, $\dfrac{1}{10}$?}{%
+  $0.2$, \ $0.4$, \ $0.1$\sema{One fifth is zero point two.}}
+
+\karte{K0138}{G}{Decimal of $\dfrac{1}{8}$?}{%
+  $0.125$\sema{One eighth is zero point one two five.}}
+
+\karte{K0139}{6}{Decimals of $\dfrac{1}{3}$ and $\dfrac{2}{3}$?}{%
+  $0.\overline{3}$ na $0.\overline{6}$\sema{One third is zero point three recurring.}\zusatz{Kwa kukadiria: 0.33 na 0.67.}}
+
+\karte{K0140}{6}{What is a \textbf{recurring} decimal?}{%
+  Desimali ambayo tarakimu zake zinajirudia milele.\newline $0.333\ldots = 0.\overline{3}$\sema{The digits repeat for ever.}\zusatz{Mstari uko juu ya kinachojirudia.}}
+
+\karte{K0141}{6}{How do I compare a fraction with a decimal?}{%
+  Andika zote \textbf{kwa njia moja}, kwa urahisi kama desimali.\newline $\dfrac{3}{5} = 0.60 > 0.58$\sema{Write both as decimals, then compare.}}
+
+\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+
+\wortkarten{fraction, decimal, decimal-places, numerator, denominator, equivalent-fractions, recurring-decimal, convert}
+
+\end{karten}
+
+\end{document}

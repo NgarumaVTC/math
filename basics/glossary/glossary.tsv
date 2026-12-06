@@ -91,6 +91,7 @@ decimal-places	desimali	Nachkommastellen	decimal places	nafasi za desimali	$3.\u
 tenths	desimali	Zehntel	tenths	sehemu za kumi	$0.1$	VETA		
 hundredths	desimali	Hundertstel	hundredths	sehemu za mia	$0.01$	VETA		
 thousandths	desimali	Tausendstel	thousandths	sehemu za elfu	$0.001$	VETA		
+recurring-decimal	desimali	periodische Dezimalzahl	recurring decimal	desimali inayojirudia	$0.\overline{3}$	Vorschlag		
 round-off	desimali	runden	round off	kadiria kwa kukaribisha	$3.58 \approx 3.6$	VETA		
 approximately	desimali	ungefähr	approximately	takribani	$\approx$	VETA		
 estimate	desimali	schätzen, überschlagen	estimate	kadiria		VETA, LP2019		

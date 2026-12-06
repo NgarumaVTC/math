@@ -1,0 +1,109 @@
+% translation-of: fraction-decimal.de.tex @ d6aa60e
+% Karatasi ya maelezo: sehemu na desimali (Merkblatt Bruch und Dezimalzahl), Kiswahili mit
+% englischen Fachwörtern. Prozent auf eigenem Blatt. Zwei Musterbeispiele mit englischer
+% Aufgabe. „Quick when it works“ heißt „haraka pale asili inapofaa“ (schnell, wo der Nenner passt).
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\input{begriffe}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{kastenton}{HTML}{EEF4F9}
+
+\setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
+
+\newcommand{\block}[2]{%
+  \vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2mm}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+% Musterbeispiel: die Aufgabe auf Englisch, wie in der Prüfung.
+\newcommand{\mfano}[1]{{\color{akzent}\small\bfseries Mfano}\enspace\textit{#1}\par\vspace{1mm}}
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Sehemu na desimali}\par
+{\large\color{grauton}Fractions and decimals}\par\vspace{1mm}
+{\small Namba ileile, imeandikwa kwa njia mbili: $\dfrac{1}{4} = 0.25$.}\par
+
+\wortschatz{fraction, decimal, decimal-point, decimal-places, numerator, denominator,
+  simplify, convert, recurring-decimal, round-off, approximately, compare}
+
+\block{Desimali iwe sehemu}{nafasi baada ya nukta zinatoa asili}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \begin{itemize}
+    \item \textbf{Nafasi 1:} asili 10
+    \item \textbf{Nafasi 2:} asili 100
+    \item \textbf{Nafasi 3:} asili 1000
+    \item Kisha \textbf{rahisisha}.
+  \end{itemize}
+  &
+  \mfano{Write $0.35$ as a fraction in its simplest form.}
+  $0.7 = \dfrac{7}{10}$ \qquad $0.35 = \dfrac{35}{100} = \dfrac{7}{20}$\par\vspace{2mm}
+  $0.125 = \dfrac{125}{1000} = \dfrac{1}{8}$ \qquad $2.5 = 2\dfrac{5}{10} = 2\dfrac{1}{2}$
+\end{tabular}
+
+\block{Sehemu iwe desimali}{njia mbili}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{Njia 1: \neno{equivalent-fractions}} yenye 10, 100 au 1000 chini. Ni haraka pale
+  asili inapofaa.
+  \par\vspace{2mm}
+  $\dfrac{3}{4} = \dfrac{75}{100} = 0.75$\par\vspace{2mm}
+  $\dfrac{7}{20} = \dfrac{35}{100} = 0.35$
+  &
+  \textbf{Njia 2: gawanya.} Mstari wa sehemu maana yake ni ``kugawanya kwa'': kiasi
+  kugawanya kwa asili.
+  \par\vspace{2mm}
+  $\dfrac{3}{8} = 3 \div 8 = 0.375$\par\vspace{1mm}
+  {\small\color{grauton}Kugawanya kwa njia ndefu, na $3 = 3.000$.}
+\end{tabular}
+
+\block{Jozi muhimu kabisa}{kuzikariri kunaokoa kazi nyingi}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.7}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+  \hline
+  \rule[-3.8mm]{0pt}{10.4mm}$\dfrac{1}{2}$ & $\dfrac{1}{4}$ & $\dfrac{3}{4}$ & $\dfrac{1}{5}$ & $\dfrac{2}{5}$ &
+  $\dfrac{1}{8}$ & $\dfrac{1}{10}$ & $\dfrac{1}{3}$ & $\dfrac{2}{3}$ \\ \hline
+  $0.5$ & $0.25$ & $0.75$ & $0.2$ & $0.4$ & $0.125$ & $0.1$ &
+  $0.\overline{3}$ & $0.\overline{6}$ \\ \hline
+\end{tabular}
+\end{center}
+
+\block{Kugawanya kusipokwisha}{\neno{recurring-decimal}}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  $\dfrac{1}{3} = 1 \div 3 = 0.333\ldots = 0.\overline{3}$\par\vspace{2mm}
+  $\dfrac{1}{6} = 0.1666\ldots = 0.1\overline{6}$
+  &
+  \textbf{Mstari} uko juu ya kinachojirudia: \begriff{recurring-decimal}.\par\vspace{1mm}
+  Kuendelea kukokotoa, kwa kawaida kadiria: $\dfrac{1}{3} \approx 0.33$.
+\end{tabular}
+
+\block{Kulinganisha sehemu na desimali}{andika zote kwa njia moja}
+
+\mfano{Which is bigger, $\dfrac{3}{5}$ or $0.58$?}
+$\dfrac{3}{5} = 0.6 = 0.60$, na $0.60 > 0.58$. Kwa hiyo $\dfrac{3}{5}$ ni kubwa zaidi.
+
+\ifdefined\imbuch\else\end{document}\fi

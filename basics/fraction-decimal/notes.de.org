@@ -22,6 +22,18 @@ Blättern.
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 nach dem Muster von [[file:../fractions/notes.de.org][Brüche]] umgebaut.
+
+- =fraction-decimal.sw.tex= :: Merkblatt auf Kiswahili, zwei Musterbeispiele mit englischer
+  Aufgabe. Periodische Dezimalzahl = /desimali inayojirudia/ (neu in der Begriffsliste).
+- =exercise-fraction-decimal.sw.tex= :: Stufe 2, Wortleiste im Merkkasten.
+- =flashcards-fraction-decimal.sw.tex= :: Frage englisch, Antwort Kiswahili mit „Sema“,
+  dazu 8 Vokabelkarten.
+
+Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =exercise-fraction-decimal.en.tex=, =flashcards-fraction-decimal.en.tex=, =fraction-decimal.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
