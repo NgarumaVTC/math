@@ -1,0 +1,54 @@
+% translation-of: flashcards-charts.de.tex @ d6aa60e
+% Kadi za kujifunzia: grafu na wastani (Lernkarten Diagramme und Mittelwert). Frage englisch,
+% Antwort Kiswahili mit \sema; dieselben IDs wie die deutschen Karten. Am Ende
+% Vokabelkarten aus der Begriffsliste.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\input{begriffe}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Grafu na wastani}\par
+{\large\color{grauton}Flashcards: Charts and the mean}\par\vspace{1mm}
+{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
+(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
+andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
+Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+
+\begin{karten}
+
+\karte{K0182}{G}{Chart: what do I look at first?}{%
+  \textbf{Kichwa, mihimili, skeli}: inahusu nini, nini kiko kwenye mihimili, kisanduku kimoja kina thamani gani?\sema{First the title, the axes and the scale.}}
+
+\karte{K0183}{G}{Chart: what is the \textbf{scale}?}{%
+  Mgawanyo wa mhimili.\sema{The scale shows how much one square is worth.}\zusatz{Si kila mara kinaongezeka kwa moja; mara nyingi kwa tano au kwa kumi.}}
+
+\karte{K0184}{G}{What does a \textbf{bar chart} show?}{%
+  Thamani kama mihimili iliyosimama; inafaa kwa \textbf{kulinganisha}.\sema{A bar chart is good for comparing.}}
+
+\karte{K0185}{G}{What is a \textbf{horizontal bar chart}?}{%
+  Kama grafu ya mihimili, ila \textbf{imelala}.\sema{The bars lie down.}\zusatz{Inafaa kwa majina marefu.}}
+
+\karte{K0186}{G}{What is a \textbf{line graph} used for?}{%
+  Kuonyesha jinsi kitu kinavyobadilika \textbf{kwa muda}, kwa mfano joto.\sema{A line graph shows change over time.}}
+
+\karte{K0187}{6}{What is the \textbf{mean}?}{%
+  Thamani ambayo kila mmoja angekuwa nayo kama jumla \textbf{ingegawanywa sawasawa}.\sema{The mean is the total shared out evenly.}}
+
+\karte{K0188}{6}{How do I work out the mean?}{%
+  \textbf{Jumlisha} thamani zote, gawanya kwa \textbf{idadi} yao.\newline $(4 + 7 + 6 + 3) \div 4 = 5$\sema{Add up the values and divide by how many there are.}}
+
+\karte{K0189}{6}{Mean: where must it lie?}{%
+  Kati ya thamani \textbf{ndogo kabisa na kubwa kabisa}.\sema{Between the smallest and the biggest value.}\zusatz{Si lazima uwe mojawapo ya thamani.}}
+
+\karte{K0190}{6}{Mean of 12, 8, 15, 10, 5?}{%
+  $50 \div 5 = \mathbf{10}$\sema{The mean is ten.}}
+
+\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+
+\wortkarten{chart-title, axis, scale, table, bar-chart, horizontal-bar-chart, line-graph, value, mean, median}
+
+\end{karten}
+
+\end{document}

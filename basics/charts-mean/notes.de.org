@@ -22,6 +22,21 @@ und Zuordnungen in Tabellen und Diagrammen). Kein Name auf den Blättern.
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 nach dem Muster von [[file:../fractions/notes.de.org][Brüche]] umgebaut.
+
+- =charts-mean.sw.tex= :: Merkblatt auf Kiswahili. Wochentage im Diagramm englisch abgekürzt
+  (Mon–Fri), Sportarten auf Kiswahili, die Uhrzeitachse in h: Die Swahili-Uhr zählt ab
+  Sonnenaufgang (8 Uhr = /saa mbili/), das hätte nur verwirrt. Neu in der Begriffsliste:
+  axis (/mhimili/, Frage an die Prüfung: auch „Balken“ heißt so), title, horizontal bar
+  chart, outlier (/thamani iliyo mbali/), value.
+- =exercise-charts.sw.tex= :: Stufe 2, Wortleiste im Merkkasten.
+- =flashcards-charts.sw.tex= :: Frage englisch, Antwort Kiswahili mit „Sema“, dazu 10
+  Vokabelkarten.
+
+Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =charts-mean.en.tex=, =exercise-charts.en.tex=, =flashcards-charts.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.

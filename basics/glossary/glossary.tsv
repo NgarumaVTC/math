@@ -159,11 +159,16 @@ hectare	maumbo	Hektar	hectare	hekta	$1\text{ ha} = 10{,}000\text{ m}^2$	Vorschla
 diameter	maumbo	Durchmesser	diameter	kipenyo	$d$	VETA		
 radius	maumbo	Radius	radius	nusu kipenyo	$r$	VETA		
 data	takwimu	Daten	data	takwimu		LP2019		
+axis	takwimu	Achse	axis	mhimili		Vorschlag		Plural mihimili, as in grafu ya mihimili? Please check: bar = mhimili too.
+chart-title	takwimu	Überschrift (eines Diagramms)	title	kichwa		Vorschlag		
 table	takwimu	Tabelle	table	jedwali		LP2023		
 bar-chart	takwimu	Säulendiagramm	bar chart	grafu ya mihimili		Vorschlag		
+horizontal-bar-chart	takwimu	Balkendiagramm	horizontal bar chart	grafu ya mihimili ya mlalo		Vorschlag		
 line-graph	takwimu	Liniendiagramm	line graph	grafu ya mstari		Vorschlag		
 mean	takwimu	Mittelwert (Durchschnitt)	mean, average	wastani	$(2 + 4 + 9) \div 3 = 5$	LP2023		
 median	takwimu	Median (Zentralwert)	median	kati	$2, \mathbf{4}, 9$	Vorschlag		
+outlier	takwimu	Ausreißer	outlier	thamani iliyo mbali		Vorschlag		Literally: a value that lies far away.
+value	takwimu	Wert	value	thamani		Vorschlag		
 word-problem	hadithi	Textaufgabe	word problem	swali la hadithi		VETA		
 altogether	hadithi	insgesamt	altogether, in total	kwa jumla	$+$	Vorschlag		
 how-many	hadithi	wie viele?	how many?	ngapi?		Vorschlag		
