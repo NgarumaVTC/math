@@ -14,9 +14,6 @@ auf den Blättern.
 - =exercise-divisibility-b.de.tex= :: Primfaktoren, ggT und kgV, als Zugabe zwei Sachaufgaben.
 - =flashcards-divisibility.de.tex= :: 16 Karten; jede Frage trägt ihren Kontext.
 
-Dazu gehört das Merkblatt [[file:../divisibility-lean/notes.de.org][ggT und Primfaktoren in Lean]], „extra scharf“:
-Euklid und Primfaktorzerlegung als Programm in Lean.
-
 * Entscheidungen
 
 - *Keine Potenzen*: Primfaktoren stehen ausgeschrieben ($2 \cdot 2 \cdot 3$), weil

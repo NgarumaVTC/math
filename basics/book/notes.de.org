@@ -3,7 +3,7 @@
 
 Die fünfzehn Merkblätter aus =basics/= als ein Buch: Titelseite, Impressum,
 Inhaltsverzeichnis, dann jedes Merkblatt als Kapitel, inhaltlich und optisch unverändert.
-21 Seiten. Die Blätter bleiben eigene Quelldateien und bauen weiterhin als eigene PDFs;
+22 Seiten. Die Blätter bleiben eigene Quelldateien und bauen weiterhin als eigene PDFs;
 das Buch liest sie nur ein. Kein Name einer Schülerin darin.
 
 * Kapitelfolge
@@ -61,7 +61,7 @@ Die Lizenz gilt für das Buch, nicht für das Repo — das bleibt privat.
 Am 06.12.2026 kam =basics-book.sw.tex= dazu: die 16 Swahili-Merkblätter in derselben
 Reihenfolge, Titel, Impressum und Inhaltsverzeichnis auf Kiswahili, am Ende als Teil IV die
 ganze Begriffsliste (=\begriffstabelle=). Satzspiegel 12/12 mm statt 14/12, weil vier
-Merkblätter mit Kiswahili so eng gesetzt sind. 32 Seiten. Ungeprüft.
+Merkblätter mit Kiswahili so eng gesetzt sind. 30 Seiten. Ungeprüft.
 
 * Englische Fassung
 
