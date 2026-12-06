@@ -22,6 +22,23 @@ erfunden.
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 nach dem Muster von [[file:../fractions/notes.de.org][Brüche]] umgebaut.
+
+- =word-problems.sw.tex= :: Merkblatt auf Kiswahili. Die Signalwörter stehen englisch, wie
+  in der Prüfung, mit Kiswahili dahinter, alle aus der Begriffsliste (=\sig=). Die
+  Beispielaufgabe englisch, der Antwortsatz auf Kiswahili und auf Englisch. Schritt 5 sagt
+  ausdrücklich: in der Prüfung auf Englisch. „Can the answer be right?“ heißt „jibu
+  linafaa?“ (passt die Antwort?). Neu in der Begriffsliste: change (/chenji/, Frage an die
+  Prüfung), answer sentence, facts.
+- =exercise-word-problems.sw.tex= :: Stufe 2, Wortleiste im Merkkasten mit den Signalwörtern
+  dieses Blatts.
+- =flashcards-word-problems.sw.tex= :: Signalwörter englisch mit Kiswahili; „whether my answer
+  can be right“ heißt „whether my answer fits“.
+
+Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =exercise-word-problems.en.tex=, =flashcards-word-problems.en.tex=, =word-problems.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.

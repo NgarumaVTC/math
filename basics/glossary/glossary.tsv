@@ -191,6 +191,9 @@ at-most	hadithi	höchstens	at most, not more than	isiyozidi	$\leq$	LP2019
 increase-by	hadithi	erhöhen um	increase by	ongeza kwa	$+$	Vorschlag		
 decrease-by	hadithi	verringern um	decrease by	punguza kwa	$-$	Vorschlag		
 cheaper	hadithi	billiger	cheaper	nafuu zaidi	$-$	Vorschlag		
+change-money	hadithi	Wechselgeld	change	chenji		Vorschlag		Is chenji the usual word? Standard Swahili: chenji / baki ya fedha.
+answer-sentence	hadithi	Antwortsatz	answer sentence	sentensi ya jibu		Vorschlag		
+facts	hadithi	Angaben	facts, information	taarifa		Vorschlag		
 find	hadithi	bestimme, finde	find	tafuta		LP2019		
 read-plus	kusoma	drei plus vier gleich sieben	three plus four equals seven	tatu jumlisha nne ni sawa na saba	$3 + 4 = 7$	Vorschlag		
 read-minus	kusoma	neun minus fünf gleich vier	nine minus five equals four	tisa toa tano ni sawa na nne	$9 - 5 = 4$	Vorschlag		

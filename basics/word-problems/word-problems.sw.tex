@@ -1,0 +1,106 @@
+% translation-of: word-problems.de.tex @ d6aa60e
+% Karatasi ya maelezo: maswali ya hadithi (Merkblatt Textaufgaben), Kiswahili mit
+% englischen Fachwörtern. Fünf Schritte, Signalwörter, Fallen. Die Signalwörter stehen
+% englisch, wie sie in der Prüfung vorkommen, mit Kiswahili dahinter, alle aus der
+% Begriffsliste (Thema hadithi). Die Beispielaufgabe englisch; der Antwortsatz auf Kiswahili
+% und auf Englisch, weil in der Prüfung englisch geantwortet wird.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\input{begriffe}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{kastenton}{HTML}{EEF4F9}
+
+\setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
+
+\newcommand{\block}[2]{%
+  \vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2mm}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+\newcommand{\schritt}[3]{%
+  \tikz[baseline=(t.base)]{\node[fill=akzent,text=white,font=\bfseries,circle,inner sep=1.2pt,
+    minimum size=5.5mm] (t) {#1};}\hspace{2mm}\textbf{#2}\hspace{2mm}#3\par\vspace{1.6mm}}
+% Signalwort: englisch, dahinter grau das Kiswahili, beides aus der Begriffsliste.
+\newcommand{\sig}[1]{\eng{#1}~{\color{grauton}\textit{(\neno{#1})}}}
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Maswali ya hadithi}\par
+{\large\color{grauton}Word problems}\par\vspace{1mm}
+{\small Usianze kukokotoa mara moja. Kwanza elewa kinachoulizwa.}\par
+
+\wortschatz{word-problem, facts, answer-sentence, estimate, check, change-money}
+
+\block{Hatua tano}{daima kwa mpangilio huu}
+
+\schritt{1}{Tafuta swali.}{Nini kinatakiwa kutoka? Pigia mstari swali.}
+\schritt{2}{Andika \neno{facts}.}{Zile tu zinazohitajika, pamoja na vipimo.}
+\schritt{3}{Panga hesabu.}{Tendo lipi linafaa? Nini kikokotolewe kwanza?}
+\schritt{4}{Kokotoa na hakiki.}{Kadiria: jibu linafaa?}
+\schritt{5}{\Neno{answer-sentence}.}{Sentensi kamili inayojibu swali, pamoja na kipimo. Katika
+mtihani: kwa Kiingereza.}
+
+\block{Mfano}{hatua zote tano}
+
+\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\raggedright A school buys 4
+footballs at TZS 12,500 each and pays TZS 60,000. \underline{How much change does it get?}}}
+\par\vspace{2mm}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{Swali:} chenji ni kiasi gani?\par\vspace{1mm}
+  \textbf{Taarifa:} mipira 4, kila mmoja TZS 12,500; imelipa TZS 60,000\par\vspace{1mm}
+  \textbf{Makadirio:} $4 \times 12{,}000 = 48{,}000$, kwa hiyo takribani TZS 12,000 inarudi.
+  &
+  \textbf{Hesabu:}\par
+  $4 \times 12{,}500 = 50{,}000$\par
+  $60{,}000 - 50{,}000 = 10{,}000$\par\vspace{1mm}
+  \textbf{Jibu:} Shule inapata chenji ya TZS 10,000.\par
+  \textit{The school gets TZS 10,000 change.}
+\end{tabular}
+
+\block{Tendo lipi?}{maneno ya Kiingereza yanayotoa dokezo mara nyingi}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{|c|l|}
+  \hline
+  $+$ & \sig{altogether}, \sig{together}, \sig{more-than}, \sig{sum} \\
+  $-$ & \sig{left}, \sig{fewer-than}, \sig{difference-between}, \sig{change-money} \\
+  $\times$ & \sig{each}, \sig{per}, \sig{twice} \\
+  $\div$ & \sig{share-equally}, \sig{half-of}, \sig{part} \\ \hline
+\end{tabular}
+\end{center}
+{\small\color{grauton}Ni dokezo tu: ``3 more than'' maana yake ni kujumlisha, lakini swali
+daima ndilo linaloamua. Soma sentensi nzima.}
+
+\block{Mitego ya kawaida}{}
+
+\begin{itemize}
+  \item \textbf{Taarifa usizohitaji.} Si kila namba katika maandishi inatumika.
+  \item \textbf{Vipimo tofauti.} Badilisha kwanza: 1.5 m na 40 cm \ $\to$ \ 150 cm na 40 cm.
+  \item \textbf{Baki katika kugawanya.} Swali linasema baki ina maana gani. Wanafunzi 58,
+    9 wanaingia katika daladala moja: $58 \div 9 = 6$ baki $4$, kwa hiyo \textbf{daladala 7},
+    kwa sababu hakuna anayebaki nyuma.
+  \item \textbf{Muda unafanya kazi kwa 60.} 7:45 jumlisha saa 1 dakika 25 ni 9:10.
+\end{itemize}
+
+\ifdefined\imbuch\else\end{document}\fi

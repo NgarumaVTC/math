@@ -1,0 +1,64 @@
+% translation-of: flashcards-word-problems.de.tex @ d6aa60e
+% Kadi za kujifunzia: maswali ya hadithi (Lernkarten Textaufgaben). Frage englisch, Antwort
+% Kiswahili mit \sema; dieselben IDs wie die deutschen Karten. Die Signalwörter englisch mit
+% Kiswahili aus der Begriffsliste. „whether my answer can be right“ heißt „whether my answer
+% fits“ (SMCP). Am Ende Vokabelkarten aus der Begriffsliste.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\input{begriffe}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Maswali ya hadithi}\par
+{\large\color{grauton}Flashcards: Word problems}\par\vspace{1mm}
+{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
+(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
+andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
+Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+
+\begin{karten}
+
+\karte{K0170}{G}{Word problem: which five steps do I go through?}{%
+  1.\ tafuta swali \ 2.\ andika taarifa \ 3.\ panga hesabu \ 4.\ kokotoa na hakiki \ 5.\ sentensi ya jibu\sema{Question, facts, calculation, check, answer sentence.}}
+
+\karte{K0171}{G}{Word problem: what do I start with?}{%
+  Kwa \textbf{swali}: nini kinatakiwa kutoka? Lipigie mstari.\sema{First find the question.}}
+
+\karte{K0172}{G}{Word problem: must I use every number in the text?}{%
+  \textbf{Hapana.} Baadhi ya taarifa hazihitajiki.\sema{Not every number is needed.}\zusatz{Umri wako mara chache unasaidia katika kununua.}}
+
+\karte{K0173}{G}{Word problem: what do I do with different units?}{%
+  Badilisha kuwa \textbf{kipimo kilekile} kabla ya kukokotoa.\newline 1.5 m na 40 cm: 150 cm na 40 cm\sema{First change to the same unit.}}
+
+\karte{K0174}{G}{Word problem: how do I check whether my answer fits?}{%
+  Kwa \textbf{makadirio}: kokotoa kwa takribani na linganisha.\sema{Estimate and compare.}}
+
+\karte{K0175}{G}{What belongs in an answer sentence?}{%
+  \textbf{Sentensi kamili} inayojibu swali, pamoja na \textbf{kipimo}.\sema{The school gets ten thousand shillings change.}\zusatz{Katika mtihani: kwa Kiingereza.}}
+
+\karte{K0176}{G}{Word problem: which words point to adding?}{%
+  \eng{altogether}~{\color{grauton}\textit{(\neno{altogether})}}, \eng{together}~{\color{grauton}\textit{(\neno{together})}}, \eng{more-than}~{\color{grauton}\textit{(\neno{more-than})}}, \eng{sum}~{\color{grauton}\textit{(\neno{sum})}}\sema{Altogether means add.}}
+
+\karte{K0177}{G}{Word problem: which words point to subtracting?}{%
+  \eng{left}~{\color{grauton}\textit{(\neno{left})}}, \eng{fewer-than}~{\color{grauton}\textit{(\neno{fewer-than})}}, \eng{difference-between}~{\color{grauton}\textit{(\neno{difference-between})}}, \eng{change-money}~{\color{grauton}\textit{(\neno{change-money})}}\sema{Left over means subtract.}}
+
+\karte{K0178}{G}{Word problem: which words point to multiplying?}{%
+  \eng{each}~{\color{grauton}\textit{(\neno{each})}}, \eng{per}~{\color{grauton}\textit{(\neno{per})}}, \eng{twice}~{\color{grauton}\textit{(\neno{twice})}}\sema{Each and per often mean multiply.}}
+
+\karte{K0179}{G}{Word problem: which words point to dividing?}{%
+  \eng{share-equally}~{\color{grauton}\textit{(\neno{share-equally})}}, \eng{half-of}~{\color{grauton}\textit{(\neno{half-of})}}, equal groups\sema{Share equally means divide.}}
+
+\karte{K0180}{G}{Word problem: what do I do with a remainder when dividing?}{%
+  Fikiri \textbf{maana yake}.\newline Wanafunzi 58, 9 kwa daladala moja: 6 baki 4, kwa hiyo \textbf{daladala 7}.\sema{Nobody stays behind, so seven minibuses.}}
+
+\karte{K0181}{G}{Word problem with clock times: 7:45 plus 1 h 25 min?}{%
+  \textbf{9:10}\sema{It arrives at ten past nine.}\zusatz{Kwanza hadi saa kamili: 7:45 jumlisha dakika 15 ni 8:00, kisha saa 1 dakika 10 zaidi.}}
+
+\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+
+\wortkarten{word-problem, facts, answer-sentence, altogether, left, each, per, share-equally, change-money, how-many-more}
+
+\end{karten}
+
+\end{document}
