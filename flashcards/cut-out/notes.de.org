@@ -25,6 +25,18 @@ Die Lehrerkarten (Klasse =L=, K0230–K0236) stehen nicht auf dem Schülerblatt,
 auf einem eigenen Bogen =teacher-cards-cut-out.de.tex=, im selben Lauf erzeugt. Vorn steht
 „Lehrer“ statt einer Klasse. Er ist nicht in =www/release.list=.
 
+* Fassung für Tanzania (Kiswahili)
+
+Seit 06.12.2026 schreibt das Skript auch =flashcards-cut-out.sw.tex= und
+=teacher-cards-cut-out.sw.tex= aus den Faltblättern =basics/*/flashcards-*.sw.tex=: Frage
+englisch, Antwort Kiswahili mit dem Satz zum Laut-Sagen (=\sema=, jetzt auch in
+=lib/karteikarten.tex=). Die Vokabelkarten der Faltblätter haben keine ID und kommen nicht
+auf die Bögen. Die Begriffsliste lädt der Kopf einmal, nicht je Faltblatt. Alle 219 Karten
+passen auf ihre Karte (kein „zu hoch“ im Log), 56 Seiten wie die anderen Sprachen. Ungeprüft
+wie alles Kiswahili. Die englischen Bögen sind mit den übrigen englischen Fassungen
+gelöscht; auf der englischen Website steht unter =flashcards-cut-out.pdf= jetzt der
+Swahili-Bogen.
+
 * Erzeugen und bauen
 
 =flashcards-cut-out.de.tex= und =teacher-cards-cut-out.de.tex= sind erzeugt, nicht von Hand geschrieben. Nach jeder

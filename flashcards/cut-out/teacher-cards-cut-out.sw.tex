@@ -1,0 +1,66 @@
+% Kadi za walimu zum Ausschneiden, A7 beidseitig. ERZEUGT von
+% flashcards/cut_out.py aus den Lernkarten-Faltblättern; nicht von Hand
+% ändern, sondern die Faltblätter und dann das Skript neu laufen lassen.
+\documentclass[11pt]{article}
+\input{praeambel}
+\input{karteikarten}
+\usepackage{longtable}
+\input{begriffe}
+% aus basics/units-engineering-method/flashcards-engineering-method.sw.tex
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{eins}{HTML}{2E7D32}
+% Einheit, weggekürzte Einheit (Strich mit TikZ, das Paket cancel zieht line10 herein).
+\newcommand{\e}[1]{\,\text{#1}}
+\newcommand{\streich}[1]{\tikz[baseline=(s.base)]{\node[inner sep=0.3pt] (s) {#1};
+  \draw[warnung,line width=0.7pt] (s.south west) -- (s.north east);}}
+\newcommand{\weg}[1]{\,\streich{#1}}
+\newcommand{\eins}[2]{\textcolor{eins}{\dfrac{#1}{#2}}}
+
+\begin{document}
+
+% ---- basics/order-of-operations/flashcards-terms.sw.tex
+
+% ---- basics/flashcards-basics/flashcards-basics.sw.tex
+
+% ---- basics/order-of-operations/flashcards-order-of-operations.sw.tex
+
+% ---- basics/place-value-decimals/flashcards-place-value.sw.tex
+
+% ---- basics/divisibility/flashcards-divisibility.sw.tex
+
+% ---- basics/fractions/flashcards-fractions.sw.tex
+
+% ---- basics/fraction-decimal/flashcards-fraction-decimal.sw.tex
+
+% ---- basics/units-engineering-method/flashcards-engineering-method.sw.tex
+
+% ---- basics/area-volume/flashcards-area-volume.sw.tex
+
+% ---- basics/word-problems/flashcards-word-problems.sw.tex
+
+% ---- basics/charts-mean/flashcards-charts.sw.tex
+
+% ---- basics/percent-basics/flashcards-percent-basics.sw.tex
+
+% ---- basics/ratios/flashcards-ratios.sw.tex
+
+% ---- basics/learning/flashcards-learning.sw.tex
+\merkblatt{Jinsi kujifunza kunavyofanya kazi}
+\karte{K0230}{L}{Make It Stick: the \textbf{three basic strategies} --- and what they have in common?}{%
+  \textbf{Kukumbuka} (retrieval) badala ya kusoma tena, \textbf{kwa vipindi} (spaced) badala ya kwa mkupuo, \textbf{kuchanganya} (interleaved) badala ya kwa mafungu. Zote tatu zinaonekana mbaya kuliko zinavyofanya kazi.\zusatz{uk.~201--207.}}
+\karte{K0231}{L}{Desirable difficulty: when does it become \textbf{undesirable}?}{%
+  Mwanafunzi akikosa \textbf{maarifa ya msingi} ya kuishinda (Bjork).\zusatz{uk.~98 f. Hapa: kwanza ziba pengo la chini, kisha changanya.}}
+\karte{K0232}{L}{Massed practice: why do learners think it is \textbf{better}?}{%
+  Utendaji unapanda wazi wakati wa mazoezi. Kwamba faida inatoka kwenye \textbf{kumbukumbu ya muda mfupi} na inafifia haraka, hawaoni.\zusatz{uk.~204.}}
+\karte{K0233}{L}{Feedback: \textbf{at once} or \textbf{later}?}{%
+  \textbf{Baadaye kidogo} ni bora kwa kukumbuka. Kusahihisha mara moja ni kama magurudumu ya mazoezi kwenye baiskeli: unayategemea.\zusatz{uk.~39 f.}}
+\karte{K0234}{L}{Quizzes: what do \textbf{good} ones look like?}{%
+  \textbf{Mara nyingi}, yanatabirika, bila uzito mkubwa --- na yanarudi kwenye \textbf{masomo ya zamani}.\zusatz{uk.~227 f.}}
+\karte{K0235}{L}{Presentation: what does it follow, if \textbf{not the learning style}?}{%
+  \textbf{Somo}: jiometri kwa picha, istilahi kwa maneno. Maelezo yakilingana na somo, kila mtu anajifunza vizuri zaidi.\zusatz{uk.~145 f.}}
+\karte{K0236}{L}{Transparency: what must I \textbf{tell} the learners about learning?}{%
+  \textbf{Kwa nini} kujifunza kunapaswa kuwa kugumu, na kwamba kuvumilia kunalipa. Kadi za wanafunzi ni kwa ajili ya hilo.\zusatz{uk.~225 na 228.}}
+
+% ---- basics/order-of-operations/flashcards-laws.sw.tex
+
+\end{document}

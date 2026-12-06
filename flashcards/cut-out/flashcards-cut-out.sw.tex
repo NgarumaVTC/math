@@ -1,0 +1,507 @@
+% Kadi za kujifunzia zum Ausschneiden, A7 beidseitig. ERZEUGT von
+% flashcards/cut_out.py aus den Lernkarten-Faltblättern; nicht von Hand
+% ändern, sondern die Faltblätter und dann das Skript neu laufen lassen.
+\documentclass[11pt]{article}
+\input{praeambel}
+\input{karteikarten}
+\usepackage{longtable}
+\input{begriffe}
+% aus basics/units-engineering-method/flashcards-engineering-method.sw.tex
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{eins}{HTML}{2E7D32}
+% Einheit, weggekürzte Einheit (Strich mit TikZ, das Paket cancel zieht line10 herein).
+\newcommand{\e}[1]{\,\text{#1}}
+\newcommand{\streich}[1]{\tikz[baseline=(s.base)]{\node[inner sep=0.3pt] (s) {#1};
+  \draw[warnung,line width=0.7pt] (s.south west) -- (s.north east);}}
+\newcommand{\weg}[1]{\,\streich{#1}}
+\newcommand{\eins}[2]{\textcolor{eins}{\dfrac{#1}{#2}}}
+
+\begin{document}
+
+% ---- basics/order-of-operations/flashcards-terms.sw.tex
+\merkblatt{Mpangilio wa kufanya hesabu}
+\karte{K0010}{5}{What are the numbers called in $\times$, $+$ and $-$?}{%
+  kigawo $\times$ kigawo $=$ \textbf{\neno{product}} (product)\newline kinachojumlishwa $+$ kinachojumlishwa $=$ \textbf{\neno{sum}} (sum)\newline kinachotolewa kutoka $-$ kinachotolewa $=$ \textbf{\neno{difference}} (difference)\sema{Factor times factor is the product.}}
+\karte{K0011}{5}{Zero in division: $0 \div 5$ and $5 \div 0$?}{%
+  $0 \div 5 = \mathbf{0}$ \newline $5 \div 0 = $ \textbf{haina jibu}; usigawanye kamwe kwa 0\sema{Never divide by zero.}}
+
+% ---- basics/flashcards-basics/flashcards-basics.sw.tex
+\merkblatt{Kubadilisha vipimo}
+\karte{K0017}{G}{Units of length from big to small --- with the conversion numbers?}{%
+  km \;$\xrightarrow{1000}$\; m \;$\xrightarrow{10}$\; dm \;$\xrightarrow{10}$\; cm \;$\xrightarrow{10}$\; mm\sema{One metre is one hundred centimetres.}\zusatz{1 m $=$ 100 cm $=$ 1000 mm.}}
+\karte{K0018}{G}{Units of mass from big to small --- with the conversion numbers?}{%
+  t\;$\xrightarrow{1000}$\;kg\;$\xrightarrow{1000}$\;g\;$\xrightarrow{1000}$\;mg\sema{For mass the conversion number is always one thousand.}\zusatz{Kwa uzani daima ni 1000.}}
+\karte{K0019}{G}{Units of volume --- conversion number?}{%
+  1 l $=$ 1000 ml\sema{One litre is one thousand millilitres.}\zusatz{1 l ni ujazo wa mchemraba wenye kingo za cm 10: 1 dm³.}}
+\karte{K0020}{5}{Converting to the \textbf{smaller} unit: multiply or divide? Where does the point move?}{%
+  \textbf{Zidisha}; nukta inahama \textbf{kulia}.\newline Kipimo kidogo, namba kubwa: 4 m $=$ 400 cm.\sema{To the smaller unit: multiply.}}
+\karte{K0021}{5}{Converting to the \textbf{bigger} unit: multiply or divide? Where does the point move?}{%
+  \textbf{Gawanya}; nukta inahama \textbf{kushoto}.\newline Kipimo kikubwa, namba ndogo: 750 g $=$ 0.75 kg.\sema{To the bigger unit: divide.}}
+\karte{K0022}{5}{Converting units: how many places does the point move?}{%
+  Nafasi nyingi kama sifuri za namba ya kubadilisha:\newline 10 $\to$ nafasi 1, \ 100 $\to$ 2, \ 1000 $\to$ 3.\sema{One place for each zero.}\zusatz{Kwa ngazi kadhaa, jumlisha sifuri. km hadi cm: 1000, 10, 10, kwa hiyo $3 + 1 + 1 = 5$: 2 km $=$ 200,000 cm.}}
+\karte{K0023}{5}{Where is the decimal point in the number 25?}{%
+  Haionekani; iko nyuma ya tarakimu ya mwisho: $25 = 25.0$.\newline Hapo ndipo inapoanzia katika kubadilisha.\sema{The point is after the last digit.}}
+\karte{K0024}{5}{Converting units: the point jumps over the edge of the number --- what now?}{%
+  Jaza \textbf{0} kwa kila nafasi tupu.\newline 2.5 km $=$ 2500 m \qquad 3 g $=$ 0.003 kg\sema{Fill every empty place with a zero.}\zusatz{Daima kuna kitu mbele ya nukta, angalau 0.}}
+\karte{K0025}{5}{Which zeros in a number is it correct to leave out?}{%
+  Sifuri za mwisho kabisa baada ya nukta: \ 2.500 $=$ 2.5\newline nukta iliyo mwisho kabisa: \ 2500. $=$ 2500\newline sifuri za mbele kabisa: \ 0500 $=$ 500\sema{Leave out zeros at the very end after the point.}}
+\karte{K0026}{5}{Which zeros in a number must \textbf{never} be left out?}{%
+  Sifuri kati ya tarakimu na kati ya nukta na tarakimu --- zinashika nafasi.\newline 3.020 $=$ 3.02, lakini $\neq$ 3.2 \quad $0.05 \neq 0.5$ \quad $3020 \neq 320$\sema{Never leave out a zero between digits.}}
+\karte{K0027}{5}{3 kg 20 g --- in g and in kg?}{%
+  3020 g $=$ 3.02 kg.\newline Gramu zina nafasi tatu, kwa sababu 1 kg $=$ 1000 g. 20 inajaza mbili tu, kwa hiyo 0 inaingia mbele: \ 3 kg \textbf{0}20 g.\sema{Three kilograms twenty grams are three point zero two kilograms.}\zusatz{Kosa lingekuwa 3.2 kg au 0.320 g.}}
+\karte{K0028}{5}{Time: conversion numbers? What is different?}{%
+  1 h $=$ 60 min, \ 1 min $=$ 60 s. Kwa 60 badala ya 10, 100, 1000 --- \textbf{hakuna} nukta inayohama.\newline 90 min $=$ 60 min $+$ 30 min $=$ 1 h 30 min $=$ 1.5 h\sema{One hour is sixty minutes.}\zusatz{0.5 h $=$ 30 min, \ 0.25 h $=$ 15 min. \ 1 h 30 min ni 1.5 h, \emph{si} 1.30 h. \ Siku 1 $=$ 24 h.}}
+\merkblatt{Kujumlisha na kutoa kwa safu}
+\karte{K0029}{G}{Written methods: the golden rule for the squares?}{%
+  Alama \textbf{moja} kwa kila kisanduku: tarakimu, nukta au alama ya tendo.\sema{One sign per square.}\zusatz{Ni bora kuacha safu tupu kuliko kubana alama mbili katika kisanduku kimoja.}}
+\karte{K0030}{G}{Column addition and subtraction: how do I write the numbers under each other?}{%
+  \textbf{Mamoja chini ya mamoja}, zimepangwa kulia. Katika kutoa, namba kubwa juu.\newline Tunakokotoa \textbf{kuanzia kulia}, safu kwa safu.\sema{Ones under ones, start on the right.}}
+\karte{K0031}{G}{Column addition: where does the carried digit go?}{%
+  Ndogo, katika \textbf{safu inayofuata kushoto}, kwenye mstari \textbf{ulio juu ya mstari wa jibu} --- unapokokotoa baadaye.\sema{The carried digit goes small into the next column.}\zusatz{Kushoto kabisa inakuwa tarakimu mpya chini: $6785 + 4648 = 11{,}433$.}}
+\karte{K0032}{G}{Column addition: do you sometimes carry more than 1?}{%
+  Ndiyo, kwa namba tatu au zaidi: $9 + 8 + 7 = 24$ --- 4 chini, \textbf{2} ndogo katika safu inayofuata.\sema{With three numbers you sometimes carry two.}}
+\karte{K0033}{G}{Column subtraction: the top digit is too small. What now?}{%
+  \textbf{Kopa} kutoka safu ya kushoto: piga mstari juu ya tarakimu yake na andika iliyopungua kwa moja juu yake; weka 1 ndogo mbele ya tarakimu yako.\newline $2 - 6$: kopa, $12 - 6 = 6$.\sema{If the top digit is too small, borrow.}}
+\karte{K0034}{G}{Column subtraction: after borrowing, which digit do I use in the next column?}{%
+  Ile \textbf{mpya}, iliyoandikwa juu ya tarakimu iliyopigiwa mstari.\newline $7352 - 2816$: 5 imekuwa 4, kwa hiyo $4 - 1 = 3$.\sema{Use the new digit.}}
+\karte{K0035}{G}{Column subtraction: the digit I want to borrow from is a 0. What now?}{%
+  Kopa \textbf{kutoka mbali zaidi kushoto} kwanza: 0 inakuwa 10, kisha inakopesha 1 na kuwa 9.\newline $6205 - 2738 = 3467$\sema{First borrow from further left.}\zusatz{2 inakuwa 1, 0 inakuwa 9, 5 inakuwa 15.}}
+\karte{K0036}{G}{The most common mistake in column subtraction?}{%
+  \textbf{Kugeuza}: katika $2 - 6$ kuchukua $6 - 2 = 4$ badala ya kukopa.\newline Daima juu kutoa chini.\sema{Always top minus bottom.}\zusatz{Katika $7352 - 2816$ hilo lingetoa 5544. Kuhakiki kunaligundua.}}
+\karte{K0037}{G}{How do I check a column subtraction?}{%
+  Jibu \textbf{jumlisha} namba ya chini $=$ namba ya juu.\newline $3467 + 2738 = 6205$\sema{Answer plus bottom number gives the top number.}}
+\karte{K0038}{6}{Column addition and subtraction with decimals --- what to watch?}{%
+  \textbf{Nukta chini ya nukta}, nukta katika kisanduku chake.\newline Jaza nafasi tupu za mwisho kwa 0: $12.5 + 3.75 \to 12.50 + 3.75 = 16.25$.\newline Nukta katika jibu kwenye safu ileile.\sema{Point under point.}\zusatz{1 uliyobeba inaruka safu ya nukta hadi mamoja. Namba nzima? Nukta isiyoonekana: $7 - 2.36 = 7.00 - 2.36 = 4.64$.}}
+\karte{K0039}{G}{What is an estimate?}{%
+  Hesabu ya takribani kwanza kwa namba za mviringo, na ``Est.'' mbele:\newline Est. $6800 + 4600 = 11{,}400$. Jibu lazima liwe karibu.\sema{An estimate is a rough calculation.}\zusatz{Makadirio yanagundua nafasi zilizoteleza, sifuri zilizosahaulika na nukta mahali pabaya --- katika kila tendo.}}
+\merkblatt{Kuzidisha kwa safu}
+\karte{K0040}{G}{Long multiplication: how do I write the calculation down?}{%
+  Namba \textbf{moja chini ya nyingine}, mamoja chini ya mamoja, alama $\times$ kushoto, mstari chini.\sema{Numbers under each other, ones under ones.}\zusatz{Namba ndefu juu: $486 \times 35$ inatoa mistari miwili, $35 \times 486$ mitatu.}}
+\karte{K0041}{G}{Long multiplication: which digit do I start with, and where does each row go?}{%
+  Kwa \textbf{tarakimu ya mamoja} ya namba ya chini. Kwa tarakimu ya makumi, kwanza \textbf{sifuri ya kushika nafasi}, kisha zao kushoto kwake.\newline $486 \times 35$: \ 2430, \ kisha 14580, \ jumla 17,010.\sema{Start with the ones digit of the bottom number.}}
+\karte{K0042}{G}{Long multiplication: where do the carries go?}{%
+  \textbf{Ziandike ndogo}, kwenye mstari wake juu kidogo ya zao, juu ya safu inayofuata: $6 \times 5 = 30$, andika 0, 3 ndogo juu.\sema{Write the carries small.}\zusatz{Ziweke kichwani tu ukishazoea vizuri. Una shaka na jedwali la kuzidisha? Kokotoa pembeni; usibahatishe.}}
+\karte{K0043}{G}{Long multiplication: there is a 0 in the bottom number. What now?}{%
+  Mstari wake ni sifuri tupu --- ni sahihi kuuacha mtupu. Lakini mstari unaofuata unapata \textbf{sifuri ya kushika nafasi} moja zaidi.\sema{The next row gets one more placeholder zero.}\zusatz{$428 \times 305$: \ 2140, \ (0000), \ 128,400. Bila sifuri mbili za kushika nafasi, mstari wa mamia unateleza.}}
+\karte{K0044}{6}{Long multiplication with decimals --- how?}{%
+  1.\ \textbf{Acha} nukta na kokotoa.\newline 2.\ Jumlisha \textbf{nafasi za desimali} za namba zote mbili.\newline 3.\ Hesabu nafasi hizo \textbf{kutoka kulia} katika jibu, weka nukta.\newline $3.24 \times 1.05$: \ $324 \times 105 = 34{,}020$, \ $2 + 2 = 4$: $3.4020 = 3.402$\sema{Count the decimal places of both numbers.}\zusatz{Sifuri baada ya nukta zinahesabiwa pia. Ondoa 0 ya mwisho \emph{baada} ya kuweka nukta tu.}}
+\karte{K0045}{6}{Long multiplication: must the points be under each other?}{%
+  \textbf{Hapana.} Nukta chini ya nukta ni kwa kujumlisha na kutoa tu.\newline Katika kuzidisha: acha nukta, hesabu nafasi mwishoni.\sema{When multiplying, leave the points out.}}
+\karte{K0046}{6}{Multiplying decimals: there are not enough digits for the decimal places. What now?}{%
+  Jaza \textbf{0} mbele.\newline $0.3 \times 0.2$: \ $3 \times 2 = 6$, nafasi 2: $0.06$\sema{Fill with zeros in front.}}
+\karte{K0047}{6}{Multiplying decimals: how do I check that the point is right?}{%
+  Kwa makadirio: $3.24 \times 1.05$, \ Est. $3 \times 1 = 3$.\newline Kwa hiyo $3.402$ --- si $34.02$ na si $0.3402$.\sema{Estimate: three times one is three.}}
+\merkblatt{Kugawanya kwa njia ndefu}
+\karte{K0048}{5}{What are the numbers in $2736 \div 6 = 456$ called?}{%
+  \textbf{\neno{dividend}} $\div$ \textbf{\neno{divisor}} $=$ \textbf{\neno{quotient}}\newline (dividend $\div$ divisor $=$ quotient)\sema{Dividend divided by divisor equals quotient.}\zusatz{Kigawanyo ni namba unayogawanyia \emph{kwayo}. Katika mpangilio iko mbele ya mabano.}}
+\karte{K0049}{G}{The four steps of long division?}{%
+  \textbf{gawanya --- zidisha --- toa --- shusha}\newline na tena kuanzia mwanzo, mpaka hakuna tarakimu iliyobaki.\sema{Divide, multiply, subtract, bring down.}\zusatz{Huandiki alama ya kutoa; mstari unatosha.}}
+\karte{K0050}{G}{Long division: what do I write in the margin first?}{%
+  \textbf{Jedwali la kigawanyo}, $1 \times$ hadi $10 \times$, kwa kujumlisha: 6, 12, 18, \ldots, 60.\newline Kisha tafuta badala ya kubahatisha: namba kubwa kabisa kwenye jedwali isiyozidi. Mstari wake unatoa tarakimu ya jibu na zao.\sema{First the times table of the divisor.}}
+\karte{K0051}{G}{Long division: why the table in the margin up to $10 \times$?}{%
+  Kama \textbf{uhakiki}: $10 \times$ kigawanyo ni kigawanyo na 0 ($10 \times 6 = 60$).\newline Mstari wa mwisho ukiwa si sahihi, kuna kosa ndani yake: jumlisha tena kuanzia juu.\sema{The last row is the check.}\zusatz{Kosa katika kujumlisha linaingia kwenye kila mstari unaofuata.}}
+\karte{K0052}{G}{Long division: the divisor does not go into the first digit. What now?}{%
+  Chukua na tarakimu inayofuata: $2736 \div 6$ \ $\to$ \ 2 ni ndogo kuliko 6, kwa hiyo 27.\newline Jibu linaanza juu ya 7.\sema{Take the next digit too.}\zusatz{Kwa desimali kuna angalau 0 mbele ya nukta: $6 \div 8 = 0.75$.}}
+\karte{K0053}{G}{Long division: how do I notice that the answer digit is wrong?}{%
+  Baki lazima iwe \textbf{ndogo kuliko kigawanyo} --- vinginevyo tarakimu ilikuwa ndogo mno: mstari mmoja chini.\newline Baki \textbf{si hasi kamwe} --- vinginevyo ilikuwa kubwa mno: mstari mmoja juu.\sema{The remainder is smaller than the divisor.}}
+\karte{K0054}{G}{Long division: after bringing down, the divisor does not go. What now?}{%
+  \textbf{0 katika jibu}, kisha shusha tarakimu inayofuata.\newline $4236 \div 6 = 706$, si 76.\sema{Write a zero in the answer.}\zusatz{Kanuni: kila tarakimu unayoshusha inaweka tarakimu moja hasa katika jibu, juu yake. Makadirio yanaona pia: Est. $4200 \div 6 = 700$.}}
+\karte{K0055}{6}{Long division: no digit left, but a remainder. What now?}{%
+  \textbf{Ongeza sifuri}: $7 = 7.00$. Kwanza nukta katika jibu, kisha endelea.\newline $7 \div 4 = 1.75$\sema{Add zeros after the point.}\zusatz{Sifuri nyingi kadiri zinavyohitajika mpaka baki iwe 0. Isipokwisha kamwe ($1 \div 3 = 0.333\ldots$), kadiria baada ya nafasi mbili au tatu.}}
+\karte{K0056}{6}{Long division: a point in the \textbf{first} number, the dividend?}{%
+  Kushusha kukipita nukta: \textbf{kwanza nukta} katika jibu, juu kabisa ya nukta, katika kisanduku chake.\newline $7.35 \div 3 = 2.45$\sema{First put the point in the answer.}}
+\karte{K0057}{6}{Long division: a point in the \textbf{second} number, the divisor?}{%
+  Hamisha nukta katika namba \textbf{zote mbili} nafasi idadi ileile kulia, mpaka kigawanyo kisiwe na nukta.\newline $4.8 \div 0.6 = 48 \div 6 = 8$ \qquad $4.2 \div 0.07 = 420 \div 7 = 60$\sema{Move both points to the right.}\zusatz{Jibu halibadiliki; namba zote mbili zinazidishwa kwa 10 idadi ileile ya mara. Nafasi inakosekana? Ongeza 0.}}
+\karte{K0058}{5}{Long division: a two-digit divisor --- what is different?}{%
+  Hakuna kitu katika njia. Jedwali linasaidia zaidi hapa:\newline $378 \div 27$: \ 27, 54, 81, 108, \ldots \ $\to$ \ 14\sema{The method is the same.}\zusatz{Kwa kujumlisha jedwali linakamilika haraka, daima $+\,27$.}}
+\karte{K0059}{G}{How do I check a long division?}{%
+  Jibu \textbf{mara} kigawanyo $=$ namba ya kwanza.\newline $456 \times 6 = 2736$ \qquad $1.75 \times 4 = 7$\sema{Answer times divisor gives the first number.}}
+
+% ---- basics/order-of-operations/flashcards-order-of-operations.sw.tex
+\merkblatt{Mpangilio wa kufanya hesabu}
+\karte{K0060}{G}{Why is there a fixed order of operations?}{%
+  Ni \textbf{makubaliano}, ili kila mtu apate jibu lilelile.\sema{It is an agreement.}\zusatz{Bila hayo, $3 + 4 \times 5$ ingekuwa na majibu mawili: 23 na 35.}}
+\karte{K0061}{G}{Order of operations, without powers?}{%
+  \textbf{Mabano, kisha mara na kugawanya, kisha kujumlisha na kutoa.}\sema{Brackets, then times and divide, then plus and minus.}\zusatz{Kwa ufupi: MAGAZIJUTO, yaani BODMAS bila O.}}
+\karte{K0062}{G}{BODMAS: which operations are D and M, which A and S?}{%
+  D na M: \ $\div$ \ na \ $\times$ \ (kugawanya na kuzidisha)\newline A na S: \ $+$ \ na \ $-$ \ (kujumlisha na kutoa)\sema{Division and multiplication, addition and subtraction.}\zusatz{D na M zina daraja sawa, vivyo hivyo A na S.}}
+\karte{K0063}{G}{$3 + 4 \times 5 = \;?$}{%
+  $3 + 20 = \mathbf{23}$ \quad si 35\sema{Three plus twenty is twenty-three.}\zusatz{35 ingekuwa $(3 + 4) \times 5$ --- hiyo inahitaji mabano.}}
+\karte{K0064}{G}{Order of operations: only $\times\div$ or only $+-$ --- what first?}{%
+  \textbf{Kutoka kushoto kwenda kulia}, kama wakati wa kusoma.\sema{Equal rank: from left to right.}\zusatz{Katika BODMAS, D haiji kabla ya M.}}
+\karte{K0065}{G}{$12 \div 4 \times 3 = \;?$}{%
+  $3 \times 3 = \mathbf{9}$ \quad si $12 \div 12 = 1$\sema{From left to right: the answer is nine.}}
+\karte{K0066}{G}{$20 - 8 + 2 = \;?$}{%
+  $12 + 2 = \mathbf{14}$ \quad si $20 - 10 = 10$\sema{From left to right: the answer is fourteen.}\zusatz{Alama ya kutoa ni ya 8. Ukikokotoa $8 + 2$ kwanza, unatoa 2 pia.}}
+\karte{K0067}{G}{Brackets inside brackets --- which do I work out first?}{%
+  Ya \textbf{ndani}.\newline $2 \times (10 - (3 + 4)) = 2 \times (10 - 7) = 2 \times 3 = 6$\sema{The inner brackets first.}}
+\karte{K0068}{G}{Inside brackets, do times and divide also come before plus and minus?}{%
+  Ndiyo; ndani ya mabano kanuni ni zilezile.\newline $40 - (12 - 2 \times 3) = 40 - (12 - 6) = 40 - 6 = 34$\sema{Inside brackets the same rules hold.}}
+\karte{K0069}{G}{$5 \times 4 - 12 \div 3$ --- is it correct to work out both $\times\div$ parts in one step?}{%
+  Ndiyo. Alama ya kutoa inazitenganisha; hazisumbuani:\newline $20 - 4 = 16$\sema{Yes, the minus separates them.}}
+\karte{K0070}{G}{How do I write down a calculation with several steps?}{%
+  \textbf{Hatua moja kwa kila mstari}; kila mstari unaanza na $=$.\newline Pigia mstari kinachofuata; nakili kila kitu kingine bila kubadilisha.\sema{One step per line.}\zusatz{Hapo kosa liko hasa kwenye mstari lilipotokea, na linapatikana.}}
+
+% ---- basics/place-value-decimals/flashcards-place-value.sw.tex
+\merkblatt{Thamani ya tarakimu na desimali}
+\karte{K0078}{6}{Decimals: what are the places around the point called, from left to right?}{%
+  Th, H, T, O, \textbf{nukta}, t, h, th:\newline maelfu, mamia, makumi, mamoja, sehemu za kumi, za mia, za elfu\sema{Thousands, hundreds, tens, ones, point, tenths, hundredths, thousandths.}}
+\karte{K0079}{6}{Place value table: what happens to the value when a digit moves one place to the left?}{%
+  Inakuwa \textbf{mara 10 zaidi}.\sema{One place to the left is ten times as much.}\zusatz{Nafasi moja kulia: sehemu ya kumi yake.}}
+\karte{K0080}{6}{What is the value of the 6 in $12.06$?}{%
+  \textbf{Sehemu za mia} 6 $= 0.06$\sema{The six is six hundredths.}}
+\karte{K0081}{6}{How do you read the decimal $3.25$?}{%
+  ``three point \textbf{two five}''\newline \textit{tatu nukta mbili tano}\sema{Three point two five.}\zusatz{Si ``three point twenty-five'': baada ya nukta, kila tarakimu inasomwa peke yake.}}
+\karte{K0082}{6}{Decimals: why is $3.05$ not the same as $3.5$?}{%
+  Sifuri inashika nafasi ya sehemu za kumi.\newline $3.05$: sehemu za mia 5. \ $3.5$: sehemu za kumi 5.\sema{The zero keeps the tenths place.}}
+\karte{K0083}{6}{Decimals: which zero is it correct to leave out?}{%
+  Sifuri \textbf{za mwisho kabisa} baada ya nukta: $2.50 = 2.5$.\sema{Zeros at the very end after the point do not change the value.}\zusatz{Baada ya kukadiria, sifuri inabaki: inaonyesha usahihi.}}
+\karte{K0084}{6}{How do I compare two decimals?}{%
+  \textbf{Nukta chini ya nukta}, ongeza sifuri mwishoni, kisha kuanzia kushoto nafasi kwa nafasi. Tarakimu ya kwanza iliyo tofauti inaamua.\sema{Write point under point and compare from the left.}}
+\karte{K0085}{6}{Decimals: which is bigger, $3.7$ or $3.65$?}{%
+  $\mathbf{3.7}$, kwa sababu $3.70 > 3.65$.\sema{Three point seven is bigger.}\zusatz{Baada ya nukta, tarakimu nyingi zaidi si thamani kubwa zaidi.}}
+\karte{K0086}{5}{Rounding off: how do I see whether to round up or down?}{%
+  Tazama tarakimu iliyo \textbf{kulia moja kwa moja} ya nafasi ya kukadiria:\newline 0 hadi 4 chini, 5 hadi 9 juu.\sema{Zero to four, round down. Five to nine, round up.}}
+\karte{K0087}{6}{Round off $3.746$ to hundredths?}{%
+  $\mathbf{3.75}$; 6 inapeleka juu.\sema{Three point seven four six is about three point seven five.}}
+\karte{K0088}{6}{Round off $2.96$ to tenths?}{%
+  $\mathbf{3.0}$\sema{Two point nine six is about three point zero.}\zusatz{9 inakuwa 10, inaingia kwenye mamoja. Sifuri inabaki.}}
+\karte{K0089}{6}{Decimal times 10, 100, 1000: where and how far does the point move?}{%
+  \textbf{Kulia}, nafasi nyingi kama sifuri za namba hiyo.\newline $3.75 \times 100 = 375$\sema{Times one hundred: move the point two places to the right.}}
+\karte{K0090}{6}{Decimal divided by 10, 100, 1000: where and how far does the point move?}{%
+  \textbf{Kushoto}, nafasi nyingi kama sifuri za namba hiyo.\newline $3.75 \div 10 = 0.375$\sema{Divided by ten: move the point one place to the left.}}
+\karte{K0091}{6}{Moving the point: a place is missing. What now?}{%
+  Jaza kwa \textbf{sifuri}.\newline $0.6 \times 1000 = 600$ \qquad $5 \div 1000 = 0.005$\sema{Fill the empty places with zeros.}}
+\karte{K0092}{6}{Where is the point in a whole number?}{%
+  Haionekani; iko nyuma ya tarakimu ya mwisho: $42 = 42.0$.\sema{In a whole number the point is after the last digit.}}
+
+% ---- basics/divisibility/flashcards-divisibility.sw.tex
+\merkblatt{Kugawanyika, KKS na KDS}
+\karte{K0093}{6}{What is a \textbf{factor} of a number?}{%
+  Namba inayoigawanya \textbf{bila baki}.\newline Vigawo vya 12: 1, 2, 3, 4, 6, 12\sema{A factor divides the number without a remainder.}}
+\karte{K0094}{6}{What is a \textbf{multiple} of a number?}{%
+  Jibu kutoka kwenye jedwali lake la kuzidisha.\newline Vigawe vya 12: 12, 24, 36, \ldots\sema{Multiples of twelve are twelve, twenty-four, thirty-six.}}
+\karte{K0095}{G}{Divisibility: how do I see that a number divides by 2?}{%
+  Tarakimu ya mwisho ni \textbf{shufwa}: 0, 2, 4, 6 au 8.\sema{The last digit is even.}}
+\karte{K0096}{G}{Divisibility: how do I see that a number divides by 5?}{%
+  Tarakimu ya mwisho ni \textbf{0 au 5}.\sema{The last digit is zero or five.}}
+\karte{K0097}{G}{Divisibility: how do I see that a number divides by 10?}{%
+  Tarakimu ya mwisho ni \textbf{0}.\sema{The last digit is zero.}}
+\karte{K0098}{6}{Divisibility: how do I see that a number divides by 4?}{%
+  Tarakimu \textbf{mbili} za mwisho zinagawanyika kwa 4.\newline 1316: $16 \div 4 = 4$\sema{The last two digits divide by four.}}
+\karte{K0099}{6}{What is the \textbf{digit sum} of a number?}{%
+  Jumla ya tarakimu zake zote.\newline 471: $4 + 7 + 1 = 12$\sema{Add up all the digits.}}
+\karte{K0100}{6}{Divisibility: how do I see that a number divides by 3?}{%
+  \textbf{Jumla ya tarakimu} inagawanyika kwa 3.\sema{The digit sum divides by three.}\zusatz{Tarakimu ya mwisho haisemi kitu: 13 haigawanyiki kwa 3.}}
+\karte{K0101}{6}{Divisibility: how do I see that a number divides by 9?}{%
+  \textbf{Jumla ya tarakimu} inagawanyika kwa 9.\newline 2835: $2 + 8 + 3 + 5 = 18$\sema{The digit sum divides by nine.}\zusatz{Kinachogawanyika kwa 9 kinagawanyika pia kwa 3.}}
+\karte{K0102}{6}{What is a \textbf{prime number}?}{%
+  Namba yenye vigawo \textbf{viwili hasa}: 1 na yenyewe.\newline 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, \ldots\sema{A prime number has exactly two factors.}}
+\karte{K0103}{6}{Prime numbers: is 1 a prime number?}{%
+  \textbf{Hapana}; ina kigawo kimoja tu.\sema{One is not a prime number.}\zusatz{2 ndiyo namba tasa pekee iliyo shufwa.}}
+\karte{K0104}{6}{How do I write a number as a product of prime factors?}{%
+  Gawanya daima kwa \textbf{namba tasa ndogo kabisa} inayogawanya bila baki, mpaka ibaki namba tasa.\newline $60 = 2 \times 2 \times 3 \times 5$\sema{Always divide by the smallest prime number.}}
+\karte{K0105}{6}{What does \textbf{HCF} stand for, and what do I need it for?}{%
+  \textbf{highest common factor} (KKS).\newline Kwa \textbf{kurahisisha} sehemu.\sema{I need the HCF to simplify fractions.}}
+\karte{K0106}{6}{How do I find the HCF of 24 and 36?}{%
+  Vigawo tasa ambavyo namba \textbf{zote mbili} zinavyo:\newline $24 = 2 \times 2 \times 2 \times 3$, \ $36 = 2 \times 2 \times 3 \times 3$\newline KKS $= 2 \times 2 \times 3 = \mathbf{12}$\sema{The HCF of twenty-four and thirty-six is twelve.}}
+\karte{K0107}{6}{What does \textbf{LCM} stand for, and what do I need it for?}{%
+  \textbf{lowest common multiple} (KDS).\newline Kwa \textbf{asili moja} katika kujumlisha na kutoa sehemu.\sema{I need the LCM for the common denominator.}}
+\karte{K0108}{6}{How do I find the LCM of 12 and 18?}{%
+  Pitia vigawe vya namba \textbf{kubwa zaidi} mpaka namba ndogo iigawanye:\newline 18 hapana, \textbf{36} ndiyo.\sema{The LCM of twelve and eighteen is thirty-six.}}
+
+% ---- basics/fractions/flashcards-fractions.sw.tex
+\merkblatt{Sehemu}
+\karte{K0109}{6}{Fraction: what do the numerator and the denominator say?}{%
+  \textbf{\Neno{denominator}}: \neno{whole} kimekatwa vipande vingapi vilivyo sawa.\newline \textbf{\Neno{numerator}}: ninachukua vipande vingapi.\sema{The denominator is the number of equal parts.}\zusatz{Kiasi juu, asili chini.}}
+\karte{K0110}{6}{Fraction: what does an \textbf{equivalent fraction} mean?}{%
+  Kiasi na asili zimezidishwa kwa namba \textbf{ileile}.\newline $\dfrac{2}{3} = \dfrac{8}{12}$\sema{Multiply the numerator and the denominator by the same number.}\zusatz{Thamani haibadiliki.}}
+\karte{K0111}{6}{Fraction: what does \textbf{simplifying} mean?}{%
+  Kiasi na asili kugawanya kwa namba \textbf{ileile}.\newline $\dfrac{18}{24} = \dfrac{3}{4}$\sema{Divide the numerator and the denominator by the same number.}\zusatz{Ukitumia KKS, ni hatua moja.}}
+\karte{K0112}{6}{Simplifying a fraction: is it correct to cancel the 2 in $\dfrac{2 + 5}{2}$?}{%
+  \textbf{Hapana.} Rahisisha kwa kuzidisha tu: $\dfrac{2 + 5}{2} = \dfrac{7}{2}$.\sema{Cancel only a factor.}\zusatz{Katika $\dfrac{2 \times 5}{2} = 5$, ondoa 2: ni kigawo.}}
+\karte{K0113}{6}{What is a \textbf{mixed number}?}{%
+  Vizima na sehemu: $2\dfrac{3}{4} = 2 + \dfrac{3}{4}$\sema{A mixed number is a whole number and a fraction.}}
+\karte{K0114}{6}{How does a mixed number become a fraction?}{%
+  \textbf{Vizima mara asili, jumlisha kiasi}; asili inabaki.\newline $2\dfrac{3}{4} = \dfrac{2 \times 4 + 3}{4} = \dfrac{11}{4}$\sema{Multiply the whole number by the denominator and add the numerator.}}
+\karte{K0115}{6}{How does a fraction like $\dfrac{17}{5}$ become a mixed number?}{%
+  Gawanya kiasi kwa asili; baki inakuwa kiasi kipya.\newline $17 \div 5 = 3$ baki $2$, kwa hiyo $3\dfrac{2}{5}$\sema{Divide the numerator by the denominator. The remainder is the new numerator.}}
+\karte{K0116}{6}{How do I compare two fractions?}{%
+  Zipe \textbf{asili ileile}, kisha linganisha kiasi cha kila sehemu.\newline $\dfrac{3}{4} = \dfrac{9}{12} < \dfrac{10}{12} = \dfrac{5}{6}$\sema{Change to the same denominator, then compare the numerators.}}
+\karte{K0117}{6}{What is the \textbf{common denominator} of two fractions?}{%
+  \textbf{KDS} ya asili zote.\newline $\dfrac{1}{4}$ na $\dfrac{1}{6}$: asili moja ni 12\sema{The common denominator is the LCM of the denominators.}}
+\karte{K0118}{6}{Adding and subtracting fractions with the \textbf{same} denominator?}{%
+  Jumlisha au toa kiasi, \textbf{asili inabaki}.\newline $\dfrac{2}{7} + \dfrac{3}{7} = \dfrac{5}{7}$\sema{Add the numerators. The denominator stays the same.}}
+\karte{K0119}{6}{Adding and subtracting fractions with \textbf{different} denominators?}{%
+  Kwanza badilisha ziwe na \textbf{asili moja}, kisha kokotoa kiasi.\newline $\dfrac{1}{4} + \dfrac{1}{6} = \dfrac{3}{12} + \dfrac{2}{12} = \dfrac{5}{12}$\sema{First change to the common denominator.}}
+\karte{K0120}{6}{Fractions: $\dfrac{1}{2} + \dfrac{1}{3} = \;?$}{%
+  $\dfrac{3}{6} + \dfrac{2}{6} = \mathbf{\dfrac{5}{6}}$ \quad si $\dfrac{2}{5}$\sema{Never add the denominators.}\zusatz{Kamwe usijumlishe asili.}}
+\karte{K0121}{6}{How do I multiply two fractions?}{%
+  \textbf{Kiasi mara kiasi, asili mara asili.}\newline $\dfrac{2}{3} \times \dfrac{3}{4} = \dfrac{6}{12} = \dfrac{1}{2}$\sema{Multiply the numerators and multiply the denominators.}\zusatz{Hakuna haja ya asili moja. Ukirahisisha kwanza, kazi inapungua.}}
+\karte{K0122}{6}{Whole number times fraction: $3 \times \dfrac{1}{5} = \;?$}{%
+  $\mathbf{\dfrac{3}{5}}$ \quad si $\dfrac{3}{15}$\sema{Three times one fifth is three fifths.}\zusatz{3 ni $\dfrac{3}{1}$; inaingia kwenye kiasi tu.}}
+\karte{K0123}{6}{Fraction: what is the \textbf{reciprocal}?}{%
+  Kiasi na asili zinabadilishana nafasi.\newline Kinyume cha $\dfrac{2}{5}$ ni $\dfrac{5}{2}$, cha $4$ ni $\dfrac{1}{4}$.\sema{Turn the fraction upside down.}}
+\karte{K0124}{6}{How do I divide by a fraction?}{%
+  \textbf{Zidisha kwa kinyume.}\newline $\dfrac{3}{4} \div \dfrac{2}{5} = \dfrac{3}{4} \times \dfrac{5}{2} = \dfrac{15}{8} = 1\dfrac{7}{8}$\sema{To divide by a fraction, multiply by its reciprocal.}}
+\karte{K0125}{6}{How do I divide a fraction by a whole number?}{%
+  Zidisha kwa kinyume cha namba hiyo.\newline $\dfrac{2}{3} \div 4 = \dfrac{2}{3} \times \dfrac{1}{4} = \dfrac{1}{6}$\sema{Dividing by four is the same as multiplying by one quarter.}}
+\karte{K0126}{6}{Adding and subtracting mixed numbers --- how?}{%
+  Kokotoa \textbf{vizima peke yake, sehemu peke yake}.\newline $2\dfrac{1}{2} + 1\dfrac{1}{3} = 3\dfrac{5}{6}$\sema{Add the whole numbers, then add the fractions.}\zusatz{Ukitoa na sehemu ya kwanza ni ndogo kuliko ya pili, kwanza badilisha ziwe sehemu.}}
+\karte{K0127}{6}{Multiplying and dividing mixed numbers --- how?}{%
+  Kwanza \textbf{badilisha kila namba iwe sehemu}.\newline $1\dfrac{1}{2} \times \dfrac{2}{3} = \dfrac{3}{2} \times \dfrac{2}{3} = 1$\sema{Change mixed numbers to fractions first.}}
+\karte{K0128}{6}{Fractions: for which operations do I need a common denominator?}{%
+  Kwa \textbf{kujumlisha na kutoa} tu. Si kwa kuzidisha na kugawanya.\sema{You need a common denominator only for adding and subtracting.}}
+
+% ---- basics/fraction-decimal/flashcards-fraction-decimal.sw.tex
+\merkblatt{Sehemu na desimali}
+\karte{K0129}{6}{Decimal to fraction: where does the denominator come from?}{%
+  Kutoka idadi ya \textbf{nafasi baada ya nukta}:\newline nafasi 1: 10, \ nafasi 2: 100, \ nafasi 3: 1000.\sema{Two decimal places give the denominator one hundred.}}
+\karte{K0130}{6}{$0.35$ as a simplified fraction?}{%
+  $\dfrac{35}{100} = \mathbf{\dfrac{7}{20}}$\sema{Zero point three five is seven twentieths.}}
+\karte{K0131}{6}{$2.5$ as a mixed number?}{%
+  $2\dfrac{5}{10} = \mathbf{2\dfrac{1}{2}}$\sema{Two point five is two and a half.}}
+\karte{K0132}{6}{Fraction to decimal: which two ways are there?}{%
+  1. \textbf{Sehemu yenye thamani sawa} yenye 10, 100 au 1000 chini.\newline 2. \textbf{Gawanya}: kiasi kugawanya kwa asili.\sema{Make the denominator one hundred, or divide.}}
+\karte{K0133}{6}{What does the fraction line mean as an operation sign?}{%
+  \textbf{Kugawanya kwa}: $\dfrac{3}{8} = 3 \div 8$\sema{The fraction line means divided by.}}
+\karte{K0134}{6}{$\dfrac{3}{4}$ as a decimal, with an equivalent fraction?}{%
+  $\dfrac{75}{100} = \mathbf{0.75}$\sema{Three quarters is zero point seven five.}}
+\karte{K0135}{6}{$\dfrac{3}{8}$ as a decimal, by dividing?}{%
+  $3.000 \div 8 = \mathbf{0.375}$\sema{Three divided by eight is zero point three seven five.}}
+\karte{K0136}{G}{Decimals of $\dfrac{1}{2}$, $\dfrac{1}{4}$, $\dfrac{3}{4}$?}{%
+  $0.5$, \ $0.25$, \ $0.75$\sema{A half is zero point five.}}
+\karte{K0137}{6}{Decimals of $\dfrac{1}{5}$, $\dfrac{2}{5}$, $\dfrac{1}{10}$?}{%
+  $0.2$, \ $0.4$, \ $0.1$\sema{One fifth is zero point two.}}
+\karte{K0138}{G}{Decimal of $\dfrac{1}{8}$?}{%
+  $0.125$\sema{One eighth is zero point one two five.}}
+\karte{K0139}{6}{Decimals of $\dfrac{1}{3}$ and $\dfrac{2}{3}$?}{%
+  $0.\overline{3}$ na $0.\overline{6}$\sema{One third is zero point three recurring.}\zusatz{Kwa kukadiria: 0.33 na 0.67.}}
+\karte{K0140}{6}{What is a \textbf{recurring} decimal?}{%
+  Desimali ambayo tarakimu zake zinajirudia milele.\newline $0.333\ldots = 0.\overline{3}$\sema{The digits repeat for ever.}\zusatz{Mstari uko juu ya kinachojirudia.}}
+\karte{K0141}{6}{How do I compare a fraction with a decimal?}{%
+  Andika zote \textbf{kwa njia moja}, kwa urahisi kama desimali.\newline $\dfrac{3}{5} = 0.60 > 0.58$\sema{Write both as decimals, then compare.}}
+
+% ---- basics/units-engineering-method/flashcards-engineering-method.sw.tex
+\merkblatt{Kubadilisha vipimo kwa njia ya wahandisi}
+\karte{K0142}{6*}{What is 1 called with respect to multiplication?}{%
+  \textbf{Kipengele kisichobadilisha} cha kuzidisha: hakibadilishi kitu katika kuzidisha.\newline $1 \times 7 = 7$\sema{One is the identity element of multiplication.}}
+\karte{K0143}{6*}{What is 0 called with respect to addition?}{%
+  \textbf{Kipengele kisichobadilisha} cha kujumlisha: hakibadilishi kitu katika kujumlisha.\newline $0 + 7 = 7$\sema{Zero is the identity element of addition.}}
+\karte{K0144}{6*}{Engineering method: what is a \textbf{disguised 1}?}{%
+  Sehemu yenye \textbf{kiasi kilekile juu na chini}.\newline $\dfrac{1000\e{g}}{1\e{kg}} = 1$\sema{The same amount on top and below.}\zusatz{1000 g na 1 kg zina uzito sawa kabisa.}}
+\karte{K0145}{6*}{Engineering method: why does the value not change when converting?}{%
+  Kwa sababu ninazidisha \textbf{kwa 1} tu.\sema{Multiplying by one changes nothing.}\zusatz{Namba inaonekana tofauti, kiasi kinabaki kilekile.}}
+\karte{K0146}{6*}{Engineering method: which three steps?}{%
+  1.\ Andika namba pamoja na kipimo chake.\newline 2.\ Zidisha kwa 1 sahihi.\newline 3.\ Futa kipimo cha zamani na kokotoa.\sema{Write, multiply by one, cancel.}}
+\karte{K0147}{6*}{Engineering method: where does the old unit go, where the new one?}{%
+  Cha \textbf{zamani chini}, kipya \textbf{juu}.\sema{The old unit goes below, the new unit on top.}\zusatz{Hapo cha zamani kiko mara moja juu na mara moja chini, na kinaondoka.}}
+\karte{K0148}{6*}{Engineering method: how do I notice that the fraction is upside down?}{%
+  Kipimo cha zamani \textbf{hakifutiki}; kiko juu mara mbili.\newline Hapo geuza sehemu.\sema{If the old unit does not cancel, turn the fraction over.}}
+\karte{K0149}{6*}{Engineering method: 2.5 t to kg?}{%
+  $2.5\weg{t} \times \dfrac{1000\e{kg}}{1\weg{t}} = \mathbf{2500\e{kg}}$\sema{Two point five tonnes are two thousand five hundred kilograms.}}
+\karte{K0150}{6*}{Engineering method: 750 g to kg?}{%
+  $750\weg{g} \times \dfrac{1\e{kg}}{1000\weg{g}} = \mathbf{0.75\e{kg}}$\sema{Seven hundred and fifty grams are zero point seven five kilograms.}}
+\karte{K0151}{6*}{Engineering method: 90 min to h?}{%
+  $90\weg{min} \times \dfrac{1\e{h}}{60\weg{min}} = \mathbf{1.5\e{h}}$\sema{Ninety minutes are one and a half hours.}}
+\karte{K0152}{6*}{Engineering method: 3 km to cm, over two steps?}{%
+  $3\weg{km} \times \dfrac{1000\weg{m}}{1\weg{km}} \times \dfrac{100\e{cm}}{1\weg{m}} = \mathbf{300{,}000\e{cm}}$\sema{One disguised one for each step.}\zusatz{Kila hatua ina 1 yake.}}
+\karte{K0153}{6*}{Engineering method: which 1 is hidden in percent?}{%
+  $1 = \mathbf{100\,\%}$\sema{One is one hundred percent.}\zusatz{Kama sehemu pia $\dfrac{100\,\%}{1}$ au $\dfrac{1}{100\,\%}$.}}
+\karte{K0154}{6*}{Engineering method: $\dfrac{3}{4}$ as a percentage?}{%
+  $\dfrac{3}{4} \times 100\,\% = \mathbf{75\,\%}$\sema{Three quarters are seventy-five percent.}}
+\karte{K0155}{6*}{Engineering method: 40\,\% as a decimal?}{%
+  $40\,\streich{\%} \times \dfrac{1}{100\,\streich{\%}} = \mathbf{0.4}$\sema{Forty percent is zero point four.}}
+
+% ---- basics/area-volume/flashcards-area-volume.sw.tex
+\merkblatt{Eneo na ujazo}
+\karte{K0156}{G}{What is the \textbf{perimeter} of a shape?}{%
+  Urefu wa \textbf{njia ya kuzunguka umbo mara moja kwa nje}.\sema{The perimeter is the way round the shape.}}
+\karte{K0157}{5}{Rectangle: how do I work out the perimeter?}{%
+  $2 \times$ urefu $+\ 2 \times$ upana\newline cm 8 na cm 5: $16 + 10 = 26$ cm\sema{Two times the length plus two times the width.}}
+\karte{K0158}{5}{Rectangle: how do I work out the area?}{%
+  \textbf{Urefu mara upana}\newline $8\text{ cm} \times 5\text{ cm} = 40\text{ cm}^2$\sema{Area is length times width.}\zusatz{Kwanza weka pande zote mbili katika kipimo kilekile.}}
+\karte{K0159}{5}{Rectangle: how does the unit show whether perimeter or area is meant?}{%
+  Mzingo: \textbf{cm}, urefu.\newline Eneo: \textbf{cm²}, miraba midogo.\sema{Perimeter in centimetres, area in square centimetres.}}
+\karte{K0160}{5}{Units of area from big to small?}{%
+  km², ha, m², dm², cm², mm²\sema{Square kilometre, hectare, square metre.}}
+\karte{K0161}{5}{Units of area: what is the conversion number?}{%
+  Kuanzia m² kwenda chini, kutoka ngazi hadi ngazi daima \textbf{100}; nukta inahama \textbf{nafasi 2}.\newline $3\text{ m}^2 = 300\text{ dm}^2$\sema{For units of area the conversion number is one hundred.}\zusatz{1 dm² ni mraba wa miraba 10 kwa 10 ya 1 cm².}}
+\karte{K0162}{5}{What does the unit of area ha mean?}{%
+  ha: \textbf{hekta}, $1\text{ ha} = 10{,}000\text{ m}^2$, mraba wa m 100 kwa m 100.\sema{One hectare is ten thousand square metres.}\zusatz{$1\text{ km}^2 = 100\text{ ha}$.}}
+\karte{K0163}{5}{What is the \textbf{volume} of a solid?}{%
+  Kiasi \textbf{kinachoingia ndani yake}.\sema{Volume is how much fits into it.}}
+\karte{K0164}{5}{Cuboid: how do I work out the volume?}{%
+  \textbf{Urefu mara upana mara kimo}\newline $5 \times 4 \times 3 = 60\text{ cm}^3$\sema{Volume is length times width times height.}}
+\karte{K0165}{5}{Cuboid: how do I work out the surface area?}{%
+  Nyuso zote 6; kila mbili ni sawa.\newline $2 \times (5 \times 4 + 5 \times 3 + 4 \times 3) = 94\text{ cm}^2$\sema{Add the areas of all six faces.}}
+\karte{K0166}{5}{Cube with edge 4 cm: volume and surface area?}{%
+  Ujazo: $4 \times 4 \times 4 = 64\text{ cm}^3$\newline Eneo la uso: $6 \times 16 = 96\text{ cm}^2$\sema{The volume is sixty-four cubic centimetres.}}
+\karte{K0167}{5}{Units of volume from big to small?}{%
+  m³, dm³, cm³, mm³\sema{Cubic metre, cubic decimetre, cubic centimetre.}}
+\karte{K0168}{5}{Units of volume: what is the conversion number?}{%
+  Kutoka ngazi hadi ngazi daima \textbf{1000}; nukta inahama \textbf{nafasi 3}.\newline $2\text{ m}^3 = 2000\text{ dm}^3$\sema{For units of volume the conversion number is one thousand.}}
+\karte{K0169}{5}{Volume: how much is 1 litre in dm³?}{%
+  $1\text{ l} = \mathbf{1\text{ dm}^3}$\sema{One litre is one cubic decimetre.}\zusatz{$1\text{ ml} = 1\text{ cm}^3$, \ $1\text{ m}^3 = 1000$ l.}}
+
+% ---- basics/word-problems/flashcards-word-problems.sw.tex
+\merkblatt{Maswali ya hadithi}
+\karte{K0170}{G}{Word problem: which five steps do I go through?}{%
+  1.\ tafuta swali \ 2.\ andika taarifa \ 3.\ panga hesabu \ 4.\ kokotoa na hakiki \ 5.\ sentensi ya jibu\sema{Question, facts, calculation, check, answer sentence.}}
+\karte{K0171}{G}{Word problem: what do I start with?}{%
+  Kwa \textbf{swali}: nini kinatakiwa kutoka? Lipigie mstari.\sema{First find the question.}}
+\karte{K0172}{G}{Word problem: must I use every number in the text?}{%
+  \textbf{Hapana.} Baadhi ya taarifa hazihitajiki.\sema{Not every number is needed.}\zusatz{Umri wako mara chache unasaidia katika kununua.}}
+\karte{K0173}{G}{Word problem: what do I do with different units?}{%
+  Badilisha kuwa \textbf{kipimo kilekile} kabla ya kukokotoa.\newline 1.5 m na 40 cm: 150 cm na 40 cm\sema{First change to the same unit.}}
+\karte{K0174}{G}{Word problem: how do I check whether my answer fits?}{%
+  Kwa \textbf{makadirio}: kokotoa kwa takribani na linganisha.\sema{Estimate and compare.}}
+\karte{K0175}{G}{What belongs in an answer sentence?}{%
+  \textbf{Sentensi kamili} inayojibu swali, pamoja na \textbf{kipimo}.\sema{The school gets ten thousand shillings change.}\zusatz{Katika mtihani: kwa Kiingereza.}}
+\karte{K0176}{G}{Word problem: which words point to adding?}{%
+  \eng{altogether}~{\color{grauton}\textit{(\neno{altogether})}}, \eng{together}~{\color{grauton}\textit{(\neno{together})}}, \eng{more-than}~{\color{grauton}\textit{(\neno{more-than})}}, \eng{sum}~{\color{grauton}\textit{(\neno{sum})}}\sema{Altogether means add.}}
+\karte{K0177}{G}{Word problem: which words point to subtracting?}{%
+  \eng{left}~{\color{grauton}\textit{(\neno{left})}}, \eng{fewer-than}~{\color{grauton}\textit{(\neno{fewer-than})}}, \eng{difference-between}~{\color{grauton}\textit{(\neno{difference-between})}}, \eng{change-money}~{\color{grauton}\textit{(\neno{change-money})}}\sema{Left over means subtract.}}
+\karte{K0178}{G}{Word problem: which words point to multiplying?}{%
+  \eng{each}~{\color{grauton}\textit{(\neno{each})}}, \eng{per}~{\color{grauton}\textit{(\neno{per})}}, \eng{twice}~{\color{grauton}\textit{(\neno{twice})}}\sema{Each and per often mean multiply.}}
+\karte{K0179}{G}{Word problem: which words point to dividing?}{%
+  \eng{share-equally}~{\color{grauton}\textit{(\neno{share-equally})}}, \eng{half-of}~{\color{grauton}\textit{(\neno{half-of})}}, equal groups\sema{Share equally means divide.}}
+\karte{K0180}{G}{Word problem: what do I do with a remainder when dividing?}{%
+  Fikiri \textbf{maana yake}.\newline Wanafunzi 58, 9 kwa daladala moja: 6 baki 4, kwa hiyo \textbf{daladala 7}.\sema{Nobody stays behind, so seven minibuses.}}
+\karte{K0181}{G}{Word problem with clock times: 7:45 plus 1 h 25 min?}{%
+  \textbf{9:10}\sema{It arrives at ten past nine.}\zusatz{Kwanza hadi saa kamili: 7:45 jumlisha dakika 15 ni 8:00, kisha saa 1 dakika 10 zaidi.}}
+
+% ---- basics/charts-mean/flashcards-charts.sw.tex
+\merkblatt{Grafu na wastani}
+\karte{K0182}{G}{Chart: what do I look at first?}{%
+  \textbf{Kichwa, mihimili, skeli}: inahusu nini, nini kiko kwenye mihimili, kisanduku kimoja kina thamani gani?\sema{First the title, the axes and the scale.}}
+\karte{K0183}{G}{Chart: what is the \textbf{scale}?}{%
+  Mgawanyo wa mhimili.\sema{The scale shows how much one square is worth.}\zusatz{Si kila mara kinaongezeka kwa moja; mara nyingi kwa tano au kwa kumi.}}
+\karte{K0184}{G}{What does a \textbf{bar chart} show?}{%
+  Thamani kama mihimili iliyosimama; inafaa kwa \textbf{kulinganisha}.\sema{A bar chart is good for comparing.}}
+\karte{K0185}{G}{What is a \textbf{horizontal bar chart}?}{%
+  Kama grafu ya mihimili, ila \textbf{imelala}.\sema{The bars lie down.}\zusatz{Inafaa kwa majina marefu.}}
+\karte{K0186}{G}{What is a \textbf{line graph} used for?}{%
+  Kuonyesha jinsi kitu kinavyobadilika \textbf{kwa muda}, kwa mfano joto.\sema{A line graph shows change over time.}}
+\karte{K0187}{6}{What is the \textbf{mean}?}{%
+  Thamani ambayo kila mmoja angekuwa nayo kama jumla \textbf{ingegawanywa sawasawa}.\sema{The mean is the total shared out evenly.}}
+\karte{K0188}{6}{How do I work out the mean?}{%
+  \textbf{Jumlisha} thamani zote, gawanya kwa \textbf{idadi} yao.\newline $(4 + 7 + 6 + 3) \div 4 = 5$\sema{Add up the values and divide by how many there are.}}
+\karte{K0189}{6}{Mean: where must it lie?}{%
+  Kati ya thamani \textbf{ndogo kabisa na kubwa kabisa}.\sema{Between the smallest and the biggest value.}\zusatz{Si lazima uwe mojawapo ya thamani.}}
+\karte{K0190}{6}{Mean of 12, 8, 15, 10, 5?}{%
+  $50 \div 5 = \mathbf{10}$\sema{The mean is ten.}}
+
+% ---- basics/percent-basics/flashcards-percent-basics.sw.tex
+\merkblatt{Asilimia rahisi}
+\karte{K0191}{6}{What does \textbf{percent} mean?}{%
+  \textbf{``Kati ya mia''.}\newline $1\,\% = \dfrac{1}{100} = 0.01$\sema{Percent means out of a hundred.}}
+\karte{K0192}{6}{Percent: how much is 100\,\%?}{%
+  \textbf{Kizima}, yaani $1$.\sema{One hundred percent is the whole.}}
+\karte{K0193}{6}{What is a \textbf{percentage strip}?}{%
+  Ukanda wa kizima: asilimia kutoka 0 hadi 100 juu, kiasi chini.\sema{Percentages on top, the amount below.}\zusatz{Kwa TZS 8,000, chini ya 25\,\% kuna 2,000 na chini ya 75\,\% kuna 6,000.}}
+\karte{K0194}{6}{Percent as a fraction: 50\,\%, 25\,\%, 75\,\%?}{%
+  $\dfrac{1}{2}$, \ $\dfrac{1}{4}$, \ $\dfrac{3}{4}$\sema{Twenty-five percent is a quarter.}}
+\karte{K0195}{6}{Percent as a fraction: 20\,\%, 10\,\%, 1\,\%?}{%
+  $\dfrac{1}{5}$, \ $\dfrac{1}{10}$, \ $\dfrac{1}{100}$\sema{Ten percent is a tenth.}}
+\karte{K0196}{6}{Percent as a decimal: 75\,\%, 20\,\%, 1\,\%?}{%
+  $0.75$, \ $0.2$, \ $0.01$\sema{Seventy-five percent is zero point seven five.}}
+\karte{K0197}{6}{How do I work out a percentage of a number?}{%
+  Kwanza \textbf{iwe sehemu}, kisha kokotoa.\newline 25\,\% ya 80: $80 \div 4 = 20$\sema{First write the percentage as a fraction.}}
+\karte{K0198}{6}{Percent: 50\,\% of 18?}{%
+  Nusu: $18 \div 2 = \mathbf{9}$\sema{Fifty percent of eighteen is nine.}}
+\karte{K0199}{6}{Percent: 10\,\% of 70?}{%
+  Sehemu ya kumi: $70 \div 10 = \mathbf{7}$\sema{Ten percent of seventy is seven.}}
+\karte{K0200}{6}{Percent: 75\,\% of 40?}{%
+  Robo moja ni 10, robo tatu ni $3 \times 10 = \mathbf{30}$.\sema{Seventy-five percent of forty is thirty.}}
+\karte{K0201}{6}{Percent: 6 out of 24 is what percentage?}{%
+  $\dfrac{6}{24} = \dfrac{1}{4} = \mathbf{25\,\%}$\sema{Six out of twenty-four is twenty-five percent.}}
+\karte{K0202}{6}{Percent: 3 out of 5 is what percentage?}{%
+  $\dfrac{3}{5} = \dfrac{60}{100} = \mathbf{60\,\%}$\sema{Three out of five is sixty percent.}\zusatz{Ifanye asili iwe 100.}}
+\karte{K0203}{6}{Percent: is 25\,\% always the same amount?}{%
+  \textbf{Hapana.} 25\,\% ya TZS 800 ni TZS 200, ya TZS 8,000 ni TZS 2,000.\sema{Always ask: percent of what?}\zusatz{Daima tazama asilimia ni ya nini.}}
+
+% ---- basics/ratios/flashcards-ratios.sw.tex
+\merkblatt{Uwiano na skeli}
+\karte{K0204}{6}{What does the \textbf{ratio} $2 : 3$ mean?}{%
+  Kwa \textbf{vipande 2} vya kitu kimoja kuna \textbf{vipande 3} vya kitu kingine.\sema{Two to three.}\zusatz{Soma: ``mbili kwa tatu''.}}
+\karte{K0205}{6}{Ratio $2 : 3$: how many parts are there altogether?}{%
+  Vipande $2 + 3 = \mathbf{5}$\sema{Five parts altogether.}}
+\karte{K0206}{6}{Ratio $2 : 3$: what fraction of the whole is the first kind?}{%
+  $\mathbf{\dfrac{2}{5}}$ \quad si $\dfrac{2}{3}$\sema{Two fifths of the whole.}\zusatz{Asili ni idadi ya vipande vyote.}}
+\karte{K0207}{6}{How do I simplify a ratio?}{%
+  Gawanya \textbf{namba zote mbili} kwa namba ileile, kama kwa sehemu.\newline $6 : 9 = 2 : 3$\sema{Divide both numbers by the same number.}}
+\karte{K0208}{6}{Is the ratio $2 : 3$ the same as $3 : 2$?}{%
+  \textbf{Hapana.} Namba ya kwanza ni ya neno la kwanza.\sema{The order matters.}}
+\karte{K0209}{6}{Ratio: how do I share an amount?}{%
+  1.\ Hesabu vipande vyote.\newline 2.\ Kiasi kugawanya kwa vipande: kipande kimoja.\newline 3.\ Zidisha kwa namba za uwiano.\sema{Count the parts, find one part, multiply.}}
+\karte{K0210}{6}{Ratio: share 20 sweets in the ratio $2 : 3$?}{%
+  Vipande 5, kipande kimoja ni 4: \ \textbf{8 na 12}\sema{Eight sweets and twelve sweets.}\zusatz{Hakiki: $8 + 12 = 20$.}}
+\karte{K0211}{6}{Ratio when mixing: concentrate to water $1 : 4$, how much water for 2 cups of concentrate?}{%
+  $1 : 4 = 2 : 8$, kwa hiyo \textbf{vikombe 8}.\sema{Eight cups of water.}}
+\karte{K0212}{5}{What does the \textbf{scale} $1 : 100$ mean?}{%
+  cm 1 kwenye mchoro ni \textbf{cm 100} halisi, yaani m 1.\sema{One centimetre on the plan is one metre in reality.}}
+\karte{K0213}{5}{Scale $1 : 100$: 3 cm on the plan. How long in reality?}{%
+  $3 \times 100\text{ cm} = 300\text{ cm} = \mathbf{3\text{ m}}$\sema{Three metres.}}
+\karte{K0214}{5}{Scale $1 : 100$: 5 m in reality. How long on the plan?}{%
+  $500\text{ cm} \div 100 = \mathbf{5\text{ cm}}$\sema{Five centimetres on the plan.}}
+\karte{K0215}{5}{Scale $1 : 50{,}000$: 4 cm on the map. How far in reality?}{%
+  $200{,}000\text{ cm} = 2000\text{ m} = \mathbf{2\text{ km}}$\sema{Two kilometres.}}
+
+% ---- basics/learning/flashcards-learning.sw.tex
+\merkblatt{Jinsi kujifunza kunavyofanya kazi}
+\karte{K0216}{5*}{Learning: what helps more --- \textbf{reading} it again or \textbf{testing} myself?}{%
+  \textbf{Kujipima.} Kusoma tena kunapendeza, kwa sababu kila kitu kinaonekana kinajulikana --- lakini kidogo tu kinabaki.\sema{Testing yourself helps more than reading again.}}
+\karte{K0217}{5*}{Worksheets: why is the answer \textbf{behind the fold}?}{%
+  Ili \textbf{ujaribu kwanza mwenyewe} kisha uangalie. Kukumbuka ndiko kujifunza halisi.\sema{First try yourself, then look.}}
+\karte{K0218}{5*}{Flashcards: I did not know a card. Is that bad?}{%
+  \textbf{Hapana} --- ukiangalia jibu baadaye. Kutafuta kwa bidii kichwani ndiko kunakofanya maarifa yabaki.\sema{Searching hard in your head makes it stick.}}
+\karte{K0219}{5*}{Test: cramming \textbf{everything at once} the evening before --- good?}{%
+  Inasaidia kwa siku inayofuata, kisha imepotea. Bora \textbf{kidogo na mara nyingi}, kwa siku nyingi.\sema{Short and often is better.}}
+\karte{K0220}{5*}{Learning: \textbf{when} do I revise something new?}{%
+  Kwa \textbf{vipindi vinavyoongezeka}: kesho, baada ya siku chache, baada ya wiki, baada ya mwezi.\sema{Revise at growing intervals.}\zusatz{Kusahau kidogo ni vizuri: kukipata tena kunakiimarisha.}}
+\karte{K0221}{5*}{Flashcards: I knew a card twice. Throw it away?}{%
+  \textbf{Usiitupe}; ipime mara chache zaidi tu --- chumba kimoja mbele katika sanduku la Leitner.\sema{Do not throw it away.}}
+\karte{K0222}{5*}{Worksheets: why are the exercises \textbf{mixed}?}{%
+  Katika mtihani lazima \textbf{utambue} swali ni la aina gani. Unafanya mazoezi ya hilo tu yakichanganywa, si kumi ya aina moja mfululizo.\sema{In the test the problems are mixed too.}}
+\karte{K0223}{5*}{Learning: I have read the answer and understood it. Am I \textbf{able} to do it now?}{%
+  \textbf{Labda bado.} Kuelewa si kuweza kufanya. Jipime: kokotoa swali mwenyewe bila mfano.\sema{Understanding is not doing. Test yourself.}}
+\karte{K0224}{5*}{New material: why is it good to \textbf{try} before it is explained?}{%
+  Ukiwa umefikiri juu yake kwanza, unaelewa na \textbf{kukumbuka} maelezo vizuri zaidi --- hata kama jaribio lako lilikuwa si sahihi.\sema{Trying first helps you keep the explanation.}}
+\karte{K0225}{5*}{Learning: how do I remember new things \textbf{better}?}{%
+  Kiunganishe na kitu ninachojua tayari; kieleze \textbf{kwa maneno yangu mwenyewe}; tafuta picha au mfano wake.\sema{Explain it in your own words.}}
+\karte{K0226}{5*}{After the lesson: which \textbf{three questions} do I ask myself?}{%
+  Nini kilienda vizuri? Nini hakikwenda? Nifanye mazoezi ya nini baadaye?\sema{What went well? What did not? What next?}}
+\karte{K0227}{5*}{Learning: am I a ``visual'' or an ``auditory'' \textbf{learner}?}{%
+  Mitindo ya kujifunza \textbf{haina ushahidi}. Njia bora ya kujifunza kitu inategemea \textbf{somo}, si wewe: jiometri inachorwa, maneno yanasemwa.\sema{The best way depends on the material.}}
+\karte{K0228}{5*}{Maths: are you \textbf{gifted} for it --- or not?}{%
+  Uwezo \textbf{haujarekebishwa milele}. Juhudi katika kujifunza zinabadilisha ubongo. Makosa yanaonyesha njia ya kuendelea.\sema{Effort changes the brain.}}
+\karte{K0229}{5*}{Learning feels \textbf{hard}. Am I doing something wrong?}{%
+  Kwa kawaida ni kinyume chake: kinachokuja \textbf{kwa urahisi} kinasahaulika haraka. Juhudi ni dalili kwamba kujifunza kunatokea.\sema{Hard learning is good learning.}}
+
+% ---- basics/order-of-operations/flashcards-laws.sw.tex
+\merkblatt{Mpangilio wa kufanya hesabu}
+\karte{K0237}{G}{The laws of arithmetic and the order of operations (BODMAS): which of them is an agreement?}{%
+  \textbf{Mpangilio} tu ni makubaliano.\newline Sheria za hesabu ni kweli \textbf{daima} --- hakuna anayekubaliana kitu kingine.\sema{Only the order is an agreement.}}
+\karte{K0238}{G}{What does the commutative law say?}{%
+  $a + b = b + a$ \qquad $a \times b = b \times a$\newline Katika kujumlisha na kuzidisha ni sahihi \textbf{kubadilisha nafasi} za namba.\sema{With plus and times the order of the numbers does not matter.}}
+\karte{K0239}{G}{What does the associative law say?}{%
+  $(a + b) + c = a + (b + c)$\newline $(a \times b) \times c = a \times (b \times c)$\newline Katika kujumlisha na kuzidisha ni sahihi \textbf{kuhamisha mabano}.\sema{With plus and times the brackets do not matter.}\zusatz{Kwa hiyo kwa kujumlisha tu au kuzidisha tu hakuna haja ya mabano: $37 + 18 + 2$.}}
+\karte{K0240}{G}{What does the distributive law say?}{%
+  $a \times (b + c) = a \times b + a \times c$\newline $(b + c) \div a = b \div a + c \div a$\newline Vivyo hivyo kwa kutoa.\sema{Multiply each number in the brackets.}}
+\karte{K0241}{G}{Laws of arithmetic: is it correct to swap and move brackets with minus and divide too?}{%
+  \textbf{Hapana.}\newline $(20 - 8) - 2 = 10$, \ lakini $20 - (8 - 2) = 14$\newline Ndiyo sababu hapo: kutoka kushoto kwenda kulia.\sema{Not with minus and divide.}}
+\karte{K0242}{G}{Laws of arithmetic: is it correct to rearrange the numbers in $20 - 8 + 2$?}{%
+  Ndiyo, lakini kila namba \textbf{pamoja na alama iliyo mbele yake}:\newline $20 + 2 - 8 = 14$\sema{Move each number together with its sign.}\zusatz{Vivyo hivyo kwa mara na kugawanya: $12 \div 4 \times 3 = 12 \times 3 \div 4 = 9$.}}
+\karte{K0243}{G}{Clever calculating with the commutative law: $4 \times 17 \times 25 = \;?$}{%
+  $4 \times 25 \times 17 = 100 \times 17 = \mathbf{1700}$\sema{Four times twenty-five is one hundred.}}
+\karte{K0244}{G}{Clever calculating with the distributive law: $7 \times 98 = \;?$}{%
+  $7 \times 100 - 7 \times 2 = 700 - 14 = \mathbf{686}$\sema{Ninety-eight is one hundred minus two.}}
+\karte{K0245}{G}{Clever calculating with the distributive law: $84 \div 4 = \;?$}{%
+  $80 \div 4 + 4 \div 4 = 20 + 1 = \mathbf{21}$\sema{Eighty-four is eighty plus four.}}
+\karte{K0246}{G}{What is factorising? Example $17 \times 3 + 17 \times 7$}{%
+  Sheria ya usambazaji \textbf{kinyume chake}:\newline $17 \times 3 + 17 \times 7 = 17 \times (3 + 7) = 17 \times 10 = \mathbf{170}$\sema{Factorising is the distributive law backwards.}}
+\karte{K0247}{G}{Distributive law: is $12 \div (2 + 4) = 12 \div 2 + 12 \div 4$?}{%
+  \textbf{Hapana.} \ $12 \div (2 + 4) = 12 \div 6 = \mathbf{2}$, \ si $6 + 3 = 9$.\newline Sambaza tu pale jumla iko \textbf{kabla} ya kugawanya.\sema{Share out only when the sum comes first.}}
+
+\end{document}
