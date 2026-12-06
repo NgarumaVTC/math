@@ -1,0 +1,134 @@
+% Übungsblatt c zu Fläche und Volumen: das Zimmer, in dem gerade gelernt wird, soll gestrichen
+% werden. Die Schülerin misst mit dem Zollstock selbst und rechnet mit ihren eigenen Zahlen:
+% Wandfläche, Farbe, Kosten für den Maler.
+%
+% Die Wände werden in m gemessen, Fenster und Tür absichtlich in cm. So tritt die
+% Einheitenfalle auf: 120 cm · 140 cm = 16 800 cm² = 1,68 m², nicht 168 m².
+% Weil jedes Zimmer andere Maße hat, rechnet die Lösungsspalte ein Beispielzimmer vor
+% (4,20 m × 3,60 m, Höhe 2,55 m, Fenster 120 × 140 cm, Tür 90 × 200 cm).
+%
+% Aufgaben links, Lösungen rechts hinter der senkrechten Knickkante (arbeitsblatt.tex),
+% mit 5-mm-Raster. Kein Name auf dem Blatt.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+
+% Lücke für einen Messwert.
+\newcommand{\luecke}{\rule[-0.6ex]{16mm}{0.4pt}}
+
+% Platz zum Rechnen unter einem Aufgabenteil.
+\newcommand{\rechenraum}[1]{\par\vspace{#1}}
+
+\begin{document}
+
+\blattkopf{Wir streichen das Zimmer}{Messen, Fläche, Farbe und Kosten}
+\zeitplan{Messen und Fläche/25 min, Farbe und Maler/15 min, Genauer hingeschaut/Zugabe}
+
+\merkkasten{%
+  \textbf{Erst alles in dieselbe Einheit, dann rechnen.}\\[1mm]
+  $1$ m $= 100$ cm, \enspace aber \enspace $1\text{ m}^2 = 100 \cdot 100\text{ cm}^2 =
+  10\,000\text{ cm}^2$.\\[1mm]
+  Von cm² nach m²: das Komma rückt um \textbf{4} Stellen nach links.}
+
+% Spalten 24 + 36 + 36 mm, dazu 2 · 2\tabcolsep ≈ 8,4 mm: 104,4 mm, passt in die 107 mm
+% hinter dem Einzug der Aufgabe.
+\aufgabe{A}{\textbf{Messen und Wandfläche.} Miss mit dem Zollstock, auf ganze cm genau.
+  Hat das Zimmer zwei Fenster, miss beide.\par\vspace{1mm}
+  {\renewcommand{\arraystretch}{2.1}%
+  \begin{tabular}{@{}p{24mm}p{36mm}p{36mm}@{}}
+    Zimmer    & Länge \luecke\ m   & Breite \luecke\ m \\
+    Raumhöhe  & \luecke\ m         & \\
+    Fenster   & Breite \luecke\ cm & Höhe \luecke\ cm \\
+    2.~Fenster & Breite \luecke\ cm & Höhe \luecke\ cm \\
+    Tür       & Breite \luecke\ cm & Höhe \luecke\ cm \\
+  \end{tabular}}\par\vspace{2mm}
+  Die vier Wände, aufgeklappt:\par\vspace{1mm}
+  \begin{tikzpicture}[x=1mm,y=1mm,font=\scriptsize]
+    \foreach \x/\b/\t in {0/26/Länge,26/20/Breite,46/26/Länge,72/20/Breite}{
+      \draw[akzent,fill=akzent!8,line width=0.6pt] (\x,0) rectangle ++(\b,20);
+      \node[below] at (\x+\b/2,0) {\t};}
+    \draw[akzent,fill=white,line width=0.6pt] (5,0) rectangle (12,15);
+    \node[grauton] at (8.5,7.5) {Tür};
+    \draw[akzent,fill=white,line width=0.6pt] (30,7) rectangle (40,16);
+    \node[grauton] at (35,11.5) {Fenster};
+    \draw[<->,grauton] (-2.5,0) -- (-2.5,20);
+    \node[left] at (-2.5,10) {Höhe};
+  \end{tikzpicture}\par\vspace{3mm}
+  a) \enspace Wie lang sind alle vier Wände zusammen (der Umfang des Zimmers)?
+  \rechenraum{12mm}
+  b) \enspace Wie groß ist die Wandfläche, wenn man Fenster und Tür mitstreicht?
+  \rechenraum{14mm}
+  c) \enspace Wie groß sind Fenster und Tür? Rechne erst in cm², dann in m².
+  \rechenraum{24mm}
+  d) \enspace Wie viel m² müssen gestrichen werden?
+  \rechenraum{12mm}}{0}{\raggedright
+  \textbf{A)} {\color{grauton}Ein Beispielzimmer. Mit deinen Zahlen geht es genauso.}\\[1mm]
+  $4{,}20$ m $\times$ $3{,}60$ m, Höhe $2{,}55$ m; Fenster $120 \times 140$ cm,
+  Tür $90 \times 200$ cm.\\[2mm]
+  a) $4{,}20 + 3{,}60 + 4{,}20 + 3{,}60$\\ $= 15{,}60$ m\\[1mm]
+  b) $15{,}60 \cdot 2{,}55 = 39{,}78\text{ m}^2$\\[1mm]
+  c) Fenster: $120 \cdot 140 = 16\,800\text{ cm}^2$\\ $= 1{,}68\text{ m}^2$\\
+  Tür: $90 \cdot 200 = 18\,000\text{ cm}^2$\\ $= 1{,}80\text{ m}^2$\\
+  {\color{grauton}Nicht $168\text{ m}^2$: Bei Flächen rückt das Komma um 4 Stellen.}\\[1mm]
+  d) $39{,}78 - 1{,}68 - 1{,}80$\\ $= 36{,}30\text{ m}^2$}
+
+\newpage
+
+\aufgabe{B}{\textbf{Farbe und Maler.} Rechne mit deiner Fläche aus A\,d).\par\vspace{2mm}
+  a) \enspace Auf dem Farbeimer steht: „Reicht für $8\text{ m}^2$ je Liter.“ Wie
+  viele Liter Farbe brauchst du?
+  \rechenraum{16mm}
+  b) \enspace Die Farbe gibt es nur in Eimern zu $2{,}5$ l, $5$ l und $10$ l. Welche Eimer
+  kaufst du?
+  \rechenraum{12mm}
+  c) \enspace Malermeister Pinsel schafft $25\text{ m}^2$ in der Stunde. Wie lange braucht
+  er? Gib die Zeit in Stunden und Minuten an.
+  \rechenraum{22mm}
+  d) \enspace Er nimmt $65$ € für die Stunde. Was kostet er?
+  \rechenraum{16mm}}{0}{\raggedright
+  \textbf{B)} {\color{grauton}Mit den $36{,}30\text{ m}^2$ des Beispielzimmers.}\\[1mm]
+  a) $36{,}30 : 8 = 4{,}5375$\\ $\approx 4{,}54$ l\\[1mm]
+  b) Ein $5$-l-Eimer (oder zwei zu $2{,}5$ l).\\
+  {\color{grauton}Halbe Eimer gibt es nicht: aufrunden, auch wenn die Rechnung
+  $4{,}54$ sagt.}\\[1mm]
+  c) $36{,}30 : 25 = 1{,}452$ h\\
+  $0{,}452 \cdot 60 \approx 27$ min,\\ also etwa $1$ h $27$ min.\\
+  {\color{grauton}Nicht $1$ h $45$ min: eine Stunde hat $60$ Minuten, nicht $100$.}\\[1mm]
+  d) $1{,}452 \cdot 65 = 94{,}38$ €}
+
+\vspace{2mm}
+\sollbruchstelle
+\vspace{2mm}
+
+\aufgabe{C}{\textbf{Genauer hingeschaut.}\par\vspace{2mm}
+  a) \enspace Eine Wand wird meist zweimal gestrichen. Wie viel Farbe brauchst du dann,
+  und welche Eimer kaufst du?
+  \rechenraum{16mm}
+  b) \enspace Der Eimer zu $2{,}5$ l kostet $19$ €, der zu $5$ l $32$ €, der zu $10$ l
+  $55$ €. Was ist für zwei Anstriche am billigsten?
+  \rechenraum{16mm}
+  c) \enspace Malermeister Pinsel rechnet jede angefangene Stunde voll ab. Was kostet er
+  für einen Anstrich, was für zwei?
+  \rechenraum{16mm}}{0}{\raggedright
+  \textbf{C)}\\
+  a) $2 \cdot 36{,}30 = 72{,}60\text{ m}^2$\\
+  $72{,}60 : 8 \approx 9{,}08$ l\\
+  Ein $10$-l-Eimer.\\[1mm]
+  b) $10$ l: $55$ €\\
+  $5 + 5$ l: $64$ €\\
+  $5 + 2{,}5 + 2{,}5$ l: $70$ €\\
+  Der große Eimer ist am billigsten, obwohl fast ein Liter übrig bleibt.\\[1mm]
+  c) Ein Anstrich: $1$ h $27$ min, also $2$ h: $130$ €.\\
+  Zwei: $72{,}60 : 25 = 2{,}904$ h, also $3$ h: $195$ €.}
+
+\end{document}

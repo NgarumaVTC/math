@@ -1,7 +1,7 @@
 #+title: Fläche und Volumen
 #+author: Axel Ramge
 
-Ein Merkblatt, zwei Übungsblätter und ein Faltblatt mit Lernkarten zu Rechteck und Quader
+Ein Merkblatt, drei Übungsblätter und ein Faltblatt mit Lernkarten zu Rechteck und Quader
 samt ihren Einheiten, Stoff 5/6. Es ergänzt
 [[file:../unit-conversion/notes.de.org][Einheiten umwandeln]] um Flächen- und
 Raumeinheiten. Kein Name auf den Blättern.
@@ -12,7 +12,34 @@ Raumeinheiten. Kein Name auf den Blättern.
 - =exercise-area-a.de.tex= :: Rechteck, Flächeneinheiten, als Zugabe eine zusammengesetzte
   Figur.
 - =exercise-area-b.de.tex= :: Quader, Volumeneinheiten und Liter, als Zugabe ein Aquarium.
+- =exercise-paint-room.de.tex= :: Das Zimmer streichen, in dem gerade gelernt wird: mit
+  dem Zollstock messen, Wandfläche, Farbe, Kosten für den Maler. Zwei Seiten.
 - =flashcards-area-volume.de.tex= :: 14 Karten; jede Frage trägt ihren Kontext.
+
+* Das Zimmer streichen
+
+Ein Blatt ohne vorgegebene Zahlen: Die Schülerin misst das Zimmer selbst, die
+Lehrkraft bringt einen Zollstock mit. Geübt werden Messen, Einheiten, Multiplikation mit
+Komma, Subtraktion (Fenster und Tür abziehen) und Division (Farbe, Arbeitszeit).
+
+- *A, Messen und Wandfläche* — Messtabelle, Skizze der vier aufgeklappten Wände. Umfang mal
+  Höhe, dann Fenster und Tür abziehen.
+- *B, Farbe und Maler* — $8\text{ m}^2$ je Liter, Eimer zu $2{,}5$, $5$ und $10$ l;
+  Malermeister Pinsel schafft $25\text{ m}^2$ in der Stunde und nimmt $65$ € dafür.
+- *C, Zugabe* — zwei Anstriche, Eimerpreise vergleichen, jede angefangene Stunde voll
+  abgerechnet.
+
+Entscheidungen:
+
+- *Fenster und Tür in cm, Wände in m.* Absichtlich: So muss umgewandelt werden, und die
+  Falle $16\,800\text{ cm}^2 = 168\text{ m}^2$ tritt auf. Der Merkkasten nennt die
+  $10\,000$ vorher.
+- *Eine Lösung für ein Beispielzimmer.* Jedes Zimmer hat andere Maße, darum rechnet die
+  Lösungsspalte $4{,}20 \times 3{,}60$ m, Höhe $2{,}55$ m, Fenster $120 \times 140$ cm,
+  Tür $90 \times 200$ cm vor: $36{,}30\text{ m}^2$, $4{,}54$ l, $1$ h $27$ min, $94{,}38$ €.
+- *Ganze Eimer, angefangene Stunden.* Hier ist sture Rechnung falsch: Man muss aufrunden.
+- *Zeit in h und min.* $1{,}452$ h sind nicht $1$ h $45$ min.
+- Heizkörper, Türrahmen und Fußleisten bleiben außen vor.
 
 * Entscheidungen
 
@@ -51,3 +78,8 @@ Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassung
 
 Angelegt am 22.11.2026 auf Axels Wunsch als Teil der weiteren Grundlagen-Merkblätter für
 Klasse 6. Fußzeile über =lib/fusszeile.tex=.
+
+=exercise-paint-room.de.tex= am 5.12.2026 auf Axels Idee: Er bringt einen Zollstock mit,
+und das Zimmer, in dem gelernt wird, soll gestrichen werden. Die Zahlen (8 m² je Liter,
+25 m² und 65 € je Stunde) sind seine. Eimergrößen und -preise sind ausgedacht. Noch keine
+englische Fassung.
