@@ -1,4 +1,4 @@
-# Freigabeliste für https://math.ngarumavtc.org/ (englisch) und /de/ (deutsch)
+# Freigabeliste für https://math.ngarumavtc.org/ (englische Seite) und /de/ (deutsch)
 #
 # Nur was hier steht, geht hinaus — jede Datei einzeln, keine Platzhalter. Freigegeben
 # von Axel Ramge am 26.11.2026. Bedienung: Makefile, Abschnitt
@@ -8,8 +8,10 @@
 #   [Rubrik|Rubric] Beschreibung<TAB>Description   beginnt eine Rubrik der Übersichtsseite
 #   Quelle<TAB>Zielname<TAB>Titel<TAB>English title[<TAB>English file]
 #
-# English file: optional. Then the English PDF next to the source (….en.pdf) is published
-# under this name, and the English index links to it instead of the German one.
+# English file: optional. Then the version for Tanzania next to the source is published
+# under this name, and the English index links to it instead of the German one: ….sw.pdf
+# (Kiswahili with English terms) if there is one, otherwise ….en.pdf. The name stays the
+# same when a sheet moves from English to Kiswahili, so links keep working.
 #
 # Quelle: gebautes PDF in diesem Repo mit gleichnamiger .tex daneben, oder eine
 # eigenständige, committete HTML-Seite (….de.html, englisch ….en.html). HTML darf nichts
