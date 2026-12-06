@@ -24,6 +24,19 @@ wird über den Bruch.
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 nach dem Muster von [[file:../fractions/notes.de.org][Brüche]] umgebaut.
+
+- =percent-basics.sw.tex= :: Merkblatt auf Kiswahili, zwei Musterbeispiele mit englischer
+  Aufgabe. Prozentstreifen = /ukanda wa asilimia/ (neu in der Begriffsliste). Geld in TZS.
+- =exercise-percent-basics.sw.tex= :: Stufe 2, Wortleiste im Merkkasten („cheaper“ =
+  /nafuu zaidi/, neu).
+- =flashcards-percent-basics.sw.tex= :: Frage englisch, Antwort Kiswahili mit „Sema“, dazu
+  8 Vokabelkarten.
+
+Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =exercise-percent-basics.en.tex=, =flashcards-percent-basics.en.tex=, =percent-basics.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.

@@ -1,0 +1,117 @@
+% translation-of: percent-basics.de.tex @ d6aa60e
+% Karatasi ya maelezo: asilimia rahisi (Merkblatt einfache Prozente), Kiswahili mit
+% englischen Fachwörtern. Prozent als Bruch, Prozentstreifen, Anteile ausrechnen, noch
+% keine Formel. Geld in Schilling (TZS), wie in der englischen Fassung. Zwei Musterbeispiele
+% mit englischer Aufgabe.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\input{begriffe}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{kastenton}{HTML}{EEF4F9}
+
+\setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
+
+\newcommand{\block}[2]{%
+  \vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2mm}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+% Musterbeispiel: die Aufgabe auf Englisch, wie in der Prüfung.
+\newcommand{\mfano}[1]{{\color{akzent}\small\bfseries Mfano}\enspace\textit{#1}\par\vspace{1mm}}
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Asilimia rahisi}\par
+{\large\color{grauton}Simple percentages}\par\vspace{1mm}
+{\small \Begriff{percentage} ni njia nyingine tu ya kuandika sehemu.}\par
+
+\wortschatz{percentage, percent-of, percentage-strip, fraction, decimal, whole, half,
+  quarter, simplify}
+
+\block{Asilimia maana yake nini}{``kati ya mia''}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  $1\,\% = \dfrac{1}{100} = 0.01$\par\vspace{2mm}
+  $25\,\% = \dfrac{25}{100} = \dfrac{1}{4} = 0.25$
+  &
+  Alama \% inafanana na sehemu: 0 juu, mstari, 0 chini, kama katika 100.
+  \par\vspace{1mm}
+  {\small\color{grauton}$25\,\%$ maana yake: vipande 25 kati ya 100. Si $\frac{1}{25}$!}
+\end{tabular}
+
+\block{\Neno{percentage-strip}}{kizima daima ni 100 \%}
+
+\begin{center}
+\begin{tikzpicture}
+  \fill[akzent!35] (0,0) rectangle (9,0.8);
+  \draw[akzent,line width=0.8pt] (0,0) rectangle (12,0.8);
+  \foreach \x/\p/\w in {0/0/0,3/25/{2,000},6/50/{4,000},9/75/{6,000},12/100/{8,000}}{
+    \draw[akzent,line width=0.8pt] (\x,0) -- (\x,0.8);
+    \node[font=\small,above] at (\x,0.8) {\p\,\%};
+    \node[font=\small,below] at (\x,0) {\w};}
+  \node[font=\small,anchor=west] at (12.3,-0.3) {TZS};
+\end{tikzpicture}
+\end{center}
+Asilimia juu, kiasi cha fedha chini. Hapa 100 \% ni TZS 8,000 hasa. Soma:
+\textbf{75~\% ya TZS 8,000 ni TZS 6,000.}
+
+\block{Kariri jozi hizi}{zinaokoa kazi nyingi zaidi}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|l|c|c|c|c|c|c|c|}
+  \hline
+  \textbf{Asilimia} & 100 \% & 75 \% & 50 \% & 25 \% & 20 \% & 10 \% & 1 \% \\ \hline
+  \rule[-3.8mm]{0pt}{10.4mm}\textbf{Sehemu} & $1$ & $\dfrac{3}{4}$ & $\dfrac{1}{2}$ & $\dfrac{1}{4}$ &
+    $\dfrac{1}{5}$ & $\dfrac{1}{10}$ & $\dfrac{1}{100}$ \\ \hline
+  \textbf{Desimali} & $1$ & $0.75$ & $0.5$ & $0.25$ & $0.2$ & $0.1$ & $0.01$ \\ \hline
+\end{tabular}
+\end{center}
+
+\block{Asilimia ya namba}{kwanza iwe sehemu, kisha kokotoa}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{50 \% ya 18:} nusu: \ $18 \div 2 = 9$\par\vspace{1mm}
+  \textbf{25 \% ya 80:} robo: \ $80 \div 4 = 20$\par\vspace{1mm}
+  \textbf{10 \% ya 70:} sehemu ya kumi: \ $70 \div 10 = 7$
+  &
+  \mfano{Find $75\,\%$ of $40$.}
+  75 \% ni robo tatu:\par\vspace{1mm}
+  Robo moja: \ $40 \div 4 = 10$\par\vspace{1mm}
+  Robo tatu: \ $3 \times 10 = 30$
+\end{tabular}
+
+\block{Ni asilimia ngapi?}{iandike kama sehemu, rahisisha au ifanye kati ya 100}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \mfano{What percentage is 6 out of 24?}
+  \textbf{6 kati ya 24:} \ $\dfrac{6}{24} = \dfrac{1}{4} = 25\,\%$
+  &
+  \textbf{3 kati ya 5:} \ $\dfrac{3}{5} = \dfrac{60}{100} = 60\,\%$
+\end{tabular}
+
+\vspace{3mm}
+\achtung{Asilimia ya nini?}{25 \% si kiasi kilekile kila mara: 25 \% ya TZS 800 ni
+TZS 200, 25 \% ya TZS 8,000 ni TZS 2,000. Daima tazama asilimia ni ya \textbf{nini}.}
+
+\ifdefined\imbuch\else\end{document}\fi

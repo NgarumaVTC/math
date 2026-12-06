@@ -99,6 +99,7 @@ estimate-noun	desimali	Überschlag	estimate (noun)	makadirio		LP2019
 convert	desimali	umwandeln	convert	badilisha	$\frac{1}{4} = 0.25$	VETA		
 percentage	asilimia	Prozent	percent, percentage	asilimia	$\%$	VETA, LP2023		
 percent-of	asilimia	Prozent von	percent of	asilimia ya	$25\,\%$ of $80$	VETA		
+percentage-strip	asilimia	Prozentstreifen	percentage strip	ukanda wa asilimia	$0\,\%$ \ldots $100\,\%$	Vorschlag		
 increase	asilimia	Zunahme	increase	ongezeko		VETA		
 decrease	asilimia	Abnahme	decrease	upungufu		VETA		
 discount	asilimia	Rabatt	discount	punguzo la bei		VETA		
@@ -107,7 +108,7 @@ loss	asilimia	Verlust	loss	hasara		LP2019
 simple-interest	asilimia	Zinsen	simple interest	riba rahisi		VETA		
 ratio	asilimia	Verhältnis	ratio	uwiano	$2 : 3$	VETA, LP2019		
 proportion	asilimia	Proportionalität	proportion	uwiano sawa	$2 : 3 = 4 : 6$	VETA		
-rate	asilimia	Größe je Einheit	rate	kiwango kwa kipimo	TSh\,500/kg	VETA		
+rate	asilimia	Größe je Einheit	rate	kiwango kwa kipimo	TZS\,500/kg	VETA		
 scale	asilimia	Maßstab	scale	skeli	$1 : 100$	Vorschlag		
 unit	vipimo	Einheit	unit	kipimo	m, kg, l	VETA		
 measure	vipimo	messen	measure	pima		VETA		
@@ -115,8 +116,8 @@ length	vipimo	Länge	length	urefu	m	VETA, LP2019
 mass	vipimo	Masse (Gewicht)	mass, weight	uzani	kg	LP2019		
 capacity	vipimo	Volumen von Flüssigkeiten	capacity	ujazo	l	LP2019		
 time	vipimo	Zeit	time	muda	h, min, s	VETA, LP2023		
-money	vipimo	Geld	money	fedha	TSh	LP2019, LP2023		
-shilling	vipimo	Schilling	shilling	shilingi	TSh\,1\,000	LP2023		
+money	vipimo	Geld	money	fedha	TZS	LP2019, LP2023		
+shilling	vipimo	Schilling	shilling	shilingi	TZS\,1\,000	LP2023		
 millimetre	vipimo	Millimeter	millimetre	milimita	mm	VETA		
 centimetre	vipimo	Zentimeter	centimetre	sentimita	cm	VETA		
 metre	vipimo	Meter	metre	mita	m	VETA, LP2019		
@@ -173,6 +174,7 @@ at-least	hadithi	mindestens	at least	angalau	$\geq$	Vorschlag
 at-most	hadithi	höchstens	at most, not more than	isiyozidi	$\leq$	LP2019		
 increase-by	hadithi	erhöhen um	increase by	ongeza kwa	$+$	Vorschlag		
 decrease-by	hadithi	verringern um	decrease by	punguza kwa	$-$	Vorschlag		
+cheaper	hadithi	billiger	cheaper	nafuu zaidi	$-$	Vorschlag		
 find	hadithi	bestimme, finde	find	tafuta		LP2019		
 read-plus	kusoma	drei plus vier gleich sieben	three plus four equals seven	tatu jumlisha nne ni sawa na saba	$3 + 4 = 7$	Vorschlag		
 read-minus	kusoma	neun minus fünf gleich vier	nine minus five equals four	tisa toa tano ni sawa na nne	$9 - 5 = 4$	Vorschlag		

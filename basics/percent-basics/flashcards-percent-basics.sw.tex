@@ -1,0 +1,67 @@
+% translation-of: flashcards-percent-basics.de.tex @ d6aa60e
+% Kadi za kujifunzia: asilimia rahisi (Lernkarten einfache Prozente). Frage englisch, Antwort
+% Kiswahili mit \sema; dieselben IDs wie die deutschen Karten. Geld in TZS. Am Ende
+% Vokabelkarten aus der Begriffsliste.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\input{begriffe}
+\kartenluft
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Asilimia rahisi}\par
+{\large\color{grauton}Flashcards: Simple percentages}\par\vspace{1mm}
+{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
+(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
+andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
+Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+
+\begin{karten}
+
+\karte{K0191}{6}{What does \textbf{percent} mean?}{%
+  \textbf{``Kati ya mia''.}\newline $1\,\% = \dfrac{1}{100} = 0.01$\sema{Percent means out of a hundred.}}
+
+\karte{K0192}{6}{Percent: how much is 100\,\%?}{%
+  \textbf{Kizima}, yaani $1$.\sema{One hundred percent is the whole.}}
+
+\karte{K0193}{6}{What is a \textbf{percentage strip}?}{%
+  Ukanda wa kizima: asilimia kutoka 0 hadi 100 juu, kiasi chini.\sema{Percentages on top, the amount below.}\zusatz{Kwa TZS 8,000, chini ya 25\,\% kuna 2,000 na chini ya 75\,\% kuna 6,000.}}
+
+\karte{K0194}{6}{Percent as a fraction: 50\,\%, 25\,\%, 75\,\%?}{%
+  $\dfrac{1}{2}$, \ $\dfrac{1}{4}$, \ $\dfrac{3}{4}$\sema{Twenty-five percent is a quarter.}}
+
+\karte{K0195}{6}{Percent as a fraction: 20\,\%, 10\,\%, 1\,\%?}{%
+  $\dfrac{1}{5}$, \ $\dfrac{1}{10}$, \ $\dfrac{1}{100}$\sema{Ten percent is a tenth.}}
+
+\karte{K0196}{6}{Percent as a decimal: 75\,\%, 20\,\%, 1\,\%?}{%
+  $0.75$, \ $0.2$, \ $0.01$\sema{Seventy-five percent is zero point seven five.}}
+
+\karte{K0197}{6}{How do I work out a percentage of a number?}{%
+  Kwanza \textbf{iwe sehemu}, kisha kokotoa.\newline 25\,\% ya 80: $80 \div 4 = 20$\sema{First write the percentage as a fraction.}}
+
+\karte{K0198}{6}{Percent: 50\,\% of 18?}{%
+  Nusu: $18 \div 2 = \mathbf{9}$\sema{Fifty percent of eighteen is nine.}}
+
+\karte{K0199}{6}{Percent: 10\,\% of 70?}{%
+  Sehemu ya kumi: $70 \div 10 = \mathbf{7}$\sema{Ten percent of seventy is seven.}}
+
+\karte{K0200}{6}{Percent: 75\,\% of 40?}{%
+  Robo moja ni 10, robo tatu ni $3 \times 10 = \mathbf{30}$.\sema{Seventy-five percent of forty is thirty.}}
+
+\karte{K0201}{6}{Percent: 6 out of 24 is what percentage?}{%
+  $\dfrac{6}{24} = \dfrac{1}{4} = \mathbf{25\,\%}$\sema{Six out of twenty-four is twenty-five percent.}}
+
+\karte{K0202}{6}{Percent: 3 out of 5 is what percentage?}{%
+  $\dfrac{3}{5} = \dfrac{60}{100} = \mathbf{60\,\%}$\sema{Three out of five is sixty percent.}\zusatz{Ifanye asili iwe 100.}}
+
+\karte{K0203}{6}{Percent: is 25\,\% always the same amount?}{%
+  \textbf{Hapana.} 25\,\% ya TZS 800 ni TZS 200, ya TZS 8,000 ni TZS 2,000.\sema{Always ask: percent of what?}\zusatz{Daima tazama asilimia ni ya nini.}}
+
+\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+
+\wortkarten{percentage, percent-of, percentage-strip, whole, half, quarter, fraction, decimal}
+
+\end{karten}
+
+\end{document}
