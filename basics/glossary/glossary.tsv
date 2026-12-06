@@ -22,6 +22,11 @@ roman-numerals	namba	römische Zahlen	Roman numerals	namba za Kirumi	XIV	LP2019
 addition	matendo	Addition	addition	kujumlisha	$+$	VETA, LP2019		
 sum	matendo	Summe	sum	jumla	$\mathbf{3 + 4} = 7$	VETA, LP2019		
 subtraction	matendo	Subtraktion	subtraction	kutoa	$-$	VETA, LP2019		
+column-addition	matendo	schriftliches Addieren	column addition	kujumlisha kwa safu		Vorschlag		
+column-subtraction	matendo	schriftliches Subtrahieren	column subtraction	kutoa kwa safu		Vorschlag		
+column	matendo	Spalte	column	safu		Vorschlag		VETA list uses safu for a column of a table.
+carry	matendo	Übertrag, übertragen	carry	beba		Vorschlag		Is beba (kubeba) the word teachers use for carrying?
+borrow	matendo	entbündeln (borgen)	borrow	kopa		Vorschlag		Is kopa (kukopa) the word teachers use for borrowing?
 difference	matendo	Differenz	difference	tofauti	$\mathbf{9 - 5} = 4$	VETA, LP2019		
 multiplication	matendo	Multiplikation	multiplication	kuzidisha	$\times$	VETA, LP2019		German books write a dot: 3 · 4. Tanzania writes 3 × 4.
 product	matendo	Produkt	product	zao	$\mathbf{3 \times 4} = 12$	VETA, LP2019		

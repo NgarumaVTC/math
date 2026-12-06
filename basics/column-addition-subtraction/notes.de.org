@@ -92,6 +92,19 @@ stehen. Dann laufen die Linien quer durch die Ziffern. Deshalb =step=7mm= in
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 nach dem Muster von [[file:../fractions/notes.de.org][Brüche]] umgebaut, auf
+Grundlage der englischen Fassung (Entbündeln statt Ergänzen).
+
+- =column-addition-subtraction.sw.tex= :: Merkblatt auf Kiswahili. „Übertrag“ = /beba/,
+  „entbündeln“ = /kopa/, Kästchen = /visanduku/; beide Fachwörter als Frage auf der Prüfliste.
+  „$2 - 6$ geht nicht“ heißt hier „2 ni ndogo kuliko 6“ (2 ist kleiner als 6), ohne /-weza/.
+  Schrittlisten in =\small=, damit das Blatt einseitig bleibt.
+- =exercise-addition-subtraction.sw.tex= :: Stufe 2, einfaches Englisch mit Wortleiste.
+
+Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =column-addition-subtraction.en.tex=, =exercise-addition-subtraction.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
