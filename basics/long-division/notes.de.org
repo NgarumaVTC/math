@@ -110,6 +110,21 @@ Rand ihrer Spalte, damit sie keine Ziffer kreuzen; sie gehen nur durch leere Kä
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 nach dem Muster von [[file:../fractions/notes.de.org][Brüche]] umgebaut, auf
+Grundlage der englischen Fassung (tansanische Schreibweise).
+
+- =long-division.sw.tex= :: Merkblatt auf Kiswahili, vier Seiten wie die englische Fassung.
+  Die vier Schritte heißen /gawanya, zidisha, toa, shusha/. „Die größte Zahl, die noch
+  passt“ heißt „namba kubwa kabisa isiyozidi …“ (die größte, die … nicht übersteigt);
+  /isiyozidi/ steht so im Lehrplan 2019. „6 geht nicht in 2“ heißt „2 ni ndogo kuliko 6“.
+  „Undefined“ ist /haina jibu/ (hat keine Antwort). Neu in der Begriffsliste: long division,
+  dividend (/kigawanywa/, Frage an die Prüfung), bring down, side work, division by zero.
+- =exercise-division.sw.tex= :: Stufe 2, einfaches Englisch mit Wortleiste.
+
+Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =exercise-division.en.tex=, =long-division.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.

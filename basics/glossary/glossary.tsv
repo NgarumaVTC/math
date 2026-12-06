@@ -30,6 +30,12 @@ borrow	matendo	entbündeln (borgen)	borrow	kopa		Vorschlag		Is kopa (kukopa) the
 long-multiplication	matendo	schriftliches Multiplizieren	long multiplication	kuzidisha kwa safu		Vorschlag		
 placeholder-zero	matendo	Platzhalter-Null	placeholder (zero)	sifuri ya kushika nafasi	$1458\mathbf{0}$	Vorschlag		
 times-tables	matendo	Einmaleins	times tables	jedwali la kuzidisha	$7 \times 8 = 56$	Vorschlag		
+long-division	matendo	schriftliches Dividieren	long division	kugawanya kwa njia ndefu		Vorschlag		
+dividend	matendo	Dividend	dividend	kigawanywa	$\mathbf{12} \div 3$	Vorschlag		Is kigawanywa the word for the number that is divided? LP2019 has kigawanye.
+bring-down	matendo	herunterholen	bring down	shusha		Vorschlag		
+side-work	matendo	Nebenrechnung	side work, working in the margin	kazi ya pembeni		Vorschlag		
+division-by-zero	matendo	Division durch null	division by zero	kugawanya kwa sifuri	$5 \div 0$	Vorschlag		
+undefined	matendo	nicht definiert	undefined	haina jibu		Vorschlag		Literally: has no answer.
 difference	matendo	Differenz	difference	tofauti	$\mathbf{9 - 5} = 4$	VETA, LP2019		
 multiplication	matendo	Multiplikation	multiplication	kuzidisha	$\times$	VETA, LP2019		German books write a dot: 3 · 4. Tanzania writes 3 × 4.
 product	matendo	Produkt	product	zao	$\mathbf{3 \times 4} = 12$	VETA, LP2019		
