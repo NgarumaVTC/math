@@ -1,0 +1,94 @@
+% translation-of: exercise-order-of-operations-b.de.tex @ d6aa60e
+% Zoezi b, mpangilio wa kufanya hesabu: mit Potenzen (BODMAS), Fehler finden als Zugabe.
+% Stufe 2: einfaches Englisch, Wortleiste im Merkkasten. Aufgaben links, Lösungen hinter dem
+% Knick.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+\input{begriffe}
+
+\newcommand{\paar}[4]{%
+  \makebox[52mm][l]{\textbf{\color{akzent}#1}\enspace $#2$}%
+  \makebox[52mm][l]{\textbf{\color{akzent}#3}\enspace $#4$}\par\vspace{3mm}}
+
+\begin{document}
+\selectlanguage{british}
+\blattkopf{Order of Operations}{Exercise b --- with powers \textcolor{grauton}{\textperiodcentered\ Mpangilio wa kufanya hesabu}}
+\zeitplan{marking/5 min, working out/20 min, finding mistakes/extra}
+
+\merkkasten{%
+  \textbf{BODMAS: brackets, orders (powers), $\div\times$, $+-$.}\\[1mm]
+  The index belongs only to what stands \textbf{directly below} it --- not to a factor in
+  front, not to a minus in front.\\[1mm]
+  Exception, the power tower: \textbf{from the top down.}
+  \wortleiste{power, base-of-power, brackets, underline, cross-out, wrong}}
+
+\aufgabe{A}{\textbf{First look, then calculate.} In every expression, underline what is
+  worked out first. Do not work it out yet.\par\vspace{3mm}
+  \paar{a)}{4 + 2^3}{b)}{(4 + 2)^3}
+  \paar{c)}{3 \times 2^2}{d)}{50 - 3 \times 4^2}
+  \paar{e)}{-5^2}{f)}{2^{2^3}}}{0}{\raggedright
+  \textbf{A)}\\
+  a) $2^3$ \qquad b) $4 + 2$\\
+  c) $2^2$ \qquad d) $4^2$\\
+  e) $5^2$ \qquad f) $2^3$ (on top)\\[1mm]
+  {\color{grauton}e): the minus does not stand below the power.\newline
+  f): power tower, from the top down.}}
+
+\vspace{2mm}
+\aufgabe{B}{\textbf{Work it out.} The same expressions as in A. Write each step in a new
+  line that starts with $=$.\par\vspace{2mm}
+  \paar{a)}{4 + 2^3}{b)}{(4 + 2)^3}
+  \vspace{32mm}
+  \paar{c)}{3 \times 2^2}{d)}{50 - 3 \times 4^2}
+  \vspace{34mm}
+  \paar{e)}{-5^2}{f)}{2^{2^3}}
+  \vspace{30mm}}{0}{\raggedright
+  \textbf{B)}\\
+  a) $4 + 8 = 12$\\
+  b) $6^3 = 216$\\[1mm]
+  c) $3 \times 4 = 12$\\
+  {\color{grauton}not $6^2 = 36$.}\\[1mm]
+  d) $50 - 3 \times 16$\\
+  $= 50 - 48 = 2$\\[1mm]
+  e) $-25$\\
+  {\color{grauton}$(-5)^2$ would be $25$.}\\[1mm]
+  f) $2^8 = 256$\\
+  {\color{grauton}not $4^3 = 64$.}}
+
+\newpage
+\sollbruchstelle
+\vspace{2mm}
+
+\aufgabe{C}{\textbf{Find the mistake.} Every calculation has a mistake. Cross out the
+  wrong line and work on correctly.\par\vspace{3mm}
+  a) \enspace $2 + 3^2 = 5^2 = 25$\par\vspace{12mm}
+  b) \enspace $4 \times 3^2 = 12^2 = 144$\par\vspace{12mm}
+  c) \enspace $20 - 4^2 \div 2 = 16^2 \div 2 = 128$\par\vspace{12mm}
+  d) \enspace $-2^4 = 16$\par\vspace{12mm}
+  e) \enspace $3^{2^2} = 9^2 = 81$ \quad {\small\color{grauton}Careful, tricky!}
+  \par\vspace{14mm}}{0}{\raggedright
+  \textbf{C)}\\
+  a) $2 + 9 = 11$\\
+  {\color{grauton}First the power, the plus waits.}\\[1mm]
+  b) $4 \times 9 = 36$\\
+  {\color{grauton}The 4 does not stand below the index.}\\[1mm]
+  c) $20 - 16 \div 2 = 20 - 8 = 12$\\
+  {\color{grauton}The mistake was working out $20 - 4$ first: the index belongs only to
+  the 4, and plus and minus come last.}\\[1mm]
+  d) $-2^4 = -16$\\[1mm]
+  e) $3^{2^2} = 3^4 = 81$\\
+  {\color{grauton}The answer is right by chance, the way is not: from the top down.
+  Check with $2^{2^3}$: $2^8 = 256$, not $4^3 = 64$.}}
+
+\end{document}

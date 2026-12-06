@@ -1,0 +1,85 @@
+% translation-of: flashcards-order-of-operations.de.tex @ d6aa60e
+% Kadi za kujifunzia: mpangilio wa kufanya hesabu (Lernkarten Rechenreihenfolge). Frage
+% englisch, Antwort Kiswahili mit \sema; dieselben IDs wie die deutschen Karten. „may I“ in
+% K0069 heißt „is it correct to“ (SMCP). Am Ende Vokabelkarten aus der Begriffsliste.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\input{begriffe}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Mpangilio wa kufanya hesabu}\par
+{\large\color{grauton}Flashcards: Order of operations}\par\vspace{1mm}
+{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
+(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
+andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
+Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+
+\begin{karten}
+
+\thema{Mabano, mara na kugawanya, kujumlisha na kutoa}
+
+\karte{K0060}{G}{Why is there a fixed order of operations?}{%
+  Ni \textbf{makubaliano}, ili kila mtu apate jibu lilelile.\sema{It is an agreement.}\zusatz{Bila hayo, $3 + 4 \times 5$ ingekuwa na majibu mawili: 23 na 35.}}
+
+\karte{K0061}{G}{Order of operations, without powers?}{%
+  \textbf{Mabano, kisha mara na kugawanya, kisha kujumlisha na kutoa.}\sema{Brackets, then times and divide, then plus and minus.}\zusatz{Kwa ufupi: MAGAZIJUTO, yaani BODMAS bila O.}}
+
+\karte{K0062}{G}{BODMAS: which operations are D and M, which A and S?}{%
+  D na M: \ $\div$ \ na \ $\times$ \ (kugawanya na kuzidisha)\newline A na S: \ $+$ \ na \ $-$ \ (kujumlisha na kutoa)\sema{Division and multiplication, addition and subtraction.}\zusatz{D na M zina daraja sawa, vivyo hivyo A na S.}}
+
+\karte{K0063}{G}{$3 + 4 \times 5 = \;?$}{%
+  $3 + 20 = \mathbf{23}$ \quad si 35\sema{Three plus twenty is twenty-three.}\zusatz{35 ingekuwa $(3 + 4) \times 5$ --- hiyo inahitaji mabano.}}
+
+\karte{K0064}{G}{Order of operations: only $\times\div$ or only $+-$ --- what first?}{%
+  \textbf{Kutoka kushoto kwenda kulia}, kama wakati wa kusoma.\sema{Equal rank: from left to right.}\zusatz{Katika BODMAS, D haiji kabla ya M.}}
+
+\karte{K0065}{G}{$12 \div 4 \times 3 = \;?$}{%
+  $3 \times 3 = \mathbf{9}$ \quad si $12 \div 12 = 1$\sema{From left to right: the answer is nine.}}
+
+\karte{K0066}{G}{$20 - 8 + 2 = \;?$}{%
+  $12 + 2 = \mathbf{14}$ \quad si $20 - 10 = 10$\sema{From left to right: the answer is fourteen.}\zusatz{Alama ya kutoa ni ya 8. Ukikokotoa $8 + 2$ kwanza, unatoa 2 pia.}}
+
+\karte{K0067}{G}{Brackets inside brackets --- which do I work out first?}{%
+  Ya \textbf{ndani}.\newline $2 \times (10 - (3 + 4)) = 2 \times (10 - 7) = 2 \times 3 = 6$\sema{The inner brackets first.}}
+
+\karte{K0068}{G}{Inside brackets, do times and divide also come before plus and minus?}{%
+  Ndiyo; ndani ya mabano kanuni ni zilezile.\newline $40 - (12 - 2 \times 3) = 40 - (12 - 6) = 40 - 6 = 34$\sema{Inside brackets the same rules hold.}}
+
+\karte{K0069}{G}{$5 \times 4 - 12 \div 3$ --- is it correct to work out both $\times\div$ parts in one step?}{%
+  Ndiyo. Alama ya kutoa inazitenganisha; hazisumbuani:\newline $20 - 4 = 16$\sema{Yes, the minus separates them.}}
+
+\karte{K0070}{G}{How do I write down a calculation with several steps?}{%
+  \textbf{Hatua moja kwa kila mstari}; kila mstari unaanza na $=$.\newline Pigia mstari kinachofuata; nakili kila kitu kingine bila kubadilisha.\sema{One step per line.}\zusatz{Hapo kosa liko hasa kwenye mstari lilipotokea, na linapatikana.}}
+
+\thema{Kwa vipeo \enspace{\normalsize\mdseries baadaye (Kidato cha II)}}
+
+\karte{K0071}{10}{Order of operations, with powers?}{%
+  \textbf{BODMAS: mabano, vipeo, kugawanya na kuzidisha, kujumlisha na kutoa.}\sema{Brackets, orders, division, multiplication, addition, subtraction.}\zusatz{Vipeo vinakuja kabla ya $\times$, kwa sababu kipeo chenyewe ni kuzidisha kunakorudiwa.}}
+
+\karte{K0072}{10}{What does $2^3$ mean? What are the parts called?}{%
+  $2^3 = 2 \times 2 \times 2 = 8$\newline 2 ni \textbf{msingi} (base), 3 ni \textbf{kipeo} (index), 8 ni \textbf{thamani ya kipeo}.\sema{Two cubed is eight.}\zusatz{$2^3$ si $2 \times 3 = 6$.}}
+
+\karte{K0073}{10}{$2 + 3^2 \times 4 = \;?$}{%
+  $2 + 9 \times 4 = 2 + 36 = \mathbf{38}$\sema{First the power, then times, then plus.}}
+
+\karte{K0074}{10}{$3 \times 2^2 = \;?$}{%
+  $3 \times 4 = \mathbf{12}$ \quad si $6^2 = 36$\newline Kipeo ni cha kile kilicho \textbf{chini yake moja kwa moja} tu.\sema{The index belongs only to the two.}\zusatz{Kikiwa cha zote mbili, unahitaji mabano: $(3 \times 2)^2 = 36$.}}
+
+\karte{K0075}{10}{$(4 + 2)^2 = \;?$}{%
+  $6^2 = \mathbf{36}$ \quad si $4^2 + 2^2 = 20$\newline Kwanza mabano, kisha kipeo.\sema{First the brackets, then the power.}\zusatz{Kosa hili linarudi baadaye kwa herufi: $(a + b)^2$ \emph{si} $a^2 + b^2$.}}
+
+\karte{K0076}{10}{$-3^2$ and $(-3)^2$ --- what is the difference?}{%
+  $-3^2 = -(3 \times 3) = \mathbf{-9}$\newline $(-3)^2 = (-3) \times (-3) = \mathbf{9}$\newline Bila mabano, alama ya kutoa haiko chini ya kipeo.\sema{Minus three squared is minus nine.}}
+
+\karte{K0077}{10}{Order of operations: is there an exception to ``equal rank from left to right''?}{%
+  Ndiyo, \textbf{mnara wa vipeo}: kutoka juu kwenda chini.\newline $2^{3^2} = 2^9 = \mathbf{512}$ \quad si $8^2 = 64$\sema{A power tower goes from the top down.}\zusatz{Ni nadra. Vinginevyo daraja sawa kutoka kushoto kwenda kulia inafanya kazi daima.}}
+
+\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+
+\wortkarten{order-of-operations, bodmas, brackets, equal-rank, power, base-of-power, square-number}
+
+\end{karten}
+
+\end{document}

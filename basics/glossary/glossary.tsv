@@ -55,6 +55,8 @@ square-root	matendo	Quadratwurzel	square root	kipeuo cha pili	$\sqrt{25} = 5$	LP
 commutative-law	sheria	Kommutativgesetz (Vertauschungsgesetz)	commutative law	sheria ya kubadilisha mpangilio	$a + b = b + a$	VETA		
 associative-law	sheria	Assoziativgesetz (Verbindungsgesetz)	associative law	sheria ya kuunganisha	$(a + b) + c = a + (b + c)$	VETA		
 distributive-law	sheria	Distributivgesetz (Verteilungsgesetz)	distributive law	sheria ya usambazaji	$a(b + c) = ab + ac$	VETA		
+factorise	sheria	ausklammern, faktorisieren	factorise	toa vigawo	$17 \times 3 + 17 \times 7 = 17 \times 10$	VETA		
+equal-rank	sheria	gleichrangig: von links nach rechts	equal rank: from left to right	daraja sawa: kutoka kushoto kwenda kulia	$12 \div 4 \times 3$	Vorschlag		
 inverse-operation	sheria	Umkehraufgabe	inverse operation	tendo kinyume	$12 \div 3 = 4 \Leftrightarrow 4 \times 3 = 12$	Vorschlag		
 identity-element	sheria	neutrales Element	identity element	kipengele kisichobadilisha	$1 \times a = a$	Vorschlag		Literally: the element that does not change (anything).
 check	sheria	Probe machen, prüfen	check	hakiki		LP2019		
@@ -211,6 +213,7 @@ read-greater	kusoma	sieben ist größer als fünf	seven is greater than five	sab
 read-305	kusoma	dreihundertfünf	three hundred and five	mia tatu na tano	$305$	Vorschlag		
 read-million	kusoma	eine Million zweihundertfünfzigtausend	one million two hundred and fifty thousand	milioni moja, laki mbili na elfu hamsini	$1\,250\,000$	Vorschlag		
 write	maagizo	schreiben, aufschreiben	write, write down	andika		Vorschlag		
+underline	maagizo	unterstreichen	underline	pigia mstari		Vorschlag		
 same	maagizo	gleich, derselbe	same	ileile		Vorschlag		Agrees with the noun: asili ileile, kiasi kilekile.
 different	maagizo	verschieden	different	tofauti		Vorschlag		
 compare	maagizo	vergleichen	compare	linganisha	$<\;=\;>$	Vorschlag		

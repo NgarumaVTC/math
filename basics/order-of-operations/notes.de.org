@@ -101,6 +101,26 @@ $12 : (2 + 4)$. Eigenes Blatt aus demselben Grund wie die Begriffe: Die Karten k
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 nach dem Muster von [[file:../fractions/notes.de.org][Brüche]] umgebaut.
+
+- =order-of-operations.sw.tex= :: Merkblatt auf Kiswahili. Seite 1 heißt die Regel
+  MAGAZIJUTO (Mabano, Gawanya, Zidisha, Jumlisha, Toa) --- das ist BODMAS ohne O, wie im
+  tansanischen Grundschullehrplan; Seite 2 mit Potenzen bleibt bei BODMAS, wie in der
+  Prüfung. Gesetze mit den Namen aus der Begriffsliste. „You may swap“ heißt „ni sahihi
+  kubadilisha“, „there you may neither …“ heißt „usibadilishe … wala usihamishe …“. Der
+  feste Seitenumbruch vor den Potenzen ist weg: auf Kiswahili läuft „Kuandika“ ohnehin auf
+  Seite 2. Neu in der Begriffsliste: factorise (/toa vigawo/, VETA), equal rank, underline.
+- =exercise-order-of-operations-a.sw.tex= :: Stufe 1, Aufträge auf Kiswahili.
+- =exercise-order-of-operations-b.sw.tex= :: Stufe 2, mit Potenzen, Wortleiste im Merkkasten.
+- =flashcards-order-of-operations.sw.tex=, =flashcards-laws.sw.tex=, =flashcards-terms.sw.tex=
+  :: Frage englisch, Antwort Kiswahili mit „Sema“. „May I …?“ heißt „Is it correct to …?“.
+  In =flashcards-terms= sind die Namen der Glieder (/kinachojumlishwa/ für Summand,
+  /kinachotolewa/ für Subtrahend) eigene Vorschläge, nicht in der Begriffsliste.
+
+Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =exercise-order-of-operations-a.en.tex=, =exercise-order-of-operations-b.en.tex=, =flashcards-order-of-operations.en.tex=, =flashcards-terms.en.tex=, =order-of-operations.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.

@@ -1,0 +1,90 @@
+% translation-of: exercise-order-of-operations-a.de.tex @ d6aa60e
+% Zoezi a, mpangilio wa kufanya hesabu: markieren, ausrechnen, Klammern setzen als Zugabe.
+% Stufe 1: Aufträge auf Kiswahili, Fachwörter mit Englisch. „both may go in one step“ heißt
+% „zikokotoe kwa hatua moja“ (rechne sie in einem Schritt), SMCP. Aufgaben links, Lösungen
+% hinter dem Knick.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+\input{begriffe}
+
+% Zwei Terme nebeneinander, mit Marke.
+\newcommand{\paar}[4]{%
+  \makebox[52mm][l]{\textbf{\color{akzent}#1}\enspace $#2$}%
+  \makebox[52mm][l]{\textbf{\color{akzent}#3}\enspace $#4$}\par\vspace{3mm}}
+
+\begin{document}
+\blattkopf{Mpangilio wa kufanya hesabu}{Zoezi a --- mabano, kisha $\div\times$, kisha $+-$}
+\zeitplan{kuweka alama/5 min, kukokotoa/20 min, kuweka mabano/ziada}
+
+\merkkasten{%
+  \textbf{Mabano, kisha $\div\times$, kisha $+-$} (MAGAZIJUTO).\\[1mm]
+  Daraja sawa, yaani $\times\div$ tu au $+-$ tu: \textbf{kutoka kushoto kwenda kulia}.\\[1mm]
+  Hatua moja kwa kila mstari; pigia mstari kinachofuata, nakili kilichobaki.}
+
+\aufgabe{A}{\textbf{Tazama kwanza, kisha kokotoa.} Katika kila swali, \begriff{underline}
+  kinachokokotolewa kwanza. Usikokotoe bado.\par\vspace{3mm}
+  \paar{a)}{7 + 3 \times 4}{b)}{(7 + 3) \times 4}
+  \paar{c)}{24 \div 6 \times 2}{d)}{18 - 6 + 4}
+  \paar{e)}{5 \times 4 - 12 \div 3}{f)}{40 - (12 - 2 \times 3)}}{0}{\raggedright
+  \textbf{A)}\\
+  a) $3 \times 4$ \qquad b) $7 + 3$\\
+  c) $24 \div 6$ \qquad d) $18 - 6$\\
+  e) $5 \times 4$ \emph{and} $12 \div 3$\\
+  f) $2 \times 3$\\[1mm]
+  {\color{grauton}c), d): daraja sawa, kwa hiyo kutoka kushoto.\newline
+  e): sehemu mbili za $\times\div$, kutoa katikati: zikokotoe kwa hatua moja.\newline
+  f): kwanza mabano --- na ndani yake $\times$ kabla ya $-$.}}
+
+\vspace{2mm}
+\aufgabe{B}{\textbf{Kokotoa.} Maswali yaleyale kama katika A. Andika kila hatua kwenye mstari
+  mpya unaoanza na $=$.\par\vspace{2mm}
+  \paar{a)}{7 + 3 \times 4}{b)}{(7 + 3) \times 4}
+  \vspace{34mm}
+  \paar{c)}{24 \div 6 \times 2}{d)}{18 - 6 + 4}
+  \vspace{34mm}
+  \paar{e)}{5 \times 4 - 12 \div 3}{f)}{40 - (12 - 2 \times 3)}
+  \vspace{36mm}}{0}{\raggedright
+  \textbf{B)}\\
+  a) $7 + 12 = 19$\\
+  b) $10 \times 4 = 40$\\
+  {\color{grauton}a) na b): namba zilezile, mabano tu ni tofauti.}\\[1mm]
+  c) $4 \times 2 = 8$\\
+  {\color{grauton}si $24 \div 12 = 2$.}\\[1mm]
+  d) $12 + 4 = 16$\\
+  {\color{grauton}si $18 - 10 = 8$.}\\[1mm]
+  e) $20 - 4 = 16$\\[1mm]
+  f) $40 - (12 - 6)$\\
+  $= 40 - 6 = 34$}
+
+\newpage
+\sollbruchstelle
+\vspace{2mm}
+
+\aufgabe{C}{\textbf{Weka mabano} ili jibu liwe sahihi. Hakiki kwa kukokotoa.\par\vspace{3mm}
+  \paar{a)}{6 + 4 \times 5 = 50}{b)}{36 \div 6 - 2 = 9}
+  \vspace{14mm}
+  \paar{c)}{2 \times 8 - 3 \times 2 = 20}{d)}{48 \div 4 \times 2 = 6}
+  \vspace{14mm}
+  \paar{e)}{20 - 8 - 2 = 14}{f)}{3 + 5 \times 6 - 2 = 32}
+  \vspace{14mm}}{0}{\raggedright
+  \textbf{C)}\\
+  a) $(6 + 4) \times 5 = 50$\\
+  b) $36 \div (6 - 2) = 9$\\
+  c) $2 \times (8 - 3) \times 2 = 20$\\
+  d) $48 \div (4 \times 2) = 6$\\
+  e) $20 - (8 - 2) = 14$\\
+  f) $(3 + 5) \times (6 - 2) = 32$\\[1mm]
+  {\color{grauton}f): hapa unahitaji jozi mbili za mabano. Bila mabano jibu ni 31.}}
+
+\end{document}

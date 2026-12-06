@@ -1,0 +1,34 @@
+% translation-of: flashcards-terms.de.tex @ d6aa60e
+% Kadi za kujifunzia: majina ya matendo na sifuri (Lernkarten Begriffe und Null). Frage
+% englisch, Antwort Kiswahili mit \sema; dieselben IDs wie die deutschen Karten.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\input{begriffe}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Majina na sifuri}\par
+{\large\color{grauton}Flashcards: Terms and zero}\par\vspace{1mm}
+{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
+(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
+andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
+Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+
+\begin{karten}
+
+\thema{Majina na sifuri}
+
+\karte{K0010}{5}{What are the numbers called in $\times$, $+$ and $-$?}{%
+  kigawo $\times$ kigawo $=$ \textbf{\neno{product}} (product)\newline kinachojumlishwa $+$ kinachojumlishwa $=$ \textbf{\neno{sum}} (sum)\newline kinachotolewa kutoka $-$ kinachotolewa $=$ \textbf{\neno{difference}} (difference)\sema{Factor times factor is the product.}}
+
+\karte{K0011}{5}{Zero in division: $0 \div 5$ and $5 \div 0$?}{%
+  $0 \div 5 = \mathbf{0}$ \newline $5 \div 0 = $ \textbf{haina jibu}; usigawanye kamwe kwa 0\sema{Never divide by zero.}}
+
+\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+
+\wortkarten{product, sum, difference, division-by-zero}
+
+\end{karten}
+
+\end{document}

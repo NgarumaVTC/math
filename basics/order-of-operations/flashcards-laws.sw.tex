@@ -1,0 +1,62 @@
+% translation-of: flashcards-laws.de.tex @ 67fee52
+% Kadi za kujifunzia: sheria za hesabu (Lernkarten Rechengesetze). Frage englisch, Antwort
+% Kiswahili mit \sema; dieselben IDs wie die deutschen Karten. „may I“ in K0241 und K0242
+% heißt „is it correct to“ (SMCP). Am Ende Vokabelkarten aus der Begriffsliste.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\input{begriffe}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Sheria za hesabu}\par
+{\large\color{grauton}Flashcards: Laws of arithmetic}\par\vspace{1mm}
+{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
+(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
+andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
+Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+
+\begin{karten}
+
+\thema{Sheria za hesabu}
+
+\karte{K0237}{G}{The laws of arithmetic and the order of operations (BODMAS): which of them is an agreement?}{%
+  \textbf{Mpangilio} tu ni makubaliano.\newline Sheria za hesabu ni kweli \textbf{daima} --- hakuna anayekubaliana kitu kingine.\sema{Only the order is an agreement.}}
+
+\karte{K0238}{G}{What does the commutative law say?}{%
+  $a + b = b + a$ \qquad $a \times b = b \times a$\newline Katika kujumlisha na kuzidisha ni sahihi \textbf{kubadilisha nafasi} za namba.\sema{With plus and times the order of the numbers does not matter.}}
+
+\karte{K0239}{G}{What does the associative law say?}{%
+  $(a + b) + c = a + (b + c)$\newline $(a \times b) \times c = a \times (b \times c)$\newline Katika kujumlisha na kuzidisha ni sahihi \textbf{kuhamisha mabano}.\sema{With plus and times the brackets do not matter.}\zusatz{Kwa hiyo kwa kujumlisha tu au kuzidisha tu hakuna haja ya mabano: $37 + 18 + 2$.}}
+
+\karte{K0240}{G}{What does the distributive law say?}{%
+  $a \times (b + c) = a \times b + a \times c$\newline $(b + c) \div a = b \div a + c \div a$\newline Vivyo hivyo kwa kutoa.\sema{Multiply each number in the brackets.}}
+
+\karte{K0241}{G}{Laws of arithmetic: is it correct to swap and move brackets with minus and divide too?}{%
+  \textbf{Hapana.}\newline $(20 - 8) - 2 = 10$, \ lakini $20 - (8 - 2) = 14$\newline Ndiyo sababu hapo: kutoka kushoto kwenda kulia.\sema{Not with minus and divide.}}
+
+\karte{K0242}{G}{Laws of arithmetic: is it correct to rearrange the numbers in $20 - 8 + 2$?}{%
+  Ndiyo, lakini kila namba \textbf{pamoja na alama iliyo mbele yake}:\newline $20 + 2 - 8 = 14$\sema{Move each number together with its sign.}\zusatz{Vivyo hivyo kwa mara na kugawanya: $12 \div 4 \times 3 = 12 \times 3 \div 4 = 9$.}}
+
+\karte{K0243}{G}{Clever calculating with the commutative law: $4 \times 17 \times 25 = \;?$}{%
+  $4 \times 25 \times 17 = 100 \times 17 = \mathbf{1700}$\sema{Four times twenty-five is one hundred.}}
+
+\karte{K0244}{G}{Clever calculating with the distributive law: $7 \times 98 = \;?$}{%
+  $7 \times 100 - 7 \times 2 = 700 - 14 = \mathbf{686}$\sema{Ninety-eight is one hundred minus two.}}
+
+\karte{K0245}{G}{Clever calculating with the distributive law: $84 \div 4 = \;?$}{%
+  $80 \div 4 + 4 \div 4 = 20 + 1 = \mathbf{21}$\sema{Eighty-four is eighty plus four.}}
+
+\karte{K0246}{G}{What is factorising? Example $17 \times 3 + 17 \times 7$}{%
+  Sheria ya usambazaji \textbf{kinyume chake}:\newline $17 \times 3 + 17 \times 7 = 17 \times (3 + 7) = 17 \times 10 = \mathbf{170}$\sema{Factorising is the distributive law backwards.}}
+
+\karte{K0247}{G}{Distributive law: is $12 \div (2 + 4) = 12 \div 2 + 12 \div 4$?}{%
+  \textbf{Hapana.} \ $12 \div (2 + 4) = 12 \div 6 = \mathbf{2}$, \ si $6 + 3 = 9$.\newline Sambaza tu pale jumla iko \textbf{kabla} ya kugawanya.\sema{Share out only when the sum comes first.}}
+
+\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+
+\wortkarten{commutative-law, associative-law, distributive-law, factorise, brackets}
+
+\end{karten}
+
+\end{document}
