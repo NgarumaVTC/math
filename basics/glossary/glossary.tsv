@@ -65,6 +65,7 @@ factor	vigawo	Teiler	factor	kigawo	$12 \div \mathbf{3} = 4$	VETA, LP2019		Plural
 multiple	vigawo	Vielfaches	multiple	kigawe	$3 \times 4 = \mathbf{12}$	LP2023		VETA list: kiziduo. Plural: vigawe.
 divisible-by	vigawo	teilbar durch	divisible by	inagawanyika kwa	$12 \div 3 = 4$	Vorschlag		
 divisibility-rule	vigawo	Teilbarkeitsregel	divisibility rule	kanuni ya kugawanyika		Vorschlag		
+digit-sum	vigawo	Quersumme	digit sum	jumla ya tarakimu	$471$: $4 + 7 + 1 = 12$	Vorschlag		
 prime-number	vigawo	Primzahl	prime number	namba tasa	$2, 3, 5, 7, 11, \dots$	VETA, LP2023		
 prime-factors	vigawo	Primfaktorzerlegung	prime factorisation	vigawo tasa	$12 = 2 \times 2 \times 3$	Vorschlag		
 hcf	vigawo	größter gemeinsamer Teiler (ggT)	highest common factor (HCF)	Kigawo Kikubwa cha Shirika (KKS)	$\mathrm{HCF}(12, 18) = 6$	LP2023		VETA list: kigawo kikubwa cha pamoja.
@@ -159,6 +160,8 @@ more-than	hadithi	mehr als	more than	zaidi ya	$+$	Vorschlag
 fewer-than	hadithi	weniger als	less than, fewer than	pungufu ya	$-$	Vorschlag		
 how-many-more	hadithi	wie viele mehr?	how many more?	ngapi zaidi?	$-$	Vorschlag		
 left	hadithi	übrig	left, remaining	iliyobaki	$-$	Vorschlag		
+together	hadithi	zusammen, gleichzeitig	together	pamoja		Vorschlag		
+as-many-as-possible	hadithi	so viele wie möglich	as many as possible	idadi kubwa kabisa		Vorschlag		Literally: the biggest number. Avoids -wezekana.
 difference-between	hadithi	Unterschied zwischen	difference between	tofauti kati ya	$-$	Vorschlag		
 each	hadithi	jeder, jede, jedes	each	kila mmoja	$\times$ / $\div$	Vorschlag		
 per	hadithi	pro, je	per	kwa kila	km/h	VETA		

@@ -1,0 +1,115 @@
+% translation-of: divisibility.de.tex @ d6aa60e
+% Karatasi ya maelezo: kugawanyika, namba tasa, KKS na KDS (Merkblatt Teilbarkeit, ggT,
+% kgV), Kiswahili mit englischen Fachwörtern. Primfaktoren ausgeschrieben, ohne Potenzen.
+% „You can often see it“ heißt „mara nyingi unaona“ (oft siehst du), ohne -weza.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\input{begriffe}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{kastenton}{HTML}{EEF4F9}
+
+\setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
+
+\newcommand{\block}[2]{%
+  \vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{2mm}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+% Musterbeispiel: die Aufgabe auf Englisch, wie in der Prüfung.
+\newcommand{\mfano}[1]{{\color{akzent}\small\bfseries Mfano}\enspace\textit{#1}\par\vspace{1mm}}
+
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Kugawanyika, KKS na KDS}\par
+{\large\color{grauton}Divisibility, HCF and LCM}\par\vspace{1mm}
+{\small Je, namba inagawanyika bila baki? Mara nyingi unaona bila kukokotoa --- na
+unahitaji hili kwa kurahisisha sehemu na kwa asili moja.}\par
+
+\wortschatz{factor, multiple, divisible-by, divisibility-rule, digit-sum, even-number,
+  prime-number, prime-factors, hcf, lcm, remainder, simplify}
+
+\block{Vigawo na vigawe}{pande mbili za jambo moja}
+
+\textbf{Vigawo} \textcolor{grauton}{\small(factors)} vya 12: namba zinazogawanya 12 bila
+baki: 1, 2, 3, 4, 6, 12.\par
+\textbf{Vigawe} \textcolor{grauton}{\small(multiples)} vya 12: jedwali la 12: 12, 24, 36,
+48, \ldots
+
+\block{\Neno{divisibility-rule}}{bila kukokotoa}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{|c|l|l|}
+  \hline
+  \textbf{kwa} & \textbf{inagawanyika ikiwa \ldots} & \textbf{mfano} \\ \hline
+  2 & tarakimu ya mwisho ni shufwa (0, 2, 4, 6, 8) & 134 \\
+  5 & tarakimu ya mwisho ni 0 au 5 & 235 \\
+  10 & tarakimu ya mwisho ni 0 & 470 \\ \hline
+  4 & tarakimu \textbf{mbili} za mwisho zinagawanyika kwa 4 & 1316, kwa sababu $16 \div 4 = 4$ \\ \hline
+  3 & \textbf{jumla ya tarakimu} inagawanyika kwa 3 & 471: $4 + 7 + 1 = 12$ \\
+  9 & \textbf{jumla ya tarakimu} inagawanyika kwa 9 & 2835: $2 + 8 + 3 + 5 = 18$ \\ \hline
+\end{tabular}
+\end{center}
+{\small\color{grauton} \Begriff{digit-sum} ni jumla ya tarakimu zote. Kwa 3 na 9
+tarakimu ya mwisho haisaidii: 13 inaishia na 3 na haigawanyiki kwa 3.}
+
+\block{\Neno{prime-number}}{zina vigawo viwili hasa: 1 na zenyewe}
+
+2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, \ldots
+\textcolor{grauton}{\small(prime numbers)}\par\vspace{1mm}
+{\small\color{grauton} 1 si namba tasa; ina kigawo kimoja tu. 2 ndiyo namba tasa pekee
+iliyo shufwa.}
+
+\block{\Neno{prime-factors}}{kila namba kama zao la namba tasa}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \mfano{Write $60$ as a product of prime factors.}
+  Gawanya daima kwa \textbf{namba tasa ndogo kabisa} inayogawanya bila baki, mpaka
+  ibaki namba tasa tu.\par\vspace{1mm}
+  $60 = 2 \times 2 \times 3 \times 5$
+  &
+  $60 \div 2 = 30$\par
+  $30 \div 2 = 15$\par
+  $15 \div 3 = 5$ \quad {\small\color{grauton}5 ni namba tasa; imekwisha.}
+\end{tabular}
+
+\block{KKS na KDS}{highest common factor, lowest common multiple}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{\Begriff{hcf}:} vigawo tasa ambavyo namba \textbf{zote mbili} zinavyo.
+  \par\vspace{1mm}
+  $24 = \mathbf{2 \times 2} \times 2 \times \mathbf{3}$\par
+  $36 = \mathbf{2 \times 2 \times 3} \times 3$\par
+  $\mathrm{KKS} = \mathrm{HCF} = 2 \times 2 \times 3 = \mathbf{12}$\par\vspace{1mm}
+  {\small\color{grauton}Kwa nini? Kwa kurahisisha: kugawanya kwa 12 kunageuza
+  $\frac{24}{36}$ kuwa $\frac{2}{3}$ mara moja.}
+  &
+  \textbf{\Begriff{lcm}:} pitia vigawe vya namba \textbf{kubwa zaidi} mpaka namba ndogo
+  iigawanye bila baki.\par\vspace{1mm}
+  12 na 18: \ 18 haifai, \ \textbf{36} inafaa.\par
+  $\mathrm{KDS} = \mathrm{LCM} = \mathbf{36}$\par\vspace{1mm}
+  {\small\color{grauton}Kwa nini? Kwa asili moja: $\frac{1}{12}$ na $\frac{1}{18}$
+  zinapata asili 36.}
+\end{tabular}
+
+\ifdefined\imbuch\else\end{document}\fi

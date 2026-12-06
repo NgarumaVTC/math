@@ -28,6 +28,22 @@ Euklid und Primfaktorzerlegung als Programm in Lean.
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 nach dem Muster von [[file:../fractions/notes.de.org][Brüche]] umgebaut.
+
+- =divisibility.sw.tex= :: Merkblatt auf Kiswahili. Quersumme = /jumla ya tarakimu/ (neu in
+  der Begriffsliste). Ein Musterbeispiel mit englischer Aufgabe (Primfaktoren). „You can
+  often see it“ heißt „mara nyingi unaona“ (oft siehst du).
+- =exercise-divisibility-a.sw.tex= :: Stufe 1, Aufträge auf Kiswahili. „should divide by 3“
+  heißt „igawanyike kwa 3“ (sie soll durch 3 teilbar sein, Konjunktiv statt Modalverb).
+- =exercise-divisibility-b.sw.tex= :: Stufe 2, einfaches Englisch mit Wortleiste. Mit der
+  Wortleiste rutscht die Zugabe C auf die Rückseite; Schreibraum geht vor Blattzahl.
+- =flashcards-divisibility.sw.tex= :: „How can I see …“ heißt „How do I see …“. Dazu 11
+  Vokabelkarten.
+
+Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =divisibility.en.tex=, =exercise-divisibility-a.en.tex=, =exercise-divisibility-b.en.tex=, =flashcards-divisibility.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.

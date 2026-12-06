@@ -1,0 +1,75 @@
+% translation-of: flashcards-divisibility.de.tex @ d6aa60e
+% Kadi za kujifunzia: kugawanyika (Lernkarten Teilbarkeit). Frage englisch, Antwort
+% Kiswahili mit \sema; dieselben IDs wie die deutschen Karten. „How can I see …“ heißt
+% „How do I see …“ (SMCP). Am Ende Vokabelkarten aus der Begriffsliste.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\input{begriffe}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Kugawanyika}\par
+{\large\color{grauton}Flashcards: Divisibility}\par\vspace{1mm}
+{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
+(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
+andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
+Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+
+\begin{karten}
+
+\karte{K0093}{6}{What is a \textbf{factor} of a number?}{%
+  Namba inayoigawanya \textbf{bila baki}.\newline Vigawo vya 12: 1, 2, 3, 4, 6, 12\sema{A factor divides the number without a remainder.}}
+
+\karte{K0094}{6}{What is a \textbf{multiple} of a number?}{%
+  Jibu kutoka kwenye jedwali lake la kuzidisha.\newline Vigawe vya 12: 12, 24, 36, \ldots\sema{Multiples of twelve are twelve, twenty-four, thirty-six.}}
+
+\karte{K0095}{G}{Divisibility: how do I see that a number divides by 2?}{%
+  Tarakimu ya mwisho ni \textbf{shufwa}: 0, 2, 4, 6 au 8.\sema{The last digit is even.}}
+
+\karte{K0096}{G}{Divisibility: how do I see that a number divides by 5?}{%
+  Tarakimu ya mwisho ni \textbf{0 au 5}.\sema{The last digit is zero or five.}}
+
+\karte{K0097}{G}{Divisibility: how do I see that a number divides by 10?}{%
+  Tarakimu ya mwisho ni \textbf{0}.\sema{The last digit is zero.}}
+
+\karte{K0098}{6}{Divisibility: how do I see that a number divides by 4?}{%
+  Tarakimu \textbf{mbili} za mwisho zinagawanyika kwa 4.\newline 1316: $16 \div 4 = 4$\sema{The last two digits divide by four.}}
+
+\karte{K0099}{6}{What is the \textbf{digit sum} of a number?}{%
+  Jumla ya tarakimu zake zote.\newline 471: $4 + 7 + 1 = 12$\sema{Add up all the digits.}}
+
+\karte{K0100}{6}{Divisibility: how do I see that a number divides by 3?}{%
+  \textbf{Jumla ya tarakimu} inagawanyika kwa 3.\sema{The digit sum divides by three.}\zusatz{Tarakimu ya mwisho haisemi kitu: 13 haigawanyiki kwa 3.}}
+
+\karte{K0101}{6}{Divisibility: how do I see that a number divides by 9?}{%
+  \textbf{Jumla ya tarakimu} inagawanyika kwa 9.\newline 2835: $2 + 8 + 3 + 5 = 18$\sema{The digit sum divides by nine.}\zusatz{Kinachogawanyika kwa 9 kinagawanyika pia kwa 3.}}
+
+\karte{K0102}{6}{What is a \textbf{prime number}?}{%
+  Namba yenye vigawo \textbf{viwili hasa}: 1 na yenyewe.\newline 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, \ldots\sema{A prime number has exactly two factors.}}
+
+\karte{K0103}{6}{Prime numbers: is 1 a prime number?}{%
+  \textbf{Hapana}; ina kigawo kimoja tu.\sema{One is not a prime number.}\zusatz{2 ndiyo namba tasa pekee iliyo shufwa.}}
+
+\karte{K0104}{6}{How do I write a number as a product of prime factors?}{%
+  Gawanya daima kwa \textbf{namba tasa ndogo kabisa} inayogawanya bila baki, mpaka ibaki namba tasa.\newline $60 = 2 \times 2 \times 3 \times 5$\sema{Always divide by the smallest prime number.}}
+
+\karte{K0105}{6}{What does \textbf{HCF} stand for, and what do I need it for?}{%
+  \textbf{highest common factor} (KKS).\newline Kwa \textbf{kurahisisha} sehemu.\sema{I need the HCF to simplify fractions.}}
+
+\karte{K0106}{6}{How do I find the HCF of 24 and 36?}{%
+  Vigawo tasa ambavyo namba \textbf{zote mbili} zinavyo:\newline $24 = 2 \times 2 \times 2 \times 3$, \ $36 = 2 \times 2 \times 3 \times 3$\newline KKS $= 2 \times 2 \times 3 = \mathbf{12}$\sema{The HCF of twenty-four and thirty-six is twelve.}}
+
+\karte{K0107}{6}{What does \textbf{LCM} stand for, and what do I need it for?}{%
+  \textbf{lowest common multiple} (KDS).\newline Kwa \textbf{asili moja} katika kujumlisha na kutoa sehemu.\sema{I need the LCM for the common denominator.}}
+
+\karte{K0108}{6}{How do I find the LCM of 12 and 18?}{%
+  Pitia vigawe vya namba \textbf{kubwa zaidi} mpaka namba ndogo iigawanye:\newline 18 hapana, \textbf{36} ndiyo.\sema{The LCM of twelve and eighteen is thirty-six.}}
+
+\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+
+\wortkarten{factor, multiple, divisible-by, divisibility-rule, digit-sum, even-number, odd-number, prime-number, prime-factors, hcf, lcm}
+
+\end{karten}
+
+\end{document}
