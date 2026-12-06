@@ -1,0 +1,73 @@
+% translation-of: flashcards-place-value.de.tex @ d6aa60e
+% Kadi za kujifunzia: thamani ya tarakimu na desimali (Lernkarten Stellenwerte). Frage
+% englisch, Antwort Kiswahili mit \sema; dieselben IDs wie die deutschen Karten. Am Ende
+% Vokabelkarten aus der Begriffsliste.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\input{begriffe}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Thamani ya tarakimu na desimali}\par
+{\large\color{grauton}Flashcards: Place value and decimals}\par\vspace{1mm}
+{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
+(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
+andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
+Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+
+\begin{karten}
+
+\karte{K0078}{6}{Decimals: what are the places around the point called, from left to right?}{%
+  Th, H, T, O, \textbf{nukta}, t, h, th:\newline maelfu, mamia, makumi, mamoja, sehemu za kumi, za mia, za elfu\sema{Thousands, hundreds, tens, ones, point, tenths, hundredths, thousandths.}}
+
+\karte{K0079}{6}{Place value table: what happens to the value when a digit moves one place to the left?}{%
+  Inakuwa \textbf{mara 10 zaidi}.\sema{One place to the left is ten times as much.}\zusatz{Nafasi moja kulia: sehemu ya kumi yake.}}
+
+\karte{K0080}{6}{What is the value of the 6 in $12.06$?}{%
+  \textbf{Sehemu za mia} 6 $= 0.06$\sema{The six is six hundredths.}}
+
+\karte{K0081}{6}{How do you read the decimal $3.25$?}{%
+  ``three point \textbf{two five}''\newline \textit{tatu nukta mbili tano}\sema{Three point two five.}\zusatz{Si ``three point twenty-five'': baada ya nukta, kila tarakimu inasomwa peke yake.}}
+
+\karte{K0082}{6}{Decimals: why is $3.05$ not the same as $3.5$?}{%
+  Sifuri inashika nafasi ya sehemu za kumi.\newline $3.05$: sehemu za mia 5. \ $3.5$: sehemu za kumi 5.\sema{The zero keeps the tenths place.}}
+
+\karte{K0083}{6}{Decimals: which zero is it correct to leave out?}{%
+  Sifuri \textbf{za mwisho kabisa} baada ya nukta: $2.50 = 2.5$.\sema{Zeros at the very end after the point do not change the value.}\zusatz{Baada ya kukadiria, sifuri inabaki: inaonyesha usahihi.}}
+
+\karte{K0084}{6}{How do I compare two decimals?}{%
+  \textbf{Nukta chini ya nukta}, ongeza sifuri mwishoni, kisha kuanzia kushoto nafasi kwa nafasi. Tarakimu ya kwanza iliyo tofauti inaamua.\sema{Write point under point and compare from the left.}}
+
+\karte{K0085}{6}{Decimals: which is bigger, $3.7$ or $3.65$?}{%
+  $\mathbf{3.7}$, kwa sababu $3.70 > 3.65$.\sema{Three point seven is bigger.}\zusatz{Baada ya nukta, tarakimu nyingi zaidi si thamani kubwa zaidi.}}
+
+\karte{K0086}{5}{Rounding off: how do I see whether to round up or down?}{%
+  Tazama tarakimu iliyo \textbf{kulia moja kwa moja} ya nafasi ya kukadiria:\newline 0 hadi 4 chini, 5 hadi 9 juu.\sema{Zero to four, round down. Five to nine, round up.}}
+
+\karte{K0087}{6}{Round off $3.746$ to hundredths?}{%
+  $\mathbf{3.75}$; 6 inapeleka juu.\sema{Three point seven four six is about three point seven five.}}
+
+\karte{K0088}{6}{Round off $2.96$ to tenths?}{%
+  $\mathbf{3.0}$\sema{Two point nine six is about three point zero.}\zusatz{9 inakuwa 10, inaingia kwenye mamoja. Sifuri inabaki.}}
+
+\karte{K0089}{6}{Decimal times 10, 100, 1000: where and how far does the point move?}{%
+  \textbf{Kulia}, nafasi nyingi kama sifuri za namba hiyo.\newline $3.75 \times 100 = 375$\sema{Times one hundred: move the point two places to the right.}}
+
+\karte{K0090}{6}{Decimal divided by 10, 100, 1000: where and how far does the point move?}{%
+  \textbf{Kushoto}, nafasi nyingi kama sifuri za namba hiyo.\newline $3.75 \div 10 = 0.375$\sema{Divided by ten: move the point one place to the left.}}
+
+\karte{K0091}{6}{Moving the point: a place is missing. What now?}{%
+  Jaza kwa \textbf{sifuri}.\newline $0.6 \times 1000 = 600$ \qquad $5 \div 1000 = 0.005$\sema{Fill the empty places with zeros.}}
+
+\karte{K0092}{6}{Where is the point in a whole number?}{%
+  Haionekani; iko nyuma ya tarakimu ya mwisho: $42 = 42.0$.\sema{In a whole number the point is after the last digit.}}
+
+\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+
+\wortkarten{digit, place-value, ones, tens, hundreds, thousands, decimal, decimal-point,
+  tenths, hundredths, thousandths, round-off, approximately}
+
+\end{karten}
+
+\end{document}

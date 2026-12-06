@@ -21,6 +21,20 @@ den Blättern.
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 nach dem Muster von [[file:../fractions/notes.de.org][Brüche]] umgebaut.
+
+- =place-value-decimals.sw.tex= :: Merkblatt auf Kiswahili, Wortschatz-Kasten, Stellenwerttafel
+  mit englischen und Swahili-Namen der Stellen. $4073.205$ wird auf Englisch und auf
+  Kiswahili vorgelesen. Zwei Musterbeispiele mit englischer Aufgabe (vergleichen, runden).
+- =exercise-place-value-a.sw.tex= :: Stufe 1, Aufträge auf Kiswahili.
+- =exercise-place-value-b.sw.tex= :: Stufe 2, einfaches Englisch mit Wortleiste.
+- =flashcards-place-value.sw.tex= :: Frage englisch, Antwort Kiswahili mit „Sema“, dazu
+  13 Vokabelkarten. K0083 fragt „which zero is it correct to leave out?“ statt „may“.
+
+Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =exercise-place-value-a.en.tex=, =exercise-place-value-b.en.tex=, =flashcards-place-value.en.tex=, =place-value-decimals.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
