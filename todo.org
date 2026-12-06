@@ -10,6 +10,18 @@ Das Material folgt vorerst dem Gymnasium in Schleswig-Holstein. Abgleich, Befund
 Vorbehalte: [[file:curricula/tanzania/notes.de.org][curricula/tanzania/notes.de.org]]. Die vier
 offenen Punkte stehen dort unter „Offen“.
 
+** TODO Werkstatt-Fassung von „Wir streichen das Zimmer“
+=basics/area-volume/exercise-paint-room.de.tex= nicht übersetzen: Das VTC bildet keine
+Maler aus. Stattdessen eigene Bearbeitung als =….sw.tex= mit derselben Mathematik
+(Fläche, Fenster und Tür in cm abziehen, aufrunden auf ganze Einheiten, Lohn, Kosten in
+TZS) in einem Beruf des VTC. Vorschlag Masonry and Bricklaying, „Tunajenga ukuta“: echte
+Wand im VTC ausmessen, Steine je m², Zement in 50-kg-Säcken, Tageslohn des Fundi;
+Zugabe Verschnitt +5 % und Preisvergleich. Später je Gewerk ein Blatt: Carpentry
+(Deckenplatten 1,2 × 2,4 m), Electrical (Kabellänge, Rollen zu 100 m), Sewing (Stoff für
+Schuluniformen). Zahlen (Steinformat, Steine je m², Zementpreis, Tageslohn) vom
+Ausbilder vor Ort bestätigen lassen; bis dahin als angesetzt markieren. Gehört zum Punkt
+„Werkstatt-Beispiele prüfen“ in =curricula/tanzania/notes.de.org=. (Notiert 06.12.2026.)
+
 * Englische Fassung
 ** DONE Grundlagen übersetzt (29.11.2026)
 Merkblätter, Buch, Übungsblätter und Lernkarten in =basics/= als =….en.tex=, mit Swahili
