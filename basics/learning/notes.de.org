@@ -35,6 +35,14 @@ Lehrerkarten nicht.
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 umgebaut: =flashcards-learning.sw.tex=. Schülerkarten: Frage englisch,
+Antwort Kiswahili mit „Sema“. Lehrerkarten (L): Frage englisch, Antwort Kiswahili mit den
+englischen Fachbegriffen in Klammern (retrieval, spaced, interleaved), ohne „Sema“;
+Seitenzahlen als /uk./ (ukurasa). „Can I do it now?“ heißt „Am I able to do it now?“, „why
+should I try“ heißt „why is it good to try“. Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =flashcards-learning.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
