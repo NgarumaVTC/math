@@ -79,6 +79,14 @@ Falle: Die Nummernzelle braucht =\leavevmode= vor =\stepcounter=, sonst beginnt 
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 umgebaut: =flashcards-basics.sw.tex=, 43 Karten zu Größen, schriftlichem
+Addieren und Subtrahieren, Multiplizieren und Dividieren, angepasst wie die englische
+Fassung. Frage englisch, Antwort Kiswahili mit „Sema“, dazu 12 Vokabelkarten. „Which zeros
+may go / may never go“ heißt „is it correct to leave out / must never be left out“, „can you
+carry more than 1“ heißt „do you sometimes carry more than 1“. Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =flashcards-basics.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
