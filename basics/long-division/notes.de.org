@@ -112,7 +112,7 @@ Noch nicht eingesetzt.
 
 * Englische Fassung
 
-Am 29.11.2026 übersetzt: =exercise-division.en.tex=, =long-division.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+Am 29.11.2026 übersetzt: =exercise-division.en.tex=, =long-division.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
 
 Bewusst abweichend vom Original: Divisionsklammer mit Ergebniszeile über der Zahl, wie in Tanzania gelehrt; das Merkblatt hat dadurch vier Seiten, die Übung drei.
 

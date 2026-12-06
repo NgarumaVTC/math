@@ -1,0 +1,88 @@
+#+title: Begriffsliste Kiswahili · English · Deutsch
+#+author: Axel Ramge
+
+Jedes Fachwort der Grundlagen steht genau einmal, in =glossary.tsv=. Aus dieser Datei setzt
+LaTeX die Schülerliste (=glossary.sw.pdf=), die Prüfliste für die Swahili-Lehrkraft vor Ort
+(=glossary-review.sw.pdf=) und, über =\begriff{…}=, jedes Fachwort in den Swahili-Blättern.
+So heißt derselbe Begriff überall gleich, und eine Korrektur der Lehrkraft wirkt auf allen
+Blättern zugleich. Alle Einträge sind *ungeprüft*, bis die Spalte =checked= ein Datum trägt.
+
+* Wozu drei Sprachen
+
+Jede Spalte verbindet eine andere Gruppe. Deutsch ist die Quelle und die Sprache der
+Erprobung mit den deutschen Schülerinnen. Englisch ist die gemeinsame Sprache mit den
+Lehrkräften vor Ort und die Sprache der Prüfungen. Kiswahili ist die Sprache, in der die
+Schüler verstehen. Die Schülerliste ordnet deshalb Kiswahili | Zeichen | English | Deutsch:
+Man beginnt bei dem, was man kennt. Das Zeichen in der Mitte gehört keiner Sprache und
+verbindet die beiden Spalten links und rechts davon. Deutsch steht klein und grau, für die
+deutschen Helfer.
+
+Geordnet ist nach Themen, nicht nach dem Alphabet: gelernt wird im Zusammenhang. Dazu
+kommen zwei Themen, die in keinem Lehrplan als Wortliste stehen:
+
+- =hadithi= :: die Signalwörter der Textaufgaben („how many more“, „each“, „at least“, „left“).
+  An ihnen scheitern Schüler, die rechnen können, aber die Frage nicht verstehen.
+- =kusoma= :: wie man Rechnungen vorliest. Lehrkräfte diktieren, und $3 \times 4$ liest sich
+  nicht von selbst als „three times four“.
+
+Englisch ist das britische Englisch der tansanischen Prüfungen: HCF statt GCD, brackets,
+BODMAS, decimal point. Die Zeichen sind die tansanischen: $\times$, $\div$, Dezimalpunkt.
+
+* Aufbau
+
+- =glossary.tsv= :: =id topic de en sw sym src checked note=, Tab-getrennt, Felder sind
+  LaTeX. =id= ist fest (englisch, Bindestriche) und wird in =\begriff{id}= benutzt; nie
+  umbenennen, nur neue anlegen. =checked= leer heißt ungeprüft, sonst das Datum der Prüfung.
+  =note= ist ein Hinweis auf Englisch für die Prüfung (Abweichungen, Fragen).
+- =topics.tsv= :: die Themen in ihrer Reihenfolge, mit Überschrift in drei Sprachen. Auch
+  sie werden geprüft.
+- =lib/begriffe.lua=, =lib/begriffe.tex= :: lesen beide Dateien und setzen die Tabellen.
+  Nur mit =lualatex=. Die Dateien werden latexmk als Eingabe gemeldet; eine geänderte Liste
+  baut die Blätter neu.
+
+* Prüfen
+
+Die Prüfliste ist Querformat, zum Ausdrucken: Nummer, Zeichen, English, Kiswahili, Quelle,
+Hinweis und eine leere Spalte „Marekebisho / correction“. =new= markiert eigene Vorschläge,
+die besonders genau zu prüfen sind. Die Nummern gelten nur für den einen Ausdruck;
+maßgeblich ist der Stand in der Fußzeile. Zurück kommt die Korrektur als Foto oder Papier;
+eingetragen wird sie in =glossary.tsv=, mit Datum in =checked=.
+
+Geprüft wird von einer Swahili-Lehrkraft vor Ort, vollständig. Im Repo steht sie nur so,
+ohne Namen.
+
+* Quellen
+
+- =LP2023= :: Taasisi ya Elimu Tanzania, /Muhtasari wa Somo la Hisabati Elimu ya Msingi
+  Darasa la III–VI/, 2023 — der amtliche Lehrplan der Primarschule (nicht öffentlich
+  abgelegt). Hat Vorrang, wo er einen Begriff nennt.
+- =LP2019= :: dieselbe Reihe, /Muhtasari wa Somo la Hisabati, Darasa la III–VII/, 2019, auf
+  Kiswahili und auf Englisch (nicht öffentlich abgelegt). Ausführlicher als 2023; daher
+  kiasi/asili, MAGAZIJUTO, kigawanyo. Gezählt ist nur, was dort wörtlich vorkommt.
+- =VETA= :: „Mathematics Vocabulary | Msamiati wa Hisabati“, Wortliste zum 36-Wochen-Plan
+  VETA Level I (Motor Vehicle Mechanics), Oktober 2026 (nicht öffentlich). Sagt selbst, sie
+  sei keine amtliche VETA-Liste und Fachwörter unterschieden sich je nach Schule und Region.
+- =Vorschlag= :: von mir, in keiner der drei Quellen gefunden. Auf der Prüfliste =new=.
+
+* Abweichungen
+
+- Zähler und Nenner: Die VETA-Liste hat „namba ya juu / ya chini ya sehemu“, der Lehrplan
+  2019 „kiasi“ und „asili“ („sehemu zenye asili moja“ = gleichnamige Brüche). Genommen ist
+  der Lehrplan, damit auch „asili moja“ für den gemeinsamen Nenner statt „denomineta ya
+  pamoja“. Die englischen Blätter vom 29.11.2026 tragen noch die VETA-Wörter.
+- Stellenwert: VETA „thamani ya nafasi“, Lehrplan 2019 „thamani ya tarakimu“. Lehrplan.
+- HCF und LCM: Die VETA-Liste hat „kigawo kikubwa cha pamoja“ und „kiziduo kidogo zaidi
+  cha pamoja“; der Lehrplan „Kigawo Kikubwa cha Shirika (KKS)“ und „Kigawe Kidogo cha
+  Shirika (KDS)“. Genommen ist der Lehrplan, auch für „multiple“ (=kigawe= statt =kiziduo=).
+- BODMAS heißt im Lehrplan 2019 MAGAZIJUTO (Mabano, Gawanya, Zidisha, Jumlisha, Toa). Die
+  Auflösung ist erschlossen, nicht belegt; auf der Prüfliste gefragt.
+
+* Herkunft
+
+Angelegt am 29.11.2026 als Glossar Englisch–Kiswahili für die englischen Fassungen der
+Grundlagen (damals =teaching/glossary/=, 70 Einträge). Am 06.12.2026 nach =basics/glossary/=
+verlegt und zur dreisprachigen Begriffsliste ausgebaut: Deutsch, Zeichen, Themen,
+Signalwörter, Vorlesen; 184 Einträge, davon 52 eigene Vorschläge. Anlass ist der Umbau der
+Grundlagen auf Kiswahili mit englischen Fachwörtern (Chat vom 06.12.2026): Erklärungen auf
+Kiswahili, Aufgaben in drei Stufen zum Englisch der Prüfung hin, Lernkarten mit englischer
+Frage. Die Begriffsliste kommt zuerst, weil alle Kapitel auf sie verweisen.

@@ -23,11 +23,28 @@ Schülerinnen, ihre Schule, ihr Verein, Eltern, Termine, Abrechnung und fremdes 
 
 ## Sprache
 
-- **Deutsch** (`….de.tex`) ist maßgeblich. **Englisch** (`….en.tex`) ist die Übersetzung,
-  Swahili steht inline neben den Fachwörtern. Kein `….sw.tex`.
-- Eine englische Datei beginnt mit `% translation-of: <datei>.de.tex @ <commit>`.
-- Swahili ist ungeprüft, bis jemand mit Swahili als Muttersprache es gelesen hat; nichts davon
-  als geprüft darstellen.
+- **Deutsch** (`….de.tex`) ist maßgeblich: Quelle, Erprobung mit den deutschen Schülerinnen.
+- Für Tanzania gibt es **kein reines Englisch** mehr (Entscheidung vom 06.12.2026; die
+  Schüler sprechen kaum Englisch). Die Fassung für die Schüler ist `….sw.tex`: Kiswahili trägt,
+  Fachwörter paarweise über `\begriff{id}`. Im Einzelnen:
+  - Merkblatt: Erklärung auf Kiswahili; Aufgabentext im Musterbeispiel englisch, Kommentar
+    zum Lösungsweg auf Kiswahili. Oben ein Kasten mit dem Wortschatz des Kapitels.
+  - Übungen in drei Stufen (Blatt a, b, c): Kiswahili mit englischen Fachwörtern → einfaches
+    Englisch mit Swahili-Glosse der Signalwörter → Englisch auf Prüfungsniveau.
+  - Lernkarten: Frage englisch, Antwort Kiswahili plus ein englischer Satz zum Laut-Sagen;
+    dazu Vokabelkarten Kiswahili → English.
+  - Die bestehenden `….en.tex` werden beim Umbau durch `….sw.tex` ersetzt, nicht gepflegt.
+- **Begriffsliste** `basics/glossary/glossary.tsv` ist die einzige Quelle aller Fachwörter
+  (Kiswahili, Englisch, Deutsch, Zeichen). Nie ein Fachwort von Hand ein zweites Mal
+  schreiben; fehlt eins, dort ergänzen. Erklärung in `basics/glossary/notes.de.org`.
+- Eine Swahili-Datei beginnt mit `% translation-of: <datei>.de.tex @ <commit>`, ebenso eine
+  noch vorhandene englische.
+- **Prüfung:** Kiswahili prüft vollständig eine Swahili-Lehrkraft vor Ort (im Repo ohne
+  Namen). Den Inhalt prüft Axel über eine wörtliche deutsche **Rückübersetzung**, die ich zu
+  jeder Swahili-Fassung liefere (nicht ins Repo). Bis zur Prüfung ist Swahili ungeprüft und
+  wird nie als geprüft dargestellt; die Spalte `checked` der Begriffsliste trägt das Datum.
+- Hinweise an die Lehrkräfte vor Ort: gemischt wie die Schülerblätter oder bewusst einfaches
+  Englisch (kurze Sätze, ein Gedanke je Satz, die Wörter der Begriffsliste).
 - **Englisch** sind Pfade, Datei- und Ordnernamen, Skript-Schalter und Make-Ziele.
   **Deutsch** bleiben vorerst Prosa, `notes.de.org`, LaTeX-Makros (`\blattkopf`, `\aufgabe`,
   `\knickkante`), Farbnamen und die Dateinamen in `lib/`. Im deutschen Text deutsche
@@ -48,6 +65,9 @@ Präambel und fällt auf Computer Modern zurück.)
 senkrechte Knickkante) und `loesung-unten.tex` (Lösung unter `\knickkante` oder mit
 `\loesungsseite` auf der Rückseite) **schließen sich aus**. Dazu `fusszeile.tex`,
 `raster.tex`, `lernkarten.tex`, `karteikarten.tex`, `chili.tex`.
+`begriffe.tex` mit `begriffe.lua` liest die Begriffsliste (`\begriff`, `\begriffstabelle`,
+`\prueftabelle`; nur `lualatex`). Linien in deren `longtable` nur als `\arrayrulecolor` +
+`\hline`: ein `\noalign{\color…\hrule}` nahm der Prüfliste jeden Seitenumbruch.
 
 Gefunden werden sie über `TEXINPUTS` aus dem `Makefile`: `\input{praeambel}`, keine relativen
 Pfade. Kein Blatt darf so heißen wie eine Datei in `lib/`.

@@ -1,0 +1,28 @@
+% translation-of: none (Begriffsliste; Quelle ist glossary.tsv, nicht ein deutsches Blatt)
+% Msamiati wa Hisabati: alle Fachwörter der Grundlagen in drei Sprachen, nach Themen.
+% Spalten Kiswahili | Zeichen | English | Deutsch (grau, für die deutschen Helfer). Die
+% Zeilen kommen allein aus glossary.tsv und topics.tsv über lib/begriffe.tex; hier
+% steht nur der Rahmen. Hintergrund in notes.de.org.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
+\usepackage{longtable}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\input{begriffe}
+
+\begin{document}
+
+{\color{akzent}\LARGE\bfseries Msamiati wa Hisabati}\par\vspace{1mm}
+{\large\color{grauton}Kiswahili\enspace\textperiodcentered\enspace English\enspace
+  \textperiodcentered\enspace Deutsch}\par\vspace{3mm}
+
+{\small Soma neno la Kiswahili. Tazama alama iliyo katikati. Sema neno la Kiingereza kwa
+sauti: mtihani unatumia neno la Kiingereza.\par\vspace{1mm}
+\color{grauton}\begriffstatus\par}
+\vspace{1mm}
+
+\begriffstabelle
+
+\end{document}

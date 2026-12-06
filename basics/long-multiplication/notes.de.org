@@ -80,7 +80,7 @@ Noch nicht eingesetzt.
 
 * Englische Fassung
 
-Am 29.11.2026 übersetzt: =exercise-multiplication.en.tex=, =long-multiplication.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+Am 29.11.2026 übersetzt: =exercise-multiplication.en.tex=, =long-multiplication.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
 
 Bewusst abweichend vom Original: Zahlen untereinander, zuerst mit der Einerziffer, Platzhalter-Null für die Zehnerzeile, wie in Tanzania gelehrt. Die Rechenrahmen der Übung sind dafür neu gezeichnet.
 

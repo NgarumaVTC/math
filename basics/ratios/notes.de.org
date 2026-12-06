@@ -22,7 +22,7 @@ Noch nicht eingesetzt.
 
 * Englische Fassung
 
-Am 29.11.2026 übersetzt: =exercise-ratios.en.tex=, =flashcards-ratios.en.tex=, =ratios.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+Am 29.11.2026 übersetzt: =exercise-ratios.en.tex=, =flashcards-ratios.en.tex=, =ratios.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
 
 Bewusst abweichend vom Original: Wanderkarte 1 : 25 000 wird Bezirkskarte 1 : 50 000; Geld in TZS.
 

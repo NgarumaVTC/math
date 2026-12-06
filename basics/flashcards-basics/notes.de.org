@@ -81,7 +81,7 @@ Noch nicht eingesetzt.
 
 * Englische Fassung
 
-Am 29.11.2026 übersetzt: =flashcards-basics.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+Am 29.11.2026 übersetzt: =flashcards-basics.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
 
 Bewusst abweichend vom Original: Karten zum schriftlichen Rechnen fragen die tanzanischen Verfahren ab (Borgen, Platzhalter-Null, Divisionsklammer); die Geld-Karte K0019 ist eine Volumen-Karte.
 

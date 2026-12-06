@@ -24,7 +24,7 @@ Noch nicht eingesetzt.
 
 * Englische Fassung
 
-Am 29.11.2026 übersetzt: =charts-mean.en.tex=, =exercise-charts.en.tex=, =flashcards-charts.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+Am 29.11.2026 übersetzt: =charts-mean.en.tex=, =exercise-charts.en.tex=, =flashcards-charts.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
 
 Bewusst abweichend vom Original: Sportarten im Balkendiagramm: Fußball, Netball, Laufen, Volleyball. Mandazi statt Brezeln; Tagestemperaturen wie in der Region Kilimanjaro.
 

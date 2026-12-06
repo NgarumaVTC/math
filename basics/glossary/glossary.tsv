@@ -1,0 +1,185 @@
+id	topic	de	en	sw	sym	src	checked	note
+number	namba	Zahl	number	namba		VETA		
+digit	namba	Ziffer	digit	tarakimu	$0, 1, 2, \dots, 9$	VETA, LP2023		
+whole-number	namba	natürliche Zahl	whole number	namba nzima	$0, 1, 2, 3, \dots$	LP2023		VETA list: namba nzima isiyo hasi.
+integer	namba	ganze Zahl	integer	namba kamili	$\dots, -2, -1, 0, 1, 2, \dots$	VETA, LP2019		
+positive-number	namba	positive Zahl	positive number	namba chanya	$+5$	VETA		
+negative-number	namba	negative Zahl	negative number	namba hasi	$-5$	VETA		
+zero	namba	Null	zero	sifuri	$0$	Vorschlag		
+place-value	namba	Stellenwert	place value	thamani ya tarakimu	$3\mathbf{5}2$	LP2019		VETA list: thamani ya nafasi.
+ones	namba	Einer	ones	mamoja	$35\mathbf{2}$	LP2019		
+tens	namba	Zehner	tens	makumi	$3\mathbf{5}2$	LP2019		
+hundreds	namba	Hunderter	hundreds	mamia	$\mathbf{3}52$	LP2019		
+thousands	namba	Tausender	thousands	maelfu	$\mathbf{4}\,352$	LP2019		
+hundred-thousand	namba	Hunderttausend	hundred thousand	laki	$100\,000$	LP2019		
+million	namba	Million	million	milioni	$1\,000\,000$	LP2019		
+even-number	namba	gerade Zahl	even number	namba shufwa	$2, 4, 6, \dots$	LP2023		
+odd-number	namba	ungerade Zahl	odd number	namba witiri	$1, 3, 5, \dots$	LP2023		
+equal-to	namba	gleich	equal to	sawa na	$=$	VETA		
+greater-than	namba	größer als	greater than	kubwa kuliko	$7 > 5$	VETA		
+less-than	namba	kleiner als	less than	ndogo kuliko	$5 < 7$	VETA		
+roman-numerals	namba	römische Zahlen	Roman numerals	namba za Kirumi	XIV	LP2019		
+addition	matendo	Addition	addition	kujumlisha	$+$	VETA, LP2019		
+sum	matendo	Summe	sum	jumla	$\mathbf{3 + 4} = 7$	VETA, LP2019		
+subtraction	matendo	Subtraktion	subtraction	kutoa	$-$	VETA, LP2019		
+difference	matendo	Differenz	difference	tofauti	$\mathbf{9 - 5} = 4$	VETA, LP2019		
+multiplication	matendo	Multiplikation	multiplication	kuzidisha	$\times$	VETA, LP2019		German books write a dot: 3 · 4. Tanzania writes 3 × 4.
+product	matendo	Produkt	product	zao	$\mathbf{3 \times 4} = 12$	VETA, LP2019		
+division	matendo	Division	division	kugawanya	$\div$	VETA, LP2019		German books write a colon: 12 : 3. Tanzania writes 12 ÷ 3.
+divisor	matendo	Divisor (Teiler)	divisor	kigawanyo	$12 \div \mathbf{3}$	LP2019		Please check: is kigawanyo the number we divide by?
+quotient	matendo	Quotient	quotient	jibu la kugawanya	$12 \div 3 = \mathbf{4}$	VETA		
+remainder	matendo	Rest	remainder	baki	$14 \div 3 = 4$ r $\mathbf{2}$	VETA, LP2019		
+calculate	matendo	berechnen	calculate	kokotoa		VETA, LP2019		
+brackets	matendo	Klammern	brackets	mabano	$(\;)$	VETA		The M in MAGAZIJUTO.
+order-of-operations	matendo	Rechenreihenfolge	order of operations	mpangilio wa kufanya hesabu	$3 + 4 \times 5 = 23$	VETA		
+bodmas	matendo	Klammer vor Punkt vor Strich	BODMAS	MAGAZIJUTO		LP2019		MAGAZIJUTO = Mabano, Gawanya, Zidisha, Jumlisha, Toa. Please check.
+power	matendo	Potenz	power, exponent	kipeo	$2^{\mathbf{3}}$	VETA, LP2019		
+base-of-power	matendo	Basis	base	msingi wa kipeo	$\mathbf{2}^3$	VETA		
+square-number	matendo	Quadratzahl	square (of a number)	kipeo cha pili	$5^2 = 25$	LP2019		
+cube-number	matendo	Kubikzahl	cube (of a number)	kipeo cha tatu	$2^3 = 8$	VETA		
+square-root	matendo	Quadratwurzel	square root	kipeuo cha pili	$\sqrt{25} = 5$	LP2019		
+commutative-law	sheria	Kommutativgesetz (Vertauschungsgesetz)	commutative law	sheria ya kubadilisha mpangilio	$a + b = b + a$	VETA		
+associative-law	sheria	Assoziativgesetz (Verbindungsgesetz)	associative law	sheria ya kuunganisha	$(a + b) + c = a + (b + c)$	VETA		
+distributive-law	sheria	Distributivgesetz (Verteilungsgesetz)	distributive law	sheria ya usambazaji	$a(b + c) = ab + ac$	VETA		
+inverse-operation	sheria	Umkehraufgabe	inverse operation	tendo kinyume	$12 \div 3 = 4 \Leftrightarrow 4 \times 3 = 12$	Vorschlag		
+check	sheria	Probe machen, prüfen	check	hakiki		LP2019		
+variable	sheria	Variable	variable	kigeu	$x$	VETA		
+equation	sheria	Gleichung	equation	mlinganyo	$x + 3 = 7$	VETA, LP2019		
+solve	sheria	lösen	solve	tatua		VETA		
+formula	sheria	Formel	formula	fomula	$A = l \times w$	VETA		
+factor	vigawo	Teiler	factor	kigawo	$12 \div \mathbf{3} = 4$	VETA, LP2019		Plural: vigawo.
+multiple	vigawo	Vielfaches	multiple	kigawe	$3 \times 4 = \mathbf{12}$	LP2023		VETA list: kiziduo. Plural: vigawe.
+divisible-by	vigawo	teilbar durch	divisible by	inagawanyika kwa	$12 \div 3 = 4$	Vorschlag		
+divisibility-rule	vigawo	Teilbarkeitsregel	divisibility rule	kanuni ya kugawanyika		Vorschlag		
+prime-number	vigawo	Primzahl	prime number	namba tasa	$2, 3, 5, 7, 11, \dots$	VETA, LP2023		
+prime-factors	vigawo	Primfaktorzerlegung	prime factorisation	vigawo tasa	$12 = 2 \times 2 \times 3$	Vorschlag		
+hcf	vigawo	größter gemeinsamer Teiler (ggT)	highest common factor (HCF)	Kigawo Kikubwa cha Shirika (KKS)	$\mathrm{HCF}(12, 18) = 6$	LP2023		VETA list: kigawo kikubwa cha pamoja.
+lcm	vigawo	kleinstes gemeinsames Vielfaches (kgV)	lowest common multiple (LCM)	Kigawe Kidogo cha Shirika (KDS)	$\mathrm{LCM}(4, 6) = 12$	LP2023		VETA list: kiziduo kidogo zaidi cha pamoja.
+fraction	sehemu	Bruch	fraction	sehemu	$\frac{3}{4}$	VETA, LP2023		
+numerator	sehemu	Zähler	numerator	kiasi	$\frac{\mathbf{3}}{4}$	LP2019		VETA list: namba ya juu ya sehemu.
+denominator	sehemu	Nenner	denominator	asili	$\frac{3}{\mathbf{4}}$	LP2019		VETA list: namba ya chini ya sehemu.
+proper-fraction	sehemu	echter Bruch	proper fraction	sehemu halisi	$\frac{3}{4}$	VETA		
+improper-fraction	sehemu	unechter Bruch	improper fraction	sehemu isiyo halisi	$\frac{7}{4}$	VETA		
+mixed-number	sehemu	gemischte Zahl	mixed number	namba mchanganyiko	$1\frac{3}{4}$	VETA		
+equivalent-fractions	sehemu	gleichwertige Brüche	equivalent fractions	sehemu zenye thamani sawa	$\frac{1}{2} = \frac{2}{4}$	VETA		
+simplify	sehemu	kürzen	simplify	rahisisha	$\frac{6}{8} = \frac{3}{4}$	VETA, LP2019		
+expand-fraction	sehemu	erweitern	multiply top and bottom	zidisha kiasi na asili	$\frac{3}{4} = \frac{6}{8}$	Vorschlag		English has no single word for this.
+common-denominator	sehemu	gemeinsamer Nenner (Hauptnenner)	common denominator	asili moja	$\frac{1}{4} + \frac{2}{4}$	LP2019		LP2019: sehemu zenye asili moja. VETA list: denomineta ya pamoja.
+reciprocal	sehemu	Kehrwert	reciprocal	kinyume cha sehemu	$\frac{3}{4} \to \frac{4}{3}$	Vorschlag		
+half	sehemu	Hälfte	half	nusu	$\frac{1}{2}$	Vorschlag		
+third	sehemu	Drittel	third	theluthi	$\frac{1}{3}$	Vorschlag		
+quarter	sehemu	Viertel	quarter	robo	$\frac{1}{4}$	Vorschlag		
+decimal	desimali	Dezimalzahl	decimal	desimali	$3.58$	VETA, LP2023		
+decimal-point	desimali	Komma	decimal point	nukta ya desimali	$3\mathbf{.}58$	VETA		Germany writes a comma: 3,58.
+tenths	desimali	Zehntel	tenths	sehemu za kumi	$0.1$	VETA		
+hundredths	desimali	Hundertstel	hundredths	sehemu za mia	$0.01$	VETA		
+thousandths	desimali	Tausendstel	thousandths	sehemu za elfu	$0.001$	VETA		
+round-off	desimali	runden	round off	kadiria kwa kukaribisha	$3.58 \approx 3.6$	VETA		
+approximately	desimali	ungefähr	approximately	takribani	$\approx$	VETA		
+estimate	desimali	schätzen, überschlagen	estimate	kadiria		VETA, LP2019		
+estimate-noun	desimali	Überschlag	estimate (noun)	makadirio		LP2019		
+convert	desimali	umwandeln	convert	badilisha	$\frac{1}{4} = 0.25$	VETA		
+percentage	asilimia	Prozent	percent, percentage	asilimia	$\%$	VETA, LP2023		
+percent-of	asilimia	Prozent von	percent of	asilimia ya	$25\,\%$ of $80$	VETA		
+increase	asilimia	Zunahme	increase	ongezeko		VETA		
+decrease	asilimia	Abnahme	decrease	upungufu		VETA		
+discount	asilimia	Rabatt	discount	punguzo la bei		VETA		
+profit	asilimia	Gewinn	profit	faida		LP2019		
+loss	asilimia	Verlust	loss	hasara		LP2019		
+simple-interest	asilimia	Zinsen	simple interest	riba rahisi		VETA		
+ratio	asilimia	Verhältnis	ratio	uwiano	$2 : 3$	VETA, LP2019		
+proportion	asilimia	Proportionalität	proportion	uwiano sawa	$2 : 3 = 4 : 6$	VETA		
+rate	asilimia	Größe je Einheit	rate	kiwango kwa kipimo	TSh\,500/kg	VETA		
+scale	asilimia	Maßstab	scale	skeli	$1 : 100$	Vorschlag		
+unit	vipimo	Einheit	unit	kipimo	m, kg, l	VETA		
+measure	vipimo	messen	measure	pima		VETA		
+length	vipimo	Länge	length	urefu	m	VETA, LP2019		
+mass	vipimo	Masse (Gewicht)	mass, weight	uzani	kg	LP2019		
+capacity	vipimo	Volumen von Flüssigkeiten	capacity	ujazo	l	LP2019		
+time	vipimo	Zeit	time	muda	h, min, s	VETA, LP2023		
+money	vipimo	Geld	money	fedha	TSh	LP2019, LP2023		
+shilling	vipimo	Schilling	shilling	shilingi	TSh\,1\,000	LP2023		
+millimetre	vipimo	Millimeter	millimetre	milimita	mm	VETA		
+centimetre	vipimo	Zentimeter	centimetre	sentimita	cm	VETA		
+metre	vipimo	Meter	metre	mita	m	VETA, LP2019		
+kilometre	vipimo	Kilometer	kilometre	kilomita	km	VETA		
+gram	vipimo	Gramm	gram	gramu	g	LP2023		
+kilogram	vipimo	Kilogramm	kilogram	kilogramu	kg	VETA		
+tonne	vipimo	Tonne	tonne	tani	t	Vorschlag		
+millilitre	vipimo	Milliliter	millilitre	mililita	ml	VETA		
+litre	vipimo	Liter	litre	lita	l	VETA		
+hour-minute-second	vipimo	Stunde, Minute, Sekunde	hour, minute, second	saa, dakika, sekunde	h, min, s	VETA		
+speed	vipimo	Geschwindigkeit	speed	kasi	km/h	VETA, LP2023		LP2019 also: mwendokasi.
+distance	vipimo	Strecke, Entfernung	distance	umbali	km	VETA		
+rectangle	maumbo	Rechteck	rectangle	mstatili		VETA, LP2023		
+square	maumbo	Quadrat	square	mraba		VETA, LP2023		
+triangle	maumbo	Dreieck	triangle	pembetatu		VETA, LP2019		
+circle	maumbo	Kreis	circle	duara		VETA, LP2019		
+cube	maumbo	Würfel	cube	mchemraba		VETA, LP2019		
+cuboid	maumbo	Quader	cuboid	mche mstatili		Vorschlag		
+side	maumbo	Seite	side	upande		Vorschlag		
+angle	maumbo	Winkel	angle	pembe	$\angle$	VETA, LP2019		
+right-angle	maumbo	rechter Winkel	right angle	pembe ya nyuzi 90	$90^\circ$	VETA		
+width	maumbo	Breite	width	upana	$w$	VETA		
+height	maumbo	Höhe	height	kimo	$h$	VETA, LP2019		
+perimeter	maumbo	Umfang	perimeter	mzingo	$P = 2l + 2w$	VETA, LP2023		
+area	maumbo	Flächeninhalt	area	eneo	$A = l \times w$	VETA, LP2023		
+volume	maumbo	Volumen (Rauminhalt)	volume	ujazo	$V = l \times w \times h$	VETA, LP2023		
+square-centimetre	maumbo	Quadratzentimeter	square centimetre	sentimita za mraba	cm$^2$	Vorschlag		
+cubic-centimetre	maumbo	Kubikzentimeter	cubic centimetre	sentimita za ujazo	cm$^3$	Vorschlag		
+diameter	maumbo	Durchmesser	diameter	kipenyo	$d$	VETA		
+radius	maumbo	Radius	radius	nusu kipenyo	$r$	VETA		
+data	takwimu	Daten	data	takwimu		LP2019		
+table	takwimu	Tabelle	table	jedwali		LP2023		
+bar-chart	takwimu	Säulendiagramm	bar chart	grafu ya mihimili		Vorschlag		
+line-graph	takwimu	Liniendiagramm	line graph	grafu ya mstari		Vorschlag		
+mean	takwimu	Mittelwert (Durchschnitt)	mean, average	wastani	$(2 + 4 + 9) \div 3 = 5$	LP2023		
+median	takwimu	Median (Zentralwert)	median	kati	$2, \mathbf{4}, 9$	Vorschlag		
+word-problem	hadithi	Textaufgabe	word problem	swali la hadithi		VETA		
+altogether	hadithi	insgesamt	altogether, in total	kwa jumla	$+$	Vorschlag		
+how-many	hadithi	wie viele?	how many?	ngapi?		Vorschlag		
+how-much	hadithi	wie viel? (Geld)	how much?	kiasi gani?		Vorschlag		
+more-than	hadithi	mehr als	more than	zaidi ya	$+$	Vorschlag		
+fewer-than	hadithi	weniger als	less than, fewer than	pungufu ya	$-$	Vorschlag		
+how-many-more	hadithi	wie viele mehr?	how many more?	ngapi zaidi?	$-$	Vorschlag		
+left	hadithi	übrig	left, remaining	iliyobaki	$-$	Vorschlag		
+difference-between	hadithi	Unterschied zwischen	difference between	tofauti kati ya	$-$	Vorschlag		
+each	hadithi	jeder, jede, jedes	each	kila mmoja	$\times$ / $\div$	Vorschlag		
+per	hadithi	pro, je	per	kwa kila	km/h	VETA		
+share-equally	hadithi	gerecht verteilen	share equally	gawanya sawa	$\div$	Vorschlag		
+twice	hadithi	doppelt so viel	twice as many	mara mbili	$\times 2$	Vorschlag		
+half-of	hadithi	die Hälfte von	half of	nusu ya	$\div 2$	Vorschlag		
+at-least	hadithi	mindestens	at least	angalau	$\geq$	Vorschlag		
+at-most	hadithi	höchstens	at most, not more than	isiyozidi	$\leq$	LP2019		
+increase-by	hadithi	erhöhen um	increase by	ongeza kwa	$+$	Vorschlag		
+decrease-by	hadithi	verringern um	decrease by	punguza kwa	$-$	Vorschlag		
+find	hadithi	bestimme, finde	find	tafuta		LP2019		
+read-plus	kusoma	drei plus vier gleich sieben	three plus four equals seven	tatu jumlisha nne ni sawa na saba	$3 + 4 = 7$	Vorschlag		
+read-minus	kusoma	neun minus fünf gleich vier	nine minus five equals four	tisa toa tano ni sawa na nne	$9 - 5 = 4$	Vorschlag		
+read-times	kusoma	drei mal vier	three times four	tatu mara nne	$3 \times 4$	Vorschlag		
+read-divided	kusoma	zwölf geteilt durch drei	twelve divided by three	kumi na mbili gawanya kwa tatu	$12 \div 3$	Vorschlag		
+read-three-quarters	kusoma	drei Viertel	three quarters	robo tatu	$\frac{3}{4}$	Vorschlag		
+read-two-fifths	kusoma	zwei Fünftel	two fifths	mbili ya tano	$\frac{2}{5}$	Vorschlag		How do teachers read 2/5 aloud?
+read-decimal	kusoma	drei Komma fünf acht	three point five eight	tatu nukta tano nane	$3.58$	Vorschlag		
+read-squared	kusoma	zehn hoch zwei	ten squared	kumi kipeo cha pili	$10^2$	Vorschlag		
+read-cubed	kusoma	zwei hoch drei	two cubed	mbili kipeo cha tatu	$2^3$	Vorschlag		
+read-root	kusoma	Wurzel aus fünfundzwanzig	the square root of twenty-five	kipeuo cha pili cha ishirini na tano	$\sqrt{25}$	Vorschlag		
+read-percent	kusoma	fünfundzwanzig Prozent	twenty-five percent	asilimia ishirini na tano	$25\,\%$	Vorschlag		
+read-ratio	kusoma	zwei zu drei	two to three	mbili kwa tatu	$2 : 3$	Vorschlag		
+read-greater	kusoma	sieben ist größer als fünf	seven is greater than five	saba ni kubwa kuliko tano	$7 > 5$	Vorschlag		
+read-305	kusoma	dreihundertfünf	three hundred and five	mia tatu na tano	$305$	Vorschlag		
+read-million	kusoma	eine Million zweihundertfünfzigtausend	one million two hundred and fifty thousand	milioni moja, laki mbili na elfu hamsini	$1\,250\,000$	Vorschlag		
+mathematics	darasani	Mathematik	mathematics	hisabati		VETA		
+exercise	darasani	Aufgabe, Übung	exercise	zoezi		VETA		
+answer	darasani	Antwort, Ergebnis	answer, result	jibu		VETA, LP2019		
+step	darasani	Schritt	step	hatua		VETA		
+worked-example	darasani	Musterbeispiel	worked example	mfano uliotatuliwa		VETA		
+show-your-work	darasani	Rechenweg aufschreiben	show your work	onyesha hatua za hesabu		VETA		
+check-your-answer	darasani	Probe machen	check your answer	hakiki jibu lako		VETA		
+hint	darasani	Tipp	hint	kidokezo		VETA		
+mistake	darasani	Fehler	mistake	kosa		LP2019		
+homework	darasani	Hausaufgabe	homework	kazi ya nyumbani		Vorschlag		
+test	darasani	Test, Prüfung	test, exam	mtihani		VETA		
+flashcards	darasani	Lernkarten	flashcards	kadi za kujifunzia		Vorschlag		
+learner	darasani	Schüler, Schülerin	learner	mwanafunzi		LP2019		
+parents	darasani	Eltern und Erziehungsberechtigte	parents and guardians	wazazi na walezi		Vorschlag		

@@ -23,7 +23,7 @@ Noch nicht eingesetzt.
 
 * Englische Fassung
 
-Am 29.11.2026 übersetzt: =exercise-place-value-a.en.tex=, =exercise-place-value-b.en.tex=, =flashcards-place-value.en.tex=, =place-value-decimals.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+Am 29.11.2026 übersetzt: =exercise-place-value-a.en.tex=, =exercise-place-value-b.en.tex=, =flashcards-place-value.en.tex=, =place-value-decimals.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
 
 * Herkunft
 

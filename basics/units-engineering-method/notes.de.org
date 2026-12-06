@@ -42,7 +42,7 @@ Noch nicht eingesetzt.
 
 * Englische Fassung
 
-Am 29.11.2026 übersetzt: =exercise-engineering-method.en.tex=, =flashcards-engineering-method.en.tex=, =units-engineering-method.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+Am 29.11.2026 übersetzt: =exercise-engineering-method.en.tex=, =flashcards-engineering-method.en.tex=, =units-engineering-method.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
 
 * Herkunft
 

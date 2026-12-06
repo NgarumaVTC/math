@@ -94,7 +94,7 @@ Noch nicht eingesetzt.
 
 * Englische Fassung
 
-Am 29.11.2026 übersetzt: =column-addition-subtraction.en.tex=, =exercise-addition-subtraction.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+Am 29.11.2026 übersetzt: =column-addition-subtraction.en.tex=, =exercise-addition-subtraction.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
 
 Bewusst abweichend vom Original: Subtraktion durch Borgen (decomposition) statt Ergänzen, wie in Tanzania gelehrt; neues Hauptbeispiel 7352 − 2816, das Borgen über die Null in einem eigenen Kasten. Übung B mit Platz über jeder Rechnung für die geborgten Werte.
 

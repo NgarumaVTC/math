@@ -24,7 +24,7 @@ Noch nicht eingesetzt.
 
 * Englische Fassung
 
-Am 29.11.2026 übersetzt: =exercise-word-problems.en.tex=, =flashcards-word-problems.en.tex=, =word-problems.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+Am 29.11.2026 übersetzt: =exercise-word-problems.en.tex=, =flashcards-word-problems.en.tex=, =word-problems.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
 
 Bewusst abweichend vom Original: Schule kauft Fußbälle in TZS statt Verein in Euro; Kleinbus statt Bus; tanzanische Namen.
 

@@ -1,0 +1,40 @@
+% translation-of: none (Prüfliste zu glossary.sw.tex)
+% Prüfliste für die Swahili-Lehrkraft vor Ort: jede Zeile der Begriffsliste mit Quelle,
+% Hinweis und einer leeren Spalte zum Hineinschreiben. Querformat, zum Ausdrucken.
+% Die Nummern gelten nur für diesen Ausdruck; maßgeblich ist der Stand in der Fußzeile.
+\documentclass[10pt,a4paper,landscape]{article}
+\input{praeambel}
+\usepackage[landscape,top=10mm,bottom=12mm,left=10mm,right=10mm]{geometry}
+\usepackage{longtable}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\input{begriffe}
+
+\begin{document}
+
+{\color{akzent}\Large\bfseries Msamiati wa Hisabati: kuhakiki\enspace
+  \textperiodcentered\enspace Checking the glossary}\par\vspace{2mm}
+
+\begin{minipage}[t]{0.49\linewidth}\small
+Please check every Kiswahili word. Is it the word that teachers and learners in Tanzania
+use? If yes, write \textbf{OK} in the last column. If no, write the correct word there.
+\textbf{new} means: this word is our own proposal. Please check these words very
+carefully. Please also check the Kiswahili text at the top of the sheet
+\emph{Msamiati wa Hisabati}.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\linewidth}\small
+Tafadhali hakiki kila neno la Kiswahili. Je, ni neno ambalo walimu na wanafunzi wa
+Tanzania wanatumia? Kama ndiyo, andika \textbf{OK} kwenye safu ya mwisho. Kama hapana,
+andika neno sahihi hapo. \textbf{new} ina maana: neno hili ni pendekezo letu. Tafadhali
+hakiki maneno haya kwa makini sana.
+\end{minipage}\par\vspace{2mm}
+
+{\footnotesize\color{grauton}Muhtasari 2019, 2023: Muhtasari wa Somo la Hisabati, Elimu ya
+Msingi (Taasisi ya Elimu Tanzania).\quad VETA: Mathematics Vocabulary, VETA Level~I, Motor
+Vehicle Mechanics (not an official VETA list).\par}
+\vspace{1mm}
+
+\prueftabelle
+
+\end{document}

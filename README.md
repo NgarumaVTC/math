@@ -14,14 +14,16 @@ primary school and the O-level syllabus is set out in
 ## Languages
 
 - **German** (`….de.tex`) is the original and the authoritative version.
-- **English** (`….en.tex`) is the translation, because English is the language of
-  instruction in Tanzania. Key terms carry their **Kiswahili** equivalent inline,
-  e.g. *fraction* (sehemu). There is no separate Kiswahili version.
-- An English file names the German version and the commit it was translated from, so a
-  translation that has fallen behind can be found. Kiswahili terms count as unchecked until
-  a native speaker has read them.
+- **Kiswahili with English terms** (`….sw.tex`) is the version for Tanzania, under
+  construction since December 2026. Explanations are in Kiswahili, which the learners
+  understand; every key term also appears in English, the language of the exams. Exercises
+  move step by step towards exam English.
+- Every key term is kept once, in the glossary
+  [basics/glossary/glossary.tsv](basics/glossary/glossary.tsv): Kiswahili, English, German
+  and the symbol. The sheets take their terms from there.
+- Kiswahili counts as unchecked until a Kiswahili teacher in Tanzania has checked it.
 
-All sheets in `basics/` exist in English (….en.tex), with the key terms in Kiswahili. The written methods, money (TZS) and everyday examples are adapted to Tanzania; each folder's `notes.de.org` says where. The notes themselves are German.
+Until they are replaced, the sheets in `basics/` also exist in English (….en.tex), with the key terms in Kiswahili. The written methods, money (TZS) and everyday examples are adapted to Tanzania; each folder's `notes.de.org` says where. The notes themselves are German.
 
 ## Folders
 

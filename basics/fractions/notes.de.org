@@ -41,7 +41,7 @@ Noch nicht eingesetzt.
 
 * Englische Fassung
 
-Am 29.11.2026 übersetzt: =exercise-fractions-a.en.tex=, =exercise-fractions-b.en.tex=, =exercise-fractions-c.en.tex=, =flashcards-fractions.en.tex=, =fractions.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =teaching/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
+Am 29.11.2026 übersetzt: =exercise-fractions-a.en.tex=, =exercise-fractions-b.en.tex=, =exercise-fractions-c.en.tex=, =flashcards-fractions.en.tex=, =fractions.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
 
 Bewusst abweichend vom Original: Merkhilfe „numerator on top, denominator down below“ statt „Zaunkönig über Nest“.
 

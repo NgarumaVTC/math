@@ -13,7 +13,7 @@ offenen Punkte stehen dort unter „Offen“.
 * Englische Fassung
 ** DONE Grundlagen übersetzt (29.11.2026)
 Merkblätter, Buch, Übungsblätter und Lernkarten in =basics/= als =….en.tex=, mit Swahili
-inline (=\sw{…}=, Glossar in =teaching/glossary/=). Schriftliche Verfahren, Geld und Alltag
+inline (=\sw{…}=, Glossar in =basics/glossary/=). Schriftliche Verfahren, Geld und Alltag
 an Tanzania angepasst; was abweicht, steht je Ordner in =notes.de.org= unter „Englische
 Fassung“. =ids.py= prüft, dass englische Karten die deutschen IDs tragen.
 ** TODO Swahili von einer Muttersprachlerin oder einem Muttersprachler prüfen lassen
