@@ -30,7 +30,11 @@ Schülerinnen, ihre Schule, ihr Verein, Eltern, Termine, Abrechnung und fremdes 
   - Merkblatt: Erklärung auf Kiswahili; Aufgabentext im Musterbeispiel englisch, Kommentar
     zum Lösungsweg auf Kiswahili. Oben ein Kasten mit dem Wortschatz des Kapitels.
   - Übungen in drei Stufen (Blatt a, b, c): Kiswahili mit englischen Fachwörtern → einfaches
-    Englisch mit Swahili-Glosse der Signalwörter → Englisch auf Prüfungsniveau.
+    Englisch mit Swahili-Glosse der Signalwörter → Englisch auf Prüfungsniveau. Ein Kapitel
+    mit nur einem Übungsblatt bekommt Stufe 2. Stufe 2 und 3 stehen nach `\begin{document}`
+    auf `\selectlanguage{british}` (babel kennt für Swahili keine Trennmuster). Die
+    `\wortleiste` darf in den `\merkkasten`; ist das Blatt auch dann zu voll, `\swneno{id}`
+    hinter dem englischen Wort.
   - Lernkarten: Frage englisch, Antwort Kiswahili plus ein englischer Satz zum Laut-Sagen;
     dazu Vokabelkarten Kiswahili → English.
   - Die bestehenden `….en.tex` werden beim Umbau durch `….sw.tex` ersetzt, nicht gepflegt.

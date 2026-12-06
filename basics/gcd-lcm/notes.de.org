@@ -24,6 +24,14 @@ Aufgaben links, Lösungen rechts, senkrechte Knickkante. Die Makros dafür liege
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 umgebaut: =gcd-lcm.sw.tex=. Blatt 1 (Teiler, Vielfache, Sachaufgaben mit
+Daladala und Neema) Stufe 1 auf Kiswahili; Blatt 2 (Primfaktoren) Stufe 2 auf einfachem
+Englisch. Blatt 2 ist so voll, dass keine Wortleiste passt; dort steht /namba tasa/ klein
+hinter „prime number“ (=\swneno=). In Aufgabe 7 heißt „as many … as possible“ „mengi kabisa“
+(die meisten), ohne /-wezekana/. Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =gcd-lcm.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.

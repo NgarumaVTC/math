@@ -46,6 +46,13 @@ ergibt für 1..500 die Zahl. Ohne Installation geht es auf =live.lean-lang.org=.
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 umgebaut: =divisibility-lean.sw.tex=. Text und Kommentare im Code auf
+Kiswahili, Bezeichner englisch wie in der englischen Fassung (=hcf=, =lcm=,
+=primeFactors=). Ohne Wortschatz-Kasten, sonst läuft das Zusatzblatt auf drei Seiten. Nicht
+in Lean nachgeprüft. Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =divisibility-lean.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
