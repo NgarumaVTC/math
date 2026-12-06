@@ -45,6 +45,11 @@ Schülerinnen, ihre Schule, ihr Verein, Eltern, Termine, Abrechnung und fremdes 
   wird nie als geprüft dargestellt; die Spalte `checked` der Begriffsliste trägt das Datum.
 - Hinweise an die Lehrkräfte vor Ort: gemischt wie die Schülerblätter oder bewusst einfaches
   Englisch (kurze Sätze, ein Gedanke je Satz, die Wörter der Begriffsliste).
+- **Eindeutig wie die SMCP** (IMO Standard Marine Communication Phrases), in Kiswahili und
+  Englisch: keine Modalverben, die zwischen Können und Dürfen schwanken (can, may, might,
+  could, should; Swahili *-weza*). Stattdessen Befehl oder Verbot („Cancel only a factor.“,
+  „usiondoe 2“), „is it correct …?“, „must“ / *lazima* für Pflicht, und den Grund dazu
+  („si kigawo“). Auch nicht „as far as you can“, sondern „simplify fully“.
 - **Englisch** sind Pfade, Datei- und Ordnernamen, Skript-Schalter und Make-Ziele.
   **Deutsch** bleiben vorerst Prosa, `notes.de.org`, LaTeX-Makros (`\blattkopf`, `\aufgabe`,
   `\knickkante`), Farbnamen und die Dateinamen in `lib/`. Im deutschen Text deutsche

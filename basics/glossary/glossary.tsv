@@ -29,7 +29,7 @@ division	matendo	Division	division	kugawanya	$\div$	VETA, LP2019		German books w
 divisor	matendo	Divisor (Teiler)	divisor	kigawanyo	$12 \div \mathbf{3}$	LP2019		Please check: is kigawanyo the number we divide by?
 quotient	matendo	Quotient	quotient	jibu la kugawanya	$12 \div 3 = \mathbf{4}$	VETA		
 remainder	matendo	Rest	remainder	baki	$14 \div 3 = 4$ r $\mathbf{2}$	VETA, LP2019		
-calculate	matendo	berechnen	calculate	kokotoa		VETA, LP2019		
+calculate	matendo	berechnen	calculate, work out	kokotoa		VETA, LP2019		
 brackets	matendo	Klammern	brackets	mabano	$(\;)$	VETA		The M in MAGAZIJUTO.
 order-of-operations	matendo	Rechenreihenfolge	order of operations	mpangilio wa kufanya hesabu	$3 + 4 \times 5 = 23$	VETA		
 bodmas	matendo	Klammer vor Punkt vor Strich	BODMAS	MAGAZIJUTO		LP2019		MAGAZIJUTO = Mabano, Gawanya, Zidisha, Jumlisha, Toa. Please check.
@@ -56,6 +56,7 @@ prime-factors	vigawo	Primfaktorzerlegung	prime factorisation	vigawo tasa	$12 = 2
 hcf	vigawo	größter gemeinsamer Teiler (ggT)	highest common factor (HCF)	Kigawo Kikubwa cha Shirika (KKS)	$\mathrm{HCF}(12, 18) = 6$	LP2023		VETA list: kigawo kikubwa cha pamoja.
 lcm	vigawo	kleinstes gemeinsames Vielfaches (kgV)	lowest common multiple (LCM)	Kigawe Kidogo cha Shirika (KDS)	$\mathrm{LCM}(4, 6) = 12$	LP2023		VETA list: kiziduo kidogo zaidi cha pamoja.
 fraction	sehemu	Bruch	fraction	sehemu	$\frac{3}{4}$	VETA, LP2023		
+whole	sehemu	das Ganze	whole	kizima	$\frac{4}{4} = 1$	Vorschlag		Plural: vizima (the wholes in a mixed number).
 numerator	sehemu	Zähler	numerator	kiasi	$\frac{\mathbf{3}}{4}$	LP2019		VETA list: namba ya juu ya sehemu.
 denominator	sehemu	Nenner	denominator	asili	$\frac{3}{\mathbf{4}}$	LP2019		VETA list: namba ya chini ya sehemu.
 proper-fraction	sehemu	echter Bruch	proper fraction	sehemu halisi	$\frac{3}{4}$	VETA		
@@ -169,6 +170,17 @@ read-ratio	kusoma	zwei zu drei	two to three	mbili kwa tatu	$2 : 3$	Vorschlag
 read-greater	kusoma	sieben ist größer als fünf	seven is greater than five	saba ni kubwa kuliko tano	$7 > 5$	Vorschlag		
 read-305	kusoma	dreihundertfünf	three hundred and five	mia tatu na tano	$305$	Vorschlag		
 read-million	kusoma	eine Million zweihundertfünfzigtausend	one million two hundred and fifty thousand	milioni moja, laki mbili na elfu hamsini	$1\,250\,000$	Vorschlag		
+write	maagizo	schreiben, aufschreiben	write, write down	andika		Vorschlag		
+same	maagizo	gleich, derselbe	same	ileile		Vorschlag		Agrees with the noun: asili ileile, kiasi kilekile.
+different	maagizo	verschieden	different	tofauti		Vorschlag		
+compare	maagizo	vergleichen	compare	linganisha	$<\;=\;>$	Vorschlag		
+given	maagizo	gegeben	given	iliyotolewa		Vorschlag		
+simplify-fully	maagizo	vollständig kürzen	simplify fully, in its simplest form	rahisisha kikamilifu	$\frac{18}{24} = \frac{3}{4}$	Vorschlag		
+first-then	maagizo	erst …, dann …	first …, then …	kwanza …, kisha …		Vorschlag		
+bigger	maagizo	größer	bigger	kubwa zaidi		Vorschlag		
+correct	maagizo	richtig	correct, right	sahihi		VETA		
+wrong	maagizo	falsch	wrong, incorrect	si sahihi		VETA		
+cross-out	maagizo	durchstreichen	cross out	piga mstari juu yake		Vorschlag		
 mathematics	darasani	Mathematik	mathematics	hisabati		VETA		
 exercise	darasani	Aufgabe, Übung	exercise	zoezi		VETA		
 answer	darasani	Antwort, Ergebnis	answer, result	jibu		VETA, LP2019		

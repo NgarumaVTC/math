@@ -39,6 +39,30 @@ beide sind auf den Blättern als Falle ausgewiesen. Kein Name auf den Blättern.
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Pilot für den Umbau auf Kiswahili mit englischen Fachwörtern (06.12.2026); die übrigen
+Kapitel folgen diesem Muster. Fachwörter kommen aus [[file:../glossary/notes.de.org][der Begriffsliste]].
+
+- =fractions.sw.tex= :: Merkblatt. Erklärung auf Kiswahili, oben der Kasten „Maneno ya sura
+  hii“ mit den zwölf Wörtern des Kapitels. Jedes Fachwort beim ersten Auftreten mit dem
+  englischen Wort dahinter. Drei Musterbeispiele (=\mfano=) mit englischer Aufgabe, wie
+  sie in der Prüfung steht: „Simplify …“, „Which is bigger …“, „Work out …“. Teile heißen
+  „vipande“, weil „sehemu“ zugleich „Bruch“ ist. Merkhilfe „kiasi juu, asili chini“.
+- =exercise-fractions-a.sw.tex= :: Stufe 1. Aufträge auf Kiswahili, Fachwörter mit Englisch.
+- =exercise-fractions-b.sw.tex= :: Stufe 2. Einfaches Englisch, unter dem Merkkasten eine
+  Wortleiste „english = kiswahili“ für die Wörter der Aufträge.
+- =exercise-fractions-c.sw.tex= :: Stufe 3. Englisch wie in der Prüfung, ohne Hilfe.
+- =flashcards-fractions.sw.tex= :: Frage englisch, Antwort auf Kiswahili, darunter mit
+  „Sema“ ein englischer Satz zum Laut-Sagen. Am Ende 15 Vokabelkarten Kiswahili → English
+  aus der Begriffsliste.
+
+Die Stufe hängt am Blatt, nicht am Stoff: a ist zugleich das leichteste Thema. Ob der
+Sprung von a nach c in einem Kapitel zu groß ist, zeigt erst der Unterricht.
+
+Ungeprüft. Kiswahili prüft die Swahili-Lehrkraft vor Ort; den Inhalt des Merkblatts prüft
+Axel an einer deutschen Rückübersetzung (nicht im Repo).
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =exercise-fractions-a.en.tex=, =exercise-fractions-b.en.tex=, =exercise-fractions-c.en.tex=, =flashcards-fractions.en.tex=, =fractions.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.

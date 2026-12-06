@@ -1,0 +1,182 @@
+% translation-of: fractions.de.tex @ d6aa60e
+% Karatasi ya maelezo: sehemu (Merkblatt Brüche), Kiswahili mit englischen Fachwörtern.
+% Seite 1: was ein Bruch ist, erweitern, kürzen, gemischte Zahlen, vergleichen. Seite 2:
+% die vier Rechenarten. Fallen F2 und F5. Fachwörter über \begriff aus der Begriffsliste.
+% Abweichend vom Original: Merkhilfe „kiasi juu, asili chini“ statt „Zaunkönig über Nest“;
+% Teile heißen „vipande“, weil „sehemu“ zugleich „Bruch“ heißt; die Musterbeispiele tragen
+% eine englische Aufgabe (Mfano), wie sie in der Prüfung steht.
+\ifdefined\imbuch\else
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=13mm,left=18mm,right=18mm]{geometry}
+\usepackage{tikz}
+\usepackage{enumitem}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+\input{begriffe}
+\fi
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{grauton}{HTML}{6B7280}
+\definecolor{linie}{HTML}{C9CED6}
+\definecolor{warnung}{HTML}{B45309}
+\definecolor{kastenton}{HTML}{EEF4F9}
+
+\setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
+
+\newcommand{\block}[2]{%
+  \vspace{2.5mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \par\vspace{0.5mm}
+  {\color{akzent}\hrule height 0.8pt}
+  \par\vspace{1.5mm}}
+
+\newcommand{\achtung}[2]{%
+  \begin{tikzpicture}
+    \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+  \end{tikzpicture}\par}
+
+% Musterbeispiel: die Aufgabe auf Englisch, wie in der Prüfung.
+\newcommand{\mfano}[1]{{\color{akzent}\small\bfseries Mfano}\enspace\textit{#1}\par\vspace{1mm}}
+
+\newcommand{\falsch}[1]{{\small\color{grauton} si $#1$}}
+\ifdefined\imbuch\else\begin{document}\fi
+
+{\color{akzent}\LARGE\bfseries Sehemu}\enspace{\Large\color{grauton}Fractions}\par\vspace{1mm}
+{\small Ukurasa wa 1: sehemu ni nini, na jinsi ya kuibadilisha. Ukurasa wa 2: matendo
+manne ya hesabu.}\par
+
+\wortschatz{fraction, numerator, denominator, whole, equivalent-fractions,
+  expand-fraction, simplify, hcf, mixed-number, common-denominator, lcm, reciprocal}
+
+\block{Sehemu ni nini}{kiasi juu, asili chini}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \begin{minipage}[t]{9mm}\vspace{0pt}$\dfrac{3}{4}$\end{minipage}%
+  \begin{minipage}[t]{69mm}\vspace{0pt}\textbf{\begriff{numerator}} 3: idadi ya vipande
+  ninavyochukua.\par
+  \textbf{\begriff{denominator}} 4: \neno{whole} kimekatwa vipande 4 vilivyo sawa.
+  \end{minipage}
+  &
+  \begin{tikzpicture}[baseline=(current bounding box.north)]
+    \fill[akzent!35] (0,0) rectangle (4.5,0.8);
+    \draw[akzent,line width=0.7pt] (0,0) grid[xstep=1.5,ystep=0.8] (6,0.8);
+    \node[font=\small] at (3,-0.35) {vipande 3 kati ya 4 vilivyo sawa};
+  \end{tikzpicture}
+\end{tabular}
+
+\block{Kuzidisha kiasi na asili}{kiasi na asili mara namba ileile}
+
+$\dfrac{2}{3} = \dfrac{2 \times 4}{3 \times 4} = \dfrac{8}{12}$ \qquad Thamani haibadiliki:
+vipande ni vingi zaidi, lakini ni vidogo zaidi. Hizi ni \begriff{equivalent-fractions}.
+
+\block{Kurahisisha}{kiasi na asili kugawanya kwa namba ileile}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \mfano{Simplify $\dfrac{18}{24}$.}
+  $\dfrac{18}{24} = \dfrac{18 \div 6}{24 \div 6} = \dfrac{3}{4}$
+  &
+  \Begriff{hcf} ya 18 na 24 ni 6. Ukigawanya kwa KKS, unamaliza kwa hatua moja.
+  \textbf{Rahisisha} kila jibu kikamilifu.
+\end{tabular}
+
+\vspace{2mm}
+\achtung{Rahisisha kwa kuzidisha tu, kamwe si kwa kujumlisha.}{Namba hiyo lazima iwe
+\begriff{factor} cha kiasi \emph{chote} na cha asili \emph{yote}.\par\vspace{1.5mm}
+$\dfrac{2 \times 5}{2} = 5$ \quad sahihi, 2 ni kigawo. \qquad
+$\dfrac{2 + 5}{2} = \dfrac{7}{2}$ \quad hapa \textbf{usiondoe} 2: si kigawo.}
+
+\block{\Neno{mixed-number}}{kizima na sehemu}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{Namba mchanganyiko iwe sehemu:} vizima mara asili, jumlisha kiasi.
+  \par\vspace{2mm}
+  $2\dfrac{3}{4} = \dfrac{2 \times 4 + 3}{4} = \dfrac{11}{4}$
+  &
+  \textbf{Sehemu iwe namba mchanganyiko:} gawanya kiasi kwa asili; \begriff{remainder}
+  inakuwa kiasi kipya.\par\vspace{2mm}
+  $\dfrac{17}{5} = 3\dfrac{2}{5}$, \ kwa sababu $17 \div 5 = 3$ baki $2$
+\end{tabular}
+
+\block{Kulinganisha sehemu}{kwanza asili moja}
+
+\mfano{Which is bigger, $\dfrac{3}{4}$ or $\dfrac{5}{6}$?}
+\Begriff{common-denominator} ni 12: \
+$\dfrac{9}{12} < \dfrac{10}{12}$, kwa hiyo $\dfrac{3}{4} < \dfrac{5}{6}$.
+
+\newpage
+
+{\color{akzent}\LARGE\bfseries Sehemu: kukokotoa}\enspace
+{\Large\color{grauton}Working with fractions}\par
+
+\block{\Neno{addition} na \neno{subtraction}}{kwa asili ileile tu}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{Asili ileile:} jumlisha au toa kiasi tu; asili inabaki ileile.\par\vspace{2mm}
+  $\dfrac{2}{7} + \dfrac{3}{7} = \dfrac{5}{7}$
+  \par\vspace{2mm}
+  \textbf{Asili tofauti:} kwanza badilisha sehemu zote ziwe na
+  \textbf{\begriff{common-denominator}}. Asili moja ni \begriff{lcm} ya asili zote.
+  &
+  \mfano{Work out $\dfrac{1}{4} + \dfrac{1}{6}$.}
+  KDS ya 4 na 6 ni 12:\par\vspace{1mm}
+  $\dfrac{1}{4} + \dfrac{1}{6} = \dfrac{3}{12} + \dfrac{2}{12} = \dfrac{5}{12}$
+  \par\vspace{2mm}
+  $\dfrac{5}{6} - \dfrac{1}{4} = \dfrac{10}{12} - \dfrac{3}{12} = \dfrac{7}{12}$
+\end{tabular}
+
+\vspace{2mm}
+\achtung{Kamwe usijumlishe asili.}{$\dfrac{1}{2} + \dfrac{1}{3} = \dfrac{3}{6}
++ \dfrac{2}{6} = \dfrac{5}{6}$ \quad \falsch{\dfrac{2}{5}}}
+
+\block{\Neno{multiplication}}{kiasi mara kiasi, asili mara asili}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  $\dfrac{2}{3} \times \dfrac{3}{4} = \dfrac{2 \times 3}{3 \times 4} = \dfrac{6}{12} =
+  \dfrac{1}{2}$\par\vspace{2mm}
+  {\small\color{grauton}Hapa hakuna haja ya asili moja. Ukirahisisha kabla ya kukokotoa,
+  kazi inapungua.}
+  &
+  \textbf{Namba nzima mara sehemu:} namba inaingia kwenye kiasi tu.\par\vspace{2mm}
+  $3 \times \dfrac{1}{5} = \dfrac{3}{1} \times \dfrac{1}{5} = \dfrac{3}{5}$ \quad
+  \falsch{\dfrac{3}{15}}
+\end{tabular}
+
+\block{\Neno{division}}{zidisha kwa kinyume}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{\begriff{reciprocal}:} kiasi na asili zinabadilishana nafasi.\par\vspace{2mm}
+  $\dfrac{3}{4} \div \dfrac{2}{5} = \dfrac{3}{4} \times \dfrac{5}{2} = \dfrac{15}{8} =
+  1\dfrac{7}{8}$
+  &
+  \textbf{Sehemu kugawanya kwa namba nzima:} andika namba kama sehemu.\par\vspace{2mm}
+  $\dfrac{2}{3} \div 4 = \dfrac{2}{3} \times \dfrac{1}{4} = \dfrac{2}{12} = \dfrac{1}{6}$
+\end{tabular}
+
+\block{Kwa namba mchanganyiko}{inategemea tendo}
+
+\begin{tabular}{@{}p{80mm}p{80mm}@{}}
+  \textbf{Kujumlisha na kutoa:} vizima peke yake, sehemu peke yake.\par\vspace{2mm}
+  $2\dfrac{1}{2} + 1\dfrac{1}{3} = 3 + \dfrac{3}{6} + \dfrac{2}{6} = 3\dfrac{5}{6}$
+  &
+  \textbf{Kuzidisha na kugawanya:} kwanza badilisha kila namba iwe sehemu.\par\vspace{2mm}
+  $1\dfrac{1}{2} \times \dfrac{2}{3} = \dfrac{3}{2} \times \dfrac{2}{3} = \dfrac{6}{6} = 1$
+\end{tabular}
+
+\block{Kwa muhtasari}{at a glance}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{|l|c|l|}
+  \hline
+  \textbf{Tendo} & \textbf{Asili moja?} & \textbf{Jinsi gani} \\ \hline
+  \Begriff{addition}, \begriff{subtraction} & \textbf{ndiyo} & jumlisha au toa kiasi,
+    asili inabaki \\
+  \Begriff{multiplication} & hapana & kiasi mara kiasi, asili mara asili \\
+  \Begriff{division} & hapana & zidisha kwa kinyume \\ \hline
+\end{tabular}
+\end{center}
+
+\ifdefined\imbuch\else\end{document}\fi

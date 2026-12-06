@@ -1,0 +1,96 @@
+% translation-of: flashcards-fractions.de.tex @ d6aa60e
+% Kadi za kujifunzia: sehemu (Lernkarten Brüche). Faltblatt wie die übrigen: Fragen links,
+% Antworten rechts. Frage englisch, wie in der Prüfung; Antwort auf Kiswahili und darunter
+% mit \sema ein englischer Satz zum Laut-Sagen. Dieselben IDs wie die deutschen Karten. Am
+% Ende Vokabelkarten Kiswahili → English aus der Begriffsliste (\wortkarten, ohne ID).
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\input{begriffe}
+\kartenluft
+\renewcommand{\arraystretch}{1.7}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Sehemu}\par
+{\large\color{grauton}Flashcards: Fractions}\par\vspace{1mm}
+{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
+(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. Maneno baada ya
+\textbf{\color{akzent}Kumbuka}: andika kwenye kadi ukitaka. Baada ya
+\textbf{\color{akzent}Sema} kuna sentensi ya Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+
+\begin{karten}
+
+\thema{Maneno ya msingi na kubadilisha sehemu}
+
+\karte{K0109}{6}{Fraction: what do the numerator and the denominator say?}{%
+  \textbf{\Neno{denominator}}: \neno{whole} kimekatwa vipande vingapi vilivyo sawa.\newline \textbf{\Neno{numerator}}: ninachukua vipande vingapi.\sema{The denominator is the number of equal parts.}\zusatz{Kiasi juu, asili chini.}}
+
+\karte{K0110}{6}{Fraction: what does an \textbf{equivalent fraction} mean?}{%
+  Kiasi na asili zimezidishwa kwa namba \textbf{ileile}.\newline $\dfrac{2}{3} = \dfrac{8}{12}$\sema{Multiply the numerator and the denominator by the same number.}\zusatz{Thamani haibadiliki.}}
+
+\karte{K0111}{6}{Fraction: what does \textbf{simplifying} mean?}{%
+  Kiasi na asili kugawanya kwa namba \textbf{ileile}.\newline $\dfrac{18}{24} = \dfrac{3}{4}$\sema{Divide the numerator and the denominator by the same number.}\zusatz{Ukitumia KKS, ni hatua moja.}}
+
+\karte{K0112}{6}{Simplifying a fraction: is it correct to cancel the 2 in $\dfrac{2 + 5}{2}$?}{%
+  \textbf{Hapana.} Rahisisha kwa kuzidisha tu: $\dfrac{2 + 5}{2} = \dfrac{7}{2}$.\sema{Cancel only a factor.}\zusatz{Katika $\dfrac{2 \times 5}{2} = 5$, ondoa 2: ni kigawo.}}
+
+\karte{K0113}{6}{What is a \textbf{mixed number}?}{%
+  Vizima na sehemu: $2\dfrac{3}{4} = 2 + \dfrac{3}{4}$\sema{A mixed number is a whole number and a fraction.}}
+
+\karte{K0114}{6}{How does a mixed number become a fraction?}{%
+  \textbf{Vizima mara asili, jumlisha kiasi}; asili inabaki.\newline $2\dfrac{3}{4} = \dfrac{2 \times 4 + 3}{4} = \dfrac{11}{4}$\sema{Multiply the whole number by the denominator and add the numerator.}}
+
+\karte{K0115}{6}{How does a fraction like $\dfrac{17}{5}$ become a mixed number?}{%
+  Gawanya kiasi kwa asili; baki inakuwa kiasi kipya.\newline $17 \div 5 = 3$ baki $2$, kwa hiyo $3\dfrac{2}{5}$\sema{Divide the numerator by the denominator. The remainder is the new numerator.}}
+
+\karte{K0116}{6}{How do I compare two fractions?}{%
+  Zipe \textbf{asili ileile}, kisha linganisha kiasi cha kila sehemu.\newline $\dfrac{3}{4} = \dfrac{9}{12} < \dfrac{10}{12} = \dfrac{5}{6}$\sema{Change to the same denominator, then compare the numerators.}}
+
+\karte{K0117}{6}{What is the \textbf{common denominator} of two fractions?}{%
+  \textbf{KDS} ya asili zote.\newline $\dfrac{1}{4}$ na $\dfrac{1}{6}$: asili moja ni 12\sema{The common denominator is the LCM of the denominators.}}
+
+\thema{Kukokotoa na sehemu}
+
+\karte{K0118}{6}{Adding and subtracting fractions with the \textbf{same} denominator?}{%
+  Jumlisha au toa kiasi, \textbf{asili inabaki}.\newline $\dfrac{2}{7} + \dfrac{3}{7} = \dfrac{5}{7}$\sema{Add the numerators. The denominator stays the same.}}
+
+\karte{K0119}{6}{Adding and subtracting fractions with \textbf{different} denominators?}{%
+  Kwanza badilisha ziwe na \textbf{asili moja}, kisha kokotoa kiasi.\newline $\dfrac{1}{4} + \dfrac{1}{6} = \dfrac{3}{12} + \dfrac{2}{12} = \dfrac{5}{12}$\sema{First change to the common denominator.}}
+
+\karte{K0120}{6}{Fractions: $\dfrac{1}{2} + \dfrac{1}{3} = \;?$}{%
+  $\dfrac{3}{6} + \dfrac{2}{6} = \mathbf{\dfrac{5}{6}}$ \quad si $\dfrac{2}{5}$\sema{Never add the denominators.}\zusatz{Kamwe usijumlishe asili.}}
+
+\karte{K0121}{6}{How do I multiply two fractions?}{%
+  \textbf{Kiasi mara kiasi, asili mara asili.}\newline $\dfrac{2}{3} \times \dfrac{3}{4} = \dfrac{6}{12} = \dfrac{1}{2}$\sema{Multiply the numerators and multiply the denominators.}\zusatz{Hakuna haja ya asili moja. Ukirahisisha kwanza, kazi inapungua.}}
+
+\karte{K0122}{6}{Whole number times fraction: $3 \times \dfrac{1}{5} = \;?$}{%
+  $\mathbf{\dfrac{3}{5}}$ \quad si $\dfrac{3}{15}$\sema{Three times one fifth is three fifths.}\zusatz{3 ni $\dfrac{3}{1}$; inaingia kwenye kiasi tu.}}
+
+\karte{K0123}{6}{Fraction: what is the \textbf{reciprocal}?}{%
+  Kiasi na asili zinabadilishana nafasi.\newline Kinyume cha $\dfrac{2}{5}$ ni $\dfrac{5}{2}$, cha $4$ ni $\dfrac{1}{4}$.\sema{Turn the fraction upside down.}}
+
+\karte{K0124}{6}{How do I divide by a fraction?}{%
+  \textbf{Zidisha kwa kinyume.}\newline $\dfrac{3}{4} \div \dfrac{2}{5} = \dfrac{3}{4} \times \dfrac{5}{2} = \dfrac{15}{8} = 1\dfrac{7}{8}$\sema{To divide by a fraction, multiply by its reciprocal.}}
+
+\karte{K0125}{6}{How do I divide a fraction by a whole number?}{%
+  Zidisha kwa kinyume cha namba hiyo.\newline $\dfrac{2}{3} \div 4 = \dfrac{2}{3} \times \dfrac{1}{4} = \dfrac{1}{6}$\sema{Dividing by four is the same as multiplying by one quarter.}}
+
+\karte{K0126}{6}{Adding and subtracting mixed numbers --- how?}{%
+  Kokotoa \textbf{vizima peke yake, sehemu peke yake}.\newline $2\dfrac{1}{2} + 1\dfrac{1}{3} = 3\dfrac{5}{6}$\sema{Add the whole numbers, then add the fractions.}\zusatz{Ukitoa na sehemu ya kwanza ni ndogo kuliko ya pili, kwanza badilisha ziwe sehemu.}}
+
+\karte{K0127}{6}{Multiplying and dividing mixed numbers --- how?}{%
+  Kwanza \textbf{badilisha kila namba iwe sehemu}.\newline $1\dfrac{1}{2} \times \dfrac{2}{3} = \dfrac{3}{2} \times \dfrac{2}{3} = 1$\sema{Change mixed numbers to fractions first.}}
+
+\karte{K0128}{6}{Fractions: for which operations do I need a common denominator?}{%
+  Kwa \textbf{kujumlisha na kutoa} tu. Si kwa kuzidisha na kugawanya.\sema{You need a common denominator only for adding and subtracting.}}
+
+\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+
+\wortkarten{fraction, numerator, denominator, whole, proper-fraction, improper-fraction,
+  mixed-number, equivalent-fractions, simplify, expand-fraction, common-denominator,
+  reciprocal, hcf, lcm, remainder}
+
+\end{karten}
+
+\end{document}
