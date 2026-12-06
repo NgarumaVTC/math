@@ -98,6 +98,7 @@ round-off	desimali	runden	round off	kadiria kwa kukaribisha	$3.58 \approx 3.6$	V
 approximately	desimali	ungefähr	approximately	takribani	$\approx$	VETA		
 estimate	desimali	schätzen, überschlagen	estimate	kadiria		VETA, LP2019		
 estimate-noun	desimali	Überschlag	estimate (noun)	makadirio		LP2019		
+significant-figure	desimali	erste gültige Ziffer	significant figure	tarakimu muhimu	$486 \to 500$	Vorschlag		
 convert	desimali	umwandeln	convert	badilisha	$\frac{1}{4} = 0.25$	VETA		
 conversion-number	vipimo	Umrechnungszahl	conversion number	namba ya kubadilisha	$1\text{ km} = 1000\text{ m}$	Vorschlag		
 engineering-method	vipimo	Ingenieursmethode (Einheiten umrechnen)	engineering method	njia ya wahandisi	$2.5\text{ t} \times \frac{1000\text{ kg}}{1\text{ t}}$	Vorschlag		
@@ -210,6 +211,9 @@ write	maagizo	schreiben, aufschreiben	write, write down	andika		Vorschlag
 same	maagizo	gleich, derselbe	same	ileile		Vorschlag		Agrees with the noun: asili ileile, kiasi kilekile.
 different	maagizo	verschieden	different	tofauti		Vorschlag		
 compare	maagizo	vergleichen	compare	linganisha	$<\;=\;>$	Vorschlag		
+exact	maagizo	genau	exact, exactly	kamili		VETA		VETA list: exactly = hasa / sawasawa.
+fits	maagizo	passt	fits	linafaa		Vorschlag		Agrees with the noun: jibu linafaa, namba inafaa.
+circle-it	maagizo	einkreisen	circle (the answer)	zungushia duara		Vorschlag		
 given	maagizo	gegeben	given	iliyotolewa		Vorschlag		
 simplify-fully	maagizo	vollständig kürzen	simplify fully, in its simplest form	rahisisha kikamilifu	$\frac{18}{24} = \frac{3}{4}$	Vorschlag		
 first-then	maagizo	erst …, dann …	first …, then …	kwanza …, kisha …		Vorschlag		

@@ -29,6 +29,14 @@ Lösungen rechts hinter der senkrechten Knickkante, 5-mm-Raster.
 
 Noch nicht eingesetzt.
 
+* Fassung für Tanzania (Kiswahili)
+
+Am 06.12.2026 umgebaut: =estimation.sw.tex=. Der Merkkasten trägt die Erklärung und steht
+deshalb auf Kiswahili; die Aufträge sind einfaches Englisch (Stufe 2) mit Wortleiste im
+Merkkasten. „Can that be right?“ heißt „Does it fit?“, Swahili „linafaa?“ (passt er?).
+Neu in der Begriffsliste: significant figure, exact, fits, circle (the answer). Kein Komma in
+=\zeitplan=-Posten: das Makro trennt daran. Ungeprüft.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =estimation.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
