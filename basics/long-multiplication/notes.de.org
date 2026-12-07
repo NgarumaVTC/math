@@ -28,6 +28,14 @@ Blatt.
 4. *Tipps*: längere Zahl nach vorn, Nullzeile bei einer 0 im zweiten Faktor, Einmaleins
    am Rand statt raten. Der Überschlag steht nur noch als Verweis auf sein
    [[file:../estimation/notes.de.org][eigenes Blatt]], für alle, die ihn schon geübt haben.
+5. *Andere Schreibweise: mit angehängten Nullen*, als Kasten auf Seite 2, damit Seite 1
+   das Merkblatt bleibt. Dasselbe Beispiel $486 \cdot 35$, aber jede Zeile als ganzes
+   Teilprodukt ($486 \cdot 30 = 14580$), alle Zeilen rechts bündig. So wird in manchen
+   Klassen gerechnet. Das Blatt bleibt beim Einrücken, weil es kompakter ist und die Regel
+   „die letzte Ziffer steht unter ihrer Ziffer“ einen klaren Anker gibt. Der Kasten zeigt,
+   dass beides dieselbe Rechnung ist ($486 \cdot 35 = 486 \cdot 30 + 486 \cdot 5$), und
+   warnt vor dem Mischen: Wer einrückt *und* Nullen anhängt, landet eine Stelle zu weit
+   links. Der Tipp zur Nullzeile gilt darum nur beim Einrücken (eingefügt 07.12.2026).
 
 * Übungsblatt
 

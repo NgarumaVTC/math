@@ -50,6 +50,13 @@
           text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
   \end{tikzpicture}\par}
 
+% Ein Kasten für eine andere Schreibweise: neutral, in der Akzentfarbe.
+\newcommand{\extrakasten}[1]{%
+  \begin{tikzpicture}
+    \node[draw=akzent,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
+          text width=\linewidth-6mm,align=left] {#1};
+  \end{tikzpicture}\par}
+
 % Bausteine für die Rechnungen im Kästchenpapier, wie im Merkzettel
 % schriftlich-plus-minus. Eine Einheit ist ein Kästchen (7 mm), gezählt wird mit Spalte
 % und Zeile von links unten. step=7mm muss zu x und y passen.
@@ -177,8 +184,8 @@ Minus. Beim Mal werden die Kommas weggelassen und am Ende die Kommastellen gezä
   \begin{itemize}
     \item \textbf{Die längere Zahl nach vorn.} $486 \cdot 35$ gibt zwei Zeilen,
       $35 \cdot 486$ drei.
-    \item \textbf{Eine 0 im zweiten Faktor:} die Zeile aus Nullen hinschreiben, wie oben
-      bei $1{,}05$. Dann rückt die nächste Zeile nicht falsch.
+    \item \textbf{Eine 0 im zweiten Faktor:} beim Einrücken die Zeile aus Nullen
+      hinschreiben, wie oben bei $1{,}05$. Dann rückt die nächste Zeile nicht falsch.
     \item \textbf{Einmaleins unsicher?} Kurz am Rand ausrechnen, nicht raten.
   \end{itemize}
   &
@@ -191,5 +198,38 @@ Minus. Beim Mal werden die Kommas weggelassen und am Ende die Kommastellen gezä
       Zahlen auch merken. Bis dahin: \textbf{aufschreiben!}
   \end{itemize}
 \end{tabular}
+
+% ------------------------------------------------------------------------------------
+% Andere Schreibweise, als Anhang: Seite 1 bleibt das Merkblatt.
+\vspace{4mm}
+\extrakasten{%
+  \begin{tabular}{@{}p{54mm}p{106mm}@{}}
+    \vspace{0pt}
+    \begin{tikzpicture}[x=7mm,y=7mm]
+      \kaestchen{7}{5}
+      \zahl{1}{4}{black}{4,8,6}\ziffer{4}{4}{$\cdot$}
+      \ziffer{5}{4}{\textcolor{erste}{3}}\ziffer{6}{4}{\textcolor{zweite}{5}}
+      \draw[black,line width=1pt] (0.15,4) -- (6.85,4);
+      \zahl{2}{3}{erste}{1,4,5,8}\ziffer{6}{3}{\textcolor{neu}{\bfseries 0}}
+      \zahl{3}{2}{zweite}{2,4,3,0}
+      \klein{3}{1}{1}\klein{4}{1}{1}
+      \draw[black,line width=1pt] (0.15,1) -- (6.85,1);
+      \zahl{2}{0}{black}{1,7,0,1,0}
+    \end{tikzpicture}
+    &
+    \vspace{0pt}\raggedright
+    {\color{akzent}\bfseries Andere Schreibweise: mit angehängten Nullen}\par\vspace{1mm}
+    Manche schreiben jede Zeile als ganzes Teilprodukt: Die
+    \textcolor{erste}{3} steht für 30, also
+    $486 \cdot \textcolor{erste}{30} = \textcolor{erste}{1458}\textcolor{neu}{\mathbf{0}}$.
+    Die \textcolor{neu}{\textbf{angehängte 0}} ersetzt das Einrücken: Alle Zeilen enden
+    rechts bündig. Ziffern und Ergebnis sind dieselben, denn
+    $486 \cdot 35 = 486 \cdot 30 + 486 \cdot 5$.\par\vspace{1mm}
+    {\small Bei mehr Ziffern entsprechend: die Hunderterziffer mit zwei Nullen, die
+    Tausenderziffer mit drei. Eine Zeile aus Nullen braucht man dann nicht. Die kleinen
+    Überträge vom Malnehmen schreibt man genauso auf wie oben.}\par\vspace{1mm}
+    \textbf{Nicht mischen:} entweder einrücken oder Nullen anhängen. Wer beides tut,
+    rückt eine Stelle zu weit.
+  \end{tabular}}
 
 \ifdefined\imbuch\else\end{document}\fi
