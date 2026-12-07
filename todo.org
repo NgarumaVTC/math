@@ -22,6 +22,14 @@ Schuluniformen). Zahlen (Steinformat, Steine je m², Zementpreis, Tageslohn) vom
 Ausbilder vor Ort bestätigen lassen; bis dahin als angesetzt markieren. Gehört zum Punkt
 „Werkstatt-Beispiele prüfen“ in =curricula/tanzania/notes.de.org=. (Notiert 06.12.2026.)
 
+** TODO Kasten „mit angehängten Nullen“ in die Swahili-Fassung
+=basics/long-multiplication/long-multiplication.de.tex= hat seit 07.12.2026 auf Seite 2 einen
+Kasten mit der zweiten Schreibweise (jede Zeile als ganzes Teilprodukt, $486 \cdot 30 =
+14580$, rechts bündig), dazu den Tipp zur Nullzeile „nur beim Einrücken“. In
+=long-multiplication.sw.tex= fehlt beides. Erst nachziehen, wenn aus Tanzania
+zurückgemeldet ist, welche Schreibweise dort in der Schule gilt: Ist es die mit Nullen,
+gehört sie in der Swahili-Fassung vielleicht nach vorn statt in den Kasten. (Notiert 07.12.2026.)
+
 * Englische Fassung
 ** DONE Grundlagen übersetzt (29.11.2026)
 Merkblätter, Buch, Übungsblätter und Lernkarten in =basics/= als =….en.tex=, mit Swahili
