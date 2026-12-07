@@ -5,14 +5,20 @@ Ein Merkblatt auf zwei Seiten zur Reihenfolge der Rechenarten und zu den Recheng
 dazu zwei Übungsblätter und ein Faltblatt mit Lernkarten. Seite 1 des Merkblatts kommt
 ohne Potenzen aus (Klammer vor Punkt vor Strich, gleichrangig von links nach rechts,
 Vertauschen, Verbinden, Verteilen) und ist Stoff der Grundschule. Seite 2 bringt die Potenzen und die Ausnahme Potenzturm und trägt
-den Vermerk „ab Klasse 10“. Kein Name auf den Blättern.
+den Vermerk „ab Klasse 5“. Kein Name auf den Blättern.
 
-* Ab Klasse 10 — woher
+* Ab Klasse 5 — woher
 
 Das schulinterne Fachcurriculum bringt „Potenz, Basis, Exponent, Potenzwert“ und die Potenzgesetze
 als erstes Thema von *Klasse 10*. Die Fachanforderungen führen Potenzen im Block 7/8/9 und
-überlassen die Verteilung der Schule. Bis zum 22.11.2026 stand hier „ab Klasse 10“, nach dem
-Landesrahmen; für die Schule war das zu früh.
+überlassen die Verteilung der Schule. Deshalb stand hier bis zum 07.12.2026 „ab Klasse 10“.
+
+Im Unterricht kommt die Potenz aber viel früher. Das Merkheft, das eine Lehrerin mit ihrer
+5. Klasse führt, hat eine Seite „Potenzieren“: $5^3$ als Kurzschreibweise, Basis und
+Exponent, „Potenz- vor Punktrechnung“ in Termen mit Klammer in Klammer, dazu eine Tafel der
+Quadratzahlen bis $35^2$. Das ist genau Seite 2 dieses Blatts, darum jetzt „ab Klasse 5“.
+Später kommen nur die Potenzgesetze (Klasse 10) und $-3^2$ gegen $(-3)^2$, das negative
+Zahlen voraussetzt.
 
 Punkt vor Strich, Klammern und Rechengesetze stehen dagegen schon in den Fachanforderungen
 der Grundschule für Klasse 4 (siehe [[file:../../curricula/primary/notes.de.org][Curricula
@@ -40,7 +46,7 @@ Seite 1:
 4. *Aufschreiben*: je Zeile ein Schritt, was dran ist unterstreichen, den Rest
    unverändert abschreiben, $=$ an den Zeilenanfang; Beispiel $30 - (4 + 2) \cdot 3$.
 
-Seite 2, „ab Klasse 10: mit Potenzen“:
+Seite 2, „ab Klasse 5: mit Potenzen“:
 5. *Klammer vor Potenz vor Punkt vor Strich*, dieselben Stufen mit der Potenz an zweiter
    Stelle.
 6. Was eine Potenz ist (Basis, Exponent) und $2 + 3^2 \cdot 4 = 38$.
