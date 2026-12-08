@@ -37,6 +37,30 @@ wie alles Kiswahili. Die englischen Bögen sind mit den übrigen englischen Fass
 gelöscht; auf der englischen Website steht unter =flashcards-cut-out.pdf= jetzt der
 Swahili-Bogen.
 
+* A8 für Tanzania (Versuch)
+
+Papier ist in Tanzania teuer. Seit 08.12.2026 schreibt das Skript deshalb zusätzlich
+=flashcards-cut-out-a8.sw.tex=: dieselben Schülerkarten in DIN A8 (74 × 52,5 mm), sechzehn
+je Bogen, 28 statt 56 Seiten. Layout [[file:../../lib/karteikarten-a8.tex][lib/karteikarten-a8.tex]],
+es lädt =karteikarten.tex= und ersetzt nur Maß, Karte und Bogen.
+
+- Die Karten liegen um 90° gedreht auf dem hochkant gedruckten Bogen (4 × 4 Zellen), gelesen
+  werden sie quer. Vorn gegen den Uhrzeigersinn, hinten im Uhrzeigersinn: so steht die
+  Antwort nach seitlichem Umdrehen aufrecht, bei Duplex über die lange Kante wie bisher.
+- Die Lesekante, die auf dem Bogen unten liegt, hat 9 mm Rand (Brother druckt die letzten
+  rund 7 mm nicht).
+- Schriftgröße je Karte die größte, die passt: Fragen alle =\large=, Antworten 201 in
+  =\normalsize=, 14 in =\small=, 4 in =\footnotesize= (K0038, K0039, K0044, K0057). Welche, steht im Log.
+  Passt eine Antwort auch in =\footnotesize= nicht, meldet das Log „zu hoch“.
+- *K0044* (schriftlich mal mit Dezimalzahlen) passte zuerst nicht und ist dafür am
+  08.12.2026 in der Swahili-Fassung gekürzt: die drei Schritte als ein Absatz, Schritt 3 ohne
+  „katika jibu“, im Beispiel „nafasi 4“ statt „$2 + 2 = 4$“, im Kumbuka ohne „Sifuri baada
+  ya nukta zinahesabiwa pia.“ (das Beispiel $1.05$ zeigt es). Die deutsche Karte ist
+  unverändert. Die gekürzte Karte ist ungeprüft.
+
+Noch nicht gedruckt: Probebogen über =kal-drucker= abwarten, vor allem ob die Rückseite bei
+den schmalen Zellen deckungsgleich sitzt.
+
 * Erzeugen und bauen
 
 =flashcards-cut-out.de.tex= und =teacher-cards-cut-out.de.tex= sind erzeugt, nicht von Hand geschrieben. Nach jeder
