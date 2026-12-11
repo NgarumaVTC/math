@@ -79,6 +79,13 @@
           text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
   \end{tikzpicture}\par}
 
+% Einheitentabelle: dünne Linie innerhalb einer Einheit, kräftige zwischen Einheiten
+\newcolumntype{Z}{>{\centering\arraybackslash}p{3.4mm}}
+\newcolumntype{I}{!{\color{akzent}\vrule width 0.8pt}}
+\newcolumntype{i}{!{\color{linie}\vrule}}
+\newcommand{\eh}[1]{{\scriptsize\color{grauton}#1}}
+\newcommand{\n}{\textcolor{neu}{0}}  % ergänzte Null in der Tabelle
+
 \newcommand{\zneu}{neu}          % ergänzte Null
 \newcommand{\zalt}{black}        % Ziffer, die schon da war
 
@@ -148,28 +155,83 @@ umwandeln will, denkt es sich dazu; dann weiß man, wo das Komma \emph{losläuft
   \hspace*{4mm}$3020$ \emph{ist nicht} $320$ \\
 \end{tabular}
 
-\block{Zwei Einheiten auf einmal}{jede Einheit hat ihre Plätze}
-
-\begin{tabular}{@{}p{40mm}p{116mm}@{}}
-  \renewcommand{\arraystretch}{1.3}%
-  \begin{tabular}[t]{@{}|c|c c c|@{}}
-    \hline
-    \textbf{kg} & \multicolumn{3}{c|}{\textbf{g}} \\
-    \hline
-    3 & \textcolor{neu}{0} & 2 & 0 \\
-    \hline
-  \end{tabular}
-  &
-  $3$ kg $20$ g: Für die Gramm gibt es \emph{drei} Plätze, weil $1\text{ kg} = 1000$ g.
-  $20$ g füllen nur zwei, also kommt vorne eine $0$ dazu.\par\vspace{1mm}
-  $3$ kg $20$ g $= 3020$ g $= 3{,}020$ kg $= 3{,}02$ kg \\
-\end{tabular}
-
 \vspace{3mm}
 \achtung{Zeit ist anders.}{Stunden, Minuten und Sekunden rechnen mit \textbf{60}, nicht mit
 10, 100 oder 1000. Hier wandert kein Komma.\newline
 $1\text{ h} = 60\text{ min}$, \enspace $1\text{ min} = 60\text{ s}$. \enspace
 $90\text{ min} = 60\text{ min} + 30\text{ min} = 1\text{ h}\ 30\text{ min} = 1{,}5\text{ h}$,
 denn eine halbe Stunde ist $0{,}5$ h.}
+
+\clearpage
+{\color{akzent}\LARGE\bfseries Einheiten umwandeln mit der Tabelle}\par\vspace{1mm}
+{\small der andere Weg: dieselben Zahlen, ohne Stellen zu zählen}\par\vspace{2mm}
+
+Viele Schulbücher nehmen statt des wandernden Kommas eine \textbf{Einheitentabelle}. Beide
+Wege geben dieselben Zahlen. Probiere beide aus und bleib dann bei \emph{einem}.
+
+\block{Der Kopf der Tabelle}{so viele Spalten, wie der Schritt zur nächstgrößeren Einheit Nullen hat}
+
+$1$ km $=$ $1000$ m: Darum hat m drei Spalten (H, Z, E). $1$ m $=$ $10$ dm, $1$ dm $=$ $10$ cm,
+$1$ cm $=$ $10$ mm: Darum haben dm, cm und mm je eine. Bei Gewichten ist jeder Schritt $1000$,
+also hat jede Einheit drei Spalten.
+In der Arbeit zeichnest du den Kopf zuerst auf den Schmierzettel.
+
+\block{In drei Schritten}{eintragen, auffüllen, ablesen}
+
+\begin{tabular}{@{}p{5mm}p{150mm}@{}}
+  \textbf{1.} & \textbf{Eintragen:} Die \emph{Einerziffer} kommt in die E-Spalte der Einheit, die
+  dasteht. Bei einer ganzen Zahl ist das die letzte Ziffer (das unsichtbare Komma). \\
+  \textbf{2.} & \textbf{Auffüllen:} Leere Kästchen bis zur neuen Einheit bekommen eine
+  \textcolor{neu}{\textbf{0}}. \\
+  \textbf{3.} & \textbf{Ablesen:} Das Komma kommt hinter die letzte Spalte der \emph{neuen}
+  Einheit. Danach Nullen weglassen wie auf Seite~1. \\
+\end{tabular}
+
+\block{Längen}{das Komma steht immer auf einer dicken Linie}
+
+\renewcommand{\arraystretch}{1.35}%
+\begin{tabular}{@{}IZiZiZIZiZiZIZIZIZI@{\hspace{5mm}}l@{}}
+  \arrayrulecolor{akzent}\cline{1-9}
+  \multicolumn{3}{IcI}{\textbf{km}} & \multicolumn{3}{cI}{\textbf{m}} &
+  \multicolumn{1}{cI}{\textbf{dm}} & \multicolumn{1}{cI}{\textbf{cm}} &
+  \multicolumn{1}{cI}{\textbf{mm}} & \\
+  \eh{H}&\eh{Z}&\eh{E}&\eh{H}&\eh{Z}&\eh{E}&\eh{E}&\eh{E}&\eh{E}& \\
+  \arrayrulecolor{akzent}\cline{1-9}
+    & & 2 & 5 & \n & \n & & & & $2{,}5$ km in m: \enspace Komma hinter m \quad $= 2500$ m \\
+  \arrayrulecolor{linie}\cline{1-9}
+    & & & & & 0 & 2 & 5 & \n & $0{,}25$ m in mm: \enspace Komma hinter mm \quad $= 250$ mm \\
+  \cline{1-9}
+    & & & & 4 & 5 & 0 & 0 & & $4500$ cm in m: \enspace $45{,}00$ m $= 45$ m \\
+  \cline{1-9}
+    & & & & & \n & \n & \n & 7 & $7$ mm in m: \enspace $= 0{,}007$ m \\
+  \arrayrulecolor{akzent}\cline{1-9}
+\end{tabular}
+\renewcommand{\arraystretch}{1}
+
+\vspace{2mm}
+\textbf{Rechnen mit zwei Einheiten:} \enspace $5{,}2$ m $-$ $70$ cm. Beide Zahlen in die Tabelle,
+beide in cm ablesen:\newline \hspace*{8mm}$520$~cm $-$ $70$~cm $= 450$~cm $= 4{,}5$~m.
+
+\block{Gewichte}{drei Spalten für jede Einheit}
+
+\renewcommand{\arraystretch}{1.35}%
+\begin{tabular}{@{}IZiZiZIZiZiZIZiZiZIZiZiZI@{\hspace{5mm}}l@{}}
+  \arrayrulecolor{akzent}\cline{1-12}
+  \multicolumn{3}{IcI}{\textbf{t}} & \multicolumn{3}{cI}{\textbf{kg}} &
+  \multicolumn{3}{cI}{\textbf{g}} & \multicolumn{3}{cI}{\textbf{mg}} & \\
+  \eh{H}&\eh{Z}&\eh{E}&\eh{H}&\eh{Z}&\eh{E}&\eh{H}&\eh{Z}&\eh{E}&\eh{H}&\eh{Z}&\eh{E}& \\
+  \arrayrulecolor{akzent}\cline{1-12}
+    & & 1 & 5 & \n & \n & & & & & & & $1{,}5$ t in kg: \enspace $= 1500$ kg \\
+  \arrayrulecolor{linie}\cline{1-12}
+    & & & & & \n & \n & \n & 3 & & & & $3$ g in kg: \enspace $= 0{,}003$ kg \\
+  \cline{1-12}
+    & & & & & 3 & \n & 2 & 0 & & & & $3$ kg $20$ g $= 3020$ g $= 3{,}020$ kg $= 3{,}02$ kg \\
+  \arrayrulecolor{akzent}\cline{1-12}
+\end{tabular}
+\renewcommand{\arraystretch}{1}
+
+\vspace{2mm}
+{\small Zwei Einheiten auf einmal: $20$ g füllen nur zwei der drei g-Spalten, also kommt vorne
+eine \textcolor{neu}{0} dazu. Ohne Tabelle wird daraus leicht $3{,}2$ kg --- das ist falsch.}
 
 \ifdefined\imbuch\else\end{document}\fi

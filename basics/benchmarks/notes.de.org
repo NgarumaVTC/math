@@ -1,0 +1,55 @@
+#+title: Wie lang? Wie schwer? (Stützpunkte)
+#+author: Axel Ramge
+
+Ein Merkblatt auf einer Seite, vor [[file:../unit-conversion/notes.de.org][Einheiten umwandeln]]:
+Für jede Einheit ein Ding, das man kennt, und damit die Probe nach dem Umrechnen. Es soll
+das Mengenverständnis für kleine und große Einheiten aufbauen, bevor ein Verfahren (Komma
+oder Einheitentabelle) die genaue Zahl liefert. Kein Name auf dem Blatt.
+
+Die Didaktik nennt das Stützpunkt- oder Größenvorstellungen über Repräsentanten. Die
+KMK-Bildungsstandards und die Fachanforderungen Schleswig-Holstein verlangen es ausdrücklich,
+das schulinterne Fachcurriculum für Klasse 5/6 ebenso: „nutzen alltagsbezogene
+Repräsentanten als Schätzhilfe und zur Plausibilitätsprüfung“.
+
+* Aufbau
+
+1. *Ein Ding für jede Einheit*: mm bis km, mg bis t, ml und l. Zwei Stützpunkte sind
+   absichtlich in jedem Test dabei: zwei Kästchen im karierten Heft sind 1 cm, das
+   Geodreieck zeigt mm und cm. Darunter zwei Lücken für die eigene Handbreite und
+   Schrittlänge: ein Stützpunkt am eigenen Körper hält besser.
+2. *Genau 1 dm*: ein Lineal in Originalgröße (TikZ, =x=1mm=). Stimmt nur, wenn ohne
+   Skalieren gedruckt wird.
+3. *Wie viele passen hinein?*: 1 m = 10 Handbreiten = 100 Fingerbreiten = 1000
+   Münzdicken; dazu kg, t, km. Daraus der Satz „kleinere Einheit, mehr Stück, größere Zahl“.
+4. *Die Probe nach dem Umrechnen*: zwei Fragen, Richtung und Größenordnung. Drei falsche
+   und ein richtiges Ergebnis, jedes mit einem Stützpunkt widerlegt oder bestätigt. Die
+   Fehlerarten stammen aus einem Kurztest „Längen“ einer Schülerin der 6. Klasse
+   (Richtung verkehrt, zu weit, zu kurz geschoben), die Zahlen sind andere.
+5. *Zum Schätzen*: zehn Alltagsgrößen von 0,1 mm bis 5 t, für die Größenordnung.
+
+Die Probe ersetzt kein Verfahren: Sie sagt, /ob/ etwas falsch ist, nicht die genaue Zahl.
+So steht es auch auf dem Blatt.
+
+Die Werte sind gerundet und gelten für Kinder in Klasse 6 nur ungefähr; eine Handbreite
+ist bei ihnen eher 7 bis 8 cm. Deshalb die Lücken zum Selbstmessen.
+
+* Layout
+
+Kein Aufgabenblatt, also weder =arbeitsblatt.tex= noch =loesung-unten.tex=, keine
+Knickkante, kein Raster. Farben und =\block= wie in =unit-conversion=.
+
+* Erprobt
+
+Noch nicht eingesetzt.
+
+* Fassung für Tanzania
+
+Noch keine. Einige Stützpunkte passen dort vielleicht nicht (Zuckerpackung, Milchtüte,
+Fußballfeld); bei der Übersetzung mit den Lehrkräften vor Ort durch dortige Dinge ersetzen.
+
+* Herkunft
+
+Angelegt am 11.12.2026 auf Axels Wunsch, als Gegenstück zum reinen Umrechnen: Eine
+Lehrerin der 6. Klasse arbeitet mit der Einheitentabelle, Axel wollte zuerst das
+Mengenverständnis stärken. Stützpunkte nach den üblichen Repräsentanten der Grundschul-
+und Sek-I-Didaktik, Werte selbst gewählt.

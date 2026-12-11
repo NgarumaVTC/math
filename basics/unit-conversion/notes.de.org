@@ -21,9 +21,29 @@ Nullen weglassen. Kein Name auf dem Blatt, damit jede Schülerin es bekommen kan
 5. *Nullen weglassen*: was weg darf (Nullen hinten hinter dem Komma, ein Komma am Ende,
    Nullen ganz vorne) und was nie (Platzhalter-Nullen: $3{,}020 \ne 3{,}2$,
    $0{,}05 \ne 0{,}5$).
-6. *Zwei Einheiten auf einmal*: $3$ kg $20$ g in einer Stellentafel. Die Gramm haben
-   drei Plätze, also $020$.
-7. *Zeit ist anders*: 60 statt 10. Hier wandert kein Komma; $90$ min $= 1{,}5$ h.
+6. *Zeit ist anders*: 60 statt 10. Hier wandert kein Komma; $90$ min $= 1{,}5$ h.
+
+Seite 2, seit 11.12.2026: *Einheitentabelle* als zweiter Weg zu denselben Zahlen. Viele
+Schulbücher und die Lehrerin einer Schülerin der 6. Klasse arbeiten damit; eine schwache
+Schülerin ihrer Klasse hat damit im Test eine 1 geschrieben. Die Tabelle nimmt einem die
+zwei Entscheidungen der Kommaregel ab, Richtung und Zahl der Stellen: Das Komma steht immer
+auf der dicken Linie hinter der neuen Einheit.
+
+1. *Der Kopf*: so viele Spalten je Einheit, wie der Schritt zur nächstgrößeren Nullen
+   hat. Bei Längen km und m je H, Z, E, dazu dm, cm und mm je eine Spalte; bei
+   Gewichten t, kg, g, mg je drei.
+2. *Drei Schritte*: Einerziffer in die E-Spalte der gegebenen Einheit, auffüllen mit 0,
+   Komma hinter die neue Einheit.
+3. *Längen*: vier Beispiele in beide Richtungen, darunter Rechnen mit zwei Einheiten
+   ($5{,}2$ m $- 70$ cm über cm).
+4. *Gewichte*: drei Beispiele. Hierher gezogen ist *Zwei Einheiten auf einmal*
+   ($3$ kg $20$ g), das vorher klein auf Seite 1 stand: Es ist ein Sonderfall der
+   Tabelle und soll nur an einer Stelle stehen.
+
+Der Satz „Probiere beide aus und bleib dann bei einem“ ist Absicht: Zwei Verfahren
+nebeneinander verwirren eine schwache Schülerin mehr als jedes einzelne. Welches besser
+passt, entscheidet sie. Die Größenvorstellung dazu (Stützpunkte, Probe nach dem Umrechnen)
+steht davor im eigenen Merkblatt [[file:../benchmarks/notes.de.org][Wie lang? Wie schwer?]].
 
 Die Beispiele in 4, 6 und 7 sind die, an denen es im Anamnese-Bogen gehakt hat
 ($3$ kg $20$ g als $0{,}320$ g, $90$ min als $100$ h).
@@ -43,6 +63,21 @@ senkrechten Knickkante, 5-mm-Raster.
 
 Die Zahlen sind andere als auf dem Merkblatt, damit nichts abgeschrieben wird. Seite 2
 trägt nur die Zugabe; lieber ein zweites Blatt als enge Lücken. Doppelseitig drucken.
+
+* Übungsblatt Längen
+
+=exercise-lengths.de.tex= — Nachbau eines Kurztests „Längen“ aus Klasse 6, mit denselben
+Aufgabenarten und anderen Zahlen. Für eine Schülerin, die den Test verpasst hat. Zwei
+Seiten, Knickkante, 5-mm-Raster.
+
+- *A, umrechnen* — acht Umrechnungen im Format des Tests („$4000$ cm (dm) $=$“), in beide
+  Richtungen. Darunter die Fallen aus dem Test: große Zahl zur größeren Einheit
+  ($350\,000$ mm in km), Kommazahl zur kleineren ($0{,}48$ m in mm).
+- *B, rechnen mit Längen* — vier Rechnungen mit Zwischenschritt: zwei Einheiten
+  ($8{,}4$ m $-$ $160$ cm), Kommazahl mal und durch eine Zahl, Länge durch Länge
+  ($3{,}6$ m $:$ $1{,}2$ cm). Im Test ging bei diesen Aufgaben das Komma verloren
+  ($0{,}85$ → „85“).
+- *C, Zugabe* — zwei Sachaufgaben auf Seite 2, Regal und Schulweg.
 
 * Layout des Merkblatts
 
@@ -68,6 +103,9 @@ Am 06.12.2026 nach dem Muster von [[file:../fractions/notes.de.org][Brüche]] um
 
 Ungeprüft.
 
+Seit 11.12.2026 hinter der deutschen Fassung zurück: Seite 2 (Einheitentabelle) fehlt, und
+„Zwei Einheiten auf einmal“ steht dort noch auf Seite 1.
+
 * Englische Fassung
 
 Am 29.11.2026 übersetzt: =exercise-unit-conversion.en.tex=, =unit-conversion.en.tex=. Englisch mit den Fachwörtern auf Kiswahili inline (=\sw{…}=, aus =basics/glossary/=, ungeprüft), Dezimalpunkt, $\times$ und $\div$.
@@ -81,3 +119,6 @@ Am 06.12.2026 gelöscht: Die englischen Fassungen sind durch die Swahili-Fassung
 Angelegt am 19.11.2026 auf Axels Wunsch für die Orientierungsstufe: ein Merkblatt mit
 Schwerpunkt auf 10, 100 und 1000 und dem Verschieben des Kommas. Hektar und Ar auf Axels
 Wunsch weggelassen, Tonne ergänzt. Übungsblatt am selben Tag ergänzt.
+Übungsblatt Längen am 10.12.2026 nach dem Foto eines Kurztests aus Klasse 6 gebaut.
+Einheitentabelle als Seite 2 am 11.12.2026, nach dem Merkheft einer 6. Klasse (nicht öffentlich)
+und einem Gespräch mit der Lehrerin; Text, Beispiele und Gestaltung neu.

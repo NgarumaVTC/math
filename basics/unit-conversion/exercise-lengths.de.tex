@@ -1,0 +1,103 @@
+% Übungsblatt Längen: umrechnen, dann mit Längen rechnen.
+%
+% Nachbau eines Kurztests aus Klasse 6, mit denselben Aufgabenarten und anderen Zahlen.
+% A rechnet um, in beide Richtungen und im Format des Tests („7000 cm (dm) =“).
+% B rechnet mit Längen in zwei Einheiten oder mit Kommazahlen und verlangt einen
+% Zwischenschritt. C ist Zugabe: zwei kurze Sachaufgaben.
+%
+% Aufgaben links, Lösungen rechts hinter der senkrechten Knickkante (arbeitsblatt.tex),
+% mit 5-mm-Raster. Kein Name auf dem Blatt.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\input{arbeitsblatt}
+
+% Lücke zum Hineinschreiben.
+\newcommand{\luecke}{\rule[-0.6ex]{12mm}{0.4pt}}
+
+% Vier Zeilen zu je zwei Umrechnungen. 49 mm + 53 mm + 2\tabcolsep (≈ 4,2 mm) passen in
+% die 107 mm hinter dem Einzug der Aufgabe.
+\newcommand{\umrechnen}[8]{%
+  \renewcommand{\arraystretch}{2.4}%
+  \begin{tabular}{@{}p{49mm}p{53mm}@{}}
+    \mbox{a) \enspace #1} & \mbox{b) \enspace #2} \\
+    \mbox{c) \enspace #3} & \mbox{d) \enspace #4} \\
+    \mbox{e) \enspace #5} & \mbox{f) \enspace #6} \\
+    \mbox{g) \enspace #7} & \mbox{h) \enspace #8} \\
+  \end{tabular}}
+
+% Eine Rechnung mit Zwischenschritt: Aufgabe, dann zwei Schreiblinien.
+\newcommand{\rechnung}[2]{%
+  #1) \enspace #2\par
+  \vspace{1mm}%
+  \hspace*{5mm}$=$ \rule[-0.6ex]{88mm}{0.4pt}\par\vspace{3.5mm}
+  \hspace*{5mm}$=$ \rule[-0.6ex]{88mm}{0.4pt}\par\vspace{3mm}}
+
+\begin{document}
+
+\blattkopf{Längen}{Übung --- erst die gleiche Einheit, dann rechnen}
+\zeitplan{umrechnen/10 min, rechnen mit Längen/15 min, Sachaufgaben/Zugabe}
+
+\merkkasten{%
+  \textbf{km} \;$\xrightarrow{\,\cdot 1000\,}$\; \textbf{m}
+  \;$\xrightarrow{\,\cdot 10\,}$\; \textbf{dm}
+  \;$\xrightarrow{\,\cdot 10\,}$\; \textbf{cm}
+  \;$\xrightarrow{\,\cdot 10\,}$\; \textbf{mm}
+\\[1mm]
+  Von links nach rechts: mal. Zurück: durch.\\[1.5mm]
+  \textbf{Kleinere Einheit, größere Zahl.} Das Komma rückt so viele Stellen, wie die
+  Umrechnungszahl Nullen hat.\\[1mm]
+  \textbf{Rechnen mit Längen:} zuerst alles in \textbf{dieselbe Einheit}. Das Komma
+  geht dabei nicht verloren.}
+
+\aufgabe{A}{\textbf{Rechne um.} In der Klammer steht die Einheit, in die du umrechnest.\par
+  \umrechnen{$4000$ cm (dm) $=$ \luecke}{$6{,}4$ km (m) $=$ \luecke}
+            {$72{,}5$ mm (dm) $=$ \luecke}{$0{,}48$ m (mm) $=$ \luecke}
+            {$8$ cm (m) $=$ \luecke}{$350\,000$ mm (km) $=$ \luecke}
+            {$2{,}7$ m (cm) $=$ \luecke}{$45$ dm (m) $=$ \luecke}}{0}{%
+  \textbf{A)}\\
+  a) $400$ dm \quad b) $6400$ m\\
+  c) $0{,}725$ dm \quad d) $480$ mm\\
+  e) $0{,}08$ m \quad f) $0{,}35$ km\\
+  g) $270$ cm \quad h) $4{,}5$ m\\[1mm]
+  {\color{grauton}Zur kleineren Einheit wird die Zahl größer: b), d), g).}}
+
+\vspace{3mm}
+\aufgabe{B}{\textbf{Rechne.} Schreib einen Zwischenschritt: Rechne zuerst um.\par
+  \vspace{2mm}
+  \rechnung{a}{$8{,}4$ m $-$ $160$ cm}
+  \rechnung{b}{$0{,}95$ km $:$ $5$}
+  \rechnung{c}{$2{,}3$ dm $\cdot$ $4$}
+  \rechnung{d}{$3{,}6$ m $:$ $1{,}2$ cm}}{0}{%
+  \textbf{B)}\\
+  a) $840$ cm $-$ $160$ cm $= 680$ cm\\
+  \phantom{a)} $= 6{,}8$ m\\[1mm]
+  b) $950$ m $: 5 = 190$ m\\
+  \phantom{b)} $= 0{,}19$ km\\[1mm]
+  c) $23$ cm $\cdot\, 4 = 92$ cm\\
+  \phantom{c)} $= 9{,}2$ dm\\[1mm]
+  d) $360$ cm $: 1{,}2$ cm $= 300$\\
+  {\color{grauton}\phantom{d)} cm durch cm: keine Einheit, die Antwort ist „wie oft“.
+  $360 : 1{,}2 = 3600 : 12$.}}
+
+\sollbruchstelle
+
+\aufgabe{C}{\textbf{Sachaufgaben.} Schreib einen Antwortsatz.\par\vspace{1mm}
+  a) \enspace Ein Regal ist $1{,}2$ m breit. Ein Ordner ist $8$ cm breit.
+  Wie viele Ordner passen nebeneinander?\par
+  \vspace{32mm}
+  b) \enspace Der Schulweg ist $1{,}6$ km lang. Nach $850$ m ist Pia an der Bäckerei.
+  Wie weit ist es noch bis zur Schule?\par
+  \vspace{32mm}}{0}{%
+  \textbf{C)}\\
+  a) $120$ cm $: 8$ cm $= 15$.\\
+  Es passen $15$ Ordner nebeneinander.\\[1mm]
+  b) $1600$ m $-$ $850$ m $= 750$ m.\\
+  Es sind noch $750$ m.}
+
+\end{document}
