@@ -80,6 +80,9 @@ senkrechte Knickkante) und `loesung-unten.tex` (Lösung unter `\knickkante` oder
 `begriffe.tex` mit `begriffe.lua` liest die Begriffsliste (`\begriff`, `\begriffstabelle`,
 `\prueftabelle`; nur `lualatex`). Linien in deren `longtable` nur als `\arrayrulecolor` +
 `\hline`: ein `\noalign{\color…\hrule}` nahm der Prüfliste jeden Seitenumbruch.
+`kartendaten.tex` mit `kartendaten.lua` liest die Attribute der Lernkarten aus
+`flashcards/cards.tsv` und `schedule.tsv` (`\kartenstufe`, `\kartenfach`; nur `lualatex`);
+`lernkarten.tex` und `karteikarten.tex` laden es.
 
 Gefunden werden sie über `TEXINPUTS` aus dem `Makefile`: `\input{praeambel}`, keine relativen
 Pfade. Kein Blatt darf so heißen wie eine Datei in `lib/`.
@@ -98,7 +101,10 @@ Pfade. Kein Blatt darf so heißen wie eine Datei in `lib/`.
 - Die Merkblätter in `basics/` sind zugleich Kapitel von `basics/book/basics-book.de.tex`:
   Weiche `\ifdefined\imbuch\else … \fi`, eine Zeile `\kapitel` im Buch, Pakete auch in dessen
   Präambel.
-- Lernkarten bekommen feste IDs mit `flashcards/ids.py`; die Ausschneidebögen erzeugt
+- Lernkarten: `\karte{ID}{Frage}{Antwort}` im Faltblatt, die Attribute (Fach, Leitidee,
+  Thema; Klasse, Modul, Woche je Schulart) nur in `flashcards/cards.tsv` und
+  `schedule.tsv`, nie in der Quelle. IDs (auch Nachträge `K0109.1`) vergibt
+  `flashcards/ids.py`, `--check` prüft auch die Tabellen; die Ausschneidebögen erzeugt
   `flashcards/cut_out.py`, nicht von Hand ändern.
 - Die zehn Fehler aus `teaching/error-catalogue/` heißen **F1 bis F10**, nie nach ihrem Rang.
 

@@ -2,7 +2,7 @@
 #+author: Axel Ramge
 
 Die Lernkarten gedruckt statt abgeschrieben: DIN A7 quer (105 × 74 mm), acht je A4-Bogen,
-beidseitig. Vorn die Frage mit ID, Klasse und dem zugehörigen Merkblatt, hinten die
+beidseitig. Vorn die Frage mit ID, Klasse, Fach und dem zugehörigen Merkblatt, hinten die
 Antwort mit der ID. Sie passen in den [[file:../../aids/leitner-box/notes.de.org][Lernkasten]].
 
 * Was drauf ist
@@ -11,11 +11,12 @@ Alle aktiven Karten der Klassen G, 5, 6 und 6* aus den Faltblättern in
 =basics/*/lernkarten-*.tex=, Stand 24.11.2026: 194 Karten auf 25 Bögen
 (50 Seiten). Die Karten mit Potenzen (Klasse 10, K0071–K0077) fehlen.
 
-Das Merkblatt ist das Stoffblatt im selben Ordner wie das Faltblatt. Ausnahmen, im Skript
-festgehalten: =lernkarten-begriffe= gehört zu „Reihenfolge beim Rechnen“, und
-=lernkarten-grundlagen= wird nach Zwischenüberschrift auf „Einheiten umwandeln“ und die
-drei Blätter zum schriftlichen Rechnen verteilt. Für Ordner ohne Merkblatt steht der
-Titel im Skript (=lernen= → „Wie Lernen funktioniert“).
+Das Merkblatt ist das Stoffblatt im Ordner des Themas, das =flashcards/cards.tsv= für die
+Karte nennt (seit 13.12.2026; vorher hielt das Skript die Ausnahmen fest). Für Ordner ohne
+Merkblatt steht der Titel im Skript (=learning= → „Wie Lernen funktioniert“). Welche Karten
+auf den Bogen kommen, entscheidet die Klasse am Gymnasium in =flashcards/schedule.tsv=; das
+Fach oben links kommt aus =cards.tsv=. Auswahlbögen (etwa VTC, Wochen 4–7) schreibt das
+Skript mit =--out=, siehe [[file:../notes.de.org][Lernkarten]].
 
 Seit 28.11.2026 auch die Schülerkarten der Klasse 5* (K0216–K0229, Lernen lernen).
 
