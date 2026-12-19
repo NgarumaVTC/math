@@ -58,12 +58,14 @@ learner at home“ (Sponsor, Mentor). Die deutsche Fassung bleibt bei „Eltern�
 Seit 29.11.2026 öffentlich, Pages über GitHub Actions unter https://math.ngarumavtc.org/
 (HTTPS erzwungen, Domain in der Organisation verifiziert). DNS-Zone ngarumavtc.org bei
 Hetzner (Cloud-API): TXT =_github-pages-challenge-ngarumavtc=, CNAME =math → ngarumavtc.github.io.=
-** TODO =www.ramge-pm.de/math/= auf https://math.ngarumavtc.org/ weiterleiten
-Im homelab-Repo, nginx auf kurt. Die öffentlichen Dateinamen sind gleich geblieben, also
-=/math/<datei>= → =https://math.ngarumavtc.org/<datei>= 1:1.
-** TODO Impressum und Datenschutz für die Pages-Seite
-Verlinkt vorerst auf ramge-pm.de. Die Datenschutzerklärung dort nennt GitHub als
-Hoster nicht.
+** DONE Umzug nach https://www.ngarumavtc.org/math/ (19.12.2026)
+Webserver mkuu2 (NgarumaVTC/nixos, =hosts/mkuu2/web.nix=) holt das Repo alle 15 min und
+baut mit =scripts/publish.sh site=. math.ngarumavtc.org leitet 1:1 auf =/math/<pfad>= um;
+GitHub Pages und =.github/workflows/pages.yml= sind weg. Impressum und Datenschutz liegen
+jetzt auf www.ngarumavtc.org.
+** TODO =basics/book/basics-book.sw.pdf= neu bauen
+Die Quelle nennt seit 19.12.2026 die neue Adresse; das committete PDF noch
+math.ngarumavtc.org (leitet um, also nicht dringend).
 ** TODO =curricula/primary/notes.de.tex= auf =lib/praeambel.tex= umstellen
 Org-Export ohne Präambel: Computer Modern und fehlende Zeichen („, —, €). Schon im alten
 Repo so.

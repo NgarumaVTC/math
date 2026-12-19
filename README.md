@@ -58,11 +58,12 @@ The built PDFs are committed, so every sheet can be printed without building fir
 
 ## Website
 
-The PDFs listed in `www/release.list` are published with GitHub Pages by
-`.github/workflows/pages.yml` at **https://math.ngarumavtc.org/**. The index page is English by default,
-with a German version under `/de/`; titles for both come from `www/release.list`. The workflow builds
-nothing; it copies the committed PDFs and generates the index page
-(`scripts/publish.sh site build/www`). Locally, `scripts/publish.sh check` runs the same
+The PDFs listed in `www/release.list` are published at
+**https://www.ngarumavtc.org/math/** (until December 2026 GitHub Pages under math.ngarumavtc.org,
+which now redirects there). The index page is English by default, with a German version under
+`/de/`; titles for both come from `www/release.list`. The web server fetches this repository every
+15 minutes and runs `scripts/publish.sh site`: it builds nothing, it copies the committed PDFs and
+generates the index page. Locally, `scripts/publish.sh check` runs the same
 selection through the full privacy check.
 
 ## Privacy
