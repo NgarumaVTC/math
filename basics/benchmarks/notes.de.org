@@ -33,6 +33,13 @@ So steht es auch auf dem Blatt.
 Die Werte sind gerundet und gelten für Kinder in Klasse 6 nur ungefähr; eine Handbreite
 ist bei ihnen eher 7 bis 8 cm. Deshalb die Lücken zum Selbstmessen.
 
+* Lernkarten
+
+=flashcards-benchmarks.de.tex=, K0248–K0255, angelegt am 21.12.2026: fünf Stützpunkte (cm, m,
+km, g, kg), die Richtung beim Umrechnen, die zwei Fragen der Probe und ein falsches Ergebnis
+zum Widerlegen ($3{,}2$ km $= 32$ m). Klasse 5 wie die Einheiten, Leitidee L2, VTC Level I
+ohne Woche (Einheiten laufen dort durchgehend). Noch keine Swahili-Fassung.
+
 * Layout
 
 Kein Aufgabenblatt, also weder =arbeitsblatt.tex= noch =loesung-unten.tex=, keine

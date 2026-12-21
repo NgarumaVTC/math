@@ -108,7 +108,7 @@ Vorbehalt wie dort: Das VETA-Original liegt nicht vor.
 
 =python3 flashcards/cut_out.py --out DATEI.sw.tex= schreibt einen Bogen zum Ausschneiden
 mit einer Auswahl: =--school vtc=, =--grade 6= (auch =G,5,6=), =--weeks 4-7=, =--topic
-fractions=, =--format a8=. Eine Woche =4-7= zählt, wenn sie den gesuchten Bereich berührt.
+fractions=. Eine Woche =4-7= zählt, wenn sie den gesuchten Bereich berührt.
 Die Karten zeigen die Stufe der gewählten Schulart („Ngazi I“ statt „Dar. 6“).
 
 * Vergabe am 22.11.2026
@@ -130,6 +130,7 @@ Die Karten zeigen die Stufe der gewählten Schulart („Ngazi I“ statt „Dar.
 | K0204–K0215 | Verhältnisse und Maßstab          |
 | K0216–K0236 | Wie Lernen funktioniert (28.11.)  |
 | K0237–K0247 | Rechengesetze (1.12.)             |
+| K0248–K0255 | Wie lang? Wie schwer? (21.12.)    |
 
 Von K0001–K0016 sind seit dem Auflösen von =grundlagen/rechenregeln= (22.11.2026) nur
 K0010 und K0011 aktiv (die eingezogenen tragen in =cards.tsv= das Thema, zu dem sie gehörten); sie stehen jetzt auf dem eigenen Faltblatt
