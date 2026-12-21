@@ -38,7 +38,14 @@ ist bei ihnen eher 7 bis 8 cm. Deshalb die Lücken zum Selbstmessen.
 =flashcards-benchmarks.de.tex=, K0248–K0255, angelegt am 21.12.2026: fünf Stützpunkte (cm, m,
 km, g, kg), die Richtung beim Umrechnen, die zwei Fragen der Probe und ein falsches Ergebnis
 zum Widerlegen ($3{,}2$ km $= 32$ m). Klasse 5 wie die Einheiten, Leitidee L2, VTC Level I
-ohne Woche (Einheiten laufen dort durchgehend). Noch keine Swahili-Fassung.
+ohne Woche (Einheiten laufen dort durchgehend).
+
+=flashcards-benchmarks.sw.tex=, am selben Tag: dieselben acht Karten, Frage englisch, Antwort
+Kiswahili mit „Sema“, dazu 7 Vokabelkarten. Neu in der Begriffsliste: benchmark (/kitu cha
+kulinganisha/, Vorschlag). Weil es das Merkblatt auf Kiswahili noch nicht gibt, steht sein
+Titel „Urefu gani? Uzani gani?“ für die Ausschneidebögen in =flashcards/cut_out.py=.
+Die Stützpunkte sind die deutschen; ob sie in Tanzania passen (kariertes Heft, Türklinke,
+Büroklammer), ist bei der Prüfung vor Ort zu klären. Ungeprüft.
 
 * Layout
 

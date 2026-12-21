@@ -1,0 +1,54 @@
+% translation-of: flashcards-benchmarks.de.tex @ 842fcd4
+% Kadi za kujifunzia: urefu gani, uzani gani (Lernkarten Stützpunkte). Frage englisch,
+% Antwort Kiswahili mit \sema; dieselben IDs wie die deutschen Karten. Am Ende
+% Vokabelkarten aus der Begriffsliste. Ein Merkblatt auf Kiswahili gibt es noch nicht.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
+\input{lernkarten}
+\input{begriffe}
+
+\begin{document}
+{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Urefu gani? Uzani gani?}\par
+{\large\color{grauton}Flashcards: How long? How heavy?}\par\vspace{1mm}
+{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
+(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
+andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
+Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+
+\begin{karten}
+
+\karte{K0248}{Benchmark: what is about \textbf{1~cm} long?}{%
+  \textbf{Upana wa kidole} kimoja; kwenye daftari la miraba, \textbf{miraba miwili}.\sema{One centimetre is about one finger width.}}
+
+\karte{K0249}{Benchmark: what is about \textbf{1~m} long?}{%
+  \textbf{Hatua moja kubwa}; kimo cha kitasa cha mlango.\sema{One metre is about one big step.}\zusatz{m 1 $=$ upana wa kiganja mara 10.}}
+
+\karte{K0250}{Benchmark: how far is about \textbf{1~km}?}{%
+  \textbf{Viwanja 10 vya mpira}; zaidi kidogo ya dakika 10 kwa miguu.\sema{One kilometre is about ten football pitches.}}
+
+\karte{K0251}{Benchmark: what weighs about \textbf{1~g}?}{%
+  \textbf{Pini moja ya karatasi}.\sema{One paper clip weighs about one gram.}\zusatz{kg 1 $=$ pini za karatasi 1,000.}}
+
+\karte{K0252}{Benchmark: what weighs about \textbf{1~kg}?}{%
+  \textbf{Pakiti moja ya sukari}; lita 1 ya maji.\sema{One litre of water weighs one kilogram.}}
+
+\karte{K0253}{Converting to a \textbf{smaller} unit: does the number get larger or smaller?}{%
+  \textbf{Kubwa zaidi.} Kipimo kidogo: vipande vingi zaidi, kwa hiyo namba kubwa zaidi.\newline
+  $2$ m $=$ $200$ cm\sema{Smaller unit, larger number.}}
+
+\karte{K0254}{The check after converting: which \textbf{two questions}?}{%
+  1.\ \textbf{Mwelekeo:} Kipimo kipya ni kidogo? Basi namba lazima iwe kubwa zaidi. Kipimo kipya ni kikubwa? Basi namba lazima iwe ndogo zaidi.\newline
+  2.\ \textbf{Takribani:} Je, jibu linalingana na kitu changu cha kulinganisha?\sema{Check the direction. Check the size.}}
+
+\karte{K0255}{Check: is $3.2$ km $=$ $32$ m correct?}{%
+  \textbf{Hapana.} m 32 ni karibu hatua thelathini; km 3.2 ni zaidi ya nusu saa kwa miguu.
+  Sahihi: $\mathbf{3{,}200}$ \textbf{m}\sema{Three point two kilometres is three thousand two hundred metres.}}
+
+\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+
+\wortkarten{benchmark, unit, length, mass, convert, check, approximately}
+
+\end{karten}
+
+\end{document}

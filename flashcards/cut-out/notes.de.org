@@ -46,8 +46,8 @@ dieselben Schülerkarten in DIN A8, sechzehn je Bogen, um in Tanzania Papier zu 
 21.12.2026 auf Axels Wunsch aufgegeben, Layout, Bogen und Schalter =--format= gelöscht; sie
 stehen in der Git-Historie (Commit =bcf27b5=). Es gilt wieder nur A7.
 
-Geblieben ist die für A8 gekürzte Swahili-Karte *K0044* (schriftlich mal mit
-Dezimalzahlen); die deutsche Karte ist unverändert. Ungeprüft.
+Die für A8 gekürzte Swahili-Karte *K0044* (schriftlich mal mit Dezimalzahlen) hat seit
+21.12.2026 wieder ihre alte Länge. Für die Lernkarten gilt überall DIN A7.
 
 * Erzeugen und bauen
 

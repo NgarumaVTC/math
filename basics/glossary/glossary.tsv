@@ -103,6 +103,7 @@ estimate-noun	desimali	Überschlag	estimate (noun)	makadirio		LP2019
 significant-figure	desimali	erste gültige Ziffer	significant figure	tarakimu muhimu	$486 \to 500$	Vorschlag		
 convert	desimali	umwandeln	convert	badilisha	$\frac{1}{4} = 0.25$	VETA		
 conversion-number	vipimo	Umrechnungszahl	conversion number	namba ya kubadilisha	$1\text{ km} = 1000\text{ m}$	Vorschlag		
+benchmark	vipimo	Stützpunkt	benchmark	kitu cha kulinganisha	$1\text{ m} \approx$ 1 step	Vorschlag		ein bekanntes Ding als Maß für eine Einheit
 engineering-method	vipimo	Ingenieursmethode (Einheiten umrechnen)	engineering method	njia ya wahandisi	$2.5\text{ t} \times \frac{1000\text{ kg}}{1\text{ t}}$	Vorschlag		
 percentage	asilimia	Prozent	percent, percentage	asilimia	$\%$	VETA, LP2023		
 percent-of	asilimia	Prozent von	percent of	asilimia ya	$25\,\%$ of $80$	VETA		
