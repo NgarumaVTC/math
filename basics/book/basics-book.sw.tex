@@ -1,8 +1,8 @@
-% Kitabu: die Swahili-Merkblätter der Grundlagen (….sw.tex), in der Reihenfolge des
-% Lehrplans, am Ende die ganze Begriffsliste als Teil IV (Msamiati). Jedes Kapitel ist ein
-% unverändertes Merkblatt und baut weiterhin als eigenes PDF; das Buch definiert \imbuch.
-% Satzspiegel 12/12 mm, weil vier Merkblätter mit Kiswahili so eng gesetzt sind; sonst
-% liefe ein einseitiges Blatt im Buch auf eine zweite Seite.
+% Book: the fact sheets of the basics, in the order of the syllabus, at the end the whole
+% glossary as part IV (Msamiati). Every chapter is an unchanged fact sheet and still builds
+% as its own PDF; the book defines \imbuch. English is the source, every paragraph also in
+% Kiswahili, Kiswahili on top (\swzuersttrue). Chapter titles in Kiswahili with the English
+% beside them. Type area 12/12 mm. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 % Type area at least as large as on every single sheet, so that no one-page sheet runs
@@ -21,7 +21,7 @@
 \input{begriffe}
 \usepackage[hidelinks,bookmarksopen,bookmarksopenlevel=0,
   pdftitle={Hisabati ya Msingi},pdfauthor={Axel Ramge},
-  pdfsubject={Karatasi za maelezo, Kiswahili na istilahi za Kiingereza}]{hyperref}
+  pdfsubject={Karatasi za maelezo / Fact sheets, Kiswahili and English}]{hyperref}
 
 \def\imbuch{}
 \swzuersttrue   % bilingual fact sheets: Kiswahili on top (\zweisprachig)
@@ -49,13 +49,15 @@
   \clearpage
   \phantomsection
   \addcontentsline{toc}{part}{\texorpdfstring{Sehemu #1\quad #2}{Sehemu #1: #2}}}
-% \kapitel{title}{path without .tex, relative to this folder}
+% \kapitel{title}{path without .tex, relative to this folder}; \entitel{English title}
+% inside the title shows in the contents, not in the footer.
+\newcommand{\entitel}[1]{\enspace{\color{swtext}\itshape #1}}
 \newcommand{\kapitel}[2]{%
   \clearpage
   \stepcounter{kapitel}%
   \phantomsection
   \addcontentsline{toc}{section}{\protect\numberline{\thekapitel}#1}%
-  \renewcommand{\kapiteltitel}{\thekapitel\quad #1}%
+  \renewcommand{\kapiteltitel}{\thekapitel\quad{\renewcommand{\entitel}[1]{}#1}}%
   \renewcommand{\kapitelstand}{\gitstandvon{#2}}%
   \begingroup\input{#2}\endgroup}
 
@@ -70,10 +72,13 @@
 \vspace{4mm}
 {\color{akzent}\hrule height 0.8pt}
 \vspace{4mm}
-{\Large Karatasi za maelezo, kwa Kiswahili na istilahi za Kiingereza}\par
+{\Large Karatasi za maelezo, kwa Kiswahili na Kiingereza}\par
+{\large\color{swtext}\itshape Fact sheets in Kiswahili and English}\par
 \vspace{2mm}
 {\large\color{grauton} Thamani ya tarakimu, njia za kuandika, sehemu, asilimia, vipimo na
 maswali ya hadithi}\par
+{\color{swtext}\itshape Place value, written methods, fractions, percent, units and word
+problems}\par
 \vfill
 {\Large Axel Ramge}\par
 \vspace{20mm}
@@ -85,53 +90,62 @@ maswali ya hadithi}\par
 {\small
 \textbf{Hisabati ya Msingi. Karatasi za maelezo}\par\vspace{3mm}
 © 2026 Axel Ramge\par\vspace{3mm}
-Imetafsiriwa na kurekebishwa kutoka toleo la asili la Kijerumani \emph{Mathe-Grundlagen.
-Merkblätter für die Klassen 5 und 6}. Njia za kuandika zinafuata njia zinazofundishwa
-Tanzania; mifano inatumia shilingi za Tanzania na maisha ya kila siku. Maelezo yako kwa
-Kiswahili; istilahi zina neno la Kiingereza kando yake, kwa sababu mitihani iko kwa
-Kiingereza. \begriffstatus\par\vspace{3mm}
-Kazi hii iko chini ya leseni ya Creative Commons Attribution-ShareAlike 4.0 International
-(CC BY-SA 4.0). Ni ruhusa kuinakili, kuisambaza, kuirekebisha na kuitafsiri, hata kwa
-biashara, mwandishi akitajwa, leseni ikitajwa na mabadiliko yakionyeshwa. Marekebisho
-lazima yasambazwe chini ya leseni ileile.\par\vspace{2mm}
-Leseni: \url{https://creativecommons.org/licenses/by-sa/4.0/}\par\vspace{3mm}
-Utajo unaopendekezwa: \emph{Axel Ramge, ``Hisabati ya Msingi. Karatasi za maelezo'',
+\zweisprachig{Text in English and Kiswahili, Kiswahili on top; the exams are in English. The
+written methods follow those taught in Tanzania; the examples use Tanzanian shillings and
+everyday life. First based on the German \emph{Mathe-Grundlagen. Merkblätter für die
+Klassen 5 und 6}.}{Maandishi kwa Kiingereza na Kiswahili, Kiswahili juu; mitihani iko kwa
+Kiingereza. Njia za kuandika zinafuata njia zinazofundishwa Tanzania; mifano inatumia
+shilingi za Tanzania na maisha ya kila siku. Mwanzo ulitokana na kitabu cha Kijerumani
+\emph{Mathe-Grundlagen. Merkblätter für die Klassen 5 und 6}.}\vspace{1mm}
+\begriffstatus\par\vspace{3mm}
+\zweisprachig{This work is under the Creative Commons Attribution-ShareAlike 4.0
+International licence (CC BY-SA 4.0). It is allowed to copy, share, adapt and translate it,
+also commercially, if the author is named, the licence is named and changes are shown.
+Adaptations must be shared under the same licence.}{Kazi hii iko chini ya leseni ya
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). Ni ruhusa
+kuinakili, kuisambaza, kuirekebisha na kuitafsiri, hata kwa biashara, mwandishi akitajwa,
+leseni ikitajwa na mabadiliko yakionyeshwa. Marekebisho lazima yasambazwe chini ya leseni
+ileile.}\vspace{2mm}
+Leseni \textcolor{swtext}{(licence)}: \url{https://creativecommons.org/licenses/by-sa/4.0/}\par\vspace{3mm}
+Utajo unaopendekezwa \textcolor{swtext}{(suggested citation)}: \emph{Axel Ramge, ``Hisabati ya Msingi. Karatasi za maelezo'',
 CC BY-SA 4.0.}\par\vspace{3mm}
-Vyanzo: \url{https://github.com/NgarumaVTC/math} \quad PDF:
+Vyanzo \textcolor{swtext}{(sources)}: \url{https://github.com/NgarumaVTC/math} \quad PDF:
 \url{https://www.ngarumavtc.org/math/}\par\vspace{3mm}
-{\color{grauton} Imepangwa kwa Lua\LaTeX{} katika Latin Modern, toleo la Unicode la
-Computer Modern ya Donald E. Knuth. Hali: \texttt{\gitstand}.}\par}
+{\color{grauton}\zweisprachig{Set with Lua\LaTeX{} in Latin Modern, the Unicode version of
+Donald E. Knuth's Computer Modern. State: \texttt{\gitstand}.}{Imepangwa kwa Lua\LaTeX{}
+katika Latin Modern, toleo la Unicode la Computer Modern ya Donald E. Knuth. Hali:
+\texttt{\gitstand}.}}\par}
 
 % --- Yaliyomo ----------------------------------------------------------------------
 \clearpage
 \renewcommand{\kapiteltitel}{Yaliyomo}
-{\color{akzent}\LARGE\bfseries Yaliyomo}\par\vspace{1mm}
+{\color{akzent}\LARGE\bfseries Yaliyomo}\enspace{\Large\color{swtext}\itshape Contents}\par\vspace{1mm}
 {\color{akzent}\hrule height 0.8pt}\vspace{2mm}
 \makeatletter\@starttoc{toc}\makeatother
 
-\teil{I}{Namba na kukokotoa}
-\kapitel{Thamani ya tarakimu na desimali}{../place-value-decimals/place-value-decimals.sw}
-\kapitel{Kujumlisha na kutoa kwa safu}{../column-addition-subtraction/column-addition-subtraction.sw}
-\kapitel{Kuzidisha kwa safu}{../long-multiplication/long-multiplication.sw}
-\kapitel{Kugawanya kwa njia ndefu}{../long-division/long-division.sw}
-\kapitel{Mpangilio wa kufanya hesabu}{../order-of-operations/order-of-operations.sw}
-\kapitel{Kugawanyika, KKS na KDS}{../divisibility/divisibility.sw}
+\teil{I}{\texorpdfstring{Namba na kukokotoa\enspace{\color{swtext}\itshape Numbers and calculating}}{Namba na kukokotoa / Numbers and calculating}}
+\kapitel{\texorpdfstring{Thamani ya tarakimu na desimali\entitel{Place value and decimals}}{Thamani ya tarakimu na desimali / Place value and decimals}}{../place-value-decimals/place-value-decimals.sw}
+\kapitel{\texorpdfstring{Kujumlisha na kutoa kwa safu\entitel{Column addition and subtraction}}{Kujumlisha na kutoa kwa safu / Column addition and subtraction}}{../column-addition-subtraction/column-addition-subtraction.sw}
+\kapitel{\texorpdfstring{Kuzidisha kwa safu\entitel{Long multiplication}}{Kuzidisha kwa safu / Long multiplication}}{../long-multiplication/long-multiplication.sw}
+\kapitel{\texorpdfstring{Kugawanya kwa njia ndefu\entitel{Long division}}{Kugawanya kwa njia ndefu / Long division}}{../long-division/long-division.sw}
+\kapitel{\texorpdfstring{Mpangilio wa kufanya hesabu\entitel{Order of operations}}{Mpangilio wa kufanya hesabu / Order of operations}}{../order-of-operations/order-of-operations.sw}
+\kapitel{\texorpdfstring{Kugawanyika, KKS na KDS\entitel{Divisibility, HCF and LCM}}{Kugawanyika, KKS na KDS / Divisibility, HCF and LCM}}{../divisibility/divisibility.sw}
 
-\teil{II}{Sehemu na asilimia}
-\kapitel{Sehemu}{../fractions/fractions.sw}
-\kapitel{Sehemu na desimali}{../fraction-decimal/fraction-decimal.sw}
-\kapitel{Asilimia rahisi}{../percent-basics/percent-basics.sw}
-\kapitel{Uwiano na skeli}{../ratios/ratios.sw}
+\teil{II}{\texorpdfstring{Sehemu na asilimia\enspace{\color{swtext}\itshape Fractions and percent}}{Sehemu na asilimia / Fractions and percent}}
+\kapitel{\texorpdfstring{Sehemu\entitel{Fractions}}{Sehemu / Fractions}}{../fractions/fractions.sw}
+\kapitel{\texorpdfstring{Sehemu na desimali\entitel{Fractions and decimals}}{Sehemu na desimali / Fractions and decimals}}{../fraction-decimal/fraction-decimal.sw}
+\kapitel{\texorpdfstring{Asilimia rahisi\entitel{Simple percentages}}{Asilimia rahisi / Simple percentages}}{../percent-basics/percent-basics.sw}
+\kapitel{\texorpdfstring{Uwiano na skeli\entitel{Ratio and scale}}{Uwiano na skeli / Ratio and scale}}{../ratios/ratios.sw}
 
-\teil{III}{Vipimo na maswali ya hadithi}
-\kapitel{Kubadilisha vipimo}{../unit-conversion/unit-conversion.sw}
-\kapitel{Kali zaidi: njia ya wahandisi}{../units-engineering-method/units-engineering-method.sw}
-\kapitel{Eneo na ujazo}{../area-volume/area-volume.sw}
-\kapitel{Grafu na wastani}{../charts-mean/charts-mean.sw}
-\kapitel{Maswali ya hadithi}{../word-problems/word-problems.sw}
+\teil{III}{\texorpdfstring{Vipimo na maswali ya hadithi\enspace{\color{swtext}\itshape Units and word problems}}{Vipimo na maswali ya hadithi / Units and word problems}}
+\kapitel{\texorpdfstring{Kubadilisha vipimo\entitel{Converting units}}{Kubadilisha vipimo / Converting units}}{../unit-conversion/unit-conversion.sw}
+\kapitel{\texorpdfstring{Kali zaidi: njia ya wahandisi\entitel{Extra sharp: the engineering method}}{Kali zaidi: njia ya wahandisi / Extra sharp: the engineering method}}{../units-engineering-method/units-engineering-method.sw}
+\kapitel{\texorpdfstring{Eneo na ujazo\entitel{Area and volume}}{Eneo na ujazo / Area and volume}}{../area-volume/area-volume.sw}
+\kapitel{\texorpdfstring{Grafu na wastani\entitel{Charts and the mean}}{Grafu na wastani / Charts and the mean}}{../charts-mean/charts-mean.sw}
+\kapitel{\texorpdfstring{Maswali ya hadithi\entitel{Word problems}}{Maswali ya hadithi / Word problems}}{../word-problems/word-problems.sw}
 
 % Teil IV: die ganze Begriffsliste, aus basics/glossary/glossary.tsv.
-\teil{IV}{Msamiati}
+\teil{IV}{\texorpdfstring{Msamiati\enspace{\color{swtext}\itshape Glossary}}{Msamiati / Glossary}}
 \stepcounter{kapitel}%
 \phantomsection
 \addcontentsline{toc}{section}{\protect\numberline{\thekapitel}Msamiati wa Hisabati}%

@@ -1,9 +1,11 @@
-% Msamiati wa Hisabati: alle Fachwörter der Grundlagen in drei Sprachen, nach Themen.
-% Spalten Kiswahili | Zeichen | English | Deutsch (grau, für die deutschen Helfer). Die
-% Zeilen kommen allein aus glossary.tsv und topics.tsv über lib/begriffe.tex; hier
-% steht nur der Rahmen. Hintergrund in notes.de.org.
+% Msamiati wa Hisabati: all key terms of the basics in three languages, by topic. Columns
+% Kiswahili | symbol | English | German (grey, for the German helpers). The rows come only
+% from glossary.tsv and topics.tsv via begriffe.tex; this file holds only the frame. The
+% text above the table in both languages (\zweisprachig), Kiswahili first (\swzuersttrue).
+% The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
+\swzuersttrue
 \usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
 \usepackage{longtable}
 \pagestyle{empty}
@@ -17,8 +19,10 @@
 {\large\color{grauton}Kiswahili\enspace\textperiodcentered\enspace English\enspace
   \textperiodcentered\enspace Deutsch}\par\vspace{3mm}
 
-{\small Soma neno la Kiswahili. Tazama alama iliyo katikati. Sema neno la Kiingereza kwa
-sauti: mtihani unatumia neno la Kiingereza.\par\vspace{1mm}
+{\small\zweisprachig{Read the Kiswahili word. Look at the sign in the middle. Say the
+English word aloud: the exam uses the English word.}{Soma neno la Kiswahili. Tazama alama
+iliyo katikati. Sema neno la Kiingereza kwa sauti: mtihani unatumia neno la Kiingereza.}
+\vspace{1mm}
 \color{grauton}\begriffstatus\par}
 \vspace{1mm}
 
