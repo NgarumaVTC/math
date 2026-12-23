@@ -1,13 +1,16 @@
-% Karatasi ya maelezo: uwiano na skeli (Merkblatt Verhältnis und Maßstab), Kiswahili mit
-% englischen Fachwörtern. Über Teile gerechnet, ohne Dreisatz. Karte 1 : 50,000 wie in der
-% englischen Fassung. Teile heißen „vipande“, weil „sehemu“ der Bruch ist. Zwei
-% Musterbeispiele mit englischer Aufgabe.
+% Fact sheet: ratio and scale (karatasi ya maelezo: uwiano na skeli). English is the
+% source; every paragraph in both languages (\zweisprachig), shown Kiswahili first
+% (\swzuersttrue, also set in basics/book). Worked through parts, without the rule of three.
+% Map 1 : 50,000. The parts are "vipande", because "sehemu" is the fraction. Two worked
+% examples with an English question. The Kiswahili is unchecked.
 \ifdefined\imbuch\else
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
+\swzuersttrue
 \usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
 \usepackage{tikz}
 \usepackage{enumitem}
+\usepackage{needspace}
 \pagestyle{empty}
 \input{fusszeile}
 \setlength{\parindent}{0pt}
@@ -22,9 +25,10 @@
 
 \setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
 
+% \block{heading}{English heading or task}; kept with the next lines.
 \newcommand{\block}[2]{%
-  \vspace{3mm}
-  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \Needspace{35mm}\vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\normalsize\color{swtext} #2}
   \par\vspace{0.5mm}
   {\color{akzent}\hrule height 0.8pt}
   \par\vspace{2mm}}
@@ -32,7 +36,7 @@
 \newcommand{\achtung}[2]{%
   \begin{tikzpicture}
     \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
-          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\par #2};
   \end{tikzpicture}\par}
 
 \definecolor{teila}{HTML}{1F5F8B}
@@ -47,64 +51,80 @@
 \ifdefined\imbuch\else\begin{document}\fi
 
 {\color{akzent}\LARGE\bfseries Uwiano na skeli}\par
-{\large\color{grauton}Ratio and scale}\par\vspace{1mm}
-{\small \Begriff{ratio} unasema vipande vingapi vya kitu kimoja vinaenda na vipande vingapi
-vya kitu kingine.}\par
+{\large\color{swtext}\itshape Ratio and scale}\par\vspace{1mm}
+{\small\zweisprachig{A ratio says how many parts of one thing go with how many parts of
+another.}{\Begriff{ratio} unasema vipande vingapi vya kitu kimoja vinaenda na vipande
+vingapi vya kitu kingine.}}
 
 \wortschatz{ratio, part, share-in-ratio, simplify, proportion, altogether, scale, check}
 
-\block{2 : 3 maana yake nini}{soma: ``two to three'', ``mbili kwa tatu''}
+\block{2 : 3 maana yake nini}{\textit{What 2 : 3 means.} Read: ``two to three'', ``mbili kwa tatu''}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
   \teile{2}{3}\par\vspace{2mm}
-  Kwa \textcolor{teila}{\textbf{vipande 2}} vya juisi kuna \textcolor{teilb}{\textbf{vipande
-  3}} vya maji.
+  \zweisprachig{For \textcolor{teila}{\textbf{2 parts}} of juice there are
+  \textcolor{teilb}{\textbf{3 parts}} of water.}{Kwa \textcolor{teila}{\textbf{vipande 2}}
+  vya juisi kuna \textcolor{teilb}{\textbf{vipande 3}} vya maji.}
   &
-  Hivyo ni \textbf{vipande 5 kwa jumla}.\par\vspace{1mm}
-  Juisi: $\dfrac{2}{5}$ ya kizima, \ maji: $\dfrac{3}{5}$ ya kizima.\par\vspace{1mm}
-  {\small\color{grauton}Si $\frac{2}{3}$: asili ni idadi ya vipande \emph{vyote}.}
+  \zweisprachig{That is \textbf{5 parts altogether}.}{Hivyo ni \textbf{vipande 5 kwa
+  jumla}.}\vspace{1mm}
+  \zweisprachig{Juice: $\dfrac{2}{5}$ of the whole, \ water: $\dfrac{3}{5}$ of the whole.}
+  {Juisi: $\dfrac{2}{5}$ ya kizima, \ maji: $\dfrac{3}{5}$ ya kizima.}\vspace{1mm}
+  {\small\color{grauton}\zweisprachig{Not $\frac{2}{3}$: the denominator is the number of
+  \emph{all} parts.}{Si $\frac{2}{3}$: asili ni idadi ya vipande \emph{vyote}.}}
 \end{tabular}
 
-\block{Kurahisisha na uwiano sawa}{kama kwa sehemu}
+\block{Kurahisisha na uwiano sawa}{\textit{Simplifying and equal ratios:} as with fractions}
 
-$6 : 9 = 2 : 3$ \ (zote mbili kugawanya kwa 3) \qquad $1 : 4 = 2 : 8$ \ (zote mbili mara 2)
-\par\vspace{1mm}
-{\small\color{grauton}Zidisha au gawanya namba zote mbili kwa namba ileile. Uwiano
-unabaki uleule.}
+$6 : 9 = 2 : 3$ \ (\zweisprachig{both divided by 3}{zote mbili kugawanya kwa 3})\vspace{1mm}
+$1 : 4 = 2 : 8$ \ (\zweisprachig{both times 2}{zote mbili mara 2})\vspace{1mm}
+{\small\color{grauton}\zweisprachig{Multiply or divide both numbers by the same number.
+The ratio stays the same.}{Zidisha au gawanya namba zote mbili kwa namba ileile. Uwiano
+unabaki uleule.}}
 
-\block{\Neno{share-in-ratio}}{kwa hatua tatu}
+\block{\Neno{share-in-ratio}}{\textit{Sharing in a ratio:} in three steps}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
   \mfano{Share 20 sweets in the ratio $2 : 3$.}
   \teile{2}{3}
   &
-  \textbf{1. Hesabu vipande vyote:} \ $2 + 3 = 5$\par\vspace{1mm}
-  \textbf{2. Kipande kimoja:} \ $20 \div 5 = 4$\par\vspace{1mm}
-  \textbf{3. Zidisha:} \ $2 \times 4 = \mathbf{8}$ \ na \ $3 \times 4 = \mathbf{12}$\par
-  \vspace{1mm}{\small\color{grauton}Hakiki: $8 + 12 = 20$.}
+  \zweisprachig{\textbf{1. Count all parts:} \ $2 + 3 = 5$}{\textbf{1. Hesabu vipande
+  vyote:} \ $2 + 3 = 5$}\vspace{1mm}
+  \zweisprachig{\textbf{2. One part:} \ $20 \div 5 = 4$}{\textbf{2. Kipande kimoja:} \
+  $20 \div 5 = 4$}\vspace{1mm}
+  \zweisprachig{\textbf{3. Multiply:} \ $2 \times 4 = \mathbf{8}$ \ and \ $3 \times 4 =
+  \mathbf{12}$}{\textbf{3. Zidisha:} \ $2 \times 4 = \mathbf{8}$ \ na \ $3 \times 4 =
+  \mathbf{12}$}\vspace{1mm}
+  {\small\color{grauton}\zweisprachig{Check: $8 + 12 = 20$.}{Hakiki: $8 + 12 = 20$.}}
 \end{tabular}
 
-\block{Kuchanganya}{uwiano unabaki, kiasi kinaongezeka}
+\block{Kuchanganya}{\textit{Mixing:} the ratio stays, the amount grows}
 
-Juisi nzito na maji kwa uwiano $1 : 4$. Kwa vikombe 2 vya juisi nzito: \
-$1 : 4 = 2 : 8$, kwa hiyo \textbf{vikombe 8 vya maji}.
+\zweisprachig{Juice concentrate and water in the ratio $1 : 4$. For 2 cups of concentrate: \
+$1 : 4 = 2 : 8$, so \textbf{8 cups of water}.}{Juisi nzito na maji kwa uwiano $1 : 4$.
+Kwa vikombe 2 vya juisi nzito: \ $1 : 4 = 2 : 8$, kwa hiyo \textbf{vikombe 8 vya maji}.}
 
-\block{\Neno{scale}}{uwiano kati ya mchoro na kitu halisi}
+\block{\Neno{scale}}{\textit{Scale:} the ratio between the drawing and the real thing}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
-  \textbf{1 : 100} maana yake: \ cm 1 kwenye mchoro ni cm 100 halisi, yaani m 1.
-  \par\vspace{2mm}
-  Mchoro cm 3: \ $3 \times 100\text{ cm} = 300\text{ cm} = \mathbf{3\text{ m}}$\par\vspace{1mm}
-  Halisi m 5: \ $500\text{ cm} \div 100 = \mathbf{5\text{ cm}}$ kwenye mchoro
+  \zweisprachig{\textbf{1 : 100} means: \ 1 cm on the drawing is 100 cm in reality, that
+  is 1 m.}{\textbf{1 : 100} maana yake: \ cm 1 kwenye mchoro ni cm 100 halisi, yaani m 1.}
+  \vspace{2mm}
+  \zweisprachig{Drawing 3 cm:}{Mchoro cm 3:} \ $3 \times 100\text{ cm} = 300\text{ cm} =
+  \mathbf{3\text{ m}}$\par\vspace{1mm}
+  \zweisprachig{Real 5 m:}{Halisi m 5:} \ $500\text{ cm} \div 100 = \mathbf{5\text{ cm}}$
+  \zweisprachig{on the drawing}{kwenye mchoro}
   &
-  \textbf{1 : 50{,}000} (ramani ya wilaya):\par\vspace{1mm}
+  \textbf{1 : 50{,}000} \zweisprachig{(map of a district):}{(ramani ya wilaya):}\vspace{1mm}
   \mfano{On a map with scale $1 : 50{,}000$, a road is 4 cm long. How long is it in km?}
   Map 4 cm: \ $4 \times 50{,}000\text{ cm} = 200{,}000\text{ cm}$\par
   $= 2000\text{ m} = \mathbf{2\text{ km}}$
 \end{tabular}
 
 \vspace{3mm}
-\achtung{Angalia mpangilio!}{$2 : 3$ si $3 : 2$. Namba ya kwanza ni ya neno la kwanza:
-``juisi kwa maji'' maana yake juisi kwanza, kisha maji.}
+\achtung{Angalia mpangilio! {\normalfont\color{swtext}\itshape Mind the order!}}{%
+\zweisprachig{$2 : 3$ is not $3 : 2$. The first number belongs to the first word: ``juice
+to water'' means juice first, then water.}{$2 : 3$ si $3 : 2$. Namba ya kwanza ni ya neno
+la kwanza: ``juisi kwa maji'' maana yake juisi kwanza, kisha maji.}}
 
 \ifdefined\imbuch\else\end{document}\fi

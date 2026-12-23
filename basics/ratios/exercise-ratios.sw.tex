@@ -1,6 +1,7 @@
-% Zoezi, uwiano na skeli: kürzen, aufteilen, Maßstab als Zugabe. Stufe 2: einfaches
-% Englisch, Wortleiste im Merkkasten. „as far as you can“ ersetzt durch „fully“ (SMCP).
-% Aufgaben links, Lösungen hinter dem Knick.
+% Exercise, ratio and scale: simplifying, sharing, scale as extra. Level b: simple English
+% on top, Kiswahili below (\zweisprachig), word strip in the fact box. "As far as you can"
+% replaced by "fully" (SMCP). Exercises left, answers behind the fold. The Kiswahili is
+% unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
@@ -25,15 +26,18 @@
 
 \begin{document}
 \selectlanguage{british}
-\blattkopf{Ratio and Scale}{Exercise --- working with parts \textcolor{grauton}{\textperiodcentered\ Uwiano na skeli}}
+\blattkopf{Ratio and Scale}{Exercise --- working with parts\newline
+  \textcolor{swtext}{Uwiano na skeli, zoezi --- kukokotoa kwa vipande}}
 \zeitplan{simplifying/5 min, sharing/20 min, scale/extra}
 
 \merkkasten{%
-  \textbf{Simplify:} divide both numbers by the same number.\\[1mm]
-  \textbf{Share:} count all the parts, work out one part, multiply.
+  \zweisprachig{\textbf{Simplify:} divide both numbers by the same number.}
+    {\textbf{Rahisisha:} gawanya namba zote mbili kwa namba ileile.}\vspace{1mm}
+  \zweisprachig{\textbf{Share:} count all the parts, work out one part, multiply.}
+    {\textbf{Gawa:} hesabu vipande vyote, kokotoa kipande kimoja, zidisha.}
   \wortleiste{ratio, part, share-in-ratio, simplify-fully, scale, check}}
 
-\aufgabe{A}{\textbf{Simplify fully.}\par\vspace{3mm}
+\aufgabe{A}{\textbf{Simplify fully.} \enspace\textcolor{swtext}{\textbf{Rahisisha kikamilifu.}}\par\vspace{3mm}
   \paar{a)}{6 : 8 =}{b)}{10 : 15 =}
   \vspace{3mm}
   \paar{c)}{12 : 4 =}{d)}{9 : 12 =}
@@ -46,28 +50,33 @@
   e) $2 : 3$ \qquad f) $1 : 4$}
 
 \vspace{2mm}
-\aufgabe{B}{\textbf{Share.} Write down the three steps and check.
-  \par\vspace{3mm}
-  a) \enspace 30 sweets in the ratio $1 : 2$\par\vspace{19mm}
-  b) \enspace TZS 3,500 in the ratio $3 : 4$\par\vspace{19mm}
-  c) \enspace 24 learners, girls to boys as $5 : 3$\par\vspace{19mm}}{0}{\raggedright
+\aufgabe{B}{\zweisprachig{\textbf{Share.} Write down the three steps and check.}{\textbf{Gawa.}
+  Andika hatua tatu na uhakiki.}\vspace{3mm}
+  a) \enspace 30 sweets in the ratio $1 : 2$ \enspace\textcolor{swtext}{(pipi 30 kwa uwiano $1 : 2$)}\par\vspace{19mm}
+  b) \enspace TZS 3,500 in the ratio $3 : 4$ \enspace\textcolor{swtext}{(TZS 3,500 kwa uwiano $3 : 4$)}\par\vspace{19mm}
+  c) \enspace\zweisprachig{24 learners, girls to boys as $5 : 3$}{wanafunzi 24, wasichana
+  kwa wavulana kama $5 : 3$}\vspace{19mm}}{0}{\raggedright
   \textbf{B)}\\
   a) 3 parts, one part 10:\\
-  10 and 20 sweets\\[1mm]
+  10 and 20 sweets \textcolor{swtext}{(pipi)}\\[1mm]
   b) 7 parts, one part TZS 500:\\
   TZS 1,500 and TZS 2,000\\[1mm]
   c) 8 parts, one part 3:\\
-  15 girls, 9 boys}
+  15 girls, 9 boys\\
+  \textcolor{swtext}{wasichana 15, wavulana 9}}
 
 \sollbruchstelle
 \vspace{2mm}
 
-\aufgabe{C}{\textbf{Scale.}\par\vspace{3mm}
-  a) \enspace Plan $1 : 100$, 4 cm on the plan. How long in reality?\par\vspace{7mm}
-  b) \enspace Plan $1 : 1000$, 7 cm on the plan. How long in reality?\par\vspace{7mm}
-  c) \enspace Map $1 : 50{,}000$, 3 cm on the map. How many km?\par\vspace{7mm}
-  d) \enspace Plan $1 : 100$, a classroom is 6 m long. How long on the plan?
-  \par\vspace{7mm}}{0}{\raggedright
+\aufgabe{C}{\textbf{Scale.} \enspace\textcolor{swtext}{\textbf{Skeli.}}\par\vspace{3mm}
+  a) \enspace\zweisprachig{Plan $1 : 100$, 4 cm on the plan. How long in reality?}{Mchoro
+  $1 : 100$, cm 4 kwenye mchoro. Ni urefu gani halisi?}\vspace{7mm}
+  b) \enspace\zweisprachig{Plan $1 : 1000$, 7 cm on the plan. How long in reality?}{Mchoro
+  $1 : 1000$, cm 7 kwenye mchoro. Ni urefu gani halisi?}\vspace{7mm}
+  c) \enspace\zweisprachig{Map $1 : 50{,}000$, 3 cm on the map. How many km?}{Ramani
+  $1 : 50{,}000$, cm 3 kwenye ramani. Ni km ngapi?}\vspace{7mm}
+  d) \enspace\zweisprachig{Plan $1 : 100$, a classroom is 6 m long. How long on the
+  plan?}{Mchoro $1 : 100$, darasa lina urefu wa m 6. Ni urefu gani kwenye mchoro?}\vspace{7mm}}{0}{\raggedright
   \textbf{C)}\\
   a) 400 cm $=$ 4 m\\
   b) 7000 cm $=$ 70 m\\
