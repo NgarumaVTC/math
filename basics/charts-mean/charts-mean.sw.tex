@@ -1,10 +1,14 @@
-% Karatasi ya maelezo: grafu na wastani (Merkblatt Diagramme, Mittelwert, Median),
-% Kiswahili mit englischen Fachwörtern. Wochentage im Diagramm englisch abgekürzt (Mon–Fri),
-% wie auf tansanischen Kalendern; Sportarten auf Kiswahili. Achse der Uhrzeit in h
-% (24-Stunden), weil die Swahili-Uhr anders zählt. Ein Musterbeispiel mit englischer Aufgabe.
+% Fact sheet: charts and the mean (karatasi ya maelezo: grafu na wastani), with mean, median
+% and outlier. English is the source; every paragraph in both languages (\zweisprachig),
+% shown Kiswahili first (\swzuersttrue, also set in basics/book). Weekdays abbreviated in
+% English (Mon-Fri), as on Tanzanian calendars; sports in Kiswahili. Time axis in h
+% (24-hour clock), because the Swahili clock counts differently. One worked example with an
+% English question. The Kiswahili is unchecked.
 \ifdefined\imbuch\else
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
+\swzuersttrue
+\usepackage{needspace}
 \usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
 \usepackage{tikz}
 \usepackage{enumitem}
@@ -23,9 +27,10 @@
 
 \setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
 
+% \block{heading}{English heading or task}; kept with the next lines.
 \newcommand{\block}[2]{%
-  \vspace{3mm}
-  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \Needspace{35mm}\vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\normalsize\color{swtext} #2}
   \par\vspace{0.5mm}
   {\color{akzent}\hrule height 0.8pt}
   \par\vspace{2mm}}
@@ -33,7 +38,7 @@
 \newcommand{\achtung}[2]{%
   \begin{tikzpicture}
     \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
-          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\par #2};
   \end{tikzpicture}\par}
 
 % Musterbeispiel: die Aufgabe auf Englisch, wie in der Prüfung.
@@ -42,32 +47,36 @@
 \ifdefined\imbuch\else\begin{document}\fi
 
 {\color{akzent}\LARGE\bfseries Grafu na wastani}\par
-{\large\color{grauton}Charts and the mean}\par\vspace{1mm}
-{\small Kwanza tazama kinachoonyeshwa. Kisha soma.}\par
+{\large\color{swtext}\itshape Charts and the mean}\par\vspace{1mm}
+{\small\zweisprachig{First look at what is shown. Then read.}{Kwanza tazama
+kinachoonyeshwa. Kisha soma.}}
 
 \wortschatz{chart-title, axis, table, bar-chart, horizontal-bar-chart, line-graph,
   value, mean, median, outlier}
 
-\block{Jinsi ya kusoma grafu}{daima kwanza}
+\block{Jinsi ya kusoma grafu}{\textit{How to read a chart:} always first}
 
 \begin{itemize}
-  \item \textbf{\Begriff{chart-title}:} inahusu nini?
-  \item \textbf{Mihimili} \textcolor{grauton}{\small(axes)}: nini kiko kwenye mhimili upi, kwa kipimo gani?
-  \item \textbf{Skeli} \textcolor{grauton}{\small(scale)}: kisanduku kimoja kina thamani gani? Si kila
-    mara kinaongezeka kwa moja.
+  \item \zweisprachig{\textbf{Title:} what is it about?}{\textbf{\Begriff{chart-title}:}
+    inahusu nini?}
+  \item \zweisprachig{\textbf{Axes:} what is on which axis, in which unit?}
+    {\textbf{Mihimili}: nini kiko kwenye mhimili upi, kwa kipimo gani?}
+  \item \zweisprachig{\textbf{Scale:} what is one box worth? It does not always go up
+    by one.}{\textbf{Skeli}: kisanduku kimoja kina thamani gani? Si kila mara kinaongezeka
+    kwa moja.}
 \end{itemize}
 
-\block{\Neno{table} na \neno{bar-chart}}{linganisha thamani kando kwa kando}
+\block{\Neno{table} na \neno{bar-chart}}{\textit{Table and bar chart:} compare values side by side}
 
 \begin{tabular}{@{}p{72mm}p{88mm}@{}}
-  Vitabu vilivyoazimwa kwa wiki moja:\par\vspace{2mm}
+  \zweisprachig{Books borrowed in one week:}{Vitabu vilivyoazimwa kwa wiki moja:}\vspace{2mm}
   \renewcommand{\arraystretch}{1.25}
   \begin{tabular}{|l|c|c|c|c|c|}
-    \hline Siku & Mon & Tue & Wed & Thu & Fri \\ \hline
-    Vitabu & 12 & 8 & 15 & 10 & 5 \\ \hline
+    \hline \shortstack[l]{Siku\\[-0.5mm]\textcolor{swtext}{\footnotesize day}} & Mon & Tue & Wed & Thu & Fri \\ \hline
+    \shortstack[l]{Vitabu\\[-0.5mm]\textcolor{swtext}{\footnotesize books}} & 12 & 8 & 15 & 10 & 5 \\ \hline
   \end{tabular}\par\vspace{2mm}
-  {\small\color{grauton}Mhimili mrefu kabisa ni thamani kubwa kabisa: Jumatano vitabu 15.
-  Jedwali \textcolor{grauton}{(table)}, grafu ya mihimili (bar chart).}
+  {\small\color{grauton}\zweisprachig{The longest bar is the biggest value: Wednesday 15
+  books.}{Mhimili mrefu kabisa ni thamani kubwa kabisa: Jumatano vitabu 15.}}
   &
   \begin{tikzpicture}[baseline=(current bounding box.north)]
     \foreach \y in {5,10,15}{
@@ -89,12 +98,12 @@
   \end{tikzpicture}
 \end{tabular}
 
-\block{Mihimili ya mlalo na mistari}{aina mbili zaidi}
+\block{Mihimili ya mlalo na mistari}{\textit{Horizontal bars and lines:} two more kinds}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
-  \textbf{\Begriff{horizontal-bar-chart}:} kama mihimili, ila imelala. Inafaa kwa majina
-  marefu.
-  \par\vspace{2mm}
+  \zweisprachig{\textbf{Horizontal bar chart:} like bars, but lying down. Good for long
+  names.}{\textbf{\Begriff{horizontal-bar-chart}:} kama mihimili, ila imelala. Inafaa kwa
+  majina marefu.}\vspace{2mm}
   \begin{tikzpicture}[baseline=(current bounding box.north),x=0.42cm,y=0.42cm]
     \foreach \n/\w/\y in {Mpira wa miguu/9/3,Netiboli/6/2,Kukimbia/5/1,Mpira wa wavu/4/0}{
       \fill[akzent!55] (0,\y+0.15) rectangle (\w,\y+0.85);
@@ -103,8 +112,9 @@
     \draw (0,0) -- (0,4);
   \end{tikzpicture}
   &
-  \textbf{\Begriff{line-graph}:} inaonyesha jinsi kitu kinavyobadilika \textbf{kwa
-  muda}.\par\vspace{2mm}
+  \zweisprachig{\textbf{Line graph:} shows how something changes \textbf{over time}.}
+  {\textbf{\Begriff{line-graph}:} inaonyesha jinsi kitu kinavyobadilika \textbf{kwa
+  muda}.}\vspace{2mm}
   \begin{tikzpicture}[baseline=(current bounding box.north),x=0.11cm,y=0.13cm]
     \foreach \y in {5,10}{\draw[linie] (0,\y) -- (44,\y);
       \node[font=\scriptsize,left] at (0,\y) {\y\,°C};}
@@ -117,44 +127,53 @@
   \end{tikzpicture}
 \end{tabular}
 
-\block{\Neno{mean}}{thamani zote zimegawanywa sawasawa}
+\block{\Neno{mean}}{\textit{The mean:} all values shared out equally}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
-  \textbf{1.} Jumlisha thamani zote.\par
-  \textbf{2.} Gawanya kwa \textbf{idadi} ya thamani.\par\vspace{1mm}
-  {\small\color{grauton}Wastani \textcolor{grauton}{(mean)} lazima uwe kati ya thamani ndogo
-  kabisa na kubwa kabisa. Si lazima uwe mojawapo ya thamani.}
+  \zweisprachig{\textbf{1.} Add all the values.}{\textbf{1.} Jumlisha thamani zote.}
+  \zweisprachig{\textbf{2.} Divide by the \textbf{number} of values.}{\textbf{2.} Gawanya
+  kwa \textbf{idadi} ya thamani.}\vspace{1mm}
+  {\small\color{grauton}\zweisprachig{The mean must lie between the smallest and the
+  biggest value. It does not have to be one of the values.}{Wastani lazima uwe kati ya
+  thamani ndogo kabisa na kubwa kabisa. Si lazima uwe mojawapo ya thamani.}}
   &
   \mfano{Find the mean number of books per day.}
   $12 + 8 + 15 + 10 + 5 = 50$\par
   $50 \div 5 = 10$\par\vspace{1mm}
-  Kwa wastani \textbf{vitabu 10} viliazimwa kwa siku.
+  \zweisprachig{On average \textbf{10 books} were borrowed per day.}{Kwa wastani
+  \textbf{vitabu 10} viliazimwa kwa siku.}
 \end{tabular}
 
-\block{\Neno{median}}{thamani iliyo katikati}
+\block{\Neno{median}}{\textit{The median:} the value in the middle}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
-  \textbf{1.} Panga thamani zote kwa ukubwa.\par
-  \textbf{2.} Thamani iliyo katikati ni \textbf{\begriff{median}}.\par\vspace{1mm}
-  {\small\color{grauton}Idadi ya thamani ikiwa shufwa, kuna mbili katikati: kati ni
-  wastani wao.}
+  \zweisprachig{\textbf{1.} Put all values in order of size.}{\textbf{1.} Panga thamani
+  zote kwa ukubwa.}
+  \zweisprachig{\textbf{2.} The value in the middle is the \textbf{median}.}{\textbf{2.}
+  Thamani iliyo katikati ni \textbf{\begriff{median}}.}\vspace{1mm}
+  {\small\color{grauton}\zweisprachig{If the number of values is even, there are two in
+  the middle: the median is their mean.}{Idadi ya thamani ikiwa shufwa, kuna mbili
+  katikati: kati ni wastani wao.}}
   &
-  Vitabu Mon hadi Fri, kwa mpangilio:\par\vspace{1mm}
+  \zweisprachig{Books Mon to Fri, in order:}{Vitabu Mon hadi Fri, kwa mpangilio:}\vspace{1mm}
   $5 \quad 8 \quad \mathbf{10} \quad 12 \quad 15$\par\vspace{1mm}
-  Kati ni \textbf{vitabu 10}.
+  \zweisprachig{The median is \textbf{10 books}.}{Kati ni \textbf{vitabu 10}.}
 \end{tabular}
 
 \vspace{3mm}
 \begin{tikzpicture}
   \node[draw=akzent,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
         text width=\linewidth-6mm,align=left] (k) {%
-    {\color{akzent}\bfseries Kali zaidi: wastani au kati?}\par\vspace{1mm}
-    Safari ya watoto watano kwenda shule, kwa dakika: $10 \quad 12 \quad \mathbf{15} \quad 18
-    \quad 95$.\par
-    Wastani: $150 \div 5 = 30$\,min. Lakini wanne kati ya watano wanahitaji dakika 18 au
-    chini!\par
-    Kati: \textbf{15\,min}. Mtoto mmoja anaishi mbali. \Begriff{outlier} hii moja inavuta
-    wastani juu, kati haivutwi.};
+    {\color{akzent}\bfseries Kali zaidi: wastani au kati?} {\color{swtext}\itshape Extra
+    sharp: mean or median?}\par\vspace{1mm}
+    \zweisprachig{The way to school of five children, in minutes:}{Safari ya watoto watano
+    kwenda shule, kwa dakika:} $10 \quad 12 \quad \mathbf{15} \quad 18 \quad 95$\par\vspace{1mm}
+    \zweisprachig{Mean: $150 \div 5 = 30$\,min. But four of the five need 18 minutes or
+    less!}{Wastani: $150 \div 5 = 30$\,min. Lakini wanne kati ya watano wanahitaji dakika 18
+    au chini!}\vspace{1mm}
+    \zweisprachig{Median: \textbf{15\,min}. One child lives far away. This one outlier
+    pulls the mean up; the median is not pulled.}{Kati: \textbf{15\,min}. Mtoto mmoja
+    anaishi mbali. \Begriff{outlier} hii moja inavuta wastani juu, kati haivutwi.}};
   \node[anchor=north east,inner sep=0pt] at ([xshift=-1.5mm,yshift=-1.5mm]k.north east)
     {\scalebox{0.4}{\chililogo}};
 \end{tikzpicture}

@@ -1,6 +1,6 @@
-% Zoezi, grafu na wastani: ablesen, Mittelwert, zeichnen als Zugabe (Mandazi am Schulkiosk).
-% Stufe 2: einfaches Englisch, Wortleiste im Merkkasten. Aufgaben links, Lösungen hinter dem
-% Knick.
+% Exercise, charts and the mean: reading off, mean, drawing as extra (mandazi at the school
+% kiosk). Level b: simple English on top, Kiswahili below (\zweisprachig), word strip in the
+% fact box. Exercises left, answers behind the fold. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
@@ -25,15 +25,19 @@
 
 \begin{document}
 \selectlanguage{british}
-\blattkopf{Charts and the Mean}{Exercise --- reading off and working out \textcolor{grauton}{\textperiodcentered\ Grafu na wastani}}
+\blattkopf{Charts and the Mean}{Exercise --- reading off and working out\newline
+  \textcolor{swtext}{Grafu na wastani, zoezi --- kusoma na kukokotoa}}
 \zeitplan{reading off/10 min, mean/15 min, drawing/extra}
 
 \merkkasten{%
-  \textbf{Chart:} title, axes, scale --- then read off.\\[1mm]
-  \textbf{Mean:} add up all the values, divide by how many there are.
+  \zweisprachig{\textbf{Chart:} title, axes, scale --- then read off.}{\textbf{Grafu:}
+    kichwa, mihimili, skeli --- kisha soma.}\vspace{1mm}
+  \zweisprachig{\textbf{Mean:} add up all the values, divide by how many there are.}
+    {\textbf{Wastani:} jumlisha thamani zote, gawanya kwa idadi yake.}
   \wortleiste{chart-title, axis, scale, value, mean, how-many, altogether}}
 
-\aufgabe{A}{\textbf{Mandazi sold at a school kiosk.}\par\vspace{2mm}
+\aufgabe{A}{\zweisprachig{\textbf{Mandazi sold at a school kiosk.}}{\textbf{Maandazi yaliyouzwa kwenye
+  kioski cha shule.}}\vspace{2mm}
   \begin{tikzpicture}
     \foreach \y in {10,20,30,40,50}{
       \draw[gray!45] (0,\y*0.05) -- (5.7,\y*0.05);
@@ -51,18 +55,22 @@
     \draw[->] (0,0) -- (5.9,0);
     \draw[->] (0,0) -- (0,2.8);
   \end{tikzpicture}\par\vspace{2mm}
-  a) \enspace How many mandazi on Thursday? \underline{\hspace{18mm}}\par\vspace{3mm}
-  b) \enspace On which day the most? \underline{\hspace{18mm}}\par\vspace{3mm}
-  c) \enspace How many more on Tuesday than on Wednesday? \underline{\hspace{18mm}}\par\vspace{3mm}
-  d) \enspace How many in the whole week? \underline{\hspace{18mm}}\par\vspace{3mm}}{0}{\raggedright
+  a) \enspace\zweisprachig{How many mandazi on Thursday? \underline{\hspace{18mm}}}{Maandazi
+  mangapi Alhamisi?}\vspace{2mm}
+  b) \enspace\zweisprachig{On which day the most? \underline{\hspace{18mm}}}{Siku ipi
+  mengi kabisa?}\vspace{2mm}
+  c) \enspace\zweisprachig{How many more on Tuesday than on Wednesday?
+  \underline{\hspace{18mm}}}{Mangapi zaidi Jumanne kuliko Jumatano?}\vspace{2mm}
+  d) \enspace\zweisprachig{How many in the whole week? \underline{\hspace{18mm}}}{Mangapi
+  kwa wiki nzima?}\vspace{2mm}}{0}{\raggedright
   \textbf{A)}\\
   a) 40\\
-  b) Tuesday\\
+  b) Tuesday \textcolor{swtext}{(Jumanne)}\\
   c) $45 - 25 = 20$\\
   d) $30 + 45 + 25 + 40 + 35 = 175$}
 
 \vspace{2mm}
-\aufgabe{B}{\textbf{Work out the mean.}\par\vspace{3mm}
+\aufgabe{B}{\textbf{Work out the mean.} \enspace\textcolor{swtext}{\textbf{Kokotoa wastani.}}\par\vspace{3mm}
   a) \enspace 4, \ 7, \ 6, \ 3\par\vspace{9mm}
   b) \enspace 12, \ 15, \ 9\par\vspace{9mm}
   c) \enspace 2.5, \ 3.5, \ 1.5, \ 4.5\par\vspace{9mm}}{0}{\raggedright
@@ -74,10 +82,10 @@
 \sollbruchstelle
 \vspace{1mm}
 
-\aufgabe{C}{\textbf{Draw a line graph.} Temperature during one day:
-  \par\vspace{1mm}
+\aufgabe{C}{\zweisprachig{\textbf{Draw a line graph.} Temperature during one day:}{\textbf{Chora
+  grafu ya mstari.} Joto wakati wa siku moja:}\vspace{1mm}
   \begin{tabular}{|l|c|c|c|c|c|}
-    \hline Time & 8 & 10 & 12 & 14 & 16 \\ \hline
+    \hline Time \textcolor{swtext}{\footnotesize saa} & 8 & 10 & 12 & 14 & 16 \\ \hline
     °C & 14 & 17 & 20 & 22 & 19 \\ \hline
   \end{tabular}\par\vspace{2mm}
   \begin{tikzpicture}[x=0.55cm,y=0.1cm]
@@ -87,6 +95,7 @@
     \foreach \y in {4,8,...,24}{\draw (0,\y) -- (-0.12,\y);\node[font=\scriptsize,left] at (-0.1,\y) {\y};}
   \end{tikzpicture}}{0}{\raggedright
   \textbf{C)}\\
-  8 o'clock: 14 °C, 10: 17 °C, 12: 20 °C, 14: 22 °C, 16: 19 °C. Join the points in order.}
+  8 o'clock: 14 °C, 10: 17 °C, 12: 20 °C, 14: 22 °C, 16: 19 °C.\\
+  \zweisprachig{Join the points in order.}{Unganisha vitone kwa mpangilio.}}
 
 \end{document}

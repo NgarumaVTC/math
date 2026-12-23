@@ -1,6 +1,6 @@
-% Kadi za kujifunzia: grafu na wastani (Lernkarten Diagramme und Mittelwert). Frage englisch,
-% Antwort Kiswahili mit \sema; dieselben IDs wie die deutschen Karten. Am Ende
-% Vokabelkarten aus der Begriffsliste.
+% Flashcards: charts and the mean. Question in English; answer in English with the
+% Kiswahili below (\zweisprachig), then a sentence to say aloud (\sema). Vocabulary cards
+% from the glossary at the end. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
@@ -8,43 +8,46 @@
 \input{begriffe}
 
 \begin{document}
-{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Grafu na wastani}\par
-{\large\color{grauton}Flashcards: Charts and the mean}\par\vspace{1mm}
-{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
-(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
-andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
-Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+{\color{akzent}\LARGE\bfseries Flashcards: Charts and the mean}\par
+{\large\color{swtext}\itshape Kadi za kujifunzia: Grafu na wastani}\par\vspace{1mm}
+{\small\zweisprachig{Template to copy: question on the front, answer on the back; card
+number (ID) and year in small letters at the edge of the front. \textbf{\color{akzent}Note}:
+write it on the card if you want. After \textbf{\color{akzent}Say} comes an English
+sentence: read it aloud.}{Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa
+nyuma; namba ya kadi (ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele.
+\textbf{\color{akzent}Kumbuka}: andika kwenye kadi ukitaka. Baada ya
+\textbf{\color{akzent}Sema} kuna sentensi ya Kiingereza: isome kwa sauti.}}\vspace{3mm}
 
 \begin{karten}
 
 \karte{K0182}{Chart: what do I look at first?}{%
-  \textbf{Kichwa, mihimili, skeli}: inahusu nini, nini kiko kwenye mihimili, kisanduku kimoja kina thamani gani?\sema{First the title, the axes and the scale.}}
+  \zweisprachig{\textbf{Title, axes, scale}: what is it about, what is on the axes, what is one box worth?}{\textbf{Kichwa, mihimili, skeli}: inahusu nini, nini kiko kwenye mihimili, kisanduku kimoja kina thamani gani?}\sema{First the title, the axes and the scale.}}
 
 \karte{K0183}{Chart: what is the \textbf{scale}?}{%
-  Mgawanyo wa mhimili.\sema{The scale shows how much one square is worth.}\zusatz{Si kila mara kinaongezeka kwa moja; mara nyingi kwa tano au kwa kumi.}}
+  \zweisprachig{The division of the axis.}{Mgawanyo wa mhimili.}\sema{The scale shows how much one square is worth.}\zusatz{\zweisprachig{It does not always go up by one; often by five or by ten.}{Si kila mara kinaongezeka kwa moja; mara nyingi kwa tano au kwa kumi.}}}
 
 \karte{K0184}{What does a \textbf{bar chart} show?}{%
-  Thamani kama mihimili iliyosimama; inafaa kwa \textbf{kulinganisha}.\sema{A bar chart is good for comparing.}}
+  \zweisprachig{Values as standing bars; good for \textbf{comparing}.}{Thamani kama mihimili iliyosimama; inafaa kwa \textbf{kulinganisha}.}\sema{A bar chart is good for comparing.}}
 
 \karte{K0185}{What is a \textbf{horizontal bar chart}?}{%
-  Kama grafu ya mihimili, ila \textbf{imelala}.\sema{The bars lie down.}\zusatz{Inafaa kwa majina marefu.}}
+  \zweisprachig{Like a bar chart, but \textbf{lying down}.}{Kama grafu ya mihimili, ila \textbf{imelala}.}\sema{The bars lie down.}\zusatz{\zweisprachig{Good for long names.}{Inafaa kwa majina marefu.}}}
 
 \karte{K0186}{What is a \textbf{line graph} used for?}{%
-  Kuonyesha jinsi kitu kinavyobadilika \textbf{kwa muda}, kwa mfano joto.\sema{A line graph shows change over time.}}
+  \zweisprachig{To show how something changes \textbf{over time}, for example temperature.}{Kuonyesha jinsi kitu kinavyobadilika \textbf{kwa muda}, kwa mfano joto.}\sema{A line graph shows change over time.}}
 
 \karte{K0187}{What is the \textbf{mean}?}{%
-  Thamani ambayo kila mmoja angekuwa nayo kama jumla \textbf{ingegawanywa sawasawa}.\sema{The mean is the total shared out evenly.}}
+  \zweisprachig{The value everyone would have if the total \textbf{were shared out evenly}.}{Thamani ambayo kila mmoja angekuwa nayo kama jumla \textbf{ingegawanywa sawasawa}.}\sema{The mean is the total shared out evenly.}}
 
 \karte{K0188}{How do I work out the mean?}{%
-  \textbf{Jumlisha} thamani zote, gawanya kwa \textbf{idadi} yao.\newline $(4 + 7 + 6 + 3) \div 4 = 5$\sema{Add up the values and divide by how many there are.}}
+  \zweisprachig{\textbf{Add up} all the values, divide by \textbf{how many} there are.}{\textbf{Jumlisha} thamani zote, gawanya kwa \textbf{idadi} yao.}$(4 + 7 + 6 + 3) \div 4 = 5$\sema{Add up the values and divide by how many there are.}}
 
 \karte{K0189}{Mean: where must it lie?}{%
-  Kati ya thamani \textbf{ndogo kabisa na kubwa kabisa}.\sema{Between the smallest and the biggest value.}\zusatz{Si lazima uwe mojawapo ya thamani.}}
+  \zweisprachig{Between the \textbf{smallest and the biggest} value.}{Kati ya thamani \textbf{ndogo kabisa na kubwa kabisa}.}\sema{Between the smallest and the biggest value.}\zusatz{\zweisprachig{It does not have to be one of the values.}{Si lazima uwe mojawapo ya thamani.}}}
 
 \karte{K0190}{Mean of 12, 8, 15, 10, 5?}{%
   $50 \div 5 = \mathbf{10}$\sema{The mean is ten.}}
 
-\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+\thema{Maneno \quad{\normalsize\color{swtext}Words: Kiswahili $\to$ English}}
 
 \wortkarten{chart-title, axis, scale, table, bar-chart, horizontal-bar-chart, line-graph, value, mean, median}
 
