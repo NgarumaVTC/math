@@ -1,6 +1,6 @@
-% Kadi za kujifunzia: eneo na ujazo (Lernkarten Fläche und Volumen). Frage englisch, Antwort
-% Kiswahili mit \sema; dieselben IDs wie die deutschen Karten. Am Ende Vokabelkarten aus der
-% Begriffsliste.
+% Flashcards: area and volume. Question in English; answer in English with the Kiswahili
+% below (\zweisprachig), then a sentence to say aloud (\sema). Vocabulary cards from the
+% glossary at the end. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
@@ -8,62 +8,65 @@
 \input{begriffe}
 
 \begin{document}
-{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Eneo na ujazo}\par
-{\large\color{grauton}Flashcards: Area and volume}\par\vspace{1mm}
-{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
-(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
-andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
-Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+{\color{akzent}\LARGE\bfseries Flashcards: Area and volume}\par
+{\large\color{swtext}\itshape Kadi za kujifunzia: Eneo na ujazo}\par\vspace{1mm}
+{\small\zweisprachig{Template to copy: question on the front, answer on the back; card
+number (ID) and year in small letters at the edge of the front. \textbf{\color{akzent}Note}:
+write it on the card if you want. After \textbf{\color{akzent}Say} comes an English
+sentence: read it aloud.}{Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa
+nyuma; namba ya kadi (ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele.
+\textbf{\color{akzent}Kumbuka}: andika kwenye kadi ukitaka. Baada ya
+\textbf{\color{akzent}Sema} kuna sentensi ya Kiingereza: isome kwa sauti.}}\vspace{3mm}
 
 \begin{karten}
 
-\thema{Mstatili na vipimo vya eneo}
+\thema{Rectangle and units of area \quad{\normalsize\color{swtext}\itshape Mstatili na vipimo vya eneo}}
 
 \karte{K0156}{What is the \textbf{perimeter} of a shape?}{%
-  Urefu wa \textbf{njia ya kuzunguka umbo mara moja kwa nje}.\sema{The perimeter is the way round the shape.}}
+  \zweisprachig{The length of \textbf{the way once round the shape on the outside}.}{Urefu wa \textbf{njia ya kuzunguka umbo mara moja kwa nje}.}\sema{The perimeter is the way round the shape.}}
 
 \karte{K0157}{Rectangle: how do I work out the perimeter?}{%
-  $2 \times$ urefu $+\ 2 \times$ upana\newline cm 8 na cm 5: $16 + 10 = 26$ cm\sema{Two times the length plus two times the width.}}
+  \zweisprachig{$2 \times$ length $+\ 2 \times$ width\newline 8 cm and 5 cm: $16 + 10 = 26$ cm}{$2 \times$ urefu $+\ 2 \times$ upana\newline cm 8 na cm 5: $16 + 10 = 26$ cm}\sema{Two times the length plus two times the width.}}
 
 \karte{K0158}{Rectangle: how do I work out the area?}{%
-  \textbf{Urefu mara upana}\newline $8\text{ cm} \times 5\text{ cm} = 40\text{ cm}^2$\sema{Area is length times width.}\zusatz{Kwanza weka pande zote mbili katika kipimo kilekile.}}
+  \zweisprachig{\textbf{Length times width}}{\textbf{Urefu mara upana}}$8\text{ cm} \times 5\text{ cm} = 40\text{ cm}^2$\sema{Area is length times width.}\zusatz{\zweisprachig{First put both sides into the same unit.}{Kwanza weka pande zote mbili katika kipimo kilekile.}}}
 
 \karte{K0159}{Rectangle: how does the unit show whether perimeter or area is meant?}{%
-  Mzingo: \textbf{cm}, urefu.\newline Eneo: \textbf{cm²}, miraba midogo.\sema{Perimeter in centimetres, area in square centimetres.}}
+  \zweisprachig{Perimeter: \textbf{cm}, a length.\newline Area: \textbf{cm²}, small squares.}{Mzingo: \textbf{cm}, urefu.\newline Eneo: \textbf{cm²}, miraba midogo.}\sema{Perimeter in centimetres, area in square centimetres.}}
 
 \karte{K0160}{Units of area from big to small?}{%
   km², ha, m², dm², cm², mm²\sema{Square kilometre, hectare, square metre.}}
 
 \karte{K0161}{Units of area: what is the conversion number?}{%
-  Kuanzia m² kwenda chini, kutoka ngazi hadi ngazi daima \textbf{100}; nukta inahama \textbf{nafasi 2}.\newline $3\text{ m}^2 = 300\text{ dm}^2$\sema{For units of area the conversion number is one hundred.}\zusatz{1 dm² ni mraba wa miraba 10 kwa 10 ya 1 cm².}}
+  \zweisprachig{From m² downwards, from step to step always \textbf{100}; the point moves \textbf{2 places}.}{Kuanzia m² kwenda chini, kutoka ngazi hadi ngazi daima \textbf{100}; nukta inahama \textbf{nafasi 2}.}$3\text{ m}^2 = 300\text{ dm}^2$\sema{For units of area the conversion number is one hundred.}\zusatz{\zweisprachig{1 dm² is a square of 10 by 10 squares of 1 cm².}{1 dm² ni mraba wa miraba 10 kwa 10 ya 1 cm².}}}
 
 \karte{K0162}{What does the unit of area ha mean?}{%
-  ha: \textbf{hekta}, $1\text{ ha} = 10{,}000\text{ m}^2$, mraba wa m 100 kwa m 100.\sema{One hectare is ten thousand square metres.}\zusatz{$1\text{ km}^2 = 100\text{ ha}$.}}
+  \zweisprachig{ha: \textbf{hectare}, $1\text{ ha} = 10{,}000\text{ m}^2$, a square of 100 m by 100 m.}{ha: \textbf{hekta}, $1\text{ ha} = 10{,}000\text{ m}^2$, mraba wa m 100 kwa m 100.}\sema{One hectare is ten thousand square metres.}\zusatz{\zweisprachig{$1\text{ km}^2 = 100\text{ ha}$.}{$1\text{ km}^2 = 100\text{ ha}$.}}}
 
-\thema{Mche mstatili na vipimo vya ujazo}
+\thema{Cuboid and units of volume \quad{\normalsize\color{swtext}\itshape Mche mstatili na vipimo vya ujazo}}
 
 \karte{K0163}{What is the \textbf{volume} of a solid?}{%
-  Kiasi \textbf{kinachoingia ndani yake}.\sema{Volume is how much fits into it.}}
+  \zweisprachig{How much \textbf{fits into it}.}{Kiasi \textbf{kinachoingia ndani yake}.}\sema{Volume is how much fits into it.}}
 
 \karte{K0164}{Cuboid: how do I work out the volume?}{%
-  \textbf{Urefu mara upana mara kimo}\newline $5 \times 4 \times 3 = 60\text{ cm}^3$\sema{Volume is length times width times height.}}
+  \zweisprachig{\textbf{Length times width times height}}{\textbf{Urefu mara upana mara kimo}}$5 \times 4 \times 3 = 60\text{ cm}^3$\sema{Volume is length times width times height.}}
 
 \karte{K0165}{Cuboid: how do I work out the surface area?}{%
-  Nyuso zote 6; kila mbili ni sawa.\newline $2 \times (5 \times 4 + 5 \times 3 + 4 \times 3) = 94\text{ cm}^2$\sema{Add the areas of all six faces.}}
+  \zweisprachig{All 6 faces; every two are equal.}{Nyuso zote 6; kila mbili ni sawa.}$2 \times (5 \times 4 + 5 \times 3 + 4 \times 3) = 94\text{ cm}^2$\sema{Add the areas of all six faces.}}
 
 \karte{K0166}{Cube with edge 4 cm: volume and surface area?}{%
-  Ujazo: $4 \times 4 \times 4 = 64\text{ cm}^3$\newline Eneo la uso: $6 \times 16 = 96\text{ cm}^2$\sema{The volume is sixty-four cubic centimetres.}}
+  \zweisprachig{Volume: $4 \times 4 \times 4 = 64\text{ cm}^3$\newline Surface area: $6 \times 16 = 96\text{ cm}^2$}{Ujazo: $4 \times 4 \times 4 = 64\text{ cm}^3$\newline Eneo la uso: $6 \times 16 = 96\text{ cm}^2$}\sema{The volume is sixty-four cubic centimetres.}}
 
 \karte{K0167}{Units of volume from big to small?}{%
   m³, dm³, cm³, mm³\sema{Cubic metre, cubic decimetre, cubic centimetre.}}
 
 \karte{K0168}{Units of volume: what is the conversion number?}{%
-  Kutoka ngazi hadi ngazi daima \textbf{1000}; nukta inahama \textbf{nafasi 3}.\newline $2\text{ m}^3 = 2000\text{ dm}^3$\sema{For units of volume the conversion number is one thousand.}}
+  \zweisprachig{From step to step always \textbf{1000}; the point moves \textbf{3 places}.}{Kutoka ngazi hadi ngazi daima \textbf{1000}; nukta inahama \textbf{nafasi 3}.}$2\text{ m}^3 = 2000\text{ dm}^3$\sema{For units of volume the conversion number is one thousand.}}
 
 \karte{K0169}{Volume: how much is 1 litre in dm³?}{%
-  $1\text{ l} = \mathbf{1\text{ dm}^3}$\sema{One litre is one cubic decimetre.}\zusatz{$1\text{ ml} = 1\text{ cm}^3$, \ $1\text{ m}^3 = 1000$ l.}}
+  $1\text{ l} = \mathbf{1\text{ dm}^3}$\sema{One litre is one cubic decimetre.}\zusatz{\zweisprachig{$1\text{ ml} = 1\text{ cm}^3$, \ $1\text{ m}^3 = 1000$ l.}{$1\text{ ml} = 1\text{ cm}^3$, \ $1\text{ m}^3 = 1000$ l.}}}
 
-\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+\thema{Maneno \quad{\normalsize\color{swtext}Words: Kiswahili $\to$ English}}
 
 \wortkarten{perimeter, area, volume, surface-area, rectangle, cuboid, cube, face, edge, hectare}
 

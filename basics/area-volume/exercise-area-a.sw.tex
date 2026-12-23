@@ -1,8 +1,10 @@
-% Zoezi a, eneo na ujazo: Rechteck und Flächeneinheiten, zusammengesetzte Figur als Zugabe.
-% Stufe 1: Aufträge auf Kiswahili, Fachwörter mit Englisch. Aufgaben links, Lösungen
-% hinter dem Knick.
+% Exercise a, area and volume: rectangle and units of area, composite shape as extra.
+% Level a: English is the source, every instruction in both languages (\zweisprachig),
+% shown Kiswahili first (\swzuersttrue). Exercises left, answers behind the fold. The
+% Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
+\swzuersttrue
 \usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
 \usepackage{tikz}
 \pagestyle{empty}
@@ -24,26 +26,31 @@
 \newcommand{\luecke}{\tikz[baseline=0pt]\draw[line width=0.5pt] (0,-0.8mm) rectangle (3.8mm,3mm);}
 
 \begin{document}
-\blattkopf{Eneo na ujazo}{Zoezi a --- mstatili na vipimo vya eneo}
+\blattkopf{Eneo na ujazo}{Zoezi a --- mstatili na vipimo vya eneo\newline
+  \textcolor{swtext}{Area and volume, exercise a --- rectangle and units of area}}
 \zeitplan{mstatili/10 min, vipimo/15 min, umbo la mistatili/ziada}
 
 \merkkasten{%
-  \textbf{\Begriff{perimeter}} $= 2 \times$ urefu $+\ 2 \times$ upana.\\[1mm]
-  \textbf{\Begriff{area}} $=$ urefu $\times$ upana.\\[1mm]
-  Vipimo vya eneo: kutoka ngazi hadi ngazi \textbf{100}, nukta inahama nafasi 2.
-  $1\text{ ha} = 10{,}000\text{ m}^2$.}
+  \textbf{\Begriff{perimeter}} $= 2 \times$ urefu $+\ 2 \times$ upana
+  \textcolor{swtext}{\small(perimeter $= 2 \times$ length $+\ 2 \times$ width)}\\[1mm]
+  \textbf{\Begriff{area}} $=$ urefu $\times$ upana
+  \textcolor{swtext}{\small(area $=$ length $\times$ width)}\\[1mm]
+  \zweisprachig{Units of area: from step to step \textbf{100}, the point moves 2 places.
+  $1\text{ ha} = 10{,}000\text{ m}^2$.}{Vipimo vya eneo: kutoka ngazi hadi ngazi
+  \textbf{100}, nukta inahama nafasi 2.}}
 
-\aufgabe{A}{\textbf{Kokotoa mzingo na eneo la mstatili.}\par\vspace{3mm}
-  a) \enspace urefu 8 cm, upana 5 cm\par\vspace{13mm}
-  b) \enspace urefu 12 m, upana 7 m\par\vspace{13mm}
-  c) \enspace urefu 2.5 dm, upana 4 dm\par\vspace{13mm}}{0}{\raggedright
+\aufgabe{A}{\zweisprachig{\textbf{Work out the perimeter and the area of the rectangle.}}
+  {\textbf{Kokotoa mzingo na eneo la mstatili.}}\vspace{3mm}
+  a) \enspace urefu 8 cm, upana 5 cm \enspace\textcolor{swtext}{(length 8 cm, width 5 cm)}\par\vspace{10mm}
+  b) \enspace urefu 12 m, upana 7 m \enspace\textcolor{swtext}{(length 12 m, width 7 m)}\par\vspace{10mm}
+  c) \enspace urefu 2.5 dm, upana 4 dm \enspace\textcolor{swtext}{(length 2.5 dm, width 4 dm)}\par\vspace{10mm}}{0}{\raggedright
   \textbf{A)}\\
+  \textcolor{swtext}{perimeter (mzingo), area (eneo):}\\
   a) mzingo 26 cm, eneo $40\text{ cm}^2$\\[1mm]
   b) mzingo 38 m, eneo $84\text{ m}^2$\\[1mm]
   c) mzingo 13 dm, eneo $10\text{ dm}^2$}
 
-\vspace{2mm}
-\aufgabe{B}{\textbf{\Begriff{convert}.}\par\vspace{3mm}
+\aufgabe{B}{\textbf{\Begriff{convert}.} \enspace\textcolor{swtext}{\textbf{Convert.}}\par\vspace{3mm}
   \paar{a)}{3\text{ m}^2 = \underline{\phantom{0000}}\text{ dm}^2}{b)}{5\text{ dm}^2 = \underline{\phantom{0000}}\text{ cm}^2}
   \vspace{3mm}
   \paar{c)}{2\text{ ha} = \underline{\phantom{00000}}\text{ m}^2}{d)}{700\text{ cm}^2 = \underline{\phantom{0000}}\text{ dm}^2}
@@ -56,11 +63,12 @@
   e) 450 \qquad f) 3.5}
 
 \sollbruchstelle
-\vspace{2mm}
 
-\aufgabe{C}{\textbf{Umbo lililoundwa kwa mistatili.} Kutoka mstatili wenye urefu wa m 10 na upana
-  wa m 6, kipande chenye urefu wa m 4 na upana wa m 2 kimekosekana pembeni. Kokotoa eneo
-  na mzingo.\par\vspace{2mm}
+\aufgabe{C}{\zweisprachig{\textbf{A shape made of rectangles.} From a rectangle 10 m long and 6 m
+  wide, a piece 4 m long and 2 m wide is missing at a corner. Work out the area and the
+  perimeter.}{\textbf{Umbo lililoundwa kwa mistatili.} Kutoka mstatili wenye urefu wa m 10
+  na upana wa m 6, kipande chenye urefu wa m 4 na upana wa m 2 kimekosekana pembeni.
+  Kokotoa eneo na mzingo.}\vspace{2mm}
   \begin{tikzpicture}[x=5mm,y=5mm]
     \draw[akzent,fill=akzent!12,line width=0.8pt] (0,0) -- (10,0) -- (10,4) -- (6,4) -- (6,6) -- (0,6) -- cycle;
     \node[font=\scriptsize,below] at (5,0) {10 m};
@@ -71,6 +79,7 @@
   \textbf{C)}\\
   Eneo: $60 - 8 = 52\text{ m}^2$\\[1mm]
   Mzingo: $10 + 4 + 4 + 2 + 6 + 6 = 32$ m\\[1mm]
-  {\color{grauton}Mzingo ni mrefu sawa na wa mstatili kamili: pembe imekunjwa ndani tu.}}
+  \zweisprachig{The perimeter is as long as that of the full rectangle: the corner is
+  only folded in.}{Mzingo ni mrefu sawa na wa mstatili kamili: pembe imekunjwa ndani tu.}}
 
 \end{document}

@@ -1,5 +1,6 @@
-% Zoezi b, eneo na ujazo: Quader und Volumeneinheiten, Wasserbehälter als Zugabe. Stufe 2:
-% einfaches Englisch, Wortleiste im Merkkasten. Aufgaben links, Lösungen hinter dem Knick.
+% Exercise b, area and volume: cuboid and units of volume, water container as extra. Level
+% b: simple English on top, Kiswahili below (\zweisprachig), word strip in the fact box.
+% Exercises left, answers behind the fold. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
@@ -24,16 +25,20 @@
 
 \begin{document}
 \selectlanguage{british}
-\blattkopf{Area and Volume}{Exercise b --- cuboid and units of volume \textcolor{grauton}{\textperiodcentered\ Eneo na ujazo}}
+\blattkopf{Area and Volume}{Exercise b --- cuboid and units of volume\newline
+  \textcolor{swtext}{Eneo na ujazo, zoezi b --- mche mstatili na vipimo vya ujazo}}
 \zeitplan{cuboid/15 min, units/10 min, water container/extra}
 
 \merkkasten{%
-  \textbf{Volume} $=$ length $\times$ width $\times$ height.\\[1mm]
-  Units of volume: from step to step \textbf{1000}, the point moves by 3 places.
-  $1\text{ dm}^3 = 1$ l.
+  \textbf{Volume} $=$ length $\times$ width $\times$ height
+  \textcolor{swtext}{\small(ujazo $=$ urefu $\times$ upana $\times$ kimo)}\\[1mm]
+  \zweisprachig{Units of volume: from step to step \textbf{1000}, the point moves by 3
+  places. $1\text{ dm}^3 = 1$ l.}{Vipimo vya ujazo: kutoka ngazi hadi ngazi \textbf{1000},
+  nukta inahama nafasi 3.}
   \wortleiste{volume, surface-area, cuboid, length, width, height, litre}}
 
-\aufgabe{A}{\textbf{Work out the volume and the surface area.}\par\vspace{3mm}
+\aufgabe{A}{\zweisprachig{\textbf{Work out the volume and the surface area.}}{\textbf{Kokotoa ujazo
+  na eneo la uso.}}\vspace{3mm}
   a) \enspace cuboid: 5 cm long, 4 cm wide, 3 cm high\par\vspace{15mm}
   b) \enspace cuboid: 10 cm long, 2 cm wide, 6 cm high\par\vspace{15mm}
   c) \enspace cube with edge 4 cm\par\vspace{15mm}}{0}{\raggedright
@@ -46,7 +51,7 @@
   surface area: $6 \times 16 = 96\text{ cm}^2$}
 
 \vspace{2mm}
-\aufgabe{B}{\textbf{Convert.}\par\vspace{3mm}
+\aufgabe{B}{\textbf{Convert.} \enspace\textcolor{swtext}{\textbf{Badilisha.}}\par\vspace{3mm}
   \paar{a)}{2\text{ m}^3 = \underline{\phantom{0000}}\text{ dm}^3}{b)}{3\text{ dm}^3 = \underline{\phantom{0000}}\text{ cm}^3}
   \vspace{3mm}
   \paar{c)}{5000\text{ cm}^3 = \underline{\phantom{0000}}\text{ dm}^3}{d)}{1.5\text{ dm}^3 = \underline{\phantom{0000}}\text{ cm}^3}
@@ -61,12 +66,14 @@
 \sollbruchstelle
 \vspace{2mm}
 
-\aufgabe{C}{\textbf{Water container.} A water container is 60 cm long, 30 cm wide and
+\aufgabe{C}{\zweisprachig{\textbf{Water container.} A water container is 60 cm long, 30 cm wide and
   40 cm high. How many litres fit in? How many times must you empty an 8-litre bucket into
-  it until it is full?\par\vspace{24mm}}{0}{\raggedright
+  it until it is full?}{\textbf{Tangi la maji.} Tangi la maji lina urefu wa cm 60, upana wa
+  cm 30 na kimo cha cm 40. Lita ngapi zinaingia? Ni mara ngapi lazima umwage ndoo ya lita 8
+  ndani yake mpaka ijae?}\vspace{20mm}}{0}{\raggedright
   \textbf{C)}\\
   $60 \times 30 \times 40 = 72{,}000\text{ cm}^3$\\
   $= 72\text{ dm}^3 = 72$ l\\[1mm]
-  $72 \div 8 = 9$ buckets}
+  $72 \div 8 = 9$ buckets \textcolor{swtext}{(ndoo 9)}}
 
 \end{document}
