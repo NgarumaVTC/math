@@ -1,5 +1,6 @@
-% Zoezi, asilimia rahisi: Tabelle, Prozent von, Sachaufgaben. Stufe 2: einfaches Englisch,
-% Wortleiste im Merkkasten. Geld in TZS. Aufgaben links, Lösungen hinter dem Knick.
+% Exercise, simple percentages: table, percent of, word problems. Level b: simple English
+% on top, Kiswahili below (\zweisprachig), word strip in the fact box. Money in TZS.
+% Exercises left, answers behind the fold. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
@@ -24,22 +25,25 @@
 
 \begin{document}
 \selectlanguage{british}
-\blattkopf{Simple Percentages}{Exercise --- a percentage is a fraction \textcolor{grauton}{\textperiodcentered\ Asilimia rahisi}}
+\blattkopf{Simple Percentages}{Exercise --- a percentage is a fraction\newline
+  \textcolor{swtext}{Asilimia rahisi, zoezi --- asilimia ni sehemu}}
 \zeitplan{table/10 min, percent of/15 min, word problems/extra}
 
 \merkkasten{%
-  \textbf{Percent means ``out of a hundred'':} $25\,\% = \dfrac{25}{100} = \dfrac{1}{4}$.\\[1mm]
-  \textbf{Percent of a number:} first into a fraction, then work it out. 25 \% is a
-  quarter, so divide by 4.
+  \zweisprachig{\textbf{Percent means ``out of a hundred'':} $25\,\% = \dfrac{25}{100} =
+    \dfrac{1}{4}$.}{\textbf{Asilimia maana yake ``kati ya mia'':}}\vspace{1mm}
+  \zweisprachig{\textbf{Percent of a number:} first into a fraction, then work it out.
+    25 \% is a quarter, so divide by 4.}{\textbf{Asilimia ya namba:} kwanza iwe sehemu,
+    kisha kokotoa. 25 \% ni robo, kwa hiyo gawanya kwa 4.}
   \wortleiste{percentage, percent-of, fraction, decimal, how-many, wrong, cheaper}}
 
-\aufgabe{A}{\textbf{Fill in the table.}\par\vspace{3mm}
+\aufgabe{A}{\textbf{Fill in the table.} \enspace\textcolor{swtext}{\textbf{Jaza jedwali.}}\par\vspace{3mm}
   \renewcommand{\arraystretch}{1.5}
   \begin{tabular}{|l|*{6}{>{\centering\arraybackslash}p{9mm}|}}
     \hline
-    Percent & 50 \% & & 75 \% & & 20 \% & \\ \hline
-    \rule[-3.8mm]{0pt}{10.4mm}Fraction & & $\dfrac{1}{4}$ & & $\dfrac{1}{10}$ & & \\ \hline
-    Decimal & & & & & & $0.01$ \\ \hline
+    \shortstack[l]{Percent\\[-0.5mm]{\footnotesize\color{swtext}asilimia}} & 50 \% & & 75 \% & & 20 \% & \\ \hline
+    \rule[-3.8mm]{0pt}{10.4mm}\shortstack[l]{Fraction\\[-0.5mm]{\footnotesize\color{swtext}sehemu}} & & $\dfrac{1}{4}$ & & $\dfrac{1}{10}$ & & \\ \hline
+    \shortstack[l]{Decimal\\[-0.5mm]{\footnotesize\color{swtext}desimali}} & & & & & & $0.01$ \\ \hline
   \end{tabular}\par\vspace{3mm}}{0}{\raggedright
   \textbf{A)}\\
   $50\,\% = \dfrac{1}{2} = 0.5$\\[1mm]
@@ -50,7 +54,8 @@
   $1\,\% = \dfrac{1}{100} = 0.01$}
 
 \vspace{2mm}
-\aufgabe{B}{\textbf{Work it out.} First write which fraction it is.\par\vspace{3mm}
+\aufgabe{B}{\zweisprachig{\textbf{Work it out.} First write which fraction it is.}{\textbf{Kokotoa.}
+  Kwanza andika ni sehemu ipi.}\vspace{3mm}
   \paar{a)}{50\,\% \text{ of } 30}{b)}{25\,\% \text{ of } 60}
   \vspace{9mm}
   \paar{c)}{75\,\% \text{ of } 80}{d)}{10\,\% \text{ of } 90}
@@ -68,16 +73,18 @@
 \sollbruchstelle
 \vspace{2mm}
 
-\aufgabe{C}{\textbf{Word problems.}\par\vspace{2mm}
-  a) \enspace Of 24 learners, 75 \% walk to school. How many is that?\par\vspace{11mm}
-  b) \enspace In a test, 5 of 20 questions are wrong. What percentage is that?
-  \par\vspace{11mm}
-  c) \enspace A school bag costs TZS 20,000. On offer it is 25 \% cheaper. What does it
-  cost now?\par\vspace{11mm}}{0}{\raggedright
+\aufgabe{C}{\textbf{Word problems.} \enspace\textcolor{swtext}{\textbf{Maswali ya maneno.}}\par\vspace{2mm}
+  a) \enspace\zweisprachig{Of 24 learners, 75 \% walk to school. How many is that?}
+  {Kati ya wanafunzi 24, 75 \% wanatembea kwenda shuleni. Ni wangapi?}\vspace{11mm}
+  b) \enspace\zweisprachig{In a test, 5 of 20 questions are wrong. What percentage is
+  that?}{Katika jaribio, maswali 5 kati ya 20 si sahihi. Ni asilimia ngapi?}\vspace{11mm}
+  c) \enspace\zweisprachig{A school bag costs TZS 20,000. On offer it is 25 \% cheaper.
+  What does it cost now?}{Mkoba wa shule unagharimu TZS 20,000. Kwa punguzo ni 25 \%
+  rahisi zaidi. Sasa unagharimu kiasi gani?}\vspace{11mm}}{0}{\raggedright
   \textbf{C)}\\
-  a) $24 \div 4 = 6$, \ $3 \times 6 = 18$ learners\\[1mm]
+  a) $24 \div 4 = 6$, \ $3 \times 6 = 18$ learners \textcolor{swtext}{(wanafunzi)}\\[1mm]
   b) $\dfrac{5}{20} = \dfrac{1}{4} = 25\,\%$\\[1mm]
-  c) $20{,}000 \div 4 = 5000$ cheaper\\
+  c) $20{,}000 \div 4 = 5000$ cheaper \textcolor{swtext}{(punguzo)}\\
   $20{,}000 - 5000 = $ TZS 15,000}
 
 \end{document}

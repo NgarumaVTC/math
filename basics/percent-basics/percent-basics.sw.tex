@@ -1,13 +1,16 @@
-% Karatasi ya maelezo: asilimia rahisi (Merkblatt einfache Prozente), Kiswahili mit
-% englischen Fachwörtern. Prozent als Bruch, Prozentstreifen, Anteile ausrechnen, noch
-% keine Formel. Geld in Schilling (TZS), wie in der englischen Fassung. Zwei Musterbeispiele
-% mit englischer Aufgabe.
+% Fact sheet: simple percentages (karatasi ya maelezo: asilimia rahisi). English is the
+% source; every paragraph in both languages (\zweisprachig), shown Kiswahili first
+% (\swzuersttrue, also set in basics/book). Percent as a fraction, percentage strip, working
+% out parts, no formula yet. Money in shillings (TZS). Two worked examples with an English
+% question. The Kiswahili is unchecked.
 \ifdefined\imbuch\else
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
+\swzuersttrue
 \usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
 \usepackage{tikz}
 \usepackage{enumitem}
+\usepackage{needspace}
 \pagestyle{empty}
 \input{fusszeile}
 \setlength{\parindent}{0pt}
@@ -22,9 +25,10 @@
 
 \setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
 
+% \block{heading}{English heading or task}; kept with the next lines.
 \newcommand{\block}[2]{%
-  \vspace{3mm}
-  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \Needspace{35mm}\vspace{3mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\normalsize\color{swtext} #2}
   \par\vspace{0.5mm}
   {\color{akzent}\hrule height 0.8pt}
   \par\vspace{2mm}}
@@ -32,7 +36,7 @@
 \newcommand{\achtung}[2]{%
   \begin{tikzpicture}
     \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
-          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\par #2};
   \end{tikzpicture}\par}
 
 % Musterbeispiel: die Aufgabe auf Englisch, wie in der Prüfung.
@@ -41,24 +45,26 @@
 \ifdefined\imbuch\else\begin{document}\fi
 
 {\color{akzent}\LARGE\bfseries Asilimia rahisi}\par
-{\large\color{grauton}Simple percentages}\par\vspace{1mm}
-{\small \Begriff{percentage} ni njia nyingine tu ya kuandika sehemu.}\par
+{\large\color{swtext}\itshape Simple percentages}\par\vspace{1mm}
+{\small\zweisprachig{A percentage is just another way of writing a fraction.}
+{\Begriff{percentage} ni njia nyingine tu ya kuandika sehemu.}}
 
 \wortschatz{percentage, percent-of, percentage-strip, fraction, decimal, whole, half,
   quarter, simplify}
 
-\block{Asilimia maana yake nini}{``kati ya mia''}
+\block{Asilimia maana yake nini}{\textit{What percent means:} ``out of a hundred''}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
   $1\,\% = \dfrac{1}{100} = 0.01$\par\vspace{2mm}
   $25\,\% = \dfrac{25}{100} = \dfrac{1}{4} = 0.25$
   &
-  Alama \% inafanana na sehemu: 0 juu, mstari, 0 chini, kama katika 100.
-  \par\vspace{1mm}
-  {\small\color{grauton}$25\,\%$ maana yake: vipande 25 kati ya 100. Si $\frac{1}{25}$!}
+  \zweisprachig{The sign \% looks like a fraction: 0 on top, a line, 0 below, as in
+  100.}{Alama \% inafanana na sehemu: 0 juu, mstari, 0 chini, kama katika 100.}\vspace{1mm}
+  {\small\color{grauton}\zweisprachig{$25\,\%$ means: 25 parts out of 100. Not
+  $\frac{1}{25}$!}{$25\,\%$ maana yake: vipande 25 kati ya 100. Si $\frac{1}{25}$!}}
 \end{tabular}
 
-\block{\Neno{percentage-strip}}{kizima daima ni 100 \%}
+\block{\Neno{percentage-strip}}{\textit{Percentage strip:} the whole is always 100 \%}
 
 \begin{center}
 \begin{tikzpicture}
@@ -71,46 +77,54 @@
   \node[font=\small,anchor=west] at (12.3,-0.3) {TZS};
 \end{tikzpicture}
 \end{center}
-Asilimia juu, kiasi cha fedha chini. Hapa 100 \% ni TZS 8,000 hasa. Soma:
-\textbf{75~\% ya TZS 8,000 ni TZS 6,000.}
+\zweisprachig{Percentages on top, the amount of money below. Here 100 \% is exactly
+TZS 8,000. Read: \textbf{75~\% of TZS 8,000 is TZS 6,000.}}{Asilimia juu, kiasi cha
+fedha chini. Hapa 100 \% ni TZS 8,000 hasa. Soma: \textbf{75~\% ya TZS 8,000 ni TZS
+6,000.}}
 
-\block{Kariri jozi hizi}{zinaokoa kazi nyingi zaidi}
+\block{Kariri jozi hizi}{\textit{Learn these pairs by heart:} they save the most work}
 
 \begin{center}
 \renewcommand{\arraystretch}{1.25}
 \begin{tabular}{|l|c|c|c|c|c|c|c|}
   \hline
-  \textbf{Asilimia} & 100 \% & 75 \% & 50 \% & 25 \% & 20 \% & 10 \% & 1 \% \\ \hline
-  \rule[-3.8mm]{0pt}{10.4mm}\textbf{Sehemu} & $1$ & $\dfrac{3}{4}$ & $\dfrac{1}{2}$ & $\dfrac{1}{4}$ &
+  \textbf{Asilimia} {\small\color{swtext}percentage} & 100 \% & 75 \% & 50 \% & 25 \% & 20 \% & 10 \% & 1 \% \\ \hline
+  \rule[-3.8mm]{0pt}{10.4mm}\textbf{Sehemu} {\small\color{swtext}fraction} & $1$ & $\dfrac{3}{4}$ & $\dfrac{1}{2}$ & $\dfrac{1}{4}$ &
     $\dfrac{1}{5}$ & $\dfrac{1}{10}$ & $\dfrac{1}{100}$ \\ \hline
-  \textbf{Desimali} & $1$ & $0.75$ & $0.5$ & $0.25$ & $0.2$ & $0.1$ & $0.01$ \\ \hline
+  \textbf{Desimali} {\small\color{swtext}decimal} & $1$ & $0.75$ & $0.5$ & $0.25$ & $0.2$ & $0.1$ & $0.01$ \\ \hline
 \end{tabular}
 \end{center}
 
-\block{Asilimia ya namba}{kwanza iwe sehemu, kisha kokotoa}
+\block{Asilimia ya namba}{\textit{A percentage of a number:} first a fraction, then work it out}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
-  \textbf{50 \% ya 18:} nusu: \ $18 \div 2 = 9$\par\vspace{1mm}
-  \textbf{25 \% ya 80:} robo: \ $80 \div 4 = 20$\par\vspace{1mm}
-  \textbf{10 \% ya 70:} sehemu ya kumi: \ $70 \div 10 = 7$
+  \zweisprachig{\textbf{50 \% of 18:} a half: \ $18 \div 2 = 9$}{\textbf{50 \% ya 18:}
+  nusu: \ $18 \div 2 = 9$}\vspace{1mm}
+  \zweisprachig{\textbf{25 \% of 80:} a quarter: \ $80 \div 4 = 20$}{\textbf{25 \% ya
+  80:} robo: \ $80 \div 4 = 20$}\vspace{1mm}
+  \zweisprachig{\textbf{10 \% of 70:} a tenth: \ $70 \div 10 = 7$}{\textbf{10 \% ya
+  70:} sehemu ya kumi: \ $70 \div 10 = 7$}
   &
   \mfano{Find $75\,\%$ of $40$.}
-  75 \% ni robo tatu:\par\vspace{1mm}
-  Robo moja: \ $40 \div 4 = 10$\par\vspace{1mm}
-  Robo tatu: \ $3 \times 10 = 30$
+  \zweisprachig{75 \% is three quarters:}{75 \% ni robo tatu:}\vspace{1mm}
+  \zweisprachig{One quarter: \ $40 \div 4 = 10$}{Robo moja: \ $40 \div 4 = 10$}\vspace{1mm}
+  \zweisprachig{Three quarters: \ $3 \times 10 = 30$}{Robo tatu: \ $3 \times 10 = 30$}
 \end{tabular}
 
-\block{Ni asilimia ngapi?}{iandike kama sehemu, rahisisha au ifanye kati ya 100}
+\block{Ni asilimia ngapi?}{\textit{What percentage?} Write it as a fraction, simplify or make it out of 100}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
   \mfano{What percentage is 6 out of 24?}
-  \textbf{6 kati ya 24:} \ $\dfrac{6}{24} = \dfrac{1}{4} = 25\,\%$
+  \textbf{6 kati ya 24} \textit{(out of)}: \ $\dfrac{6}{24} = \dfrac{1}{4} = 25\,\%$
   &
-  \textbf{3 kati ya 5:} \ $\dfrac{3}{5} = \dfrac{60}{100} = 60\,\%$
+  \textbf{3 kati ya 5} \textit{(out of)}: \ $\dfrac{3}{5} = \dfrac{60}{100} = 60\,\%$
 \end{tabular}
 
 \vspace{3mm}
-\achtung{Asilimia ya nini?}{25 \% si kiasi kilekile kila mara: 25 \% ya TZS 800 ni
-TZS 200, 25 \% ya TZS 8,000 ni TZS 2,000. Daima tazama asilimia ni ya \textbf{nini}.}
+\achtung{Asilimia ya nini? {\normalfont\color{swtext}\itshape A percentage of what?}}{%
+\zweisprachig{25 \% is not always the same amount: 25 \% of TZS 800 is TZS 200, 25 \% of
+TZS 8,000 is TZS 2,000. Always look \textbf{what} the percentage is of.}{25 \% si kiasi
+kilekile kila mara: 25 \% ya TZS 800 ni TZS 200, 25 \% ya TZS 8,000 ni TZS 2,000. Daima
+tazama asilimia ni ya \textbf{nini}.}}
 
 \ifdefined\imbuch\else\end{document}\fi
