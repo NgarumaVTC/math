@@ -1,7 +1,7 @@
-% Kadi za kujifunzia: maswali ya hadithi (Lernkarten Textaufgaben). Frage englisch, Antwort
-% Kiswahili mit \sema; dieselben IDs wie die deutschen Karten. Die Signalwörter englisch mit
-% Kiswahili aus der Begriffsliste. „whether my answer can be right“ heißt „whether my answer
-% fits“ (SMCP). Am Ende Vokabelkarten aus der Begriffsliste.
+% Flashcards: word problems. Question in English; answer in English with the Kiswahili below
+% (\zweisprachig), then a sentence to say aloud (\sema). The signal words in English with
+% the Kiswahili from the glossary. "Whether my answer can be right" is "whether my answer
+% fits" (SMCP). Vocabulary cards from the glossary at the end. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
@@ -9,52 +9,55 @@
 \input{begriffe}
 
 \begin{document}
-{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Maswali ya hadithi}\par
-{\large\color{grauton}Flashcards: Word problems}\par\vspace{1mm}
-{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
-(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
-andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
-Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+{\color{akzent}\LARGE\bfseries Flashcards: Word problems}\par
+{\large\color{swtext}\itshape Kadi za kujifunzia: Maswali ya hadithi}\par\vspace{1mm}
+{\small\zweisprachig{Template to copy: question on the front, answer on the back; card
+number (ID) and year in small letters at the edge of the front. \textbf{\color{akzent}Note}:
+write it on the card if you want. After \textbf{\color{akzent}Say} comes an English
+sentence: read it aloud.}{Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa
+nyuma; namba ya kadi (ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele.
+\textbf{\color{akzent}Kumbuka}: andika kwenye kadi ukitaka. Baada ya
+\textbf{\color{akzent}Sema} kuna sentensi ya Kiingereza: isome kwa sauti.}}\vspace{3mm}
 
 \begin{karten}
 
 \karte{K0170}{Word problem: which five steps do I go through?}{%
-  1.\ tafuta swali \ 2.\ andika taarifa \ 3.\ panga hesabu \ 4.\ kokotoa na hakiki \ 5.\ sentensi ya jibu\sema{Question, facts, calculation, check, answer sentence.}}
+  \zweisprachig{1.\ find the question \ 2.\ write down the facts \ 3.\ plan the calculation \ 4.\ work it out and check \ 5.\ answer sentence}{1.\ tafuta swali \ 2.\ andika taarifa \ 3.\ panga hesabu \ 4.\ kokotoa na hakiki \ 5.\ sentensi ya jibu}\sema{Question, facts, calculation, check, answer sentence.}}
 
 \karte{K0171}{Word problem: what do I start with?}{%
-  Kwa \textbf{swali}: nini kinatakiwa kutoka? Lipigie mstari.\sema{First find the question.}}
+  \zweisprachig{With the \textbf{question}: what must come out? Underline it.}{Kwa \textbf{swali}: nini kinatakiwa kutoka? Lipigie mstari.}\sema{First find the question.}}
 
 \karte{K0172}{Word problem: must I use every number in the text?}{%
-  \textbf{Hapana.} Baadhi ya taarifa hazihitajiki.\sema{Not every number is needed.}\zusatz{Umri wako mara chache unasaidia katika kununua.}}
+  \zweisprachig{\textbf{No.} Some facts are not needed.}{\textbf{Hapana.} Baadhi ya taarifa hazihitajiki.}\sema{Not every number is needed.}\zusatz{\zweisprachig{Your age rarely helps in shopping.}{Umri wako mara chache unasaidia katika kununua.}}}
 
 \karte{K0173}{Word problem: what do I do with different units?}{%
-  Badilisha kuwa \textbf{kipimo kilekile} kabla ya kukokotoa.\newline 1.5 m na 40 cm: 150 cm na 40 cm\sema{First change to the same unit.}}
+  \zweisprachig{Change to \textbf{the same unit} before working it out.\newline 1.5 m and 40 cm: 150 cm and 40 cm}{Badilisha kuwa \textbf{kipimo kilekile} kabla ya kukokotoa.\newline 1.5 m na 40 cm: 150 cm na 40 cm}\sema{First change to the same unit.}}
 
 \karte{K0174}{Word problem: how do I check whether my answer fits?}{%
-  Kwa \textbf{makadirio}: kokotoa kwa takribani na linganisha.\sema{Estimate and compare.}}
+  \zweisprachig{With an \textbf{estimate}: work it out roughly and compare.}{Kwa \textbf{makadirio}: kokotoa kwa takribani na linganisha.}\sema{Estimate and compare.}}
 
 \karte{K0175}{What belongs in an answer sentence?}{%
-  \textbf{Sentensi kamili} inayojibu swali, pamoja na \textbf{kipimo}.\sema{The school gets ten thousand shillings change.}\zusatz{Katika mtihani: kwa Kiingereza.}}
+  \zweisprachig{A \textbf{full sentence} that answers the question, with the \textbf{unit}.}{\textbf{Sentensi kamili} inayojibu swali, pamoja na \textbf{kipimo}.}\sema{The school gets ten thousand shillings change.}\zusatz{\zweisprachig{In the exam: in English.}{Katika mtihani: kwa Kiingereza.}}}
 
 \karte{K0176}{Word problem: which words point to adding?}{%
-  \eng{altogether}~{\color{grauton}\textit{(\neno{altogether})}}, \eng{together}~{\color{grauton}\textit{(\neno{together})}}, \eng{more-than}~{\color{grauton}\textit{(\neno{more-than})}}, \eng{sum}~{\color{grauton}\textit{(\neno{sum})}}\sema{Altogether means add.}}
+  \eng{altogether}~{\color{swtext}\textit{(\neno{altogether})}}, \eng{together}~{\color{swtext}\textit{(\neno{together})}}, \eng{more-than}~{\color{swtext}\textit{(\neno{more-than})}}, \eng{sum}~{\color{swtext}\textit{(\neno{sum})}}\sema{Altogether means add.}}
 
 \karte{K0177}{Word problem: which words point to subtracting?}{%
-  \eng{left}~{\color{grauton}\textit{(\neno{left})}}, \eng{fewer-than}~{\color{grauton}\textit{(\neno{fewer-than})}}, \eng{difference-between}~{\color{grauton}\textit{(\neno{difference-between})}}, \eng{change-money}~{\color{grauton}\textit{(\neno{change-money})}}\sema{Left over means subtract.}}
+  \eng{left}~{\color{swtext}\textit{(\neno{left})}}, \eng{fewer-than}~{\color{swtext}\textit{(\neno{fewer-than})}}, \eng{difference-between}~{\color{swtext}\textit{(\neno{difference-between})}}, \eng{change-money}~{\color{swtext}\textit{(\neno{change-money})}}\sema{Left over means subtract.}}
 
 \karte{K0178}{Word problem: which words point to multiplying?}{%
-  \eng{each}~{\color{grauton}\textit{(\neno{each})}}, \eng{per}~{\color{grauton}\textit{(\neno{per})}}, \eng{twice}~{\color{grauton}\textit{(\neno{twice})}}\sema{Each and per often mean multiply.}}
+  \eng{each}~{\color{swtext}\textit{(\neno{each})}}, \eng{per}~{\color{swtext}\textit{(\neno{per})}}, \eng{twice}~{\color{swtext}\textit{(\neno{twice})}}\sema{Each and per often mean multiply.}}
 
 \karte{K0179}{Word problem: which words point to dividing?}{%
-  \eng{share-equally}~{\color{grauton}\textit{(\neno{share-equally})}}, \eng{half-of}~{\color{grauton}\textit{(\neno{half-of})}}, equal groups\sema{Share equally means divide.}}
+  \eng{share-equally}~{\color{swtext}\textit{(\neno{share-equally})}}, \eng{half-of}~{\color{swtext}\textit{(\neno{half-of})}}, equal groups~{\color{swtext}\textit{(makundi sawa)}}\sema{Share equally means divide.}}
 
 \karte{K0180}{Word problem: what do I do with a remainder when dividing?}{%
-  Fikiri \textbf{maana yake}.\newline Wanafunzi 58, 9 kwa daladala moja: 6 baki 4, kwa hiyo \textbf{daladala 7}.\sema{Nobody stays behind, so seven minibuses.}}
+  \zweisprachig{Think about \textbf{what it means}.\newline 58 learners, 9 per minibus: 6 remainder 4, so \textbf{7 minibuses}.}{Fikiri \textbf{maana yake}.\newline Wanafunzi 58, 9 kwa daladala moja: 6 baki 4, kwa hiyo \textbf{daladala 7}.}\sema{Nobody stays behind, so seven minibuses.}}
 
 \karte{K0181}{Word problem with clock times: 7:45 plus 1 h 25 min?}{%
-  \textbf{9:10}\sema{It arrives at ten past nine.}\zusatz{Kwanza hadi saa kamili: 7:45 jumlisha dakika 15 ni 8:00, kisha saa 1 dakika 10 zaidi.}}
+  \textbf{9:10}\sema{It arrives at ten past nine.}\zusatz{\zweisprachig{First up to the full hour: 7:45 plus 15 min is 8:00, then 1 h 10 min more.}{Kwanza hadi saa kamili: 7:45 jumlisha dakika 15 ni 8:00, kisha saa 1 dakika 10 zaidi.}}}
 
-\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+\thema{Maneno \quad{\normalsize\color{swtext}Words: Kiswahili $\to$ English}}
 
 \wortkarten{word-problem, facts, answer-sentence, altogether, left, each, per, share-equally, change-money, how-many-more}
 

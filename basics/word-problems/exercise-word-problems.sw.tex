@@ -1,6 +1,6 @@
-% Zoezi, maswali ya hadithi: einkaufen, Ausflug und Zeit, Zaun als Zugabe. Stufe 2:
-% einfaches Englisch; die Signalwörter dieses Blatts als Wortleiste im Merkkasten.
-% Aufgaben links, Lösungen hinter dem Knick.
+% Exercise, word problems: shopping, trip and time, fence as extra. Level b: simple English
+% on top, Kiswahili below (\zweisprachig); the signal words of this sheet as the word strip
+% in the fact box. Exercises left, answers behind the fold. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
@@ -25,48 +25,57 @@
 
 \begin{document}
 \selectlanguage{british}
-\blattkopf{Word Problems}{Exercise --- in five steps \textcolor{grauton}{\textperiodcentered\ Maswali ya hadithi}}
+\blattkopf{Word Problems}{Exercise --- in five steps\newline
+  \textcolor{swtext}{Maswali ya hadithi, zoezi --- kwa hatua tano}}
+\enlargethispage{4mm}% one page with the Kiswahili lines
 \zeitplan{shopping/10 min, trip and time/15 min, fence/extra}
 
 \merkkasten{%
-  \textbf{1} find the question \quad \textbf{2} facts \quad \textbf{3} calculation \quad
-  \textbf{4} calculate and check \quad \textbf{5} answer sentence
+  \zweisprachig{\textbf{1} find the question \quad \textbf{2} facts \quad \textbf{3}
+    calculation \quad \textbf{4} calculate and check \quad \textbf{5} answer sentence}
+    {\textbf{1} tafuta swali \quad \textbf{2} taarifa \quad \textbf{3} hesabu \quad
+    \textbf{4} kokotoa na hakiki \quad \textbf{5} sentensi ya jibu}
   \wortleiste{each, change-money, how-many, how-much, cross-out, left, perimeter}}
 
-\aufgabe{A}{\textbf{Shopping.} Juma is 11 years old. He buys 3 exercise books at
+\aufgabe{A}{\zweisprachig{\textbf{Shopping.} Juma is 11 years old. He buys 3 exercise books at
   TZS 1,200 each and a pen for TZS 2,500. He pays with a TZS 10,000 note. How much change
-  does he get? First cross out the fact you do not need.\par\vspace{32mm}}{0}{\raggedright
+  does he get? First cross out the fact you do not need.}{\textbf{Kununua.} Juma ana miaka
+  11. Ananunua madaftari 3 ya TZS 1,200 kila moja na kalamu ya TZS 2,500. Analipa kwa noti
+  ya TZS 10,000. Anapata chenji kiasi gani? Kwanza futa taarifa usiyohitaji.}\vspace{25mm}}{0}{\raggedright
   \textbf{A)}\\
-  Not needed: his age.\\[1mm]
+  Not needed: his age.\\
+  \textcolor{swtext}{Haihitajiki: umri wake.}\\[1mm]
   $3 \times 1{,}200 = 3{,}600$\\
   $3{,}600 + 2{,}500 = 6{,}100$\\
   $10{,}000 - 6{,}100 = 3{,}900$\\[1mm]
-  Juma gets TZS 3,900 change.}
+  \zweisprachig{Juma gets TZS 3,900 change.}{Juma anapata chenji ya TZS 3,900.}}
 
-\vspace{2mm}
-\aufgabe{B}{\textbf{School trip.}\par\vspace{2mm}
-  a) \enspace 58 learners travel by minibus; 9 learners fit in one. How many minibuses
-  are needed?\par\vspace{18mm}
-  b) \enspace The bus leaves at 7:45 and travels for 1 h 25 min. When does it arrive?
-  \par\vspace{18mm}}{0}{\raggedright
+\aufgabe{B}{\textbf{School trip.} \enspace\textcolor{swtext}{\textbf{Safari ya shule.}}\par\vspace{2mm}
+  a) \enspace\zweisprachig{58 learners travel by minibus; 9 learners fit in one. How many
+  minibuses are needed?}{Wanafunzi 58 wanasafiri kwa daladala; wanafunzi 9 wanaingia katika
+  moja. Daladala ngapi zinahitajika?}\vspace{15mm}
+  b) \enspace\zweisprachig{The bus leaves at 7:45 and travels for 1 h 25 min. When does it
+  arrive?}{Basi linaondoka 7:45 na linasafiri saa 1 dakika 25. Linafika lini?}
+  \vspace{15mm}}{0}{\raggedright
   \textbf{B)}\\
   a) $58 \div 9 = 6$ remainder $4$\\
-  7 minibuses are needed.\\
-  {\color{grauton}The 4 learners need a seat too.}\\[1mm]
+  \zweisprachig{7 minibuses are needed. The 4 learners need a seat too.}{Daladala 7
+  zinahitajika. Wanafunzi 4 nao wanahitaji kiti.}\vspace{1mm}
   b) 7:45 $+$ 15 min $=$ 8:00\\
   8:00 $+$ 1 h 10 min $=$ 9:10\\
-  It arrives at 9:10.}
+  \zweisprachig{It arrives at 9:10.}{Linafika 9:10.}}
 
 \sollbruchstelle
-\vspace{2mm}
 
-\aufgabe{C}{\textbf{Fence.} A garden is 12 m long and 8 m wide. It gets a fence all
+\aufgabe{C}{\zweisprachig{\textbf{Fence.} A garden is 12 m long and 8 m wide. It gets a fence all
   round; only 1.50 m stays free for the gate. One metre of fence costs TZS 6,000. How much
-  does the fence cost?\par\vspace{28mm}}{0}{\raggedright
+  does the fence cost?}{\textbf{Uzio.} Bustani ina urefu wa m 12 na upana wa m 8. Inawekewa
+  uzio pande zote; m 1.50 tu zinabaki wazi kwa lango. Mita moja ya uzio inagharimu TZS
+  6,000. Uzio unagharimu kiasi gani?}\vspace{24mm}}{0}{\raggedright
   \textbf{C)}\\
-  Perimeter: $2 \times 12 + 2 \times 8 = 40$ m\\
-  Fence: $40 - 1.50 = 38.50$ m\\
+  Perimeter \textcolor{swtext}{(mzingo)}: $2 \times 12 + 2 \times 8 = 40$ m\\
+  Fence \textcolor{swtext}{(uzio)}: $40 - 1.50 = 38.50$ m\\
   $38.5 \times 6{,}000 = 231{,}000$\\[1mm]
-  The fence costs TZS 231,000.}
+  \zweisprachig{The fence costs TZS 231,000.}{Uzio unagharimu TZS 231,000.}}
 
 \end{document}
