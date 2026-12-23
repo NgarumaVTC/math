@@ -54,8 +54,12 @@ the repository and rebuilds when either changes; mkuu2 deployed, the wrapper
 CLOSED: [2026-12-23]
 Every active card has a =vtc= row (45 added: level I with module and week still empty,
 teacher cards L); the =gymnasium= rows are gone. =cut_out.py= selects by the school type in
-=learning-tools.conf=; the cards show "Ngazi I". Still open: module and week for the 45 new
-rows, from the 36-week plan.
+=learning-tools.conf=; the cards show "Ngazi I".
+* TODO Module and week for 45 flashcards
+Added on 23.12.2026 with level I (teacher cards L) but without =Modul= and =Woche= in
+=flashcards/schedule.tsv=: order of operations with powers (K0071–K0077), word problems
+(K0170–K0181), charts and the mean (K0182–K0190), learning (K0216–K0229). Take them from the
+36-week plan of VETA Level I; check the level too (powers perhaps not in Level I).
 * DONE Glossary without German
 CLOSED: [2026-12-23]
 =glossary.tsv= and =topics.tsv= without =de=; learning-tools sets the list with three
