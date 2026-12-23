@@ -1,5 +1,5 @@
-% Guide for parents and guardians (wazazi na walezi): English is the source, Kiswahili
-% follows every paragraph (\swabsatz). "Parents and guardians", because many learners in
+% Guide for parents and guardians (wazazi na walezi): English is the source, every
+% paragraph in both languages (\zweisprachig); shown Kiswahili first (\swzuersttrue). "Parents and guardians", because many learners in
 % Ngaruma are orphans and live with relatives or carers; for VTC trainees also a sponsor or
 % mentor. "We" are the teachers.
 % After Brown, Roediger, McDaniel: Make It Stick (2014).
@@ -12,6 +12,7 @@
 % line nor grid.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
+\swzuersttrue   % read mostly in Kiswahili: Kiswahili on top, English below
 \usepackage[top=14mm,bottom=18mm,left=20mm,right=20mm]{geometry}
 \usepackage{enumitem}
 \pagestyle{empty}
@@ -21,31 +22,44 @@
 
 \definecolor{akzent}{HTML}{1F5F8B}
 
+% \abschnitt{english}{kiswahili}: the first language of the sheet large, the other beside it.
 \newcommand{\abschnitt}[2]{%
   \par\vspace{1.5mm}
-  {\color{akzent}\large\bfseries #1}\quad{\color{grauton}\normalsize\itshape #2}\par\vspace{0.5mm}
+  \ifswzuerst
+    {\color{akzent}\large\bfseries #2}\quad{\color{swtext}\normalsize\itshape #1}%
+  \else
+    {\color{akzent}\large\bfseries #1}\quad{\color{swtext}\normalsize\itshape #2}%
+  \fi\par\vspace{0.5mm}
   {\color{akzent}\hrule height 0.6pt}\par\vspace{1mm}}
 
 \setlist[itemize]{leftmargin=5mm,itemsep=1.2mm,topsep=0.5mm,label={\color{akzent}\textbullet}}
 
 \begin{document}
 
-{\color{akzent}\LARGE\bfseries How Learners Learn Best}\par
-{\color{grauton}\large\itshape Jinsi wanafunzi wanavyojifunza vizuri zaidi}\par\vspace{1mm}
-{\small And how parents and guardians help --- a guide to our mathematics lessons}\par
-{\color{swtext}\small Na jinsi wazazi na walezi wanavyosaidia --- mwongozo wa masomo yetu
-ya hisabati}\par\vspace{2.5mm}
+\newcommand{\titel}[2]{{\color{akzent}\LARGE\bfseries #1}\par
+  {\color{swtext}\large\itshape #2}\par\vspace{1mm}}
+\newcommand{\untertitel}[2]{{\small #1}\par{\color{swtext}\small #2}\par\vspace{2.5mm}}
+\ifswzuerst
+  \titel{Jinsi wanafunzi wanavyojifunza vizuri zaidi}{How Learners Learn Best}
+  \untertitel{Na jinsi wazazi na walezi wanavyosaidia --- mwongozo wa masomo yetu ya
+    hisabati}{And how parents and guardians help --- a guide to our mathematics lessons}
+\else
+  \titel{How Learners Learn Best}{Jinsi wanafunzi wanavyojifunza vizuri zaidi}
+  \untertitel{And how parents and guardians help --- a guide to our mathematics
+    lessons}{Na jinsi wazazi na walezi wanavyosaidia --- mwongozo wa masomo yetu ya
+    hisabati}
+\fi
 
-This sheet is for everyone who supports a learner at home: a mother or father, a
-grandmother, an aunt or uncle, an older brother or sister, a carer, a sponsor or a mentor.
-\swabsatz{Karatasi hii ni kwa kila mtu anayemsaidia mwanafunzi nyumbani: mama au baba,
+\zweisprachig{This sheet is for everyone who supports a learner at home: a mother or father, a
+grandmother, an aunt or uncle, an older brother or sister, a carer, a sponsor or a mentor.}
+{Karatasi hii ni kwa kila mtu anayemsaidia mwanafunzi nyumbani: mama au baba,
 bibi, shangazi au mjomba, kaka au dada mkubwa, mlezi, mfadhili au mshauri.}
 
-Learning often feels different from what we expect. \textbf{What is easy does not stay.
+\zweisprachig{Learning often feels different from what we expect. \textbf{What is easy does not stay.
 What is hard work stays.} Many studies show this. A good summary is the book
 \textit{Make It Stick} by Brown, Roediger and McDaniel (2014). We plan our lessons and
-our sheets on it.
-\swabsatz{Kujifunza mara nyingi ni tofauti na tunavyotarajia. \textbf{Kilicho rahisi
+our sheets on it.}
+{Kujifunza mara nyingi ni tofauti na tunavyotarajia. \textbf{Kilicho rahisi
 hakibaki. Kinachohitaji juhudi ndicho kinachobaki.} Tafiti nyingi zinaonyesha hivyo.
 Muhtasari mzuri ni kitabu \textit{Make It Stick} cha Brown, Roediger na McDaniel (2014).
 Tunapanga masomo na karatasi zetu kwa msingi wake.}
@@ -53,102 +67,102 @@ Tunapanga masomo na karatasi zetu kwa msingi wake.}
 \abschnitt{Five ideas}{Mawazo matano}
 
 \begin{itemize}
-  \item \textbf{Bring it back from memory, do not read it again.} If you read a page for
+  \item \zweisprachig{\textbf{Bring it back from memory, do not read it again.} If you read a page for
         the third time, everything looks familiar. That feels like knowing, but it is not.
         Better: close the exercise book and ask yourself. That is what the flashcards are
-        for. It is also why the answers on our sheets are hidden behind a fold.
-        \swabsatz{\textbf{Kumbuka kutoka kichwani, usisome tena.} Ukisoma ukurasa mara ya
+        for. It is also why the answers on our sheets are hidden behind a fold.}
+        {\textbf{Kumbuka kutoka kichwani, usisome tena.} Ukisoma ukurasa mara ya
         tatu, kila kitu kinaonekana kinajulikana. Inaonekana kama kujua, lakini sivyo.
         Bora zaidi: funga daftari na ujiulize mwenyewe. Hiyo ndiyo kazi ya kadi za
         kujifunzia. Ndiyo pia sababu majibu kwenye karatasi zetu yamefichwa nyuma ya
         mkunjo.}
-  \item \textbf{Hard work is good.} When the learner has to think for a long time, they
+  \item \zweisprachig{\textbf{Hard work is good.} When the learner has to think for a long time, they
         are learning. Mistakes are allowed. Only one thing matters: afterwards, check
-        what the right answer is.
-        \swabsatz{\textbf{Juhudi ni nzuri.} Mwanafunzi anapolazimika kufikiri kwa muda
+        what the right answer is.}
+        {\textbf{Juhudi ni nzuri.} Mwanafunzi anapolazimika kufikiri kwa muda
         mrefu, anajifunza. Makosa yanaruhusiwa. Jambo moja tu ni muhimu: baadaye, angalia
         jibu sahihi ni lipi.}
-  \item \textbf{Short and often.} Ten minutes on many days do more than two hours on the
-        evening before the test. What you cram in one night is gone a few days later.
-        \swabsatz{\textbf{Kwa muda mfupi na mara nyingi.} Dakika kumi kwa siku nyingi
+  \item \zweisprachig{\textbf{Short and often.} Ten minutes on many days do more than two hours on the
+        evening before the test. What you cram in one night is gone a few days later.}
+        {\textbf{Kwa muda mfupi na mara nyingi.} Dakika kumi kwa siku nyingi
         zinasaidia zaidi kuliko saa mbili jioni kabla ya jaribio. Unachokariri usiku
         mmoja kinapotea baada ya siku chache.}
-  \item \textbf{Practise mixed tasks.} In a test the questions come mixed. The learner
+  \item \zweisprachig{\textbf{Practise mixed tasks.} In a test the questions come mixed. The learner
         must see: what kind of question is this? They only learn that if they also
         practise mixed. So every lesson has one main topic --- but old topics always come
-        back for a short time.
-        \swabsatz{\textbf{Fanya mazoezi ya maswali mchanganyiko.} Katika jaribio maswali
+        back for a short time.}
+        {\textbf{Fanya mazoezi ya maswali mchanganyiko.} Katika jaribio maswali
         yanakuja yamechanganyika. Mwanafunzi lazima atambue: hili ni swali la aina gani?
         Atajifunza hilo tu akifanya pia mazoezi mchanganyiko. Kwa hiyo kila somo lina
         mada moja kuu --- lakini mada za zamani zinarudi kila mara kwa muda mfupi.}
-  \item \textbf{Explain it yourself.} If you explain something in your own words, you
-        have understood it. If you only listen, often not yet.
-        \swabsatz{\textbf{Eleza mwenyewe.} Ukieleza jambo kwa maneno yako mwenyewe,
+  \item \zweisprachig{\textbf{Explain it yourself.} If you explain something in your own words, you
+        have understood it. If you only listen, often not yet.}
+        {\textbf{Eleza mwenyewe.} Ukieleza jambo kwa maneno yako mwenyewe,
         umelielewa. Ukisikiliza tu, mara nyingi bado.}
 \end{itemize}
 
 \abschnitt{How parents and guardians help}{Jinsi wazazi na walezi wanavyosaidia}
 
-You do not need to know mathematics for this. This helps most:
-\swabsatz{Huhitaji kujua hisabati kwa hili. Haya yanasaidia zaidi:}
+\zweisprachig{You do not need to know mathematics for this. This helps most:}
+{Huhitaji kujua hisabati kwa hili. Haya yanasaidia zaidi:}
 
 \begin{itemize}
-  \item \textbf{Let the learner explain.} Ask: “How did you work this out?” ---
+  \item \zweisprachig{\textbf{Let the learner explain.} Ask: “How did you work this out?” ---
         “Why does it work like that?” --- “Show me.” The learner explains, you listen.
-        So the learner practises, and you see what they know.
-        \swabsatz{\textbf{Mwache mwanafunzi aeleze.} Uliza: “Ulipataje jibu hili?” ---
+        So the learner practises, and you see what they know.}
+        {\textbf{Mwache mwanafunzi aeleze.} Uliza: “Ulipataje jibu hili?” ---
         “Kwa nini inafanya kazi hivyo?” --- “Nionyeshe.” Mwanafunzi anaeleza, wewe
         unasikiliza. Hivyo mwanafunzi anafanya mazoezi, nawe unaona anachokijua.}
-  \item \textbf{Explain little yourself.} Today, schools often teach a different method
+  \item \zweisprachig{\textbf{Explain little yourself.} Today, schools often teach a different method
         from the one you learnt. Two methods at once are confusing. If the learner is
-        stuck: write the question down and bring it to the lesson.
-        \swabsatz{\textbf{Eleza kidogo wewe mwenyewe.} Leo shule mara nyingi zinafundisha
+        stuck: write the question down and bring it to the lesson.}
+        {\textbf{Eleza kidogo wewe mwenyewe.} Leo shule mara nyingi zinafundisha
         njia tofauti na ile uliyojifunza wewe. Njia mbili kwa wakati mmoja zinachanganya.
         Mwanafunzi akikwama: andika swali na ulilete darasani.}
-  \item \textbf{Do not do the homework, do not tell the answers.} Not even a little. The
+  \item \zweisprachig{\textbf{Do not do the homework, do not tell the answers.} Not even a little. The
         mistakes in the homework show the teacher what is still missing. If the homework
-        is perfect, nobody sees it.
-        \swabsatz{\textbf{Usifanye kazi ya nyumbani, usimwambie majibu.} Hata kidogo.
+        is perfect, nobody sees it.}
+        {\textbf{Usifanye kazi ya nyumbani, usimwambie majibu.} Hata kidogo.
         Makosa katika kazi ya nyumbani yanamwonyesha mwalimu kinachokosekana bado. Kazi ya
         nyumbani ikiwa kamili, hakuna anayeona hilo.}
-  \item \textbf{Flashcards every day, for a short time.} Ten minutes are enough. You read
+  \item \zweisprachig{\textbf{Flashcards every day, for a short time.} Ten minutes are enough. You read
         the question aloud, the learner answers from memory, then you turn the card
         over. The answer is on the back --- you do not need to know it. Known: the card
         moves on to the next pile. Not known: back to the first pile. Known cards come
-        back later, too.
-        \swabsatz{\textbf{Kadi za kujifunzia kila siku, kwa muda mfupi.} Dakika kumi
+        back later, too.}
+        {\textbf{Kadi za kujifunzia kila siku, kwa muda mfupi.} Dakika kumi
         zinatosha. Unasoma swali kwa sauti, mwanafunzi anajibu kutoka kichwani, kisha
         unaigeuza kadi. Jibu liko upande wa nyuma --- huhitaji kulijua. Amejua: kadi
         inahamia fungu linalofuata. Hajajua: inarudi kwenye fungu la kwanza. Kadi
         zinazojulikana nazo zinarudi baadaye.}
-  \item \textbf{Praise the effort, not the talent.} Better “You kept going for a long
+  \item \zweisprachig{\textbf{Praise the effort, not the talent.} Better “You kept going for a long
         time” than “You are clever”. Learners who are praised for effort dare to try
         harder questions. And please do not say: “I was bad at maths too.” Mathematics
-        is not a gift that you have or do not have. You learn it.
-        \swabsatz{\textbf{Sifu juhudi, si kipaji.} Bora “Uliendelea kwa muda mrefu”
+        is not a gift that you have or do not have. You learn it.}
+        {\textbf{Sifu juhudi, si kipaji.} Bora “Uliendelea kwa muda mrefu”
         kuliko “Wewe ni mwerevu”. Wanafunzi wanaosifiwa kwa juhudi wanathubutu kujaribu
         maswali magumu zaidi. Na tafadhali usiseme: “Mimi pia nilikuwa dhaifu katika
         hisabati.” Hisabati si kipawa ambacho mtu anacho au hana. Inajifunzwa.}
-  \item \textbf{Bad marks: talk about the feeling, not about the questions.} A bad test
+  \item \zweisprachig{\textbf{Bad marks: talk about the feeling, not about the questions.} A bad test
         shows us what is missing. We work on it in the lessons --- with new questions,
         not with the old test. At home this helps more: “That was annoying. We will
-        manage.”
-        \swabsatz{\textbf{Alama mbaya: zungumzeni kuhusu hisia, si kuhusu maswali.}
+        manage.”}
+        {\textbf{Alama mbaya: zungumzeni kuhusu hisia, si kuhusu maswali.}
         Jaribio baya linatuonyesha kinachokosekana. Tunalifanyia kazi darasani --- kwa
         maswali mapya, si kwa jaribio lile la zamani. Nyumbani hili linasaidia zaidi:
         “Ilikuwa inaudhi. Tutafaulu.”}
-  \item \textbf{Before a test or an exam:} nothing new on the evening before. A few
-        flashcards, then go to bed early. Sleep helps the memory.
-        \swabsatz{\textbf{Kabla ya jaribio au mtihani:} hakuna jipya jioni ya kabla. Kadi
+  \item \zweisprachig{\textbf{Before a test or an exam:} nothing new on the evening before. A few
+        flashcards, then go to bed early. Sleep helps the memory.}
+        {\textbf{Kabla ya jaribio au mtihani:} hakuna jipya jioni ya kabla. Kadi
         chache, kisha kulala mapema. Usingizi unasaidia kumbukumbu.}
 \end{itemize}
 
-One more thing: “learning styles” (visual, auditory …) are not proven. The best way to
-learn something depends on the subject, not on the learner.
-\swabsatz{Jambo jingine: “mitindo ya kujifunza” (kwa kuona, kwa kusikia …) haijathibitishwa.
+\zweisprachig{One more thing: “learning styles” (visual, auditory …) are not proven. The best way to
+learn something depends on the subject, not on the learner.}
+{Jambo jingine: “mitindo ya kujifunza” (kwa kuona, kwa kusikia …) haijathibitishwa.
 Njia bora ya kujifunza jambo inategemea somo, si mwanafunzi.}
 
-Any questions: please come and ask us at any time.
-\swabsatz{Una maswali? Tafadhali njoo utuulize wakati wowote.}
+\zweisprachig{Any questions: please come and ask us at any time.}
+{Una maswali? Tafadhali njoo utuulize wakati wowote.}
 
 \end{document}
