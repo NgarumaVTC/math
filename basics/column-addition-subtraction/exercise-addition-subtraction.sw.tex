@@ -1,9 +1,9 @@
-% Zoezi, kujumlisha na kutoa kwa safu: schriftlich addieren und subtrahieren (Entbündeln,
-% wie in Tanzania), mit Dezimalpunkt als Zugabe. Stufe 2: einfaches Englisch, unter dem
-% Merkkasten eine Wortleiste mit Kiswahili. Aufgaben links, Lösungen hinter dem Knick.
+% Exercise, column addition and subtraction (borrowing, as in Tanzania), with a decimal
+% point as extra. Level b: simple English on top, Kiswahili below (\zweisprachig), and the
+% word strip. Exercises left, answers behind the fold. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
-\usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
+\usepackage[top=9mm,bottom=11mm,left=14mm,right=12mm]{geometry}
 \usepackage{tikz}
 \pagestyle{empty}
 \input{fusszeile}
@@ -81,49 +81,62 @@
 
 \begin{document}
 \selectlanguage{british}
-\blattkopf{Column Addition and Subtraction}{Exercise --- stay in the squares \textcolor{grauton}{\textperiodcentered\ Kujumlisha na kutoa kwa safu}}
+\blattkopf{Column Addition and Subtraction}{Exercise --- stay in the squares\newline
+  \textcolor{swtext}{Kujumlisha na kutoa kwa safu, zoezi --- kaa ndani ya visanduku}}
 \zeitplan{adding/10 min, subtracting/15 min, with a decimal point/extra}
 
 \merkkasten{%
-  \textbf{One digit or the point per square.}\\[1mm]
-  Adding: the \textbf{carried} digit goes small into the next column on the left, in the
-  row \textbf{just above the line}.\\[1mm]
-  Subtracting: if the top digit is too small, \textbf{borrow}: cross out the digit on the
-  left, write it one less above it, and put a small 1 in front of your digit.}
+  \zweisprachig{\textbf{One digit or the point per square.}}
+    {\textbf{Tarakimu moja au nukta katika kila kisanduku.}}\vspace{1mm}
+  \zweisprachig{Adding: write the \textbf{carried} digit small in the next column on the
+    left, \textbf{just above the line}.}
+    {Kujumlisha: andika tarakimu \textbf{uliyobeba} ndogo kwenye safu inayofuata
+    kushoto, \textbf{juu ya mstari wa jibu}.}\vspace{1mm}
+  \zweisprachig{Subtracting: top digit too small? \textbf{Borrow}: cross out the digit on
+    the left, write it one less above it, put a small 1 in front of your digit.}
+    {Kutoa: tarakimu ya juu ni ndogo mno? \textbf{Kopa}: piga mstari juu ya tarakimu ya
+    kushoto, andika moja pungufu juu yake, weka 1 ndogo mbele ya tarakimu yako.}}
 \wortleiste{carry, borrow, column, cross-out, check, write, decimal-point}
 
-\aufgabe{A}{\textbf{Adding.} Work it out. The carried digits go into the empty row above
-  the line.\par\vspace{2mm}
+\aufgabe{A}{\zweisprachig{\textbf{Adding.} Work it out. The carried digits go into the empty
+  row above the line.}{\textbf{Kujumlisha.} Kokotoa. Tarakimu ulizobeba zinakwenda
+  kwenye mstari mtupu juu ya mstari wa jibu.}\vspace{2mm}
   \rechnung{a)}{+}{5}{3476,2518}\hspace{8mm}\rechnung{b)}{+}{5}{5839,2687}\par
   \rechnung{c)}{+}{5}{7465,3758}\hspace{8mm}\rechnung{d)}{+}{5}{467,385,299}}{0}{%
   \textbf{A)}\\
   a) $5994$ \quad b) $8526$\\
   c) $11{,}223$ \quad d) $1151$\\[1mm]
-  {\color{grauton}c): the last carried 1 becomes a new digit below.\newline
-  d): with three numbers you carry 2, twice.}}
+  \zweisprachig{c): the last carried 1 becomes a new digit below.
+  d): with three numbers you carry 2, twice.}{c): 1 ya mwisho uliyobeba inakuwa tarakimu
+  mpya chini. d): kwa namba tatu unabeba 2, mara mbili.}}
 
-\vspace{2mm}
-\aufgabe{B}{\textbf{Subtracting.} Work it out by borrowing; write the borrowed values
-  above the top number. Check c) and d) in your head or in the margin.\par\vspace{7mm}
+\aufgabe{B}{\zweisprachig{\textbf{Subtracting.} Work it out by borrowing; write the borrowed
+  values above the top number. Check c) and d) in your head or in the margin.}
+  {\textbf{Kutoa.} Kokotoa kwa kukopa; andika thamani mpya juu ya namba ya juu. Hakiki
+  c) na d) kichwani au pembeni.}\vspace{4mm}
   \rechnung{a)}{-}{4}{8574,3261}\hspace{13mm}\rechnung{b)}{-}{4}{7352,2816}\par
-  \vspace{5mm}
+  \vspace{2mm}
   \rechnung{c)}{-}{4}{6030,2457}\hspace{13mm}\rechnung{d)}{-}{4}{9004,4568}}{0}{%
   \textbf{B)}\\
   a) $5313$ \quad b) $4536$\\
   c) $3573$ \quad d) $4436$\\[1mm]
-  {\color{grauton}a): no borrowing at all.\newline
-  c), d): the zeros on top have nothing to lend --- borrow from further left first.
-  In d): 9 becomes 8, the two zeros become 9, the 4 becomes 14.\newline
+  \zweisprachig{a): no borrowing at all. c), d): the zeros on top have nothing to lend
+  --- borrow from further left first. In d): 9 becomes 8, the two zeros become 9, the
+  4 becomes 14.}{a): hakuna kukopa. c), d): sifuri za juu hazina kitu cha kukopesha ---
+  kwanza kopa kutoka kushoto zaidi. Katika d): 9 inakuwa 8, sifuri mbili zinakuwa 9,
+  4 inakuwa 14.}
   Check c): $3573 + 2457 = 6030$.\newline
-  Check d): $4436 + 4568 = 9004$.}}
+  Check d): $4436 + 4568 = 9004$.}
 
 \newpage
 \sollbruchstelle
 \vspace{2mm}
 
-\aufgabe{C}{\textbf{With a decimal point.} Write each sum yourself under each other in
-  the squares: point under point, the point in its own square, fill empty places at the
-  end with 0.\par\vspace{2mm}
+\aufgabe{C}{\zweisprachig{\textbf{With a decimal point.} Write each sum yourself under each
+  other in the squares: point under point, the point in its own square, fill empty places
+  at the end with 0.}{\textbf{Kwa nukta ya desimali.} Andika kila hesabu mwenyewe namba
+  moja chini ya nyingine katika visanduku: nukta chini ya nukta, nukta katika kisanduku
+  chake, jaza nafasi tupu za mwisho kwa 0.}\vspace{2mm}
   a) \enspace $23.4 + 8.75$ \qquad
   b) \enspace $15.2 - 6.85$ \qquad
   c) \enspace $7 - 2.36$\par\vspace{58mm}}{0}{%
@@ -131,6 +144,7 @@
   a) $23.40 + 8.75 = 32.15$\\
   b) $15.20 - 6.85 = 8.35$\\
   c) $7.00 - 2.36 = 4.64$\\[1mm]
-  {\color{grauton}c): the 7 has an invisible point: $7 = 7.00$.}}
+  \zweisprachig{c): the 7 has an invisible point: $7 = 7.00$.}{c): 7 ina nukta
+  isiyoonekana: $7 = 7.00$.}}
 
 \end{document}

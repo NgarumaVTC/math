@@ -13,6 +13,9 @@ Since 23.12.2026. Rewrite every =….sw.tex= chapter by chapter; adjust =www/rel
   fact sheet and exercise a Kiswahili first; exercise b and c English first; flashcards
   question English, answer English with Kiswahili below, then =\sema=. The book sets
   =\swzuersttrue=.
+- Done: chapter 2 =basics/column-addition-subtraction= and the shared
+  =basics/flashcards-basics= (all 43 cards, so also chapters 3, 4 and unit conversion)
+  (23.12.2026).
 - The language suffix stays for now: =praeambel.tex= takes the sheet language from it
   (=.en=, =.sw=, otherwise German). Dropping it needs a per-repository default first.
 * TODO Notes per chapter in English

@@ -1,16 +1,17 @@
-% Karatasi ya maelezo: kujumlisha na kutoa kwa safu (Merkblatt schriftliches Addieren und
-% Subtrahieren), Kiswahili mit englischen Fachwörtern. Angepasst wie die englische Fassung:
-% Subtraktion durch Entbündeln (wie in Tanzania), nicht durch Ergänzen. Kästchenbilder wie dort.
-% Schrittlisten in \small, damit das Blatt einseitig bleibt.
-% „Übertrag“ heißt beba, „entbündeln“ kopa (beide ungeprüft, siehe Begriffsliste). Statt
-% „geht nicht“ (-wezekana) steht „2 ist kleiner als 6“. Die Aufgaben in den Blockköpfen
-% englisch („Work out …“), wie in der Prüfung.
+% Fact sheet: column addition and subtraction (karatasi ya maelezo: kujumlisha na kutoa
+% kwa safu). English is the source; every paragraph in both languages (\zweisprachig),
+% shown Kiswahili first (\swzuersttrue, also set in basics/book). Subtraction by
+% borrowing (as in Tanzania), not by adding on. Grid pictures as there. The questions in
+% the block heads in English ("Work out ..."), as in the exam. "Carry" is beba, "borrow"
+% kopa (both unchecked, see the glossary). The Kiswahili is unchecked.
 \ifdefined\imbuch\else
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
+\swzuersttrue
 \usepackage[top=12mm,bottom=12mm,left=18mm,right=18mm]{geometry}
 \usepackage{tikz}
 \usepackage{enumitem}
+\usepackage{needspace}
 \pagestyle{empty}
 \input{fusszeile}
 \setlength{\parindent}{0pt}
@@ -26,9 +27,10 @@
 \setlist[enumerate]{leftmargin=5mm,itemsep=1.2mm,topsep=0pt,parsep=0pt}
 \setlist[itemize]{leftmargin=5mm,itemsep=1.2mm,topsep=0pt,parsep=0pt}
 
+% \block{heading}{task or English heading}; kept with the next lines.
 \newcommand{\block}[2]{%
-  \vspace{2mm}
-  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \Needspace{35mm}\vspace{2mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\normalsize\color{swtext} #2}
   \par\vspace{0.5mm}
   {\color{akzent}\hrule height 0.8pt}
   \par\vspace{1.5mm}}
@@ -38,7 +40,7 @@
 \newcommand{\achtung}[2]{%
   \begin{tikzpicture}
     \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
-          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\par #2};
   \end{tikzpicture}\par}
 
 % One square is 7 mm; column and row are counted from bottom left.
@@ -59,9 +61,10 @@
 \ifdefined\imbuch\else\begin{document}\fi
 
 {\color{akzent}\LARGE\bfseries Kujumlisha na kutoa kwa safu}\par
-{\large\color{grauton}Column addition and subtraction}\par\vspace{1mm}
-{\small namba moja chini ya nyingine, safu kwa safu ---
-\textbf{tarakimu moja au nukta moja katika kila kisanduku}}\par\vspace{0mm}
+{\large\color{swtext}\itshape Column addition and subtraction}\par\vspace{1mm}
+{\small\zweisprachig{numbers under each other, column by column ---
+\textbf{one digit or one point in each square}}{namba moja chini ya nyingine, safu kwa
+safu --- \textbf{tarakimu moja au nukta moja katika kila kisanduku}}}
 
 \wortschatz{column-addition, column-subtraction, column, carry, borrow, estimate,
   check, sum, difference}
@@ -79,25 +82,31 @@
     \klein{1}{1}{1}\klein{2}{1}{1}\klein{3}{1}{1}\klein{4}{1}{1}
     \draw[black,line width=1pt] (0.15,1) -- (5.85,1);
     \ziffer{1}{0}{1}\ziffer{2}{0}{1}\ziffer{3}{0}{4}\ziffer{4}{0}{3}\ziffer{5}{0}{3}
-    \node[font=\scriptsize,text=akzent,anchor=west] at (6.1,1.5) {imebebwa};
+    \node[font=\scriptsize,text=akzent,anchor=west] at (6.1,1.5) {\shortstack[l]{imebebwa\\\textcolor{swtext}{carried}}};
   \end{tikzpicture}
   &
   \vspace{0pt}\small
   \begin{enumerate}
-    \item \textbf{Mamoja chini ya mamoja,} zimepangwa upande wa kulia, tarakimu moja
-      katika kila kisanduku.
-    \item \textbf{Anza kulia:} $5 + 8 = 13$. Andika 3 chini ya mstari.
-    \item \textbf{\Begriff{carry} 1:} iandike ndogo, \emph{katika \begriff{column}
-      inayofuata kushoto}, kwenye mstari \emph{ulio juu ya mstari wa jibu}. Hapo ndipo
-      unapokokotoa baadaye.
-    \item \textbf{Jumlisha 1 uliyobeba:} $8 + 4 + \textcolor{akzent}{1} = 13$, na
-      kadhalika. Kushoto kabisa inakuwa tarakimu mpya chini:
-      $6 + 4 + \textcolor{akzent}{1} = 11$.
+    \item \zweisprachig{\textbf{Ones under ones,} lined up on the right, one digit in
+      each square.}{\textbf{Mamoja chini ya mamoja,} zimepangwa upande wa kulia,
+      tarakimu moja katika kila kisanduku.}
+    \item \zweisprachig{\textbf{Start on the right:} $5 + 8 = 13$. Write 3 below the
+      line.}{\textbf{Anza kulia:} $5 + 8 = 13$. Andika 3 chini ya mstari.}
+    \item \zweisprachig{\textbf{Carry 1:} write it small, \emph{in the next column to
+      the left}, in the row \emph{just above the answer line}. That is where you work
+      it out later.}{\textbf{\Begriff{carry} 1:} iandike ndogo, \emph{katika
+      \begriff{column} inayofuata kushoto}, kwenye mstari \emph{ulio juu ya mstari wa
+      jibu}. Hapo ndipo unapokokotoa baadaye.}
+    \item \zweisprachig{\textbf{Add the carried 1:} $8 + 4 + \textcolor{akzent}{1} = 13$,
+      and so on. On the far left it becomes a new digit below:
+      $6 + 4 + \textcolor{akzent}{1} = 11$.}{\textbf{Jumlisha 1 uliyobeba:} $8 + 4 +
+      \textcolor{akzent}{1} = 13$, na kadhalika. Kushoto kabisa inakuwa tarakimu mpya
+      chini: $6 + 4 + \textcolor{akzent}{1} = 11$.}
   \end{enumerate}
 \end{tabular}
 
 % ------------------------------------------------------------------------------------
-\block{\Neno{column-subtraction}}{\textit{Work out} \rechnung{$7352 - 2816$}; kwa kukopa}
+\block{\Neno{column-subtraction}}{\textit{Work out} \rechnung{$7352 - 2816$}; kwa kukopa \textit{(by borrowing)}}
 
 \begin{tabular}{@{}p{58mm}p{110mm}@{}}
   \vspace{0pt}
@@ -111,34 +120,49 @@
     \draw[black,line width=1pt] (0.15,1) -- (4.85,1);
     \ziffer{1}{0}{4}\ziffer{2}{0}{5}\ziffer{3}{0}{3}\ziffer{4}{0}{6}
     \node[font=\scriptsize,text=akzent,anchor=west,align=left] at (5.1,3.5)
-      {imekopwa};
+      {\shortstack[l]{imekopwa\\\textcolor{swtext}{borrowed}}};
   \end{tikzpicture}
   &
   \vspace{0pt}\small
   \begin{enumerate}
-    \item \textbf{Namba kubwa juu,} mamoja chini ya mamoja.
-    \item \textbf{Anza kulia:} 2 ni ndogo kuliko 6. \textbf{\Begriff{borrow}} kumi moja:
+    \item \zweisprachig{\textbf{The bigger number on top,} ones under ones.}
+      {\textbf{Namba kubwa juu,} mamoja chini ya mamoja.}
+    \item \zweisprachig{\textbf{Start on the right:} 2 is smaller than 6.
+      \textbf{Borrow} one ten: cross out the 5, write \textcolor{akzent}{4} above it,
+      and put a small \textcolor{akzent}{1} in front of the 2. Now $12 - 6 = 6$.}
+      {\textbf{Anza kulia:} 2 ni ndogo kuliko 6. \textbf{\Begriff{borrow}} kumi moja:
       piga mstari juu ya 5, andika \textcolor{akzent}{4} juu yake, na weka
-      \textcolor{akzent}{1} ndogo mbele ya 2. Sasa $12 - 6 = 6$.
-    \item \textbf{Makumi:} $\textcolor{akzent}{4} - 1 = 3$.
-    \item \textbf{Mamia:} 3 ni ndogo kuliko 8. Kopa kutoka maelfu: 7 inakuwa
-      \textcolor{akzent}{6}, 3 inakuwa 13. \enspace $13 - 8 = 5$.
-    \item \textbf{Maelfu:} $\textcolor{akzent}{6} - 2 = 4$.
+      \textcolor{akzent}{1} ndogo mbele ya 2. Sasa $12 - 6 = 6$.}
+    \item \zweisprachig{\textbf{Tens:} $\textcolor{akzent}{4} - 1 = 3$.}
+      {\textbf{Makumi:} $\textcolor{akzent}{4} - 1 = 3$.}
+    \item \zweisprachig{\textbf{Hundreds:} 3 is smaller than 8. Borrow from the
+      thousands: 7 becomes \textcolor{akzent}{6}, 3 becomes 13. \enspace $13 - 8 = 5$.}
+      {\textbf{Mamia:} 3 ni ndogo kuliko 8. Kopa kutoka maelfu: 7 inakuwa
+      \textcolor{akzent}{6}, 3 inakuwa 13. \enspace $13 - 8 = 5$.}
+    \item \zweisprachig{\textbf{Thousands:} $\textcolor{akzent}{6} - 2 = 4$.}
+      {\textbf{Maelfu:} $\textcolor{akzent}{6} - 2 = 4$.}
   \end{enumerate}
 \end{tabular}
 
 \vspace{2mm}
-\achtung{Kukopa kupitia sifuri.}{\small $6205 - 2738$: mamoja yanahitaji kukopa, lakini tarakimu
-ya makumi ni 0 na haina kitu cha kukopesha. Kwa hiyo kwanza mamia yanakopesha: 2 inakuwa 1,
-0 inakuwa 10. Kisha makumi yanakopesha mamoja: 10 inakuwa 9, 5 inakuwa 15. Sasa
-$15 - 8 = 7$, $9 - 3 = 6$, na kadhalika: $3467$.}
+\achtung{Kukopa kupitia sifuri. {\normalfont\color{swtext}\itshape Borrowing across a
+zero.}}{\small\zweisprachig{$6205 - 2738$: the ones need to borrow, but the tens digit is
+0 and has nothing to lend. So first the hundreds lend: 2 becomes 1, 0 becomes 10. Then the
+tens lend to the ones: 10 becomes 9, 5 becomes 15. Now $15 - 8 = 7$, $9 - 3 = 6$, and so
+on: $3467$.}{$6205 - 2738$: mamoja yanahitaji kukopa, lakini tarakimu ya makumi ni 0 na
+haina kitu cha kukopesha. Kwa hiyo kwanza mamia yanakopesha: 2 inakuwa 1, 0 inakuwa 10.
+Kisha makumi yanakopesha mamoja: 10 inakuwa 9, 5 inakuwa 15. Sasa $15 - 8 = 7$,
+$9 - 3 = 6$, na kadhalika: $3467$.}}
 
 \vspace{1mm}
-\achtung{Usigeuze kamwe.}{\small Katika $2 - 6$ usichukue $6 - 2 = 4$. Kopa. \Begriff{check}
-inaonyesha kosa: jibu jumlisha namba ya chini lazima litoe namba ya juu.}
+\achtung{Usigeuze kamwe. {\normalfont\color{swtext}\itshape Never turn it round.}}{%
+\small\zweisprachig{In $2 - 6$ do not take $6 - 2 = 4$. Borrow. The check shows the
+mistake: the answer plus the bottom number must give the top number.}{Katika $2 - 6$
+usichukue $6 - 2 = 4$. Kopa. \Begriff{check} inaonyesha kosa: jibu jumlisha namba ya chini
+lazima litoe namba ya juu.}}
 
 % ------------------------------------------------------------------------------------
-\block{Kwa nukta ya desimali}{\textit{Work out} \rechnung{$12.5 + 3.75$}}
+\block{Kwa nukta ya desimali}{\textit{With a decimal point.} \textit{Work out} \rechnung{$12.5 + 3.75$}}
 
 \begin{tabular}{@{}p{58mm}p{110mm}@{}}
   \vspace{0pt}
@@ -156,37 +180,49 @@ inaonyesha kosa: jibu jumlisha namba ya chini lazima litoe namba ya juu.}
   &
   \vspace{0pt}\small
   \begin{enumerate}
-    \item \textbf{Nukta chini ya nukta.} \Begriff{decimal-point} inapata kisanduku
-      chake, katika safu ileile kwenye kila mstari. Hapo mamoja yanakaa chini ya mamoja
-      yenyewe.
-    \item \textbf{Jaza visanduku vitupu vya mwisho kwa 0:} $12.5$ inakuwa
-      $12.5\textcolor{neu}{0}$.
-    \item \textbf{Kokotoa kama bila nukta.} $5 + 7 = 12$: \enspace 1 uliyobeba
-      \emph{inaruka safu ya nukta} hadi mamoja.
-    \item \textbf{Shusha nukta} kwenye safu ileile katika jibu.
+    \item \zweisprachig{\textbf{Point under point.} The decimal point gets its own
+      square, in the same column in every row. Then the ones sit under the ones by
+      themselves.}{\textbf{Nukta chini ya nukta.} \Begriff{decimal-point} inapata
+      kisanduku chake, katika safu ileile kwenye kila mstari. Hapo mamoja yanakaa chini
+      ya mamoja yenyewe.}
+    \item \zweisprachig{\textbf{Fill empty squares at the end with 0:} $12.5$ becomes
+      $12.5\textcolor{neu}{0}$.}{\textbf{Jaza visanduku vitupu vya mwisho kwa 0:}
+      $12.5$ inakuwa $12.5\textcolor{neu}{0}$.}
+    \item \zweisprachig{\textbf{Work it out as without the point.} $5 + 7 = 12$:
+      \enspace the carried 1 \emph{jumps over the point column} to the ones.}
+      {\textbf{Kokotoa kama bila nukta.} $5 + 7 = 12$: \enspace 1 uliyobeba
+      \emph{inaruka safu ya nukta} hadi mamoja.}
+    \item \zweisprachig{\textbf{Bring the point down} into the same column in the
+      answer.}{\textbf{Shusha nukta} kwenye safu ileile katika jibu.}
   \end{enumerate}
-  {\small\color{grauton} Kutoa kunaenda vivyo hivyo: nukta chini ya nukta, jaza sifuri,
-  kopa.}
+  {\small\color{grauton}\zweisprachig{Subtracting works the same way: point under point,
+  fill zeros, borrow.}{Kutoa kunaenda vivyo hivyo: nukta chini ya nukta, jaza sifuri,
+  kopa.}}
 \end{tabular}
 
 % ------------------------------------------------------------------------------------
-\block{Vidokezo}{ili usikosee}
+\block{Vidokezo}{\textit{Tips} --- ili usikosee \textit{(to avoid mistakes)}}
 
 \begin{tabular}{@{}p{84mm}p{84mm}@{}}
   \vspace{0pt}\small
   \begin{itemize}
-    \item \textbf{Ni bora kuacha safu tupu} kuliko kubana alama mbili katika kisanduku
-      kimoja.
-    \item \textbf{Namba tatu au zaidi:} wakati mwingine unabeba 2.
-      $9 + 8 + 7 = 24$: 4 chini, \textcolor{akzent}{2} ndogo kando yake.
+    \item \zweisprachig{\textbf{Better leave a column empty} than squeeze two signs
+      into one square.}{\textbf{Ni bora kuacha safu tupu} kuliko kubana alama mbili
+      katika kisanduku kimoja.}
+    \item \zweisprachig{\textbf{Three or more numbers:} sometimes you carry 2.
+      $9 + 8 + 7 = 24$: 4 below, a small \textcolor{akzent}{2} next to it.}
+      {\textbf{Namba tatu au zaidi:} wakati mwingine unabeba 2. $9 + 8 + 7 = 24$:
+      4 chini, \textcolor{akzent}{2} ndogo kando yake.}
   \end{itemize}
   &
   \vspace{0pt}\small
   \begin{itemize}
-    \item \textbf{\Begriff{estimate} kwanza:} $6800 + 4600 = 11{,}400$. Jibu $11{,}433$
-      liko karibu.
-    \item \textbf{Hakiki kutoa:} jibu jumlisha namba ya chini linatoa namba ya juu.
-      $4536 + 2816 = 7352$.
+    \item \zweisprachig{\textbf{Estimate first:} $6800 + 4600 = 11{,}400$. The answer
+      $11{,}433$ is close.}{\textbf{\Begriff{estimate} kwanza:} $6800 + 4600 =
+      11{,}400$. Jibu $11{,}433$ liko karibu.}
+    \item \zweisprachig{\textbf{Check a subtraction:} the answer plus the bottom number
+      gives the top number. $4536 + 2816 = 7352$.}{\textbf{Hakiki kutoa:} jibu jumlisha
+      namba ya chini linatoa namba ya juu. $4536 + 2816 = 7352$.}
   \end{itemize}
 \end{tabular}
 

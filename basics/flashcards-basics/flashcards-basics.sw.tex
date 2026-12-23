@@ -1,9 +1,9 @@
-% Kadi za kujifunzia: misingi (Sammelblatt Lernkarten zu Größen, schriftlichem Addieren
-% und Subtrahieren, Multiplizieren, Dividieren), Kiswahili mit englischen Fachwörtern. Frage
-% englisch, Antwort Kiswahili mit \sema; dieselben IDs wie die deutschen Karten und
-% angepasst wie die englische Fassung (Entbündeln, Platzhalter-Null, tansanische Division).
-% „may go / may never go / can you carry“ heißen „is it correct to leave out / must never be
-% left out / do you sometimes carry“ (SMCP). Am Ende Vokabelkarten aus der Begriffsliste.
+% Flashcards: basics (unit conversion, column addition and subtraction, long
+% multiplication, long division). Question in English; answer in English with the
+% Kiswahili below (\zweisprachig), then a sentence to say aloud (\sema). Adapted to
+% Tanzania (borrowing, placeholder zero, Tanzanian division layout). SMCP wording: "is it
+% correct to leave out / must never be left out / do you sometimes carry". Vocabulary cards
+% from the glossary at the end. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
@@ -11,153 +11,156 @@
 \input{begriffe}
 
 \begin{document}
-{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Misingi}\par
-{\large\color{grauton}Flashcards: Basics}\par\vspace{1mm}
-{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
-(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
-andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
-Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+{\color{akzent}\LARGE\bfseries Flashcards: Basics}\par
+{\large\color{swtext}\itshape Kadi za kujifunzia: Misingi}\par\vspace{1mm}
+{\small\zweisprachig{Template to copy: question on the front, answer on the back; card
+number (ID) and year in small letters at the edge of the front. \textbf{\color{akzent}Note}:
+write it on the card if you want. After \textbf{\color{akzent}Say} comes an English
+sentence: read it aloud.}{Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa
+nyuma; namba ya kadi (ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele.
+\textbf{\color{akzent}Kumbuka}: andika kwenye kadi ukitaka. Baada ya
+\textbf{\color{akzent}Sema} kuna sentensi ya Kiingereza: isome kwa sauti.}}\vspace{3mm}
 
 \begin{karten}
 
-\thema{Kubadilisha vipimo}
+\thema{Unit conversion \quad{\normalsize\color{swtext}\itshape Kubadilisha vipimo}}
 
 \karte{K0017}{Units of length from big to small --- with the conversion numbers?}{%
   km \;$\xrightarrow{1000}$\; m \;$\xrightarrow{10}$\; dm \;$\xrightarrow{10}$\; cm \;$\xrightarrow{10}$\; mm\sema{One metre is one hundred centimetres.}\zusatz{1 m $=$ 100 cm $=$ 1000 mm.}}
 
 \karte{K0018}{Units of mass from big to small --- with the conversion numbers?}{%
-  t\;$\xrightarrow{1000}$\;kg\;$\xrightarrow{1000}$\;g\;$\xrightarrow{1000}$\;mg\sema{For mass the conversion number is always one thousand.}\zusatz{Kwa uzani daima ni 1000.}}
+  t\;$\xrightarrow{1000}$\;kg\;$\xrightarrow{1000}$\;g\;$\xrightarrow{1000}$\;mg\sema{For mass the conversion number is always one thousand.}\zusatz{\zweisprachig{For mass it is always 1000.}{Kwa uzani daima ni 1000.}}}
 
 \karte{K0019}{Units of volume --- conversion number?}{%
-  1 l $=$ 1000 ml\sema{One litre is one thousand millilitres.}\zusatz{1 l ni ujazo wa mchemraba wenye kingo za cm 10: 1 dm³.}}
+  1 l $=$ 1000 ml\sema{One litre is one thousand millilitres.}\zusatz{\zweisprachig{1 l is the volume of a cube with 10 cm edges: 1 dm³.}{1 l ni ujazo wa mchemraba wenye kingo za cm 10: 1 dm³.}}}
 
 \karte{K0020}{Converting to the \textbf{smaller} unit: multiply or divide? Where does the point move?}{%
-  \textbf{Zidisha}; nukta inahama \textbf{kulia}.\newline Kipimo kidogo, namba kubwa: 4 m $=$ 400 cm.\sema{To the smaller unit: multiply.}}
+  \zweisprachig{\textbf{Multiply}; the point moves \textbf{to the right}.\newline Smaller unit, bigger number: 4 m $=$ 400 cm.}{\textbf{Zidisha}; nukta inahama \textbf{kulia}.\newline Kipimo kidogo, namba kubwa: 4 m $=$ 400 cm.}\sema{To the smaller unit: multiply.}}
 
 \karte{K0021}{Converting to the \textbf{bigger} unit: multiply or divide? Where does the point move?}{%
-  \textbf{Gawanya}; nukta inahama \textbf{kushoto}.\newline Kipimo kikubwa, namba ndogo: 750 g $=$ 0.75 kg.\sema{To the bigger unit: divide.}}
+  \zweisprachig{\textbf{Divide}; the point moves \textbf{to the left}.\newline Bigger unit, smaller number: 750 g $=$ 0.75 kg.}{\textbf{Gawanya}; nukta inahama \textbf{kushoto}.\newline Kipimo kikubwa, namba ndogo: 750 g $=$ 0.75 kg.}\sema{To the bigger unit: divide.}}
 
 \karte{K0022}{Converting units: how many places does the point move?}{%
-  Nafasi nyingi kama sifuri za namba ya kubadilisha:\newline 10 $\to$ nafasi 1, \ 100 $\to$ 2, \ 1000 $\to$ 3.\sema{One place for each zero.}\zusatz{Kwa ngazi kadhaa, jumlisha sifuri. km hadi cm: 1000, 10, 10, kwa hiyo $3 + 1 + 1 = 5$: 2 km $=$ 200,000 cm.}}
+  \zweisprachig{As many places as the conversion number has zeros:\newline 10 $\to$ 1 place, \ 100 $\to$ 2, \ 1000 $\to$ 3.}{Nafasi nyingi kama sifuri za namba ya kubadilisha:\newline 10 $\to$ nafasi 1, \ 100 $\to$ 2, \ 1000 $\to$ 3.}\sema{One place for each zero.}\zusatz{\zweisprachig{Over several steps, add the zeros. km to cm: 1000, 10, 10, so $3 + 1 + 1 = 5$: 2 km $=$ 200,000 cm.}{Kwa ngazi kadhaa, jumlisha sifuri. km hadi cm: 1000, 10, 10, kwa hiyo $3 + 1 + 1 = 5$: 2 km $=$ 200,000 cm.}}}
 
 \karte{K0023}{Where is the decimal point in the number 25?}{%
-  Haionekani; iko nyuma ya tarakimu ya mwisho: $25 = 25.0$.\newline Hapo ndipo inapoanzia katika kubadilisha.\sema{The point is after the last digit.}}
+  \zweisprachig{It is not visible; it is after the last digit: $25 = 25.0$.\newline That is where it starts when converting.}{Haionekani; iko nyuma ya tarakimu ya mwisho: $25 = 25.0$.\newline Hapo ndipo inapoanzia katika kubadilisha.}\sema{The point is after the last digit.}}
 
 \karte{K0024}{Converting units: the point jumps over the edge of the number --- what now?}{%
-  Jaza \textbf{0} kwa kila nafasi tupu.\newline 2.5 km $=$ 2500 m \qquad 3 g $=$ 0.003 kg\sema{Fill every empty place with a zero.}\zusatz{Daima kuna kitu mbele ya nukta, angalau 0.}}
+  \zweisprachig{Fill in a \textbf{0} for every empty place.}{Jaza \textbf{0} kwa kila nafasi tupu.}2.5 km $=$ 2500 m \qquad 3 g $=$ 0.003 kg\sema{Fill every empty place with a zero.}\zusatz{\zweisprachig{There is always something before the point, at least 0.}{Daima kuna kitu mbele ya nukta, angalau 0.}}}
 
 \karte{K0025}{Which zeros in a number is it correct to leave out?}{%
-  Sifuri za mwisho kabisa baada ya nukta: \ 2.500 $=$ 2.5\newline nukta iliyo mwisho kabisa: \ 2500. $=$ 2500\newline sifuri za mbele kabisa: \ 0500 $=$ 500\sema{Leave out zeros at the very end after the point.}}
+  \zweisprachig{Zeros at the very end after the point: \ 2.500 $=$ 2.5\newline a point at the very end: \ 2500. $=$ 2500\newline zeros at the very front: \ 0500 $=$ 500}{Sifuri za mwisho kabisa baada ya nukta: \ 2.500 $=$ 2.5\newline nukta iliyo mwisho kabisa: \ 2500. $=$ 2500\newline sifuri za mbele kabisa: \ 0500 $=$ 500}\sema{Leave out zeros at the very end after the point.}}
 
 \karte{K0026}{Which zeros in a number must \textbf{never} be left out?}{%
-  Sifuri kati ya tarakimu na kati ya nukta na tarakimu --- zinashika nafasi.\newline 3.020 $=$ 3.02, lakini $\neq$ 3.2 \quad $0.05 \neq 0.5$ \quad $3020 \neq 320$\sema{Never leave out a zero between digits.}}
+  \zweisprachig{Zeros between digits and between the point and a digit --- they keep a place.}{Sifuri kati ya tarakimu na kati ya nukta na tarakimu --- zinashika nafasi.}3.020 $=$ 3.02, $\neq$ 3.2 \quad $0.05 \neq 0.5$ \quad $3020 \neq 320$\sema{Never leave out a zero between digits.}}
 
 \karte{K0027}{3 kg 20 g --- in g and in kg?}{%
-  3020 g $=$ 3.02 kg.\newline Gramu zina nafasi tatu, kwa sababu 1 kg $=$ 1000 g. 20 inajaza mbili tu, kwa hiyo 0 inaingia mbele: \ 3 kg \textbf{0}20 g.\sema{Three kilograms twenty grams are three point zero two kilograms.}\zusatz{Kosa lingekuwa 3.2 kg au 0.320 g.}}
+  3020 g $=$ 3.02 kg.\zweisprachig{Grams have three places, because 1 kg $=$ 1000 g. 20 fills only two, so a 0 goes in front: \ 3 kg \textbf{0}20 g.}{Gramu zina nafasi tatu, kwa sababu 1 kg $=$ 1000 g. 20 inajaza mbili tu, kwa hiyo 0 inaingia mbele: \ 3 kg \textbf{0}20 g.}\sema{Three kilograms twenty grams are three point zero two kilograms.}\zusatz{\zweisprachig{Wrong would be 3.2 kg or 0.320 g.}{Kosa lingekuwa 3.2 kg au 0.320 g.}}}
 
 \karte{K0028}{Time: conversion numbers? What is different?}{%
-  1 h $=$ 60 min, \ 1 min $=$ 60 s. Kwa 60 badala ya 10, 100, 1000 --- \textbf{hakuna} nukta inayohama.\newline 90 min $=$ 60 min $+$ 30 min $=$ 1 h 30 min $=$ 1.5 h\sema{One hour is sixty minutes.}\zusatz{0.5 h $=$ 30 min, \ 0.25 h $=$ 15 min. \ 1 h 30 min ni 1.5 h, \emph{si} 1.30 h. \ Siku 1 $=$ 24 h.}}
+  \zweisprachig{1 h $=$ 60 min, \ 1 min $=$ 60 s. With 60 instead of 10, 100, 1000 --- \textbf{no} point moves.}{1 h $=$ 60 min, \ 1 min $=$ 60 s. Kwa 60 badala ya 10, 100, 1000 --- \textbf{hakuna} nukta inayohama.}90 min $=$ 60 min $+$ 30 min $=$ 1 h 30 min $=$ 1.5 h\sema{One hour is sixty minutes.}\zusatz{\zweisprachig{0.5 h $=$ 30 min, \ 0.25 h $=$ 15 min. \ 1 h 30 min is 1.5 h, \emph{not} 1.30 h. \ 1 day $=$ 24 h.}{0.5 h $=$ 30 min, \ 0.25 h $=$ 15 min. \ 1 h 30 min ni 1.5 h, \emph{si} 1.30 h. \ Siku 1 $=$ 24 h.}}}
 
-\thema{Kujumlisha na kutoa kwa safu}
+\thema{Column addition and subtraction \quad{\normalsize\color{swtext}\itshape Kujumlisha na kutoa kwa safu}}
 
 \karte{K0029}{Written methods: the golden rule for the squares?}{%
-  Alama \textbf{moja} kwa kila kisanduku: tarakimu, nukta au alama ya tendo.\sema{One sign per square.}\zusatz{Ni bora kuacha safu tupu kuliko kubana alama mbili katika kisanduku kimoja.}}
+  \zweisprachig{\textbf{One} sign per square: a digit, the point or an operation sign.}{Alama \textbf{moja} kwa kila kisanduku: tarakimu, nukta au alama ya tendo.}\sema{One sign per square.}\zusatz{\zweisprachig{Better leave a column empty than squeeze two signs into one square.}{Ni bora kuacha safu tupu kuliko kubana alama mbili katika kisanduku kimoja.}}}
 
 \karte{K0030}{Column addition and subtraction: how do I write the numbers under each other?}{%
-  \textbf{Mamoja chini ya mamoja}, zimepangwa kulia. Katika kutoa, namba kubwa juu.\newline Tunakokotoa \textbf{kuanzia kulia}, safu kwa safu.\sema{Ones under ones, start on the right.}}
+  \zweisprachig{\textbf{Ones under ones}, lined up on the right. In subtraction, the bigger number on top.\newline We work \textbf{from the right}, column by column.}{\textbf{Mamoja chini ya mamoja}, zimepangwa kulia. Katika kutoa, namba kubwa juu.\newline Tunakokotoa \textbf{kuanzia kulia}, safu kwa safu.}\sema{Ones under ones, start on the right.}}
 
 \karte{K0031}{Column addition: where does the carried digit go?}{%
-  Ndogo, katika \textbf{safu inayofuata kushoto}, kwenye mstari \textbf{ulio juu ya mstari wa jibu} --- unapokokotoa baadaye.\sema{The carried digit goes small into the next column.}\zusatz{Kushoto kabisa inakuwa tarakimu mpya chini: $6785 + 4648 = 11{,}433$.}}
+  \zweisprachig{Small, in the \textbf{next column on the left}, in the row \textbf{just above the answer line} --- where you work it out later.}{Ndogo, katika \textbf{safu inayofuata kushoto}, kwenye mstari \textbf{ulio juu ya mstari wa jibu} --- unapokokotoa baadaye.}\sema{The carried digit goes small into the next column.}\zusatz{\zweisprachig{On the far left it becomes a new digit below: $6785 + 4648 = 11{,}433$.}{Kushoto kabisa inakuwa tarakimu mpya chini: $6785 + 4648 = 11{,}433$.}}}
 
 \karte{K0032}{Column addition: do you sometimes carry more than 1?}{%
-  Ndiyo, kwa namba tatu au zaidi: $9 + 8 + 7 = 24$ --- 4 chini, \textbf{2} ndogo katika safu inayofuata.\sema{With three numbers you sometimes carry two.}}
+  \zweisprachig{Yes, with three or more numbers: $9 + 8 + 7 = 24$ --- 4 below, a small \textbf{2} in the next column.}{Ndiyo, kwa namba tatu au zaidi: $9 + 8 + 7 = 24$ --- 4 chini, \textbf{2} ndogo katika safu inayofuata.}\sema{With three numbers you sometimes carry two.}}
 
 \karte{K0033}{Column subtraction: the top digit is too small. What now?}{%
-  \textbf{Kopa} kutoka safu ya kushoto: piga mstari juu ya tarakimu yake na andika iliyopungua kwa moja juu yake; weka 1 ndogo mbele ya tarakimu yako.\newline $2 - 6$: kopa, $12 - 6 = 6$.\sema{If the top digit is too small, borrow.}}
+  \zweisprachig{\textbf{Borrow} from the column on the left: cross out its digit and write it one less above it; put a small 1 in front of your digit.}{\textbf{Kopa} kutoka safu ya kushoto: piga mstari juu ya tarakimu yake na andika iliyopungua kwa moja juu yake; weka 1 ndogo mbele ya tarakimu yako.}$2 - 6$: \ $12 - 6 = 6$.\sema{If the top digit is too small, borrow.}}
 
 \karte{K0034}{Column subtraction: after borrowing, which digit do I use in the next column?}{%
-  Ile \textbf{mpya}, iliyoandikwa juu ya tarakimu iliyopigiwa mstari.\newline $7352 - 2816$: 5 imekuwa 4, kwa hiyo $4 - 1 = 3$.\sema{Use the new digit.}}
+  \zweisprachig{The \textbf{new} one, written above the crossed-out digit.\newline $7352 - 2816$: 5 has become 4, so $4 - 1 = 3$.}{Ile \textbf{mpya}, iliyoandikwa juu ya tarakimu iliyopigiwa mstari.\newline $7352 - 2816$: 5 imekuwa 4, kwa hiyo $4 - 1 = 3$.}\sema{Use the new digit.}}
 
 \karte{K0035}{Column subtraction: the digit I want to borrow from is a 0. What now?}{%
-  Kopa \textbf{kutoka mbali zaidi kushoto} kwanza: 0 inakuwa 10, kisha inakopesha 1 na kuwa 9.\newline $6205 - 2738 = 3467$\sema{First borrow from further left.}\zusatz{2 inakuwa 1, 0 inakuwa 9, 5 inakuwa 15.}}
+  \zweisprachig{First borrow \textbf{from further left}: the 0 becomes 10, then it lends 1 and becomes 9.}{Kopa \textbf{kutoka mbali zaidi kushoto} kwanza: 0 inakuwa 10, kisha inakopesha 1 na kuwa 9.}$6205 - 2738 = 3467$\sema{First borrow from further left.}\zusatz{\zweisprachig{2 becomes 1, 0 becomes 9, 5 becomes 15.}{2 inakuwa 1, 0 inakuwa 9, 5 inakuwa 15.}}}
 
 \karte{K0036}{The most common mistake in column subtraction?}{%
-  \textbf{Kugeuza}: katika $2 - 6$ kuchukua $6 - 2 = 4$ badala ya kukopa.\newline Daima juu kutoa chini.\sema{Always top minus bottom.}\zusatz{Katika $7352 - 2816$ hilo lingetoa 5544. Kuhakiki kunaligundua.}}
+  \zweisprachig{\textbf{Turning it round}: in $2 - 6$ taking $6 - 2 = 4$ instead of borrowing.\newline Always top minus bottom.}{\textbf{Kugeuza}: katika $2 - 6$ kuchukua $6 - 2 = 4$ badala ya kukopa.\newline Daima juu kutoa chini.}\sema{Always top minus bottom.}\zusatz{\zweisprachig{In $7352 - 2816$ that would give 5544. The check finds it.}{Katika $7352 - 2816$ hilo lingetoa 5544. Kuhakiki kunaligundua.}}}
 
 \karte{K0037}{How do I check a column subtraction?}{%
-  Jibu \textbf{jumlisha} namba ya chini $=$ namba ya juu.\newline $3467 + 2738 = 6205$\sema{Answer plus bottom number gives the top number.}}
+  \zweisprachig{Answer \textbf{plus} bottom number $=$ top number.}{Jibu \textbf{jumlisha} namba ya chini $=$ namba ya juu.}$3467 + 2738 = 6205$\sema{Answer plus bottom number gives the top number.}}
 
 \karte{K0038}{Column addition and subtraction with decimals --- what to watch?}{%
-  \textbf{Nukta chini ya nukta}, nukta katika kisanduku chake.\newline Jaza nafasi tupu za mwisho kwa 0: $12.5 + 3.75 \to 12.50 + 3.75 = 16.25$.\newline Nukta katika jibu kwenye safu ileile.\sema{Point under point.}\zusatz{1 uliyobeba inaruka safu ya nukta hadi mamoja. Namba nzima? Nukta isiyoonekana: $7 - 2.36 = 7.00 - 2.36 = 4.64$.}}
+  \zweisprachig{\textbf{Point under point}, the point in its own square.\newline Fill empty places at the end with 0.\newline The point in the answer in the same column.}{\textbf{Nukta chini ya nukta}, nukta katika kisanduku chake.\newline Jaza nafasi tupu za mwisho kwa 0.\newline Nukta katika jibu kwenye safu ileile.}$12.5 + 3.75 \to 12.50 + 3.75 = 16.25$\sema{Point under point.}\zusatz{\zweisprachig{The carried 1 jumps over the point column to the ones. A whole number? Invisible point: $7 - 2.36 = 7.00 - 2.36 = 4.64$.}{1 uliyobeba inaruka safu ya nukta hadi mamoja. Namba nzima? Nukta isiyoonekana: $7 - 2.36 = 7.00 - 2.36 = 4.64$.}}}
 
 \karte{K0039}{What is an estimate?}{%
-  Hesabu ya takribani kwanza kwa namba za mviringo, na ``Est.'' mbele:\newline Est. $6800 + 4600 = 11{,}400$. Jibu lazima liwe karibu.\sema{An estimate is a rough calculation.}\zusatz{Makadirio yanagundua nafasi zilizoteleza, sifuri zilizosahaulika na nukta mahali pabaya --- katika kila tendo.}}
+  \zweisprachig{A rough calculation first with round numbers, with ``Est.'' in front:\newline Est. $6800 + 4600 = 11{,}400$. The answer must be close.}{Hesabu ya takribani kwanza kwa namba za mviringo, na ``Est.'' mbele:\newline Est. $6800 + 4600 = 11{,}400$. Jibu lazima liwe karibu.}\sema{An estimate is a rough calculation.}\zusatz{\zweisprachig{Estimates find slipped places, forgotten zeros and a point in the wrong place --- in every operation.}{Makadirio yanagundua nafasi zilizoteleza, sifuri zilizosahaulika na nukta mahali pabaya --- katika kila tendo.}}}
 
-\thema{Kuzidisha kwa safu}
+\thema{Long multiplication \quad{\normalsize\color{swtext}\itshape Kuzidisha kwa safu}}
 
 \karte{K0040}{Long multiplication: how do I write the calculation down?}{%
-  Namba \textbf{moja chini ya nyingine}, mamoja chini ya mamoja, alama $\times$ kushoto, mstari chini.\sema{Numbers under each other, ones under ones.}\zusatz{Namba ndefu juu: $486 \times 35$ inatoa mistari miwili, $35 \times 486$ mitatu.}}
+  \zweisprachig{The numbers \textbf{under each other}, ones under ones, the $\times$ sign on the left, a line below.}{Namba \textbf{moja chini ya nyingine}, mamoja chini ya mamoja, alama $\times$ kushoto, mstari chini.}\sema{Numbers under each other, ones under ones.}\zusatz{\zweisprachig{The longer number on top: $486 \times 35$ gives two rows, $35 \times 486$ three.}{Namba ndefu juu: $486 \times 35$ inatoa mistari miwili, $35 \times 486$ mitatu.}}}
 
 \karte{K0041}{Long multiplication: which digit do I start with, and where does each row go?}{%
-  Kwa \textbf{tarakimu ya mamoja} ya namba ya chini. Kwa tarakimu ya makumi, kwanza \textbf{sifuri ya kushika nafasi}, kisha zao kushoto kwake.\newline $486 \times 35$: \ 2430, \ kisha 14580, \ jumla 17,010.\sema{Start with the ones digit of the bottom number.}}
+  \zweisprachig{With the \textbf{ones digit} of the bottom number. For the tens digit, first a \textbf{placeholder zero}, then the product to the left of it.}{Kwa \textbf{tarakimu ya mamoja} ya namba ya chini. Kwa tarakimu ya makumi, kwanza \textbf{sifuri ya kushika nafasi}, kisha zao kushoto kwake.}$486 \times 35$: \ 2430, \ 14580, \ 17,010.\sema{Start with the ones digit of the bottom number.}}
 
 \karte{K0042}{Long multiplication: where do the carries go?}{%
-  \textbf{Ziandike ndogo}, kwenye mstari wake juu kidogo ya zao, juu ya safu inayofuata: $6 \times 5 = 30$, andika 0, 3 ndogo juu.\sema{Write the carries small.}\zusatz{Ziweke kichwani tu ukishazoea vizuri. Una shaka na jedwali la kuzidisha? Kokotoa pembeni; usibahatishe.}}
+  \zweisprachig{\textbf{Write them small}, in their own row just above the product, over the next column: $6 \times 5 = 30$, write 0, a small 3 above.}{\textbf{Ziandike ndogo}, kwenye mstari wake juu kidogo ya zao, juu ya safu inayofuata: $6 \times 5 = 30$, andika 0, 3 ndogo juu.}\sema{Write the carries small.}\zusatz{\zweisprachig{Keep them in your head only once you are well practised. Not sure of the times table? Work it out in the margin; do not guess.}{Ziweke kichwani tu ukishazoea vizuri. Una shaka na jedwali la kuzidisha? Kokotoa pembeni; usibahatishe.}}}
 
 \karte{K0043}{Long multiplication: there is a 0 in the bottom number. What now?}{%
-  Mstari wake ni sifuri tupu --- ni sahihi kuuacha mtupu. Lakini mstari unaofuata unapata \textbf{sifuri ya kushika nafasi} moja zaidi.\sema{The next row gets one more placeholder zero.}\zusatz{$428 \times 305$: \ 2140, \ (0000), \ 128,400. Bila sifuri mbili za kushika nafasi, mstari wa mamia unateleza.}}
+  \zweisprachig{Its row is all zeros --- it is correct to leave it empty. But the next row gets one more \textbf{placeholder zero}.}{Mstari wake ni sifuri tupu --- ni sahihi kuuacha mtupu. Lakini mstari unaofuata unapata \textbf{sifuri ya kushika nafasi} moja zaidi.}\sema{The next row gets one more placeholder zero.}\zusatz{\zweisprachig{$428 \times 305$: \ 2140, \ (0000), \ 128,400. Without two placeholder zeros, the hundreds row slips.}{$428 \times 305$: \ 2140, \ (0000), \ 128,400. Bila sifuri mbili za kushika nafasi, mstari wa mamia unateleza.}}}
 
 \karte{K0044}{Long multiplication with decimals --- how?}{%
-  1.\ \textbf{Acha} nukta na kokotoa.\newline 2.\ Jumlisha \textbf{nafasi za desimali} za namba zote mbili.\newline 3.\ Hesabu nafasi hizo \textbf{kutoka kulia} katika jibu, weka nukta.\newline $3.24 \times 1.05$: \ $324 \times 105 = 34{,}020$, \ $2 + 2 = 4$: $3.4020 = 3.402$\sema{Count the decimal places of both numbers.}\zusatz{Sifuri baada ya nukta zinahesabiwa pia. Ondoa 0 ya mwisho \emph{baada} ya kuweka nukta tu.}}
+  \zweisprachig{1.\ \textbf{Leave out} the point and work it out.\newline 2.\ Add the \textbf{decimal places} of both numbers.\newline 3.\ Count that many places \textbf{from the right} in the answer, put the point.}{1.\ \textbf{Acha} nukta na kokotoa.\newline 2.\ Jumlisha \textbf{nafasi za desimali} za namba zote mbili.\newline 3.\ Hesabu nafasi hizo \textbf{kutoka kulia} katika jibu, weka nukta.}$3.24 \times 1.05$: \ $324 \times 105 = 34{,}020$, \ $2 + 2 = 4$: $3.4020 = 3.402$\sema{Count the decimal places of both numbers.}\zusatz{\zweisprachig{Zeros after the point count too. Drop the last 0 only \emph{after} putting the point.}{Sifuri baada ya nukta zinahesabiwa pia. Ondoa 0 ya mwisho \emph{baada} ya kuweka nukta tu.}}}
 
 \karte{K0045}{Long multiplication: must the points be under each other?}{%
-  \textbf{Hapana.} Nukta chini ya nukta ni kwa kujumlisha na kutoa tu.\newline Katika kuzidisha: acha nukta, hesabu nafasi mwishoni.\sema{When multiplying, leave the points out.}}
+  \zweisprachig{\textbf{No.} Point under point is only for adding and subtracting.\newline In multiplying: leave out the point, count the places at the end.}{\textbf{Hapana.} Nukta chini ya nukta ni kwa kujumlisha na kutoa tu.\newline Katika kuzidisha: acha nukta, hesabu nafasi mwishoni.}\sema{When multiplying, leave the points out.}}
 
 \karte{K0046}{Multiplying decimals: there are not enough digits for the decimal places. What now?}{%
-  Jaza \textbf{0} mbele.\newline $0.3 \times 0.2$: \ $3 \times 2 = 6$, nafasi 2: $0.06$\sema{Fill with zeros in front.}}
+  \zweisprachig{Fill in \textbf{0} in front.}{Jaza \textbf{0} mbele.}$0.3 \times 0.2$: \ $3 \times 2 = 6$, 2 places: $0.06$\sema{Fill with zeros in front.}}
 
 \karte{K0047}{Multiplying decimals: how do I check that the point is right?}{%
-  Kwa makadirio: $3.24 \times 1.05$, \ Est. $3 \times 1 = 3$.\newline Kwa hiyo $3.402$ --- si $34.02$ na si $0.3402$.\sema{Estimate: three times one is three.}}
+  \zweisprachig{With an estimate: $3.24 \times 1.05$, \ Est. $3 \times 1 = 3$.\newline So $3.402$ --- not $34.02$ and not $0.3402$.}{Kwa makadirio: $3.24 \times 1.05$, \ Est. $3 \times 1 = 3$.\newline Kwa hiyo $3.402$ --- si $34.02$ na si $0.3402$.}\sema{Estimate: three times one is three.}}
 
-\thema{Kugawanya kwa njia ndefu}
+\thema{Long division \quad{\normalsize\color{swtext}\itshape Kugawanya kwa njia ndefu}}
 
 \karte{K0048}{What are the numbers in $2736 \div 6 = 456$ called?}{%
-  \textbf{\neno{dividend}} $\div$ \textbf{\neno{divisor}} $=$ \textbf{\neno{quotient}}\newline (dividend $\div$ divisor $=$ quotient)\sema{Dividend divided by divisor equals quotient.}\zusatz{Kigawanyo ni namba unayogawanyia \emph{kwayo}. Katika mpangilio iko mbele ya mabano.}}
+  \textbf{dividend} $\div$ \textbf{divisor} $=$ \textbf{quotient}\newline {\color{swtext}\small(\neno{dividend} $\div$ \neno{divisor} $=$ \neno{quotient})}\sema{Dividend divided by divisor equals quotient.}\zusatz{\zweisprachig{The divisor is the number you divide \emph{by}. In the layout it is in front of the bracket.}{Kigawanyo ni namba unayogawanyia \emph{kwayo}. Katika mpangilio iko mbele ya mabano.}}}
 
 \karte{K0049}{The four steps of long division?}{%
-  \textbf{gawanya --- zidisha --- toa --- shusha}\newline na tena kuanzia mwanzo, mpaka hakuna tarakimu iliyobaki.\sema{Divide, multiply, subtract, bring down.}\zusatz{Huandiki alama ya kutoa; mstari unatosha.}}
+  \zweisprachig{\textbf{divide --- multiply --- subtract --- bring down}\newline and again from the start, until no digit is left.}{\textbf{gawanya --- zidisha --- toa --- shusha}\newline na tena kuanzia mwanzo, mpaka hakuna tarakimu iliyobaki.}\sema{Divide, multiply, subtract, bring down.}\zusatz{\zweisprachig{You do not write the minus sign; the line is enough.}{Huandiki alama ya kutoa; mstari unatosha.}}}
 
 \karte{K0050}{Long division: what do I write in the margin first?}{%
-  \textbf{Jedwali la kigawanyo}, $1 \times$ hadi $10 \times$, kwa kujumlisha: 6, 12, 18, \ldots, 60.\newline Kisha tafuta badala ya kubahatisha: namba kubwa kabisa kwenye jedwali isiyozidi. Mstari wake unatoa tarakimu ya jibu na zao.\sema{First the times table of the divisor.}}
+  \zweisprachig{The \textbf{table of the divisor}, $1 \times$ to $10 \times$, by adding: 6, 12, 18, \ldots, 60.\newline Then look it up instead of guessing: the biggest number in the table that is not too big. Its row gives the answer digit and the product.}{\textbf{Jedwali la kigawanyo}, $1 \times$ hadi $10 \times$, kwa kujumlisha: 6, 12, 18, \ldots, 60.\newline Kisha tafuta badala ya kubahatisha: namba kubwa kabisa kwenye jedwali isiyozidi. Mstari wake unatoa tarakimu ya jibu na zao.}\sema{First the times table of the divisor.}}
 
 \karte{K0051}{Long division: why the table in the margin up to $10 \times$?}{%
-  Kama \textbf{uhakiki}: $10 \times$ kigawanyo ni kigawanyo na 0 ($10 \times 6 = 60$).\newline Mstari wa mwisho ukiwa si sahihi, kuna kosa ndani yake: jumlisha tena kuanzia juu.\sema{The last row is the check.}\zusatz{Kosa katika kujumlisha linaingia kwenye kila mstari unaofuata.}}
+  \zweisprachig{As a \textbf{check}: $10 \times$ the divisor is the divisor with a 0 ($10 \times 6 = 60$).\newline If the last row is wrong, there is a mistake in the table: add again from the top.}{Kama \textbf{uhakiki}: $10 \times$ kigawanyo ni kigawanyo na 0 ($10 \times 6 = 60$).\newline Mstari wa mwisho ukiwa si sahihi, kuna kosa ndani yake: jumlisha tena kuanzia juu.}\sema{The last row is the check.}\zusatz{\zweisprachig{A mistake in adding goes into every following row.}{Kosa katika kujumlisha linaingia kwenye kila mstari unaofuata.}}}
 
 \karte{K0052}{Long division: the divisor does not go into the first digit. What now?}{%
-  Chukua na tarakimu inayofuata: $2736 \div 6$ \ $\to$ \ 2 ni ndogo kuliko 6, kwa hiyo 27.\newline Jibu linaanza juu ya 7.\sema{Take the next digit too.}\zusatz{Kwa desimali kuna angalau 0 mbele ya nukta: $6 \div 8 = 0.75$.}}
+  \zweisprachig{Take the next digit too: $2736 \div 6$ \ $\to$ \ 2 is smaller than 6, so 27.\newline The answer starts above the 7.}{Chukua na tarakimu inayofuata: $2736 \div 6$ \ $\to$ \ 2 ni ndogo kuliko 6, kwa hiyo 27.\newline Jibu linaanza juu ya 7.}\sema{Take the next digit too.}\zusatz{\zweisprachig{With decimals there is at least a 0 before the point: $6 \div 8 = 0.75$.}{Kwa desimali kuna angalau 0 mbele ya nukta: $6 \div 8 = 0.75$.}}}
 
 \karte{K0053}{Long division: how do I notice that the answer digit is wrong?}{%
-  Baki lazima iwe \textbf{ndogo kuliko kigawanyo} --- vinginevyo tarakimu ilikuwa ndogo mno: mstari mmoja chini.\newline Baki \textbf{si hasi kamwe} --- vinginevyo ilikuwa kubwa mno: mstari mmoja juu.\sema{The remainder is smaller than the divisor.}}
+  \zweisprachig{The remainder must be \textbf{smaller than the divisor} --- otherwise the digit was too small: one row down.\newline The remainder is \textbf{never negative} --- otherwise it was too big: one row up.}{Baki lazima iwe \textbf{ndogo kuliko kigawanyo} --- vinginevyo tarakimu ilikuwa ndogo mno: mstari mmoja chini.\newline Baki \textbf{si hasi kamwe} --- vinginevyo ilikuwa kubwa mno: mstari mmoja juu.}\sema{The remainder is smaller than the divisor.}}
 
 \karte{K0054}{Long division: after bringing down, the divisor does not go. What now?}{%
-  \textbf{0 katika jibu}, kisha shusha tarakimu inayofuata.\newline $4236 \div 6 = 706$, si 76.\sema{Write a zero in the answer.}\zusatz{Kanuni: kila tarakimu unayoshusha inaweka tarakimu moja hasa katika jibu, juu yake. Makadirio yanaona pia: Est. $4200 \div 6 = 700$.}}
+  \zweisprachig{\textbf{0 in the answer}, then bring down the next digit.\newline $4236 \div 6 = 706$, not 76.}{\textbf{0 katika jibu}, kisha shusha tarakimu inayofuata.\newline $4236 \div 6 = 706$, si 76.}\sema{Write a zero in the answer.}\zusatz{\zweisprachig{Rule: every digit you bring down puts exactly one digit in the answer, above it. The estimate sees it too: Est. $4200 \div 6 = 700$.}{Kanuni: kila tarakimu unayoshusha inaweka tarakimu moja hasa katika jibu, juu yake. Makadirio yanaona pia: Est. $4200 \div 6 = 700$.}}}
 
 \karte{K0055}{Long division: no digit left, but a remainder. What now?}{%
-  \textbf{Ongeza sifuri}: $7 = 7.00$. Kwanza nukta katika jibu, kisha endelea.\newline $7 \div 4 = 1.75$\sema{Add zeros after the point.}\zusatz{Sifuri nyingi kadiri zinavyohitajika mpaka baki iwe 0. Isipokwisha kamwe ($1 \div 3 = 0.333\ldots$), kadiria baada ya nafasi mbili au tatu.}}
+  \zweisprachig{\textbf{Add zeros}: $7 = 7.00$. First the point in the answer, then go on.}{\textbf{Ongeza sifuri}: $7 = 7.00$. Kwanza nukta katika jibu, kisha endelea.}$7 \div 4 = 1.75$\sema{Add zeros after the point.}\zusatz{\zweisprachig{As many zeros as needed until the remainder is 0. If it never ends ($1 \div 3 = 0.333\ldots$), round off after two or three places.}{Sifuri nyingi kadiri zinavyohitajika mpaka baki iwe 0. Isipokwisha kamwe ($1 \div 3 = 0.333\ldots$), kadiria baada ya nafasi mbili au tatu.}}}
 
 \karte{K0056}{Long division: a point in the \textbf{first} number, the dividend?}{%
-  Kushusha kukipita nukta: \textbf{kwanza nukta} katika jibu, juu kabisa ya nukta, katika kisanduku chake.\newline $7.35 \div 3 = 2.45$\sema{First put the point in the answer.}}
+  \zweisprachig{When bringing down passes the point: \textbf{first the point} in the answer, straight above the point, in its own square.}{Kushusha kukipita nukta: \textbf{kwanza nukta} katika jibu, juu kabisa ya nukta, katika kisanduku chake.}$7.35 \div 3 = 2.45$\sema{First put the point in the answer.}}
 
 \karte{K0057}{Long division: a point in the \textbf{second} number, the divisor?}{%
-  Hamisha nukta katika namba \textbf{zote mbili} nafasi idadi ileile kulia, mpaka kigawanyo kisiwe na nukta.\newline $4.8 \div 0.6 = 48 \div 6 = 8$ \qquad $4.2 \div 0.07 = 420 \div 7 = 60$\sema{Move both points to the right.}\zusatz{Jibu halibadiliki; namba zote mbili zinazidishwa kwa 10 idadi ileile ya mara. Nafasi inakosekana? Ongeza 0.}}
+  \zweisprachig{Move the point in \textbf{both} numbers the same number of places to the right, until the divisor has no point.}{Hamisha nukta katika namba \textbf{zote mbili} nafasi idadi ileile kulia, mpaka kigawanyo kisiwe na nukta.}$4.8 \div 0.6 = 48 \div 6 = 8$ \qquad $4.2 \div 0.07 = 420 \div 7 = 60$\sema{Move both points to the right.}\zusatz{\zweisprachig{The answer does not change; both numbers are multiplied by 10 the same number of times. A place is missing? Add a 0.}{Jibu halibadiliki; namba zote mbili zinazidishwa kwa 10 idadi ileile ya mara. Nafasi inakosekana? Ongeza 0.}}}
 
 \karte{K0058}{Long division: a two-digit divisor --- what is different?}{%
-  Hakuna kitu katika njia. Jedwali linasaidia zaidi hapa:\newline $378 \div 27$: \ 27, 54, 81, 108, \ldots \ $\to$ \ 14\sema{The method is the same.}\zusatz{Kwa kujumlisha jedwali linakamilika haraka, daima $+\,27$.}}
+  \zweisprachig{Nothing in the method. The table helps even more here:}{Hakuna kitu katika njia. Jedwali linasaidia zaidi hapa:}$378 \div 27$: \ 27, 54, 81, 108, \ldots \ $\to$ \ 14\sema{The method is the same.}\zusatz{\zweisprachig{By adding, the table is quickly done, always $+\,27$.}{Kwa kujumlisha jedwali linakamilika haraka, daima $+\,27$.}}}
 
 \karte{K0059}{How do I check a long division?}{%
-  Jibu \textbf{mara} kigawanyo $=$ namba ya kwanza.\newline $456 \times 6 = 2736$ \qquad $1.75 \times 4 = 7$\sema{Answer times divisor gives the first number.}}
+  \zweisprachig{Answer \textbf{times} divisor $=$ the first number.}{Jibu \textbf{mara} kigawanyo $=$ namba ya kwanza.}$456 \times 6 = 2736$ \qquad $1.75 \times 4 = 7$\sema{Answer times divisor gives the first number.}}
 
-\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+\thema{Maneno \quad{\normalsize\color{swtext}Words: Kiswahili $\to$ English}}
 
 \wortkarten{conversion-number, carry, borrow, column, placeholder-zero, decimal-places, dividend, divisor, quotient, remainder, bring-down, estimate-noun}
 
