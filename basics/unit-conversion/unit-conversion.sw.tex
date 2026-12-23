@@ -1,11 +1,13 @@
-% Karatasi ya maelezo: kubadilisha vipimo (Merkblatt Größen umrechnen), Kiswahili mit
-% englischen Fachwörtern. Mal und geteilt durch 10, 100, 1000: der Punkt wandert. Ohne
-% Geldtreppe (Schilling ohne kleinere Einheit), wie die englische Fassung. „May go / may never
-% go“ heißt „ondoa / usiondoe kamwe“ (entferne / entferne nie), SMCP. Zweispaltige Teile in
-% \small, damit das Blatt einseitig bleibt.
+% Fact sheet: converting units (karatasi ya maelezo: kubadilisha vipimo). English is the
+% source; every paragraph in both languages (\zweisprachig), shown Kiswahili first
+% (\swzuersttrue, also set in basics/book). Times and divided by 10, 100, 1000: the point
+% moves. No money ladder (the shilling has no smaller unit). "May go / may never go" is
+% "remove / never remove" (ondoa / usiondoe kamwe), SMCP. The Kiswahili is unchecked.
 \ifdefined\imbuch\else
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
+\swzuersttrue
+\usepackage{needspace}
 \usepackage[top=12mm,bottom=12mm,left=18mm,right=18mm]{geometry}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -22,9 +24,10 @@
 \definecolor{neu}{HTML}{2E7D32}
 
 % Blocküberschrift.
+% \block{heading}{English heading or task}; kept with the next lines.
 \newcommand{\block}[2]{%
-  \vspace{4mm}
-  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \Needspace{35mm}\vspace{4mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\normalsize\color{swtext} #2}
   \par\vspace{0.5mm}
   {\color{akzent}\hrule height 0.8pt}
   \par\vspace{1.5mm}}
@@ -74,7 +77,7 @@
 \newcommand{\achtung}[2]{%
   \begin{tikzpicture}
     \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
-          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\par #2};
   \end{tikzpicture}\par}
 
 \newcommand{\zneu}{neu}          % ergänzte Null
@@ -86,75 +89,85 @@
 \ifdefined\imbuch\else\begin{document}\fi
 
 {\color{akzent}\LARGE\bfseries Kubadilisha vipimo}\par
-{\large\color{grauton}Converting units}\par\vspace{1mm}
-{\small mara au kugawanya kwa 10, 100 na 1000 --- nukta ya desimali inahama}\par
+{\large\color{swtext}\itshape Converting units}\par\vspace{1mm}
+{\small\zweisprachig{times or divided by 10, 100 and 1000 --- the decimal point moves}{mara
+au kugawanya kwa 10, 100 na 1000 --- nukta ya desimali inahama}}
 
 \wortschatz{unit, convert, conversion-number, length, mass, capacity}
 
-\block{\Neno{conversion-number}}{kwenda kulia kipimo kinakuwa kidogo}
+\block{\Neno{conversion-number}}{\textit{Conversion number:} to the right the unit gets smaller}
 
-\hspace*{18mm}\treppe{Urefu}{km,m,dm,cm,mm}{1000,10,10,10}\par\vspace{2.5mm}
-\hspace*{18mm}\treppe{Uzani}{t,kg,g,mg}{1000,1000,1000}\par\vspace{2.5mm}
-\hspace*{18mm}\treppe{Ujazo}{l,ml}{1000}\par\vspace{1mm}
+\hspace*{18mm}\treppe{\shortstack[r]{Urefu\\\textcolor{swtext}{\mdseries\itshape length}}}{km,m,dm,cm,mm}{1000,10,10,10}\par\vspace{2.5mm}
+\hspace*{18mm}\treppe{\shortstack[r]{Uzani\\\textcolor{swtext}{\mdseries\itshape mass}}}{t,kg,g,mg}{1000,1000,1000}\par\vspace{2.5mm}
+\hspace*{18mm}\treppe{\shortstack[r]{Ujazo\\\textcolor{swtext}{\mdseries\itshape capacity}}}{l,ml}{1000}\par\vspace{1mm}
 
-\block{Kanuni}{sifuri moja katika namba ya kubadilisha = nafasi moja}
+\block{Kanuni}{\textit{Rule:} one zero in the conversion number = one place}
 
 {\small\begin{tabular}{@{}p{78mm}p{78mm}@{}}
-  \textbf{Kwenda kipimo kidogo} (kulia):\newline
-  \emph{zidisha} --- nukta inahama \emph{kulia}. &
-  \textbf{Kwenda kipimo kikubwa} (kushoto):\newline
-  \emph{gawanya} --- nukta inahama \emph{kushoto}. \\[1mm]
-  Kipimo kidogo, namba \emph{kubwa}. &
-  Kipimo kikubwa, namba \emph{ndogo}. \\
+  \zweisprachig{\textbf{To a smaller unit} (right): \emph{multiply} --- the point moves
+  \emph{right}.}{\textbf{Kwenda kipimo kidogo} (kulia): \emph{zidisha} --- nukta inahama
+  \emph{kulia}.} &
+  \zweisprachig{\textbf{To a bigger unit} (left): \emph{divide} --- the point moves
+  \emph{left}.}{\textbf{Kwenda kipimo kikubwa} (kushoto): \emph{gawanya} --- nukta
+  inahama \emph{kushoto}.} \\[1mm]
+  \zweisprachig{Smaller unit, \emph{bigger} number.}{Kipimo kidogo, namba \emph{kubwa}.} &
+  \zweisprachig{Bigger unit, \emph{smaller} number.}{Kipimo kikubwa, namba \emph{ndogo}.} \\
 \end{tabular}}
 
 \vspace{2mm}
 \begin{tabular}{@{}lll@{}}
-  $\times\,10$ au $\div\,10$     & sifuri moja   & \textbf{nafasi 1} \\
-  $\times\,100$ au $\div\,100$   & sifuri mbili  & \textbf{nafasi 2} \\
-  $\times\,1000$ au $\div\,1000$ & sifuri tatu   & \textbf{nafasi 3} \\
+  $\times\,10$ au $\div\,10$     & sifuri moja \textcolor{swtext}{(one zero)}    & \textbf{nafasi 1} \textcolor{swtext}{(1 place)} \\
+  $\times\,100$ au $\div\,100$   & sifuri mbili \textcolor{swtext}{(two zeros)}  & \textbf{nafasi 2} \textcolor{swtext}{(2 places)} \\
+  $\times\,1000$ au $\div\,1000$ & sifuri tatu \textcolor{swtext}{(three zeros)} & \textbf{nafasi 3} \textcolor{swtext}{(3 places)} \\
 \end{tabular}
 
-\block{Nukta isiyoonekana}{kila namba nzima ina nukta}
+\block{Nukta isiyoonekana}{\textit{The invisible point:} every whole number has a point}
 
-Nyuma ya kila namba nzima kuna nukta ya desimali --- huiandiki tu. Unapo\-badilisha
-\textcolor{grauton}{\small(convert)}, ikumbuke; hapo unajua nukta \emph{inaanzia} wapi.\par
+\zweisprachig{Behind every whole number there is a decimal point --- you just do not write
+it. When you convert, remember it; then you know where the point \emph{starts}.}{Nyuma ya
+kila namba nzima kuna nukta ya desimali --- huiandiki tu. Unapobadilisha, ikumbuke; hapo
+unajua nukta \emph{inaanzia} wapi.}
 \vspace{1mm}\hspace*{8mm}$25 = 25.0$ \qquad $3 = 3.0$ \qquad $1000 = 1000.0$
 
-\block{Kujaza sifuri}{nukta ikiruka nje ya namba, kila nafasi tupu inapata 0}
+\block{Kujaza sifuri}{\textit{Filling in zeros:} when the point jumps out of the number, every empty place gets a 0}
 
 {\small\begin{tabular}{@{}p{78mm}p{78mm}@{}}
   {\color{akzent}\small\bfseries Mfano}\enspace\textit{Convert $2.5$ km to m.}\enspace
-  $\times\,1000$, nafasi 3 kulia\par\vspace{2.5mm}
+  $\times\,1000$, nafasi 3 kulia \textcolor{swtext}{(3 places right)}\par\vspace{2.5mm}
   \komma{2/\zalt,5/\zalt,0/\zneu,0/\zneu}{1}{4}
   \quad $= 2500$ m &
   {\color{akzent}\small\bfseries Mfano}\enspace\textit{Convert $3$ g to kg.}\enspace
-  $\div\,1000$, nafasi 3 kushoto\par\vspace{2.5mm}
+  $\div\,1000$, nafasi 3 kushoto \textcolor{swtext}{(3 places left)}\par\vspace{2.5mm}
   \komma{0/\zneu,0/\zneu,0/\zneu,3/\zalt}{4}{1}
   \quad $= 0.003$ kg \\[2mm]
-  {\small Sifuri za kijani ndizo zilizojazwa.} &
-  {\small Daima kuna kitu mbele ya nukta: angalau 0.} \\
+  {\small\zweisprachig{The green zeros are the ones filled in.}{Sifuri za kijani ndizo
+  zilizojazwa.}} &
+  {\small\zweisprachig{There is always something in front of the point: at least 0.}
+  {Daima kuna kitu mbele ya nukta: angalau 0.}} \\
 \end{tabular}}
 
-\block{Kuondoa sifuri}{baadhi ondoa, baadhi kamwe}
+\block{Kuondoa sifuri}{\textit{Removing zeros:} some go, some never}
 
 {\small\begin{tabular}{@{}p{78mm}p{78mm}@{}}
-  \textbf{Ondoa:}\par
-  sifuri za mwisho kabisa \emph{baada ya} nukta\par
+  \textbf{Ondoa:} \textcolor{swtext}{\textit{Remove:}}\par
+  \zweisprachig{the very last zeros \emph{after} the point}{sifuri za mwisho kabisa
+  \emph{baada ya} nukta}
   \hspace*{4mm}$2.5\textcolor{grauton!55}{00}$ km $= 2.5$ km\par
-  nukta iliyo mwisho kabisa\par
+  \zweisprachig{a point at the very end}{nukta iliyo mwisho kabisa}
   \hspace*{4mm}$2500\textcolor{grauton!55}{.}$ m $= 2500$ m\par
-  sifuri za mbele kabisa, kabla ya tarakimu ya kwanza\par
+  \zweisprachig{the very first zeros, before the first digit}{sifuri za mbele kabisa,
+  kabla ya tarakimu ya kwanza}
   \hspace*{4mm}$\textcolor{grauton!55}{0}500$ m $= 500$ m &
-  \textbf{Usiondoe kamwe:}\par
-  sifuri \emph{kati ya} tarakimu, na sifuri kati ya nukta na tarakimu. Zinashika
-  nafasi.\par
-  \hspace*{4mm}$3.020$ kg $= 3.02$ kg, lakini \emph{si} $3.2$ kg\par
-  \hspace*{4mm}$0.05$ \emph{si} $0.5$\par
-  \hspace*{4mm}$3020$ \emph{si} $320$ \\
+  \textbf{Usiondoe kamwe:} \textcolor{swtext}{\textit{Never remove:}}\par
+  \zweisprachig{zeros \emph{between} digits, and zeros between the point and a digit. They
+  hold a place.}{sifuri \emph{kati ya} tarakimu, na sifuri kati ya nukta na tarakimu.
+  Zinashika nafasi.}
+  \hspace*{4mm}$3.020$ kg $= 3.02$ kg, lakini \emph{si} \textcolor{swtext}{(not)} $3.2$ kg\par
+  \hspace*{4mm}$0.05$ \emph{si} \textcolor{swtext}{(not)} $0.5$\par
+  \hspace*{4mm}$3020$ \emph{si} \textcolor{swtext}{(not)} $320$ \\
 \end{tabular}}
 
-\block{Vipimo viwili kwa pamoja}{kila kipimo kina nafasi zake}
+\block{Vipimo viwili kwa pamoja}{\textit{Two units together:} every unit has its own places}
 
 \begin{tabular}{@{}p{40mm}p{116mm}@{}}
   \renewcommand{\arraystretch}{1.3}%
@@ -166,16 +179,20 @@ Nyuma ya kila namba nzima kuna nukta ya desimali --- huiandiki tu. Unapo\-badili
     \hline
   \end{tabular}
   &
-  $3$ kg $20$ g: gramu zina nafasi \emph{tatu}, kwa sababu $1\text{ kg} = 1000$ g.
-  $20$ g zinajaza mbili tu, kwa hiyo $0$ inaingia mbele.\par\vspace{1mm}
+  \zweisprachig{$3$ kg $20$ g: the grams have \emph{three} places, because $1\text{ kg} =
+  1000$ g. $20$ g fill only two, so a $0$ goes in front.}{$3$ kg $20$ g: gramu zina nafasi
+  \emph{tatu}, kwa sababu $1\text{ kg} = 1000$ g. $20$ g zinajaza mbili tu, kwa hiyo $0$
+  inaingia mbele.}\vspace{1mm}
   $3$ kg $20$ g $= 3020$ g $= 3.020$ kg $= 3.02$ kg \\
 \end{tabular}
 
 \vspace{3mm}
-\achtung{Muda ni tofauti.}{\small Saa, dakika na sekunde zinafanya kazi kwa \textbf{60}, si kwa
-10, 100 au 1000. Hapa hakuna nukta inayohama.\newline
+\achtung{Muda ni tofauti. {\normalfont\color{swtext}\itshape Time is different.}}{\small
+\zweisprachig{Hours, minutes and seconds work with \textbf{60}, not with 10, 100 or 1000.
+Here no point moves.}{Saa, dakika na sekunde zinafanya kazi kwa \textbf{60}, si kwa 10, 100
+au 1000. Hapa hakuna nukta inayohama.}
 $1\text{ h} = 60\text{ min}$, \enspace $1\text{ min} = 60\text{ s}$. \enspace
 $90\text{ min} = 60\text{ min} + 30\text{ min} = 1\text{ h}\ 30\text{ min} = 1.5\text{ h}$,
-kwa sababu nusu saa ni $0.5$ h.}
+\zweisprachig{because half an hour is $0.5$ h.}{kwa sababu nusu saa ni $0.5$ h.}}
 
 \ifdefined\imbuch\else\end{document}\fi

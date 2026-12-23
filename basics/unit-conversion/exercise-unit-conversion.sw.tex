@@ -1,6 +1,7 @@
-% Zoezi, kubadilisha vipimo: nach rechts, nach links, wahr oder falsch als Zugabe. Stufe 2:
-% einfaches Englisch, Wortleiste im Merkkasten. „may go“ heißt „it is correct to leave them
-% out“ (SMCP). Aufgaben links, Lösungen hinter dem Knick.
+% Exercise, converting units: to the right, to the left, true or false as extra. Level b:
+% simple English on top, Kiswahili below (\zweisprachig), word strip in the fact box. "May
+% go" is "it is correct to leave them out" (SMCP). Exercises left, answers behind the fold.
+% The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
@@ -35,17 +36,25 @@
 
 \begin{document}
 \selectlanguage{british}
-\blattkopf{Converting Units}{Exercise --- the point moves \textcolor{grauton}{\textperiodcentered\ Kubadilisha vipimo}}
+\blattkopf{Converting Units}{Exercise --- the point moves\newline
+  \textcolor{swtext}{Kubadilisha vipimo, zoezi --- nukta inahama}}
 \zeitplan{to the right/10 min, to the left/10 min, true or false/extra}
 
 \merkkasten{%
-  \textbf{To the smaller unit:} multiply --- the point moves to the \textbf{right}.\\[1mm]
-  \textbf{To the bigger unit:} divide --- the point moves to the \textbf{left}.\\[1mm]
-  As many places as the conversion number has zeros. A place missing: fill in a
-  \textbf{0}. Whole numbers have an \textbf{invisible point} at the end.
+  \zweisprachig{\textbf{To the smaller unit:} multiply --- the point moves to the
+    \textbf{right}.}{\textbf{Kwenda kipimo kidogo:} zidisha --- nukta inahama
+    \textbf{kulia}.}\vspace{1mm}
+  \zweisprachig{\textbf{To the bigger unit:} divide --- the point moves to the
+    \textbf{left}.}{\textbf{Kwenda kipimo kikubwa:} gawanya --- nukta inahama
+    \textbf{kushoto}.}\vspace{1mm}
+  \zweisprachig{As many places as the conversion number has zeros. A place missing: fill
+    in a \textbf{0}. Whole numbers have an \textbf{invisible point} at the end.}{Nafasi
+    nyingi kama sifuri za namba ya kubadilisha. Nafasi ikikosekana: jaza \textbf{0}. Namba
+    nzima zina \textbf{nukta isiyoonekana} mwishoni.}
   \wortleiste{unit, convert, conversion-number, decimal-point, true-false}}
 
-\aufgabe{A}{\textbf{To the right.} Convert to the unit after the gap.\par
+\aufgabe{A}{\zweisprachig{\textbf{To the right.} Convert to the unit after the gap.}{\textbf{Kulia.}
+  Badilisha kuwa kipimo kilicho baada ya nafasi tupu.}
   \umwandeln{$3.5$ km $=$ \luecke\ m}{$4$ m $=$ \luecke\ cm}
             {$0.7$ kg $=$ \luecke\ g}{$2.05$ m $=$ \luecke\ cm}
             {$1.2$ t $=$ \luecke\ kg}{$6$ l $=$ \luecke\ ml}
@@ -55,10 +64,12 @@
   c) $700$ g \quad d) $205$ cm\\
   e) $1200$ kg \quad f) $6000$ ml\\
   g) $250$ ml \quad h) $34$ mm\\[1mm]
-  {\color{grauton}b) and f): invisible point. a), c), e), f), g): zeros filled in.}}
+  \zweisprachig{b) and f): invisible point. a), c), e), f), g): zeros filled in.}{b) na
+  f): nukta isiyoonekana. a), c), e), f), g): sifuri zimejazwa.}}
 
 \vspace{4mm}
-\aufgabe{B}{\textbf{To the left.} Convert to the unit after the gap.\par
+\aufgabe{B}{\zweisprachig{\textbf{To the left.} Convert to the unit after the gap.}{\textbf{Kushoto.}
+  Badilisha kuwa kipimo kilicho baada ya nafasi tupu.}
   \umwandeln{$750$ m $=$ \luecke\ km}{$45$ g $=$ \luecke\ kg}
             {$8$ g $=$ \luecke\ kg}{$1500$ kg $=$ \luecke\ t}
             {$305$ cm $=$ \luecke\ m}{$60$ cm $=$ \luecke\ m}
@@ -68,17 +79,19 @@
   c) $0.008$ kg \quad d) $1.5$ t\\
   e) $3.05$ m \quad f) $0.6$ m\\
   g) $2.5$ l \quad h) $0.9$ cm\\[1mm]
-  {\color{grauton}There is always something in front of the point, at least a $0$.}}
+  \zweisprachig{There is always something in front of the point, at least a $0$.}{Daima
+  kuna kitu mbele ya nukta, angalau $0$.}}
 
 \vspace{2mm}
 \sollbruchstelle
 \vspace{2mm}
 
-\aufgabe{C}{\textbf{True or false?} Tick. If it is false, write it correctly next to it.
-  \par\vspace{1mm}
+\aufgabe{C}{\zweisprachig{\textbf{True or false?} Tick. If it is false, write it correctly next to
+  it.}{\textbf{Kweli au si kweli?} Weka alama. Kama si kweli, iandike kwa usahihi
+  pembeni.}\vspace{1mm}
   \renewcommand{\arraystretch}{2.4}%
   \begin{tabular}{@{}p{44mm}p{11mm}p{11mm}p{28mm}@{}}
-    & \small true & \small false & \\
+    & \small true \newline\textcolor{swtext}{\footnotesize kweli} & \small false \newline\textcolor{swtext}{\footnotesize si kweli} & \\
     a) \enspace $4.500$ kg $= 4.5$ kg  & \kreuz & \kreuz & \\
     b) \enspace $3.060$ m $= 3.6$ m    & \kreuz & \kreuz & \\
     c) \enspace $2$ kg $50$ g $= 2050$ g   & \kreuz & \kreuz & \\
@@ -87,11 +100,15 @@
     f) \enspace $120$ min $= 1.2$ h      & \kreuz & \kreuz & \\
   \end{tabular}}{0}{%
   \textbf{C)}\\
-  a) true: it is correct to leave out zeros at the end after the point.\\
-  b) false: $3.06$ m. The $0$ between the point and the $6$ keeps the place.\\
-  c) true: $50$ g are $050$ g.\\
-  d) false: $1.005$ km, because $5$ m are $0.005$ km.\\
-  e) true.\\
-  f) false: $120$ min $= 2$ h. Time works with $60$.}
+  a) \zweisprachig{true: it is correct to leave out zeros at the end after the point.}
+  {kweli: ni sahihi kuondoa sifuri za mwisho baada ya nukta.}
+  b) \zweisprachig{false: $3.06$ m. The $0$ between the point and the $6$ keeps the
+  place.}{si kweli: $3.06$ m. $0$ kati ya nukta na $6$ inashika nafasi.}
+  c) \zweisprachig{true: $50$ g are $050$ g.}{kweli: $50$ g ni $050$ g.}
+  d) \zweisprachig{false: $1.005$ km, because $5$ m are $0.005$ km.}{si kweli: $1.005$ km,
+  kwa sababu $5$ m ni $0.005$ km.}
+  e) \zweisprachig{true.}{kweli.}
+  f) \zweisprachig{false: $120$ min $= 2$ h. Time works with $60$.}{si kweli: $120$ min $=
+  2$ h. Muda unafanya kazi kwa $60$.}}
 
 \end{document}
