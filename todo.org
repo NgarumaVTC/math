@@ -3,21 +3,23 @@
 
 What is still to be done in this repository.
 
-* TODO English as the source, Kiswahili alongside
-Since 23.12.2026. Rewrite every =….sw.tex= chapter by chapter; adjust =www/release.list=
-(target names stay, so links keep working).
-- Done: =teaching/parents-learning/parents-learning.en.tex= (23.12.2026): English
-  paragraph and Kiswahili paragraph (=\zweisprachig= from learning-tools), shown
-  Kiswahili first (=\swzuersttrue=): its readers read Kiswahili.
-- Done: chapter 1 =basics/place-value-decimals= (23.12.2026). Layout for learner sheets:
-  fact sheet and exercise a Kiswahili first; exercise b and c English first; flashcards
-  question English, answer English with Kiswahili below, then =\sema=. The book sets
-  =\swzuersttrue=.
-- Done: chapter 2 =basics/column-addition-subtraction= and the shared
-  =basics/flashcards-basics= (all 43 cards, so also chapters 3, 4 and unit conversion)
-  (23.12.2026).
-- The language suffix stays for now: =praeambel.tex= takes the sheet language from it
-  (=.en=, =.sw=, otherwise German). Dropping it needs a per-repository default first.
+* DONE English as the source, Kiswahili alongside
+CLOSED: [2026-12-23]
+Since 23.12.2026 every =….sw.tex= in =basics/= and the parents guide in
+=teaching/parents-learning/= is rewritten: English paragraph and Kiswahili paragraph
+(=\zweisprachig= from learning-tools). =www/release.list= has the new language labels; the
+target names stay, so links keep working.
+- Layout: Kiswahili first (=\swzuersttrue=) on fact sheets, exercise a, the parents guide,
+  the glossary and the book; English first on exercises b and c; flashcards question
+  English, answer English with Kiswahili below, then =\sema=.
+- Most fact sheets grew from one to two pages. Exercises stay at one page where it fits;
+  otherwise the extra task C goes to page 2 (writing space beats page count).
+- All Kiswahili written in the rewrite is unchecked, like before: it goes to the Kiswahili
+  teacher with =basics/glossary/glossary-review.sw.pdf=.
+* TODO Drop the language suffix =.sw= / =.en=
+=praeambel.tex= takes the sheet language from the jobname suffix (=.en=, =.sw=, otherwise
+German). Dropping it needs a per-repository default in learning-tools first; then rename
+the sources (the target names in =www/release.list= stay).
 * TODO Notes per chapter in English
 The German =notes.de.org= went to aramge/mathe. What matters for Tanzania (adapted written
 methods, money in TZS, workshop examples) goes into a new =notes.md= per folder. First
