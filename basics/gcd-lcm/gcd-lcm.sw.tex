@@ -1,10 +1,11 @@
-% Zoezi KKS na KDS, zwei Blätter. Blatt 1 (Teiler und Vielfache, Sachaufgaben mit
-% Daladala und Heften) Stufe 1: Kiswahili, Fachwörter mit Englisch. Blatt 2 (Primfaktoren,
-% Erweiterung) Stufe 2: einfaches Englisch; das Blatt ist voll, darum Kiswahili mit \swneno
-% hinter den Fachwörtern statt einer Wortleiste. F(n) Teiler, M(n) Vielfache.
-% Aufgaben links, Lösungen rechts hinter dem Knick.
+% Exercise HCF and LCM, two sheets. English is the source. Sheet 1 (factors and multiples,
+% word problems with daladala and exercise books) level a: both languages, Kiswahili first
+% (\swzuersttrue). Sheet 2 (prime factors, extension) level b: English first
+% (\swzuerstfalse), Kiswahili below. F(n) factors, M(n) multiples. Exercises left, answers
+% right behind the fold. The Kiswahili is unchecked.
 \documentclass[10pt,a4paper]{article}
 \input{praeambel}
+\swzuersttrue
 \usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
 \usepackage{tikz}
 \usepackage{longtable}
@@ -17,65 +18,83 @@
 
 \begin{document}
 %% ================= Sheet 1 =================
-\blattkopf{KKS na KDS}{Vigawo na vigawe --- karatasi ya 1}
+\blattkopf{KKS na KDS}{Vigawo na vigawe --- karatasi ya 1\newline
+  \textcolor{swtext}{HCF and LCM: factors and multiples --- worksheet 1}}
 \zeitplan{vigawo na vigawe/10 min, KKS na KDS/15 min, maswali ya hadithi/ziada}
 
 \merkkasten{%
-  \textbf{Vigawo} \textcolor{grauton}{\small(factors)} vya 12: namba zinazogawanya 12 bila baki $\to$ 1, 2, 3, 4, 6, 12\\
-  \textbf{Vigawe} \textcolor{grauton}{\small(multiples)} vya 4: jedwali la 4 $\to$ 4, 8, 12, 16, 20, \dots\\
-  \textbf{KKS} \textcolor{grauton}{\small(HCF)} $\to$ kwa \textbf{kurahisisha}\\
-  \textbf{KDS} \textcolor{grauton}{\small(LCM)} $\to$ kwa \textbf{asili moja}}
+  \zweisprachig{\textbf{Factors} of 12: numbers that divide 12 without a remainder $\to$
+    1, 2, 3, 4, 6, 12}{\textbf{Vigawo} vya 12: namba zinazogawanya 12 bila baki $\to$
+    1, 2, 3, 4, 6, 12}
+  \zweisprachig{\textbf{Multiples} of 4: the 4 times table $\to$ 4, 8, 12, 16, 20,
+    \dots}{\textbf{Vigawe} vya 4: jedwali la 4 $\to$ 4, 8, 12, 16, 20, \dots}
+  \zweisprachig{\textbf{HCF} $\to$ to \textbf{simplify}; \enspace \textbf{LCM} $\to$ for a
+    \textbf{common denominator}}{\textbf{KKS} $\to$ kwa \textbf{kurahisisha}; \enspace
+    \textbf{KDS} $\to$ kwa \textbf{asili moja}}}
 
-\aufgabe{1}{Andika vigawo vyote na tafuta KKS.\\
+\aufgabe{1}{\zweisprachig{Write all the factors and find the HCF.}{Andika vigawo vyote na
+  tafuta KKS.}
   a) $F(12) = $ \qquad $F(18) = $ \qquad $\mathrm{HCF}(12, 18) = $\\
   b) $F(20) = $ \qquad $F(30) = $ \qquad $\mathrm{HCF}(20, 30) = $}{3}{%
   \textbf{1a)} $F(12)$: 1, 2, 3, 4, 6, 12\\ $F(18)$: 1, 2, 3, 6, 9, 18\\ HCF $= \mathbf{6}$\\[1mm]
   \textbf{1b)} $F(20)$: 1, 2, 4, 5, 10, 20\\ $F(30)$: 1, 2, 3, 5, 6, 10, 15, 30\\ HCF $= \mathbf{10}$}
 
-\aufgabe{2}{Andika vigawe vinane vya kwanza na tafuta KDS.\\
-  a) $M(4)$ na $M(6)$ $\to$ $\mathrm{LCM}(4, 6) = $\\
-  b) $M(3)$ na $M(5)$ $\to$ $\mathrm{LCM}(3, 5) = $}{3}{%
+\aufgabe{2}{\zweisprachig{Write the first eight multiples and find the LCM.}{Andika vigawe
+  vinane vya kwanza na tafuta KDS.}
+  a) $M(4)$, $M(6)$ $\to$ $\mathrm{LCM}(4, 6) = $\\
+  b) $M(3)$, $M(5)$ $\to$ $\mathrm{LCM}(3, 5) = $}{3}{%
   \textbf{2a)} $M(4)$: 4, 8, \textbf{12}, 16, 20, 24 \dots\\ $M(6)$: 6, \textbf{12}, 18, 24 \dots\\ LCM $= \mathbf{12}$\\[1mm]
   \textbf{2b)} $M(3)$: 3, 6, 9, 12, \textbf{15} \dots\\ $M(5)$: 5, 10, \textbf{15} \dots\\ LCM $= \mathbf{15}$}
 
-\aufgabe{3}{Tafuta KKS.\\
+\aufgabe{3}{\zweisprachig{Find the HCF.}{Tafuta KKS.}
   a) $\mathrm{HCF}(8, 12)$ \quad b) $\mathrm{HCF}(15, 25)$ \quad c) $\mathrm{HCF}(14, 21)$ \quad d) $\mathrm{HCF}(16, 24)$}{2}{%
   \textbf{3)} a) 4 \quad b) 5 \quad c) 7 \quad d) 8}
 
-\aufgabe{4}{Tafuta KDS.\\
+\aufgabe{4}{\zweisprachig{Find the LCM.}{Tafuta KDS.}
   a) $\mathrm{LCM}(2, 3)$ \quad b) $\mathrm{LCM}(4, 10)$ \quad c) $\mathrm{LCM}(6, 9)$ \quad d) $\mathrm{LCM}(5, 10)$}{2}{%
   \textbf{4)} a) 6 \quad b) 20 \quad c) 18 \quad d) 10}
 
-\aufgabe{5}{Rahisisha kikamilifu kwa kutumia KKS: \quad
+\aufgabe{5}{\zweisprachig{Simplify fully with the HCF:}{Rahisisha kikamilifu kwa kutumia
+  KKS:}
   a) $\frac{12}{18}$ \quad b) $\frac{15}{25}$ \quad c) $\frac{16}{24}$}{2}{%
-  \textbf{5)} a) $\frac{2}{3}$ (kwa 6)\\ b) $\frac{3}{5}$ (kwa 5)\\ c) $\frac{2}{3}$ (kwa 8)}
+  \textbf{5)} a) $\frac{2}{3}$ (kwa 6 \textit{by})\\ b) $\frac{3}{5}$ (kwa 5)\\ c) $\frac{2}{3}$ (kwa 8)}
 
 \sollbruchstelle
 
-\aufgabe{6}{Daladala A inaondoka kila dakika 6, daladala B kila dakika 8. Saa 7:00 zote
-  mbili zinaondoka pamoja. Zitaondoka pamoja tena lini?}{2}{%
-  \textbf{6)} $\mathrm{LCM}(6, 8) = 24$\\ $\to$ saa \textbf{7:24}}
+\aufgabe{6}{\zweisprachig{Daladala A leaves every 6 minutes, daladala B every 8 minutes.
+  At 7:00 both leave together. When will they leave together again?}{Daladala A inaondoka
+  kila dakika 6, daladala B kila dakika 8. Saa 7:00 zote mbili zinaondoka pamoja.
+  Zitaondoka pamoja tena lini?}}{2}{%
+  \textbf{6)} $\mathrm{LCM}(6, 8) = 24$\\ $\to$ saa \textit{(at)} \textbf{7:24}}
 
-\aufgabe{7}{Neema ana penseli 24 na madaftari 36. Anagawa vyote katika mafungu sawa,
-  mengi kabisa, bila kitu kubaki. Ni mafungu mangapi, na kila fungu lina nini?}{2}{%
-  \textbf{7)} $\mathrm{HCF}(24, 36) = 12$\\ $\to$ \textbf{mafungu 12}, kila moja na
-  penseli 2 na madaftari 3}
+\aufgabe{7}{\zweisprachig{Neema has 24 pencils and 36 exercise books. She shares all of
+  them into equal sets, as many as possible, with nothing left over. How many sets, and
+  what is in each set?}{Neema ana penseli 24 na madaftari 36. Anagawa vyote katika mafungu
+  sawa, mengi kabisa, bila kitu kubaki. Ni mafungu mangapi, na kila fungu lina nini?}}{2}{%
+  \textbf{7)} $\mathrm{HCF}(24, 36) = 12$\\ \zweisprachig{$\to$ \textbf{12 sets}, each
+  with 2 pencils and 3 exercise books}{$\to$ \textbf{mafungu 12}, kila moja na penseli 2
+  na madaftari 3}}
 
 \newpage
 
 %% ================= Sheet 2 =================
 \selectlanguage{british}
-\blattkopf{Prime Factors}{Extension --- worksheet 2 \textcolor{grauton}{\textperiodcentered\ Vigawo tasa}}
+\swzuerstfalse
+\blattkopf{Prime Factors}{Extension --- worksheet 2\newline
+  \textcolor{swtext}{Vigawo tasa, nyongeza --- karatasi ya 2}}
 \zeitplan{prime numbers/5 min, factorising/10 min, HCF and LCM from them/10 min}
 
 \merkkasten{%
-  A \textbf{prime number}\swneno{prime-number} has exactly two factors: 1 and itself. (1 is
-  \textbf{not} a prime number.)\\
-  \textbf{Factorising:} keep dividing by the smallest prime number that fits, until 1 is left.\\
+  \zweisprachig{A \textbf{prime number} has exactly two factors: 1 and itself. (1 is
+    \textbf{not} a prime number.)}{\textbf{Namba tasa} ina vigawo viwili hasa: 1 na
+    yenyewe. (1 \textbf{si} namba tasa.)}
+  \zweisprachig{\textbf{Factorising:} keep dividing by the smallest prime number that
+    fits, until 1 is left.}{\textbf{Kugawanya kwa vigawo tasa:} endelea kugawanya kwa
+    namba tasa ndogo kabisa inayofaa, mpaka ibaki 1.}
   $60 \div 2 = 30 \;\to\; 30 \div 2 = 15 \;\to\; 15 \div 3 = 5 \;\to\; 5 \div 5 = 1$\\
   $\mathbf{60 = 2 \times 2 \times 3 \times 5}$}
 
-\aufgabe{1}{Circle all the prime numbers.\\[2mm]
+\aufgabe{1}{\zweisprachig{Circle all the prime numbers.}{Zungushia duara namba tasa zote.}\vspace{2mm}
   \begin{tabular}{@{}*{10}{p{10.5mm}@{}}}
    1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10\\[3mm]
    11 & 12 & 13 & 14 & 15 & 16 & 17 & 18 & 19 & 20\\[3mm]
@@ -83,25 +102,31 @@
   \end{tabular}}{0}{%
   \textbf{1)} 2, 3, 5, 7, 11, 13, 17, 19, 23, 29}
 
-\aufgabe{2}{Write as a product of prime factors.\\
+\aufgabe{2}{\zweisprachig{Write as a product of prime factors.}{Andika kama zao la vigawo
+  tasa.}
   a) 12 \quad b) 18 \quad c) 30 \quad d) 36 \quad e) 45 \quad f) 84}{6}{%
   \textbf{2)} a) $2 \times 2 \times 3$\\ b) $2 \times 3 \times 3$\\ c) $2 \times 3 \times 5$\\
   d) $2 \times 2 \times 3 \times 3$\\ e) $3 \times 3 \times 5$\\ f) $2 \times 2 \times 3 \times 7$}
 
 \merkkasten{%
-  \textbf{HCF}: multiply only the factors that \textbf{both} numbers have.\\
-  \textbf{LCM}: take \textbf{all} the factors, each as often as it occurs at most.\\
+  \zweisprachig{\textbf{HCF}: multiply only the factors that \textbf{both} numbers have.}
+    {\textbf{KKS}: zidisha vigawo ambavyo namba \textbf{zote mbili} zinavyo tu.}
+  \zweisprachig{\textbf{LCM}: take \textbf{all} the factors, each as often as it occurs
+    at most.}{\textbf{KDS}: chukua vigawo \textbf{vyote}, kila kimoja mara nyingi kabisa
+    kinavyotokea.}
   $12 = \underline{2} \times 2 \times \underline{3}$ \qquad $18 = \underline{2} \times \underline{3} \times 3$
   \qquad $\to$ HCF $= 2 \times 3 = 6$ \qquad LCM $= 2 \times 2 \times 3 \times 3 = 36$}
 
-\aufgabe{3}{Find the HCF and the LCM with the prime factors from exercise 2.\\
+\aufgabe{3}{\zweisprachig{Find the HCF and the LCM with the prime factors from exercise
+  2.}{Tafuta KKS na KDS kwa vigawo tasa vya zoezi 2.}
   a) 12 and 18 \quad b) 30 and 45 \quad c) 36 and 84}{6}{%
   \textbf{3a)} HCF 6, LCM 36\\
   \textbf{3b)} HCF $3 \times 5 = 15$\\ LCM $2 \times 3 \times 3 \times 5 = 90$\\
   \textbf{3c)} HCF $2 \times 2 \times 3 = 12$\\ LCM $2 \times 2 \times 3 \times 3 \times 7 = 252$}
 
-\aufgabe{4}{\textbf{Check:} HCF $\times$ LCM $=$ first number $\times$ second number.
-  Check your answers from exercise 3.}{3}{%
+\aufgabe{4}{\zweisprachig{\textbf{Check:} HCF $\times$ LCM $=$ first number $\times$
+  second number. Check your answers from exercise 3.}{\textbf{Hakiki:} KKS $\times$ KDS
+  $=$ namba ya kwanza $\times$ namba ya pili. Hakiki majibu yako ya zoezi 3.}}{3}{%
   \textbf{4)} $6 \times 36 = 12 \times 18 = 216$\\
   $15 \times 90 = 30 \times 45 = 1350$\\
   $12 \times 252 = 36 \times 84 = 3024$}

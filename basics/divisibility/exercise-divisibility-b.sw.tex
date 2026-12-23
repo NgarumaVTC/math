@@ -1,5 +1,6 @@
-% Zoezi b, kugawanyika: Primfaktoren, ggT und kgV, Sachaufgaben. Stufe 2: einfaches
-% Englisch, Wortleiste mit Kiswahili. Aufgaben links, Lösungen hinter dem Knick.
+% Exercise b, divisibility: prime factors, HCF and LCM, word problems. Level b: simple
+% English on top, Kiswahili below (\zweisprachig), and the word strip. Exercises left,
+% answers behind the fold. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
@@ -24,16 +25,21 @@
 
 \begin{document}
 \selectlanguage{british}
-\blattkopf{Divisibility}{Exercise b --- prime factors, HCF and LCM \textcolor{grauton}{\textperiodcentered\ Kugawanyika}}
+\blattkopf{Divisibility}{Exercise b --- prime factors, HCF and LCM\newline
+  \textcolor{swtext}{Kugawanyika, zoezi b --- vigawo tasa, KKS na KDS}}
 \zeitplan{prime factors/10 min, HCF and LCM/15 min, word problems/extra}
 
 \merkkasten{%
-  \textbf{Prime factors:} always divide by the smallest prime number that works.\\[1mm]
-  \textbf{HCF:} what both have in common. \textbf{LCM:} go through the multiples of the
-  bigger number until the smaller one divides it.
+  \zweisprachig{\textbf{Prime factors:} always divide by the smallest prime number that
+    works.}{\textbf{Vigawo tasa:} gawanya daima kwa namba tasa ndogo kabisa inayofaa.}\vspace{1mm}
+  \zweisprachig{\textbf{HCF:} what both have in common. \textbf{LCM:} go through the
+    multiples of the bigger number until the smaller one divides it.}{\textbf{KKS:}
+    kilicho cha zote mbili. \textbf{KDS:} pitia vigawe vya namba kubwa mpaka ndogo
+    iigawanye.}
   \wortleiste{prime-factors, hcf, lcm, together, left, as-many-as-possible}}
 
-\aufgabe{A}{\textbf{Write as a product of prime factors.}\par\vspace{3mm}
+\aufgabe{A}{\zweisprachig{\textbf{Write as a product of prime factors.}}{\textbf{Andika kama zao la
+  vigawo tasa.}}\vspace{3mm}
   \paar{a)}{18 =}{b)}{40 =}
   \vspace{12mm}
   \paar{c)}{45 =}{d)}{84 =}
@@ -45,7 +51,7 @@
   d) $2 \times 2 \times 3 \times 7$}
 
 \vspace{2mm}
-\aufgabe{B}{\textbf{Find the HCF and the LCM.}\par\vspace{3mm}
+\aufgabe{B}{\zweisprachig{\textbf{Find the HCF and the LCM.}}{\textbf{Tafuta KKS na KDS.}}\vspace{3mm}
   a) \enspace 12 and 18\par\vspace{17mm}
   b) \enspace 24 and 36\par\vspace{17mm}
   c) \enspace 30 and 45\par\vspace{17mm}}{0}{\raggedright
@@ -53,21 +59,27 @@
   a) HCF 6, \ LCM 36\\
   b) HCF 12, \ LCM 72\\
   c) HCF 15, \ LCM 90\\[1mm]
-  {\color{grauton}Check: HCF times LCM equals the product of the two numbers, e.g.
-  $6 \times 36 = 12 \times 18$.}}
+  \zweisprachig{Check: HCF times LCM equals the product of the two numbers, e.g.
+  $6 \times 36 = 12 \times 18$.}{Hakiki: KKS mara KDS ni sawa na zao la namba hizo
+  mbili, k.m. $6 \times 36 = 12 \times 18$.}}
 
 \sollbruchstelle
 \vspace{2mm}
 
-\aufgabe{C}{\textbf{Word problems.}\par\vspace{2mm}
-  a) \enspace Two daladalas leave the stand together. One comes back every 12 minutes,
-  the other every 18. After how many minutes are they at the stand together again for
-  the first time?\par\vspace{13mm}
-  b) \enspace From 24 red and 36 blue beads, as many equal necklaces as possible are to be
-  made, with no bead left over. How many necklaces is that, and how many beads of each
-  colour does one necklace have?\par\vspace{13mm}}{0}{\raggedright
+\aufgabe{C}{\textbf{Word problems.} \enspace\textcolor{swtext}{\textbf{Maswali ya maneno.}}\par\vspace{2mm}
+  a) \enspace\zweisprachig{Two daladalas leave the stand together. One comes back every
+  12 minutes, the other every 18. After how many minutes are they at the stand together
+  again for the first time?}{Daladala mbili zinaondoka kituoni pamoja. Moja inarudi kila
+  dakika 12, nyingine kila dakika 18. Baada ya dakika ngapi zitakuwa kituoni pamoja tena
+  kwa mara ya kwanza?}\vspace{13mm}
+  b) \enspace\zweisprachig{From 24 red and 36 blue beads, as many equal necklaces as
+  possible are to be made, with no bead left over. How many necklaces is that, and how
+  many beads of each colour does one necklace have?}{Kutoka shanga 24 nyekundu na 36 za
+  buluu, zitengenezwe idadi kubwa kabisa ya mikufu inayofanana, bila shanga kubaki. Ni
+  mikufu mingapi, na mkufu mmoja una shanga ngapi za kila rangi?}\vspace{13mm}}{0}{\raggedright
   \textbf{C)}\\
-  a) LCM: after 36 minutes\\[1mm]
-  b) HCF: 12 necklaces, each with 2 red and 3 blue beads}
+  \zweisprachig{a) LCM: after 36 minutes}{a) KDS: baada ya dakika 36}\vspace{1mm}
+  \zweisprachig{b) HCF: 12 necklaces, each with 2 red and 3 blue beads}{b) KKS: mikufu
+  12, kila mmoja na shanga 2 nyekundu na 3 za buluu}}
 
 \end{document}
