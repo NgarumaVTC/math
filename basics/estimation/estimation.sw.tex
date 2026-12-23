@@ -1,7 +1,8 @@
-% Stundenblatt Kukadiria (Überschlagen): A runden, B mit runden Zahlen multiplizieren, C eine
-% Antwort durch Überschlag prüfen. Der Merkkasten trägt die Erklärung und steht deshalb auf
-% Kiswahili; die Aufträge sind einfaches Englisch (Stufe 2) mit Wortleiste. „Can that be
-% right?“ heißt „Does it fit?“ (SMCP). Zeichen „Est.“ wie in der englischen Fassung.
+% Lesson sheet: estimating (kukadiria). A rounding off, B multiplying with round numbers,
+% C checking an answer by estimating. English is the source; Kiswahili always alongside
+% (\zweisprachig). The fact box carries the explanation, so Kiswahili stands first there
+% (\swzuersttrue); the tasks are simple English on top (level b) with the word strip.
+% "Can that be right?" is "Does it fit?" (SMCP). Sign "Est.". The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
@@ -30,23 +31,32 @@
   \vspace{2mm}\hspace*{6mm}Est. \ \luecke{50mm}\par\vspace{5mm}}
 
 \begin{document}
-\blattkopf{Kukadiria}{Estimating --- kokotoa kwa takribani, ili uone kama jibu lako linafaa}
+\blattkopf{Kukadiria}{Estimating --- kokotoa kwa takribani, ili uone kama jibu lako linafaa\newline
+  \textcolor{swtext}{work it out roughly, to see whether your answer fits}}
 \zeitplan{kadiria kwa kukaribisha/5 min, kukadiria/10 min, linafaa?/5 min}
 
+\swzuersttrue
 \merkkasten{%
-  \textbf{\Begriff{estimate-noun}} ni hesabu ya takribani kwa namba za mviringo. Tunaandika
-  \textbf{Est.} mbele yake.\\[1.5mm]
-  \textbf{1. Kadiria hadi tarakimu ya kwanza} (\begriff{significant-figure} moja). Tazama
-  tarakimu iliyo nyuma yake: \textbf{5 au zaidi} juu, vinginevyo chini.\quad
-  $486 \to 500$, \enspace $35 \to 40$\\[1.5mm]
-  \textbf{2. Zidisha tarakimu za kwanza, ongeza sifuri.}\\
-  Est.~$500 \times 40$: \enspace $5 \times 4 = 20$, na sifuri \textbf{tatu}:
-  \enspace $20{,}000$\\[1.5mm]
-  \textbf{3. Linganisha.} Jibu kamili lazima liwe karibu:
-  $486 \times 35 = 17{,}010$ linafaa.
+  \zweisprachig{An \textbf{estimate} is a rough calculation with round numbers. We write
+    \textbf{Est.} in front of it.}{\textbf{\Begriff{estimate-noun}} ni hesabu ya takribani
+    kwa namba za mviringo. Tunaandika \textbf{Est.} mbele yake.}\vspace{1.5mm}
+  \zweisprachig{\textbf{1. Round off to the first digit} (one significant figure). Look at
+    the digit behind it: \textbf{5 or more} up, otherwise down.}{\textbf{1. Kadiria hadi
+    tarakimu ya kwanza} (\begriff{significant-figure} moja). Tazama tarakimu iliyo nyuma
+    yake: \textbf{5 au zaidi} juu, vinginevyo chini.}
+  $486 \to 500$, \enspace $35 \to 40$\par\vspace{1.5mm}
+  \zweisprachig{\textbf{2. Multiply the first digits, add the zeros.}}{\textbf{2. Zidisha
+    tarakimu za kwanza, ongeza sifuri.}}
+  Est.~$500 \times 40$: \enspace $5 \times 4 = 20$, \enspace $+\,000$: \enspace
+  $20{,}000$\par\vspace{1.5mm}
+  \zweisprachig{\textbf{3. Compare.} The exact answer must be close.}{\textbf{3.
+    Linganisha.} Jibu kamili lazima liwe karibu.}
+  $486 \times 35 = 17{,}010 \approx 20{,}000$
   \wortleiste{round-off, estimate, exact, fits, circle-it}}
+\swzuerstfalse
 
-\aufgabe{A}{\textbf{Rounding off.} Round off to the first digit.\par\vspace{5mm}
+\aufgabe{A}{\zweisprachig{\textbf{Rounding off.} Round off to the first digit.}{\textbf{Kukadiria
+  kwa kukaribisha.} Kadiria hadi tarakimu ya kwanza.}\vspace{4mm}
   \begin{tabular}{@{}l@{\ }l@{\hspace{7mm}}l@{\ }l@{\hspace{7mm}}l@{\ }l@{}}
     a) $47 \to$ & \luecke{13mm} & b) $82 \to$ & \luecke{13mm} & c) $315 \to$ & \luecke{13mm}\\[6mm]
     d) $768 \to$ & \luecke{13mm} & e) $4260 \to$ & \luecke{13mm} & f) $1950 \to$ & \luecke{13mm}
@@ -54,10 +64,12 @@
   \textbf{A)}\\
   a) $50$ \quad b) $80$ \quad c) $300$\\
   d) $800$ \quad e) $4000$ \quad f) $2000$\\
-  {\color{grauton}In f) the 9 decides: $1950$ becomes $2000$.}}
+  \zweisprachig{In f) the 9 decides: $1950$ becomes $2000$.}{Katika f) 9 inaamua:
+  $1950$ inakuwa $2000$.}}
 
-\aufgabe{B}{\textbf{Estimating.} Round off both numbers and work with the round
-  numbers.\par\vspace{5mm}
+\aufgabe{B}{\zweisprachig{\textbf{Estimating.} Round off both numbers and work with the round
+  numbers.}{\textbf{Kukadiria.} Kadiria namba zote mbili na ukokotoe kwa namba za
+  mviringo.}\vspace{4mm}
   \ueberschlagzeile{a)}{312 \times 48}
   \ueberschlagzeile{b)}{689 \times 21}
   \ueberschlagzeile{c)}{58 \times 73}
@@ -68,8 +80,10 @@
   c) Est. $60 \times 70 = 4200$\\
   d) Est. $4000 \times 20 = 80{,}000$}
 
-\aufgabe{C}{\textbf{Does it fit?} Only one of the three answers is right. Do not
-  work it out exactly: estimate and circle the answer that fits.\par\vspace{5mm}
+\aufgabe{C}{\zweisprachig{\textbf{Does it fit?} Only one of the three answers is right. Do not
+  work it out exactly: estimate and circle the answer that fits.}{\textbf{Linafaa?} Jibu
+  moja tu kati ya matatu ni sahihi. Usikokotoe kamili: kadiria na uzungushie duara jibu
+  linalofaa.}\vspace{4mm}
   \wahlzeile{a)}{392 \times 51}{1999}{19{,}992}{199{,}920}
   \wahlzeile{b)}{618 \times 29}{1792}{17{,}922}{179{,}220}
   \wahlzeile{c)}{4.9 \times 2.1}{1.029}{10.29}{102.9}}{0}{\raggedright
@@ -77,6 +91,7 @@
   a) Est. $400 \times 50 = 20{,}000$,\\ so $19{,}992$\\[1mm]
   b) Est. $600 \times 30 = 18{,}000$,\\ so $17{,}922$\\[1mm]
   c) Est. $5 \times 2 = 10$,\\ so $10.29$\\
-  {\color{grauton}An estimate also finds a point in the wrong place.}}
+  \zweisprachig{An estimate also finds a point in the wrong place.}{Makadirio pia
+  yanagundua nukta iliyo mahali pasipo sahihi.}}
 
 \end{document}
