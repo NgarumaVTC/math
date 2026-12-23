@@ -63,7 +63,7 @@ def files(argv):
 
 def main(argv):
     words = blocked_words()
-    # A trailing s catches the German genitive (Gretas, Merles).
+    # A trailing s catches the German genitive.
     word_re = re.compile(r"(?<!\w)(" + "|".join(map(re.escape, words)) + r")s?(?!\w)", re.I)
     folders = [w for w in words if (PRIVATE / w).is_dir()]
     link_re = re.compile(r"\.\./(" + "|".join(map(re.escape, folders)) + r")/|"
