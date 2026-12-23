@@ -1,8 +1,10 @@
-% Zoezi a, sehemu: erweitern, kürzen, als Zugabe gemischte Zahlen. Stufe 1: Aufträge auf
-% Kiswahili, Fachwörter mit Englisch über \begriff. Aufgaben links, Lösungen hinter dem
-% Knick, 5-mm-Raster. Kein Name.
+% Exercise a, fractions: expanding, simplifying, mixed numbers as extra. Level a: English is
+% the source, every instruction in both languages (\zweisprachig), shown Kiswahili first
+% (\swzuersttrue). Exercises left, answers behind the fold, 5 mm grid. No name. The
+% Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
+\swzuersttrue
 \usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
 \usepackage{tikz}
 \pagestyle{empty}
@@ -24,16 +26,20 @@
 \newcommand{\luecke}{\tikz[baseline=0pt]\draw[line width=0.5pt] (0,-0.8mm) rectangle (3.8mm,3mm);}
 
 \begin{document}
-\blattkopf{Sehemu}{Zoezi a --- kuzidisha kiasi na asili, kurahisisha}
+\blattkopf{Sehemu}{Zoezi a --- kuzidisha kiasi na asili, kurahisisha\newline
+  \textcolor{swtext}{Fractions, exercise a --- expanding, simplifying}}
 \zeitplan{kuzidisha kiasi na asili/10 min, kurahisisha/15 min, namba mchanganyiko/ziada}
 
 \merkkasten{%
-  \textbf{\Neno{expand-fraction}} \textcolor{grauton}{\small(\eng{expand-fraction})}: kiasi na asili
-  mara namba ileile.\\[1mm]
-  \textbf{\Begriff{simplify}:} kiasi na asili kugawanya kwa namba ileile. Thamani
-  haibadiliki.}
+  \zweisprachig{\textbf{Expand:} numerator and denominator times the same number.}
+    {\textbf{\Neno{expand-fraction}} \textcolor{grauton}{\small(\eng{expand-fraction})}:
+    kiasi na asili mara namba ileile.}\vspace{1mm}
+  \zweisprachig{\textbf{Simplify:} numerator and denominator divided by the same number.
+    The value does not change.}{\textbf{\Begriff{simplify}:} kiasi na asili kugawanya kwa
+    namba ileile. Thamani haibadiliki.}}
 
-\aufgabe{A}{\textbf{Andika kila sehemu kwa \begriff{denominator} iliyotolewa.}\par\vspace{3mm}
+\aufgabe{A}{\zweisprachig{\textbf{Write each fraction with the given denominator.}}
+  {\textbf{Andika kila sehemu kwa \begriff{denominator} iliyotolewa.}}\vspace{3mm}
   \paar{a)}{\dfrac{2}{3} = \dfrac{\phantom{00}}{12}}{b)}{\dfrac{3}{5} = \dfrac{\phantom{00}}{20}}
   \vspace{6mm}
   \paar{c)}{\dfrac{5}{8} = \dfrac{\phantom{00}}{24}}{d)}{\dfrac{7}{10} = \dfrac{\phantom{00}}{100}}
@@ -42,29 +48,28 @@
   a) $\dfrac{8}{12}$ \qquad b) $\dfrac{12}{20}$\\[1mm]
   c) $\dfrac{15}{24}$ \qquad d) $\dfrac{70}{100}$}
 
-\vspace{2mm}
-\aufgabe{B}{\textbf{Rahisisha kikamilifu.}\par\vspace{3mm}
+\aufgabe{B}{\zweisprachig{\textbf{Simplify fully.}}{\textbf{Rahisisha kikamilifu.}}\vspace{3mm}
   \paar{a)}{\dfrac{6}{8}=}{b)}{\dfrac{12}{18}=}
-  \vspace{8mm}
+  \vspace{6mm}
   \paar{c)}{\dfrac{15}{25}=}{d)}{\dfrac{24}{36}=}
-  \vspace{8mm}
+  \vspace{6mm}
   \paar{e)}{\dfrac{42}{56}=}{f)}{\dfrac{35}{70}=}
-  \vspace{8mm}}{0}{\raggedright
+  \vspace{6mm}}{0}{\raggedright
   \textbf{B)}\\
   a) $\dfrac{3}{4}$ \qquad b) $\dfrac{2}{3}$\\[1mm]
   c) $\dfrac{3}{5}$ \qquad d) $\dfrac{2}{3}$\\[1mm]
   e) $\dfrac{3}{4}$ \qquad f) $\dfrac{1}{2}$\\[1mm]
-  {\color{grauton}KKS inarahisisha kwa hatua moja: b) 6, d) 12, e) 14, f) 35.}}
+  \zweisprachig{The HCF simplifies in one step: b) 6, d) 12, e) 14, f) 35.}{KKS
+  inarahisisha kwa hatua moja: b) 6, d) 12, e) 14, f) 35.}}
 
 \sollbruchstelle
-\vspace{2mm}
 
-\aufgabe{C}{\textbf{Badilisha:} a), b) ziwe sehemu; c), d) ziwe \begriff{mixed-number}.
-  \par\vspace{3mm}
+\aufgabe{C}{\zweisprachig{\textbf{Change:} a), b) into fractions; c), d) into mixed numbers.}
+  {\textbf{Badilisha:} a), b) ziwe sehemu; c), d) ziwe \begriff{mixed-number}.}\vspace{3mm}
   \paar{a)}{2\dfrac{3}{4} =}{b)}{1\dfrac{5}{6} =}
-  \vspace{8mm}
+  \vspace{6mm}
   \paar{c)}{\dfrac{17}{5}=}{d)}{\dfrac{23}{4}=}
-  \vspace{8mm}}{0}{\raggedright
+  \vspace{6mm}}{0}{\raggedright
   \textbf{C)}\\
   a) $\dfrac{11}{4}$ \qquad b) $\dfrac{11}{6}$\\[1mm]
   c) $3\dfrac{2}{5}$ \qquad d) $5\dfrac{3}{4}$}

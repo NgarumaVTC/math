@@ -1,6 +1,6 @@
-% Zoezi b, sehemu: plus und minus, gleiche und verschiedene Nenner, als Zugabe gemischte
-% Zahlen. Stufe 2: einfaches Englisch, darunter eine Wortleiste mit Kiswahili. Aufgaben
-% links, Lösungen hinter dem Knick, 5-mm-Raster.
+% Exercise b, fractions: plus and minus, same and different denominators, mixed numbers as
+% extra. Level b: simple English on top, Kiswahili below (\zweisprachig), and the word
+% strip. Exercises left, answers behind the fold, 5 mm grid. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
@@ -25,33 +25,39 @@
 
 \begin{document}
 \selectlanguage{british}
-\blattkopf{Fractions}{Exercise b --- adding and subtracting \textcolor{grauton}{\textperiodcentered\ Sehemu}}
+\blattkopf{Fractions}{Exercise b --- adding and subtracting\newline
+  \textcolor{swtext}{Sehemu, zoezi b --- kujumlisha na kutoa}}
+\enlargethispage{4mm}% one page with the Kiswahili lines
 \zeitplan{same denominator/5 min, common denominator/20 min, mixed numbers/extra}
 
 \merkkasten{%
-  \textbf{Same denominator:} add or subtract the numerators. The denominator stays the same.\\[1mm]
-  \textbf{Different denominators:} first change to the common denominator. Simplify at the end.}
+  \zweisprachig{\textbf{Same denominator:} add or subtract the numerators. The
+    denominator stays the same.}{\textbf{Asili ileile:} jumlisha au toa kiasi. Asili
+    inabaki ileile.}\vspace{1mm}
+  \zweisprachig{\textbf{Different denominators:} first change to the common denominator.
+    Simplify at the end.}{\textbf{Asili tofauti:} kwanza badilisha kwa asili moja.
+    Rahisisha mwishoni.}}
 \wortleiste{same, different, denominator, numerator, common-denominator, write, first-then,
   mixed-number, bigger}
 
-\aufgabe{A}{\textbf{Same denominator.}\par\vspace{3mm}
+\aufgabe{A}{\textbf{Same denominator.} \enspace\textcolor{swtext}{\textbf{Asili ileile.}}\par\vspace{3mm}
   \paar{a)}{\dfrac{2}{7} + \dfrac{3}{7} =}{b)}{\dfrac{5}{9} - \dfrac{2}{9} =}
-  \vspace{6mm}
+  \vspace{4mm}
   \paar{c)}{\dfrac{3}{8} + \dfrac{7}{8} =}{d)}{\dfrac{11}{12} - \dfrac{5}{12} =}
-  \vspace{6mm}}{0}{\raggedright
+  \vspace{4mm}}{0}{\raggedright
   \textbf{A)}\\
   a) $\dfrac{5}{7}$ \qquad b) $\dfrac{3}{9} = \dfrac{1}{3}$\\[1mm]
   c) $\dfrac{10}{8} = 1\dfrac{1}{4}$\\[1mm]
   d) $\dfrac{6}{12} = \dfrac{1}{2}$}
 
-\vspace{2mm}
-\aufgabe{B}{\textbf{Different denominators.} Write down the common denominator.\par\vspace{3mm}
+\aufgabe{B}{\zweisprachig{\textbf{Different denominators.} Write down the common denominator.}
+  {\textbf{Asili tofauti.} Andika asili moja.}\vspace{3mm}
   \paar{a)}{\dfrac{1}{2} + \dfrac{1}{3} =}{b)}{\dfrac{3}{4} - \dfrac{1}{6} =}
-  \vspace{15mm}
+  \vspace{12mm}
   \paar{c)}{\dfrac{2}{5} + \dfrac{3}{10} =}{d)}{\dfrac{7}{8} - \dfrac{1}{3} =}
-  \vspace{15mm}
+  \vspace{12mm}
   \paar{e)}{\dfrac{1}{4} + \dfrac{2}{3} =}{f)}{\dfrac{5}{6} + \dfrac{3}{8} =}
-  \vspace{15mm}}{0}{\raggedright
+  \vspace{12mm}}{0}{\raggedright
   \textbf{B)}\\
   a) $\dfrac{3}{6} + \dfrac{2}{6} = \dfrac{5}{6}$\\[1mm]
   b) $\dfrac{9}{12} - \dfrac{2}{12} = \dfrac{7}{12}$\\[1mm]
@@ -61,14 +67,14 @@
   f) $\dfrac{20}{24} + \dfrac{9}{24} = \dfrac{29}{24} = 1\dfrac{5}{24}$}
 
 \sollbruchstelle
-\vspace{2mm}
 
-\aufgabe{C}{\textbf{Mixed numbers.}\par\vspace{3mm}
+\aufgabe{C}{\textbf{Mixed numbers.} \enspace\textcolor{swtext}{\textbf{Namba mchanganyiko.}}\par\vspace{3mm}
   \paar{a)}{2\dfrac{1}{2} + 1\dfrac{1}{3} =}{b)}{3\dfrac{1}{4} - 1\dfrac{1}{2} =}
-  \vspace{13mm}}{0}{\raggedright
+  \vspace{10mm}}{0}{\raggedright
   \textbf{C)}\\
   a) $3\dfrac{5}{6}$\\[1mm]
   b) $\dfrac{13}{4} - \dfrac{6}{4} = \dfrac{7}{4} = 1\dfrac{3}{4}$\\
-  {\color{grauton}b): the second fraction is bigger. So first change to fractions.}}
+  \zweisprachig{b): the second fraction is bigger. So first change to fractions.}{b):
+  sehemu ya pili ni kubwa zaidi. Kwa hiyo kwanza badilisha ziwe sehemu.}}
 
 \end{document}

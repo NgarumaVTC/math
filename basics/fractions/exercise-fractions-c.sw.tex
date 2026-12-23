@@ -1,6 +1,6 @@
-% Zoezi c, sehemu: mal und geteilt, als Zugabe Fehler finden (F2, F5). Stufe 3: Englisch
-% wie in der Prüfung, ohne Hilfe; nur die festen Texte des Layouts auf Kiswahili. Aufgaben
-% links, Lösungen hinter dem Knick, 5-mm-Raster. Kein Name.
+% Exercise c, fractions: times and divided by, finding mistakes as extra. Level c: English
+% as in the exam on top, Kiswahili below (\zweisprachig). Exercises left, answers behind
+% the fold, 5 mm grid. No name. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
@@ -24,31 +24,33 @@
 
 \begin{document}
 \selectlanguage{british}
-\blattkopf{Fractions}{Exercise c --- multiplying and dividing}
+\blattkopf{Fractions}{Exercise c --- multiplying and dividing\newline
+  \textcolor{swtext}{Sehemu, zoezi c --- kuzidisha na kugawanya}}
 \zeitplan{multiplying/10 min, dividing/15 min, finding mistakes/extra}
 
 \merkkasten{%
-  \textbf{Multiply:} numerator times numerator, denominator times denominator. No common
-  denominator.\\[1mm]
-  \textbf{Divide:} times the reciprocal. Simplify the answer.}
+  \zweisprachig{\textbf{Multiply:} numerator times numerator, denominator times
+    denominator. No common denominator.}{\textbf{Zidisha:} kiasi mara kiasi, asili mara
+    asili. Bila asili moja.}\vspace{1mm}
+  \zweisprachig{\textbf{Divide:} times the reciprocal. Simplify the answer.}
+    {\textbf{Gawanya:} mara kinyume. Rahisisha jibu.}}
 
-\aufgabe{A}{\textbf{Multiply.}\par\vspace{3mm}
+\aufgabe{A}{\textbf{Multiply.} \enspace\textcolor{swtext}{\textbf{Zidisha.}}\par\vspace{3mm}
   \paar{a)}{3 \times \dfrac{1}{5} =}{b)}{\dfrac{2}{3} \times \dfrac{3}{4} =}
-  \vspace{13mm}
+  \vspace{10mm}
   \paar{c)}{\dfrac{5}{6} \times \dfrac{3}{10} =}{d)}{4 \times \dfrac{3}{8} =}
-  \vspace{13mm}}{0}{\raggedright
+  \vspace{10mm}}{0}{\raggedright
   \textbf{A)}\\
   a) $\dfrac{3}{5}$\\[1mm]
   b) $\dfrac{6}{12} = \dfrac{1}{2}$\\[1mm]
   c) $\dfrac{15}{60} = \dfrac{1}{4}$\\[1mm]
   d) $\dfrac{12}{8} = 1\dfrac{1}{2}$}
 
-\vspace{2mm}
-\aufgabe{B}{\textbf{Divide.}\par\vspace{3mm}
+\aufgabe{B}{\textbf{Divide.} \enspace\textcolor{swtext}{\textbf{Gawanya.}}\par\vspace{3mm}
   \paar{a)}{\dfrac{3}{4} \div \dfrac{2}{5} =}{b)}{\dfrac{2}{3} \div 4 =}
-  \vspace{15mm}
+  \vspace{12mm}
   \paar{c)}{\dfrac{5}{8} \div \dfrac{5}{4} =}{d)}{6 \div \dfrac{3}{4} =}
-  \vspace{15mm}}{0}{\raggedright
+  \vspace{12mm}}{0}{\raggedright
   \textbf{B)}\\
   a) $\dfrac{3}{4} \times \dfrac{5}{2} = \dfrac{15}{8} = 1\dfrac{7}{8}$\\[1mm]
   b) $\dfrac{2}{3} \times \dfrac{1}{4} = \dfrac{2}{12} = \dfrac{1}{6}$\\[1mm]
@@ -56,20 +58,23 @@
   d) $6 \times \dfrac{4}{3} = \dfrac{24}{3} = 8$}
 
 \sollbruchstelle
-\vspace{2mm}
 
-\aufgabe{C}{\textbf{Find the mistake.} Every calculation is wrong. Cross it out and work
-  it out correctly.\par\vspace{2mm}
-  a) \enspace $3 \times \dfrac{1}{5} = \dfrac{3}{15}$\par\vspace{6mm}
-  b) \enspace $\dfrac{2 + 5}{2} = 5$\par\vspace{6mm}
-  c) \enspace $\dfrac{1}{2} + \dfrac{1}{3} = \dfrac{2}{5}$\par\vspace{6mm}
+\aufgabe{C}{\zweisprachig{\textbf{Find the mistake.} Every calculation is wrong. Cross it out and
+  work it out correctly.}{\textbf{Tafuta kosa.} Kila hesabu si sahihi. Piga mstari juu
+  yake na uikokotoe kwa usahihi.}\vspace{2mm}
+  a) \enspace $3 \times \dfrac{1}{5} = \dfrac{3}{15}$\par\vspace{4mm}
+  b) \enspace $\dfrac{2 + 5}{2} = 5$\par\vspace{4mm}
+  c) \enspace $\dfrac{1}{2} + \dfrac{1}{3} = \dfrac{2}{5}$\par\vspace{4mm}
   d) \enspace $\dfrac{2}{3} \div \dfrac{4}{5} = \dfrac{2}{3} \times \dfrac{4}{5}$
-  \par\vspace{6mm}}{0}{\raggedright
+  \par\vspace{4mm}}{0}{\raggedright
   \textbf{C)}\\
-  a) $\dfrac{3}{5}$ \ {\color{grauton}The 3 goes into the numerator only.}\\[1mm]
-  b) $\dfrac{7}{2}$ \ {\color{grauton}Never simplify out of a sum.}\\[1mm]
-  c) $\dfrac{5}{6}$ \ {\color{grauton}Never add the denominators.}\\[1mm]
+  a) $\dfrac{3}{5}$ \ \zweisprachig{The 3 goes into the numerator only.}{3 inaingia
+  kwenye kiasi tu.}\vspace{1mm}
+  b) $\dfrac{7}{2}$ \ \zweisprachig{Never simplify out of a sum.}{Kamwe usirahisishe
+  kutoka kwenye jumla.}\vspace{1mm}
+  c) $\dfrac{5}{6}$ \ \zweisprachig{Never add the denominators.}{Kamwe usijumlishe
+  asili.}\vspace{1mm}
   d) $\dfrac{2}{3} \times \dfrac{5}{4} = \dfrac{10}{12} = \dfrac{5}{6}$\\
-  {\color{grauton}The second fraction is turned over.}}
+  \zweisprachig{The second fraction is turned over.}{Sehemu ya pili inageuzwa.}}
 
 \end{document}

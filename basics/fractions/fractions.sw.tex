@@ -1,15 +1,17 @@
-% Karatasi ya maelezo: sehemu (Merkblatt Brüche), Kiswahili mit englischen Fachwörtern.
-% Seite 1: was ein Bruch ist, erweitern, kürzen, gemischte Zahlen, vergleichen. Seite 2:
-% die vier Rechenarten. Fallen F2 und F5. Fachwörter über \begriff aus der Begriffsliste.
-% Abweichend vom Original: Merkhilfe „kiasi juu, asili chini“ statt „Zaunkönig über Nest“;
-% Teile heißen „vipande“, weil „sehemu“ zugleich „Bruch“ heißt; die Musterbeispiele tragen
-% eine englische Aufgabe (Mfano), wie sie in der Prüfung steht.
+% Fact sheet: fractions (karatasi ya maelezo: sehemu). English is the source; every
+% paragraph in both languages (\zweisprachig), shown Kiswahili first (\swzuersttrue, also
+% set in basics/book). Part 1: what a fraction is, expanding, simplifying, mixed numbers,
+% comparing. Part 2: the four operations. Memory aid "kiasi juu, asili chini"; the parts are
+% "vipande", because "sehemu" also means "fraction"; the worked examples carry an English
+% question (Mfano), as in the exam. The Kiswahili is unchecked.
 \ifdefined\imbuch\else
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
+\swzuersttrue
 \usepackage[top=13mm,bottom=13mm,left=18mm,right=18mm]{geometry}
 \usepackage{tikz}
 \usepackage{enumitem}
+\usepackage{needspace}
 \pagestyle{empty}
 \input{fusszeile}
 \setlength{\parindent}{0pt}
@@ -24,9 +26,10 @@
 
 \setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
 
+% \block{heading}{English heading or task}; kept with the next lines.
 \newcommand{\block}[2]{%
-  \vspace{2.5mm}
-  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \Needspace{35mm}\vspace{2.5mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\normalsize\color{swtext} #2}
   \par\vspace{0.5mm}
   {\color{akzent}\hrule height 0.8pt}
   \par\vspace{1.5mm}}
@@ -34,147 +37,172 @@
 \newcommand{\achtung}[2]{%
   \begin{tikzpicture}
     \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
-          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\par #2};
   \end{tikzpicture}\par}
 
 % Musterbeispiel: die Aufgabe auf Englisch, wie in der Prüfung.
 \newcommand{\mfano}[1]{{\color{akzent}\small\bfseries Mfano}\enspace\textit{#1}\par\vspace{1mm}}
 
-\newcommand{\falsch}[1]{{\small\color{grauton} si $#1$}}
+\newcommand{\falsch}[1]{{\small\color{grauton} si \textit{(not)} $#1$}}
 \ifdefined\imbuch\else\begin{document}\fi
 
-{\color{akzent}\LARGE\bfseries Sehemu}\enspace{\Large\color{grauton}Fractions}\par\vspace{1mm}
-{\small Ukurasa wa 1: sehemu ni nini, na jinsi ya kuibadilisha. Ukurasa wa 2: matendo
-manne ya hesabu.}\par
+{\color{akzent}\LARGE\bfseries Sehemu}\enspace{\Large\color{swtext}\itshape Fractions}\par\vspace{1mm}
+{\small\zweisprachig{Part 1: what a fraction is, and how to change it. Part 2: the four
+operations.}{Sehemu ya 1: sehemu ni nini, na jinsi ya kuibadilisha. Sehemu ya 2: matendo
+manne ya hesabu.}}
 
 \wortschatz{fraction, numerator, denominator, whole, equivalent-fractions,
   expand-fraction, simplify, hcf, mixed-number, common-denominator, lcm, reciprocal}
 
-\block{Sehemu ni nini}{kiasi juu, asili chini}
+\block{Sehemu ni nini}{\textit{What a fraction is:} numerator on top, denominator below}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
   \begin{minipage}[t]{9mm}\vspace{0pt}$\dfrac{3}{4}$\end{minipage}%
-  \begin{minipage}[t]{69mm}\vspace{0pt}\textbf{\begriff{numerator}} 3: idadi ya vipande
-  ninavyochukua.\par
-  \textbf{\begriff{denominator}} 4: \neno{whole} kimekatwa vipande 4 vilivyo sawa.
+  \begin{minipage}[t]{69mm}\vspace{0pt}\zweisprachig{\textbf{Numerator} 3: the number of
+  parts I take.}{\textbf{\begriff{numerator}} 3: idadi ya vipande ninavyochukua.}
+  \zweisprachig{\textbf{Denominator} 4: the whole is cut into 4 equal parts.}
+  {\textbf{\begriff{denominator}} 4: \neno{whole} kimekatwa vipande 4 vilivyo sawa.}
   \end{minipage}
   &
   \begin{tikzpicture}[baseline=(current bounding box.north)]
     \fill[akzent!35] (0,0) rectangle (4.5,0.8);
     \draw[akzent,line width=0.7pt] (0,0) grid[xstep=1.5,ystep=0.8] (6,0.8);
-    \node[font=\small] at (3,-0.35) {vipande 3 kati ya 4 vilivyo sawa};
+    \node[font=\small,anchor=north] at (3,-0.1) {\shortstack{vipande 3 kati ya 4 vilivyo sawa\\\textcolor{swtext}{3 of 4 equal parts}}};
   \end{tikzpicture}
 \end{tabular}
 
-\block{Kuzidisha kiasi na asili}{kiasi na asili mara namba ileile}
+\block{Kuzidisha kiasi na asili}{\textit{Expanding:} numerator and denominator times the same number}
 
-$\dfrac{2}{3} = \dfrac{2 \times 4}{3 \times 4} = \dfrac{8}{12}$ \qquad Thamani haibadiliki:
-vipande ni vingi zaidi, lakini ni vidogo zaidi. Hizi ni \begriff{equivalent-fractions}.
+$\dfrac{2}{3} = \dfrac{2 \times 4}{3 \times 4} = \dfrac{8}{12}$\par\vspace{1mm}
+\zweisprachig{The value does not change: there are more parts, but they are smaller. These
+are equivalent fractions.}{Thamani haibadiliki: vipande ni vingi zaidi, lakini ni vidogo
+zaidi. Hizi ni \begriff{equivalent-fractions}.}
 
-\block{Kurahisisha}{kiasi na asili kugawanya kwa namba ileile}
+\block{Kurahisisha}{\textit{Simplifying:} numerator and denominator divided by the same number}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
   \mfano{Simplify $\dfrac{18}{24}$.}
   $\dfrac{18}{24} = \dfrac{18 \div 6}{24 \div 6} = \dfrac{3}{4}$
   &
-  \Begriff{hcf} ya 18 na 24 ni 6. Ukigawanya kwa KKS, unamaliza kwa hatua moja.
-  \textbf{Rahisisha} kila jibu kikamilifu.
+  \zweisprachig{The HCF of 18 and 24 is 6. If you divide by the HCF, you finish in one
+  step. \textbf{Simplify} every answer fully.}{\Begriff{hcf} ya 18 na 24 ni 6. Ukigawanya
+  kwa KKS, unamaliza kwa hatua moja. \textbf{Rahisisha} kila jibu kikamilifu.}
 \end{tabular}
 
 \vspace{2mm}
-\achtung{Rahisisha kwa kuzidisha tu, kamwe si kwa kujumlisha.}{Namba hiyo lazima iwe
-\begriff{factor} cha kiasi \emph{chote} na cha asili \emph{yote}.\par\vspace{1.5mm}
-$\dfrac{2 \times 5}{2} = 5$ \quad sahihi, 2 ni kigawo. \qquad
-$\dfrac{2 + 5}{2} = \dfrac{7}{2}$ \quad hapa \textbf{usiondoe} 2: si kigawo.}
+\achtung{Rahisisha kwa kuzidisha tu, kamwe si kwa kujumlisha. {\normalfont\color{swtext}
+\itshape Cancel only with times, never with plus.}}{\zweisprachig{The number must be a
+factor of the \emph{whole} numerator and of the \emph{whole} denominator.}{Namba hiyo
+lazima iwe \begriff{factor} cha kiasi \emph{chote} na cha asili \emph{yote}.}\vspace{1.5mm}
+$\dfrac{2 \times 5}{2} = 5$ \quad \zweisprachig{correct, 2 is a factor.}{sahihi, 2 ni
+kigawo.}\vspace{1mm}
+$\dfrac{2 + 5}{2} = \dfrac{7}{2}$ \quad \zweisprachig{here \textbf{do not cancel} 2: it
+is not a factor.}{hapa \textbf{usiondoe} 2: si kigawo.}}
 
-\block{\Neno{mixed-number}}{kizima na sehemu}
+\block{\Neno{mixed-number}}{\textit{Mixed numbers:} a whole and a fraction}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
-  \textbf{Namba mchanganyiko iwe sehemu:} vizima mara asili, jumlisha kiasi.
-  \par\vspace{2mm}
+  \zweisprachig{\textbf{Mixed number to fraction:} wholes times denominator, add the
+  numerator.}{\textbf{Namba mchanganyiko iwe sehemu:} vizima mara asili, jumlisha
+  kiasi.}\vspace{2mm}
   $2\dfrac{3}{4} = \dfrac{2 \times 4 + 3}{4} = \dfrac{11}{4}$
   &
-  \textbf{Sehemu iwe namba mchanganyiko:} gawanya kiasi kwa asili; \begriff{remainder}
-  inakuwa kiasi kipya.\par\vspace{2mm}
-  $\dfrac{17}{5} = 3\dfrac{2}{5}$, \ kwa sababu $17 \div 5 = 3$ baki $2$
+  \zweisprachig{\textbf{Fraction to mixed number:} divide the numerator by the
+  denominator; the remainder becomes the new numerator.}{\textbf{Sehemu iwe namba
+  mchanganyiko:} gawanya kiasi kwa asili; \begriff{remainder} inakuwa kiasi kipya.}\vspace{2mm}
+  $\dfrac{17}{5} = 3\dfrac{2}{5}$, \ $17 \div 5 = 3$ baki \textit{(remainder)} $2$
 \end{tabular}
 
-\block{Kulinganisha sehemu}{kwanza asili moja}
+\block{Kulinganisha sehemu}{\textit{Comparing fractions:} first a common denominator}
 
 \mfano{Which is bigger, $\dfrac{3}{4}$ or $\dfrac{5}{6}$?}
-\Begriff{common-denominator} ni 12: \
-$\dfrac{9}{12} < \dfrac{10}{12}$, kwa hiyo $\dfrac{3}{4} < \dfrac{5}{6}$.
+\zweisprachig{The common denominator is 12: \ $\dfrac{9}{12} < \dfrac{10}{12}$, so
+$\dfrac{3}{4} < \dfrac{5}{6}$.}{\Begriff{common-denominator} ni 12: \ $\dfrac{9}{12} <
+\dfrac{10}{12}$, kwa hiyo $\dfrac{3}{4} < \dfrac{5}{6}$.}
 
-\newpage
-
+\Needspace{60mm}\vspace{4mm}
 {\color{akzent}\LARGE\bfseries Sehemu: kukokotoa}\enspace
-{\Large\color{grauton}Working with fractions}\par
+{\Large\color{swtext}\itshape Working with fractions}\par
 
-\block{\Neno{addition} na \neno{subtraction}}{kwa asili ileile tu}
+\block{\Neno{addition} na \neno{subtraction}}{\textit{Adding and subtracting:} only with the same denominator}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
-  \textbf{Asili ileile:} jumlisha au toa kiasi tu; asili inabaki ileile.\par\vspace{2mm}
+  \zweisprachig{\textbf{Same denominator:} add or subtract only the numerators; the
+  denominator stays the same.}{\textbf{Asili ileile:} jumlisha au toa kiasi tu; asili
+  inabaki ileile.}\vspace{2mm}
   $\dfrac{2}{7} + \dfrac{3}{7} = \dfrac{5}{7}$
   \par\vspace{2mm}
-  \textbf{Asili tofauti:} kwanza badilisha sehemu zote ziwe na
-  \textbf{\begriff{common-denominator}}. Asili moja ni \begriff{lcm} ya asili zote.
+  \zweisprachig{\textbf{Different denominators:} first change all fractions to a
+  \textbf{common denominator}. The common denominator is the LCM of all denominators.}
+  {\textbf{Asili tofauti:} kwanza badilisha sehemu zote ziwe na
+  \textbf{\begriff{common-denominator}}. Asili moja ni \begriff{lcm} ya asili zote.}
   &
   \mfano{Work out $\dfrac{1}{4} + \dfrac{1}{6}$.}
-  KDS ya 4 na 6 ni 12:\par\vspace{1mm}
+  KDS ya 4 na 6 ni 12 \textcolor{swtext}{\textit{(the LCM of 4 and 6 is 12)}}:\par\vspace{1mm}
   $\dfrac{1}{4} + \dfrac{1}{6} = \dfrac{3}{12} + \dfrac{2}{12} = \dfrac{5}{12}$
   \par\vspace{2mm}
   $\dfrac{5}{6} - \dfrac{1}{4} = \dfrac{10}{12} - \dfrac{3}{12} = \dfrac{7}{12}$
 \end{tabular}
 
 \vspace{2mm}
-\achtung{Kamwe usijumlishe asili.}{$\dfrac{1}{2} + \dfrac{1}{3} = \dfrac{3}{6}
+\achtung{Kamwe usijumlishe asili. {\normalfont\color{swtext}\itshape Never add the
+denominators.}}{$\dfrac{1}{2} + \dfrac{1}{3} = \dfrac{3}{6}
 + \dfrac{2}{6} = \dfrac{5}{6}$ \quad \falsch{\dfrac{2}{5}}}
 
-\block{\Neno{multiplication}}{kiasi mara kiasi, asili mara asili}
+\block{\Neno{multiplication}}{\textit{Multiplying:} numerator times numerator, denominator times denominator}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
   $\dfrac{2}{3} \times \dfrac{3}{4} = \dfrac{2 \times 3}{3 \times 4} = \dfrac{6}{12} =
   \dfrac{1}{2}$\par\vspace{2mm}
-  {\small\color{grauton}Hapa hakuna haja ya asili moja. Ukirahisisha kabla ya kukokotoa,
-  kazi inapungua.}
+  {\small\color{grauton}\zweisprachig{Here no common denominator is needed. If you
+  simplify before working it out, there is less work.}{Hapa hakuna haja ya asili moja.
+  Ukirahisisha kabla ya kukokotoa, kazi inapungua.}}
   &
-  \textbf{Namba nzima mara sehemu:} namba inaingia kwenye kiasi tu.\par\vspace{2mm}
+  \zweisprachig{\textbf{Whole number times fraction:} the number goes into the numerator
+  only.}{\textbf{Namba nzima mara sehemu:} namba inaingia kwenye kiasi tu.}\vspace{2mm}
   $3 \times \dfrac{1}{5} = \dfrac{3}{1} \times \dfrac{1}{5} = \dfrac{3}{5}$ \quad
   \falsch{\dfrac{3}{15}}
 \end{tabular}
 
-\block{\Neno{division}}{zidisha kwa kinyume}
+\block{\Neno{division}}{\textit{Dividing:} multiply by the reciprocal}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
-  \textbf{\begriff{reciprocal}:} kiasi na asili zinabadilishana nafasi.\par\vspace{2mm}
+  \zweisprachig{\textbf{Reciprocal:} numerator and denominator swap places.}
+  {\textbf{\begriff{reciprocal}:} kiasi na asili zinabadilishana nafasi.}\vspace{2mm}
   $\dfrac{3}{4} \div \dfrac{2}{5} = \dfrac{3}{4} \times \dfrac{5}{2} = \dfrac{15}{8} =
   1\dfrac{7}{8}$
   &
-  \textbf{Sehemu kugawanya kwa namba nzima:} andika namba kama sehemu.\par\vspace{2mm}
+  \zweisprachig{\textbf{Fraction divided by a whole number:} write the number as a
+  fraction.}{\textbf{Sehemu kugawanya kwa namba nzima:} andika namba kama sehemu.}\vspace{2mm}
   $\dfrac{2}{3} \div 4 = \dfrac{2}{3} \times \dfrac{1}{4} = \dfrac{2}{12} = \dfrac{1}{6}$
 \end{tabular}
 
-\block{Kwa namba mchanganyiko}{inategemea tendo}
+\block{Kwa namba mchanganyiko}{\textit{With mixed numbers:} it depends on the operation}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
-  \textbf{Kujumlisha na kutoa:} vizima peke yake, sehemu peke yake.\par\vspace{2mm}
+  \zweisprachig{\textbf{Adding and subtracting:} wholes on their own, fractions on their
+  own.}{\textbf{Kujumlisha na kutoa:} vizima peke yake, sehemu peke yake.}\vspace{2mm}
   $2\dfrac{1}{2} + 1\dfrac{1}{3} = 3 + \dfrac{3}{6} + \dfrac{2}{6} = 3\dfrac{5}{6}$
   &
-  \textbf{Kuzidisha na kugawanya:} kwanza badilisha kila namba iwe sehemu.\par\vspace{2mm}
+  \zweisprachig{\textbf{Multiplying and dividing:} first change every number into a
+  fraction.}{\textbf{Kuzidisha na kugawanya:} kwanza badilisha kila namba iwe sehemu.}\vspace{2mm}
   $1\dfrac{1}{2} \times \dfrac{2}{3} = \dfrac{3}{2} \times \dfrac{2}{3} = \dfrac{6}{6} = 1$
 \end{tabular}
 
+\Needspace{50mm}
 \block{Kwa muhtasari}{at a glance}
 
 \begin{center}
 \renewcommand{\arraystretch}{1.3}
-\begin{tabular}{|l|c|l|}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{42mm}|c|>{\raggedright\arraybackslash}p{62mm}|}
   \hline
-  \textbf{Tendo} & \textbf{Asili moja?} & \textbf{Jinsi gani} \\ \hline
-  \Begriff{addition}, \begriff{subtraction} & \textbf{ndiyo} & jumlisha au toa kiasi,
-    asili inabaki \\
-  \Begriff{multiplication} & hapana & kiasi mara kiasi, asili mara asili \\
-  \Begriff{division} & hapana & zidisha kwa kinyume \\ \hline
+  \textbf{Tendo} & \textbf{Asili moja?} & \textbf{Jinsi gani} \\
+  \footnotesize\color{swtext}operation & \footnotesize\color{swtext}common denominator? &
+  \footnotesize\color{swtext}how \\ \hline
+  \Begriff{addition}, \begriff{subtraction} & \textbf{ndiyo} \textcolor{swtext}{(yes)} &
+    jumlisha au toa kiasi, asili inabaki\newline{\small\color{swtext}add or subtract the numerators, the denominator stays} \\
+  \Begriff{multiplication} & hapana \textcolor{swtext}{(no)} & kiasi mara kiasi, asili mara asili\newline{\small\color{swtext}numerator times numerator, denominator times denominator} \\
+  \Begriff{division} & hapana \textcolor{swtext}{(no)} & zidisha kwa kinyume\newline{\small\color{swtext}multiply by the reciprocal} \\ \hline
 \end{tabular}
 \end{center}
 
