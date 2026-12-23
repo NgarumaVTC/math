@@ -1,6 +1,6 @@
-% Zoezi b, mpangilio wa kufanya hesabu: mit Potenzen (BODMAS), Fehler finden als Zugabe.
-% Stufe 2: einfaches Englisch, Wortleiste im Merkkasten. Aufgaben links, Lösungen hinter dem
-% Knick.
+% Exercise b, order of operations: with powers (BODMAS), finding mistakes as extra.
+% Level b: simple English on top, Kiswahili below (\zweisprachig), word strip in the fact
+% box. Exercises left, answers behind the fold. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
@@ -22,18 +22,24 @@
 
 \begin{document}
 \selectlanguage{british}
-\blattkopf{Order of Operations}{Exercise b --- with powers \textcolor{grauton}{\textperiodcentered\ Mpangilio wa kufanya hesabu}}
+\blattkopf{Order of Operations}{Exercise b --- with powers\newline
+  \textcolor{swtext}{Mpangilio wa kufanya hesabu, zoezi b --- kwa vipeo}}
 \zeitplan{marking/5 min, working out/20 min, finding mistakes/extra}
 
 \merkkasten{%
-  \textbf{BODMAS: brackets, orders (powers), $\div\times$, $+-$.}\\[1mm]
-  The index belongs only to what stands \textbf{directly below} it --- not to a factor in
-  front, not to a minus in front.\\[1mm]
-  Exception, the power tower: \textbf{from the top down.}
+  \zweisprachig{\textbf{BODMAS: brackets, orders (powers), $\div\times$, $+-$.}}
+    {\textbf{BODMAS: mabano, vipeo, $\div\times$, $+-$.}}\vspace{1mm}
+  \zweisprachig{The index belongs only to what stands \textbf{directly below} it --- not
+    to a factor in front, not to a minus in front.}{Kipeo ni cha kile kilicho \textbf{chini
+    yake moja kwa moja} tu --- si cha kigawo kilicho mbele, si cha alama ya kutoa iliyo
+    mbele.}\vspace{1mm}
+  \zweisprachig{Exception, the power tower: \textbf{from the top down.}}{Isipokuwa, mnara
+    wa vipeo: \textbf{kutoka juu kwenda chini.}}
   \wortleiste{power, base-of-power, brackets, underline, cross-out, wrong}}
 
-\aufgabe{A}{\textbf{First look, then calculate.} In every expression, underline what is
-  worked out first. Do not work it out yet.\par\vspace{3mm}
+\aufgabe{A}{\zweisprachig{\textbf{First look, then calculate.} In every expression, underline
+  what is worked out first. Do not work it out yet.}{\textbf{Tazama kwanza, kisha
+  kokotoa.} Katika kila swali, pigia mstari kinachokokotolewa kwanza. Usikokotoe bado.}\vspace{3mm}
   \paar{a)}{4 + 2^3}{b)}{(4 + 2)^3}
   \paar{c)}{3 \times 2^2}{d)}{50 - 3 \times 4^2}
   \paar{e)}{-5^2}{f)}{2^{2^3}}}{0}{\raggedright
@@ -41,18 +47,20 @@
   a) $2^3$ \qquad b) $4 + 2$\\
   c) $2^2$ \qquad d) $4^2$\\
   e) $5^2$ \qquad f) $2^3$ (on top)\\[1mm]
-  {\color{grauton}e): the minus does not stand below the power.\newline
-  f): power tower, from the top down.}}
+  \zweisprachig{e): the minus does not stand below the power. f): power tower, from the
+  top down.}{e): alama ya kutoa haiko chini ya kipeo. f): mnara wa vipeo, kutoka juu
+  kwenda chini.}}
 
-\vspace{2mm}
-\aufgabe{B}{\textbf{Work it out.} The same expressions as in A. Write each step in a new
-  line that starts with $=$.\par\vspace{2mm}
+\newpage
+\aufgabe{B}{\zweisprachig{\textbf{Work it out.} The same expressions as in A. Write each step in a
+  new line that starts with $=$.}{\textbf{Kokotoa.} Maswali yaleyale kama katika A. Andika
+  kila hatua kwenye mstari mpya unaoanza na $=$.}\vspace{2mm}
   \paar{a)}{4 + 2^3}{b)}{(4 + 2)^3}
-  \vspace{32mm}
+  \vspace{28mm}
   \paar{c)}{3 \times 2^2}{d)}{50 - 3 \times 4^2}
-  \vspace{34mm}
+  \vspace{28mm}
   \paar{e)}{-5^2}{f)}{2^{2^3}}
-  \vspace{30mm}}{0}{\raggedright
+  \vspace{26mm}}{0}{\raggedright
   \textbf{B)}\\
   a) $4 + 8 = 12$\\
   b) $6^3 = 216$\\[1mm]
@@ -61,33 +69,35 @@
   d) $50 - 3 \times 16$\\
   $= 50 - 48 = 2$\\[1mm]
   e) $-25$\\
-  {\color{grauton}$(-5)^2$ would be $25$.}\\[1mm]
+  \zweisprachig{$(-5)^2$ would be $25$.}{$(-5)^2$ ingekuwa $25$.}\vspace{1mm}
   f) $2^8 = 256$\\
   {\color{grauton}not $4^3 = 64$.}}
 
-\newpage
 \sollbruchstelle
 \vspace{2mm}
 
-\aufgabe{C}{\textbf{Find the mistake.} Every calculation has a mistake. Cross out the
-  wrong line and work on correctly.\par\vspace{3mm}
-  a) \enspace $2 + 3^2 = 5^2 = 25$\par\vspace{12mm}
-  b) \enspace $4 \times 3^2 = 12^2 = 144$\par\vspace{12mm}
-  c) \enspace $20 - 4^2 \div 2 = 16^2 \div 2 = 128$\par\vspace{12mm}
-  d) \enspace $-2^4 = 16$\par\vspace{12mm}
-  e) \enspace $3^{2^2} = 9^2 = 81$ \quad {\small\color{grauton}Careful, tricky!}
-  \par\vspace{14mm}}{0}{\raggedright
+\aufgabe{C}{\zweisprachig{\textbf{Find the mistake.} Every calculation has a mistake. Cross out
+  the wrong line and work on correctly.}{\textbf{Tafuta kosa.} Kila hesabu ina kosa. Piga
+  mstari juu ya mstari usio sahihi na endelea kwa usahihi.}\vspace{3mm}
+  a) \enspace $2 + 3^2 = 5^2 = 25$\par\vspace{9mm}
+  b) \enspace $4 \times 3^2 = 12^2 = 144$\par\vspace{9mm}
+  c) \enspace $20 - 4^2 \div 2 = 16^2 \div 2 = 128$\par\vspace{9mm}
+  d) \enspace $-2^4 = 16$\par\vspace{9mm}
+  e) \enspace $3^{2^2} = 9^2 = 81$ \quad {\small\color{grauton}Careful, tricky! \textcolor{swtext}{Angalia, ni mtego!}}
+  \par\vspace{6mm}}{0}{\raggedright
   \textbf{C)}\\
   a) $2 + 9 = 11$\\
-  {\color{grauton}First the power, the plus waits.}\\[1mm]
+  \zweisprachig{First the power, the plus waits.}{Kwanza kipeo, kujumlisha kunasubiri.}\vspace{1mm}
   b) $4 \times 9 = 36$\\
-  {\color{grauton}The 4 does not stand below the index.}\\[1mm]
+  \zweisprachig{The 4 does not stand below the index.}{4 haiko chini ya kipeo.}\vspace{1mm}
   c) $20 - 16 \div 2 = 20 - 8 = 12$\\
-  {\color{grauton}The mistake was working out $20 - 4$ first: the index belongs only to
-  the 4, and plus and minus come last.}\\[1mm]
+  \zweisprachig{The mistake was working out $20 - 4$ first: the index belongs only to the
+  4, and plus and minus come last.}{Kosa lilikuwa kukokotoa $20 - 4$ kwanza: kipeo ni cha
+  4 tu, na kujumlisha na kutoa vinakuja mwisho.}\vspace{1mm}
   d) $-2^4 = -16$\\[1mm]
   e) $3^{2^2} = 3^4 = 81$\\
-  {\color{grauton}The answer is right by chance, the way is not: from the top down.
-  Check with $2^{2^3}$: $2^8 = 256$, not $4^3 = 64$.}}
+  \zweisprachig{The answer is right by chance, the way is not: from the top down. Check
+  with $2^{2^3}$: $2^8 = 256$, not $4^3 = 64$.}{Jibu ni sahihi kwa bahati, njia si
+  sahihi: kutoka juu kwenda chini. Hakiki kwa $2^{2^3}$: $2^8 = 256$, si $4^3 = 64$.}}
 
 \end{document}

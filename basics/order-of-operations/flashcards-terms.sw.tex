@@ -1,5 +1,6 @@
-% Kadi za kujifunzia: majina ya matendo na sifuri (Lernkarten Begriffe und Null). Frage
-% englisch, Antwort Kiswahili mit \sema; dieselben IDs wie die deutschen Karten.
+% Flashcards: terms and zero. Question in English; answer in English with the Kiswahili below
+% (\zweisprachig), then a sentence to say aloud (\sema). Vocabulary cards from the
+% glossary at the end. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
@@ -7,24 +8,27 @@
 \input{begriffe}
 
 \begin{document}
-{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Majina na sifuri}\par
-{\large\color{grauton}Flashcards: Terms and zero}\par\vspace{1mm}
-{\small Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa nyuma; namba ya kadi
-(ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele. \textbf{\color{akzent}Kumbuka}:
-andika kwenye kadi ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
-Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+{\color{akzent}\LARGE\bfseries Flashcards: Terms and zero}\par
+{\large\color{swtext}\itshape Kadi za kujifunzia: Majina na sifuri}\par\vspace{1mm}
+{\small\zweisprachig{Template to copy: question on the front, answer on the back; card
+number (ID) and year in small letters at the edge of the front. \textbf{\color{akzent}Note}:
+write it on the card if you want. After \textbf{\color{akzent}Say} comes an English
+sentence: read it aloud.}{Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa
+nyuma; namba ya kadi (ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele.
+\textbf{\color{akzent}Kumbuka}: andika kwenye kadi ukitaka. Baada ya
+\textbf{\color{akzent}Sema} kuna sentensi ya Kiingereza: isome kwa sauti.}}\vspace{3mm}
 
 \begin{karten}
 
-\thema{Majina na sifuri}
+\thema{Terms and zero \quad{\normalsize\color{swtext}\itshape Majina na sifuri}}
 
 \karte{K0010}{What are the numbers called in $\times$, $+$ and $-$?}{%
-  kigawo $\times$ kigawo $=$ \textbf{\neno{product}} (product)\newline kinachojumlishwa $+$ kinachojumlishwa $=$ \textbf{\neno{sum}} (sum)\newline kinachotolewa kutoka $-$ kinachotolewa $=$ \textbf{\neno{difference}} (difference)\sema{Factor times factor is the product.}}
+  factor $\times$ factor $=$ \textbf{product}\newline addend $+$ addend $=$ \textbf{sum}\newline minuend $-$ subtrahend $=$ \textbf{difference}\par{\color{swtext}\small kigawo $\times$ kigawo $=$ \textbf{\neno{product}}\newline kinachojumlishwa $+$ kinachojumlishwa $=$ \textbf{\neno{sum}}\newline kinachotolewa kutoka $-$ kinachotolewa $=$ \textbf{\neno{difference}}}\sema{Factor times factor is the product.}}
 
 \karte{K0011}{Zero in division: $0 \div 5$ and $5 \div 0$?}{%
-  $0 \div 5 = \mathbf{0}$ \newline $5 \div 0 = $ \textbf{haina jibu}; usigawanye kamwe kwa 0\sema{Never divide by zero.}}
+  $0 \div 5 = \mathbf{0}$\zweisprachig{$5 \div 0 = $ \textbf{no answer}; never divide by 0}{$5 \div 0 = $ \textbf{haina jibu}; usigawanye kamwe kwa 0}\sema{Never divide by zero.}}
 
-\thema{Maneno \quad{\normalsize\color{grauton}Kiswahili $\to$ English}}
+\thema{Maneno \quad{\normalsize\color{swtext}Words: Kiswahili $\to$ English}}
 
 \wortkarten{product, sum, difference, division-by-zero}
 
