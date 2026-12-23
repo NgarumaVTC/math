@@ -1,7 +1,7 @@
-% Zoezi, kuzidisha kwa safu: schriftlich multiplizieren, zwei- und dreistellig, mit
-% Dezimalpunkt als Zugabe (wie in Tanzania: Einerziffer zuerst, Platzhalter-Null). Stufe 2:
-% einfaches Englisch, Wortleiste mit Kiswahili. „may be left empty“ ersetzt durch „it is
-% correct to leave … empty“ (SMCP). Aufgaben links, Lösungen hinter dem Knick.
+% Exercise, long multiplication: two and three digits, with a decimal point as extra (as in
+% Tanzania: ones digit first, placeholder zero). Level b: simple English on top, Kiswahili
+% below (\zweisprachig), and the word strip. SMCP: "it is correct to leave ... empty".
+% Exercises left, answers behind the fold. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
@@ -91,20 +91,27 @@
 
 \begin{document}
 \selectlanguage{british}
-\blattkopf{Long Multiplication}{Exercise --- placeholder zeros keep the rows in place \textcolor{grauton}{\textperiodcentered\ Kuzidisha kwa safu}}
+\blattkopf{Long Multiplication}{Exercise --- placeholder zeros keep the rows in place\newline
+  \textcolor{swtext}{Kuzidisha kwa safu, zoezi --- sifuri za kushika nafasi zinashika mistari}}
 \zeitplan{two digits/15 min, three digits/10 min, with a decimal point/extra}
 
 \merkkasten{%
-  \textbf{Start with the ones digit of the bottom number.} Its product goes in the first
-  row, right-aligned.\\[1mm]
-  \textbf{Tens digit:} first a \textbf{placeholder 0} in the ones column, then the
-  product to its left. Hundreds digit: two placeholder zeros.\\[1mm]
-  \textbf{Write the carries small} in the tinted row above each product. The tinted row
-  above the bottom line belongs to the addition.}
+  \zweisprachig{\textbf{Start with the ones digit of the bottom number.} Its product goes
+    in the first row, right-aligned.}{\textbf{Anza na tarakimu ya mamoja ya namba ya
+    chini.} Zao lake linakwenda kwenye mstari wa kwanza, kulia.}\vspace{1mm}
+  \zweisprachig{\textbf{Tens digit:} first a \textbf{placeholder 0} in the ones column,
+    then the product to its left. Hundreds digit: two placeholder zeros.}
+    {\textbf{Tarakimu ya makumi:} kwanza \textbf{0 ya kushika nafasi} kwenye safu ya
+    mamoja, kisha zao kushoto kwake. Tarakimu ya mamia: sifuri mbili.}\vspace{1mm}
+  \zweisprachig{\textbf{Write the carries small} in the tinted row above each product. The
+    tinted row above the bottom line belongs to the addition.}
+    {\textbf{Andika namba za kubeba ndogo} kwenye mstari wenye rangi juu ya kila zao.
+    Mstari wenye rangi juu ya mstari wa chini ni wa kujumlisha.}}
 \wortleiste{placeholder-zero, carry, product, decimal-places, decimal-point, write,
   first-then}
 
-\aufgabe{A}{\textbf{Two digits.} Work it out.\par\vspace{2mm}
+\aufgabe{A}{\textbf{Two digits.} Work it out. \enspace\textcolor{swtext}{\textbf{Tarakimu mbili.}
+  Kokotoa.}\par\vspace{2mm}
   \imraster{20}{17}{%
     \malrechnung{0}{0}{a)}{357}{24}\malrechnung{11}{0}{b)}{649}{38}
     \malrechnung{0}{9}{c)}{806}{47}\malrechnung{11}{9}{d)}{735}{69}}}{0}{\raggedright
@@ -114,37 +121,46 @@
   b) $649 \times 38 = 24{,}662$\\
   {\color{grauton}$5192$ and $19{,}470$.}\\[1mm]
   c) $806 \times 47 = 37{,}882$\\
-  {\color{grauton}$5642$ and $32{,}240$. The 0 in $806$ is nothing special: $0 \times 7
-  = 0$, plus the carry.}\\[1mm]
+  {\color{grauton}$5642$ and $32{,}240$.}
+  \zweisprachig{The 0 in $806$ is nothing special: $0 \times 7 = 0$, plus the carry.}
+  {0 katika $806$ si kitu maalum: $0 \times 7 = 0$, jumlisha namba ya kubeba.}\vspace{1mm}
   d) $735 \times 69 = 50{,}715$\\
   {\color{grauton}$6615$ and $44{,}100$.}}
 
-\aufgabe{B}{\textbf{Three digits.} Three rows, the tens row with one placeholder 0, the
-  hundreds row with two. In a) there is a 0 in the bottom number.\par\vspace{2mm}
+\newpage
+\aufgabe{B}{\zweisprachig{\textbf{Three digits.} Three rows, the tens row with one
+  placeholder 0, the hundreds row with two. In a) there is a 0 in the bottom number.}
+  {\textbf{Tarakimu tatu.} Mistari mitatu, mstari wa makumi na 0 moja ya kushika nafasi,
+  wa mamia na mbili. Katika a) kuna 0 katika namba ya chini.}\vspace{2mm}
   \imraster{20}{10}{%
     \malrechnung{0}{0}{a)}{428}{305}\malrechnung{11}{0}{b)}{263}{147}}}{0}{\raggedright
   \textbf{B)}\\
   a) $428 \times 305 = 130{,}540$\\
-  {\color{grauton}$2140$, \ $0000$, \ $128{,}400$. It is correct to leave the row of zeros
-  empty; the hundreds row still needs its two placeholders.}\\[1mm]
+  {\color{grauton}$2140$, \ $0000$, \ $128{,}400$.}
+  \zweisprachig{It is correct to leave the row of zeros empty; the hundreds row still
+  needs its two placeholders.}{Ni sahihi kuacha mstari wa sifuri mtupu; mstari wa mamia
+  bado unahitaji sifuri zake mbili.}\vspace{1mm}
   b) $263 \times 147 = 38{,}661$\\
   {\color{grauton}$1841$, \ $10{,}520$, \ $26{,}300$.}}
 
-\newpage
 \sollbruchstelle
 \vspace{2mm}
 
-\aufgabe{C}{\textbf{With a decimal point.} Leave out the points and write the calculation
-  yourself in the squares. Work it out, count the decimal places of both numbers and put
-  the point in the answer.\par\vspace{2mm}
+\aufgabe{C}{\zweisprachig{\textbf{With a decimal point.} Leave out the points and write the
+  calculation yourself in the squares. Work it out, count the decimal places of both
+  numbers and put the point in the answer.}{\textbf{Kwa nukta ya desimali.} Acha nukta
+  na andika hesabu mwenyewe katika visanduku. Kokotoa, hesabu nafasi za desimali za namba
+  zote mbili na weka nukta katika jibu.}\vspace{2mm}
   a) \enspace $2.45 \times 3.2$ \qquad
   b) \enspace $1.25 \times 0.8$ \qquad
   c) \enspace $0.7 \times 0.04$\par\vspace{70mm}}{0}{\raggedright
   \textbf{C)}\\
   a) $245 \times 32 = 7840$, 3 places:\\ $7.840 = 7.84$\\[1mm]
   b) $125 \times 8 = 1000$, 3 places:\\ $1.000 = 1$\\
-  {\color{grauton}First place the point, then drop the zeros at the end.}\\[1mm]
+  \zweisprachig{First place the point, then drop the zeros at the end.}{Kwanza weka
+  nukta, kisha ondoa sifuri za mwisho.}\vspace{1mm}
   c) $7 \times 4 = 28$, 3 places:\\ $0.028$\\
-  {\color{grauton}Not enough digits, so fill with 0 in front.}}
+  \zweisprachig{Not enough digits, so fill with 0 in front.}{Tarakimu hazitoshi, kwa hiyo
+  jaza 0 mbele.}}
 
 \end{document}
