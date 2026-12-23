@@ -97,6 +97,7 @@ hundredths	desimali	hundredths	sehemu za mia	$0.01$	VETA
 thousandths	desimali	thousandths	sehemu za elfu	$0.001$	VETA		
 recurring-decimal	desimali	recurring decimal	desimali inayojirudia	$0.\overline{3}$	Vorschlag		
 round-off	desimali	round off	kadiria kwa kukaribisha	$3.58 \approx 3.6$	VETA		
+round-up	desimali	round up	kadiria juu	$89.1 \to 90$	Vorschlag		for whole items: blocks, bags, days
 approximately	desimali	approximately	takribani	$\approx$	VETA		
 estimate	desimali	estimate	kadiria		VETA, LP2019		
 estimate-noun	desimali	estimate (noun)	makadirio		LP2019		

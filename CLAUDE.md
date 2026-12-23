@@ -26,8 +26,10 @@ The repository is public.
 ## Language
 
 - **English is the source.** Kiswahili always goes with it (decided 23.12.2026; replaces
-  the decision of 06.12.2026 that Kiswahili carries the text). The existing `….sw.tex` are
-  rewritten chapter by chapter; the language suffix then goes.
+  the decision of 06.12.2026 that Kiswahili carries the text). All sheets are rewritten
+  so; since 23.12.2026 they carry no language suffix: `learning-tools.conf` (`sprache=sw`,
+  `schulart=vtc`) tells `praeambel.tex` and `cut_out.py` the default. A purely English
+  sheet keeps `.en` (`teaching/parents-learning/parents-learning.en.tex`).
 - Learner sheets keep three levels: a — Kiswahili carries, English terms beside it;
   b — simple English with Kiswahili glosses of the signal words; c — exam English,
   Kiswahili only as gloss. Levels b and c use `\selectlanguage{british}` after
@@ -36,7 +38,7 @@ The repository is public.
 - Flashcards: question English, answer English with Kiswahili; vocabulary cards
   Kiswahili → English.
 - **Glossary** `basics/glossary/glossary.tsv` (en, sw, symbol) is the only source of key
-  terms (still with a German column, see todo.org). Never write a term by hand a second
+  terms. Never write a term by hand a second
   time; if one is missing, add it there.
 - **Checking:** a Kiswahili teacher on site checks all Kiswahili (named nowhere in this
   repository). Axel checks the content by reading the English. Until checked, Kiswahili is
@@ -66,13 +68,13 @@ every two columns. Exercise column 114 mm, fact box 104 mm.
 
 ## Sheets
 
-- One folder per topic: `.tex`, `.pdf`. Notes per chapter (`notes.md`, English) are to be
-  written; the German notes went to aramge/mathe.
+- One folder per topic: `.tex`, `.pdf`. Notes per chapter go in `notes.md`, English
+  (first: `basics/glossary/notes.md`); the German notes went to aramge/mathe.
 - At most three exercises per lesson sheet, otherwise `…-a` and `…-b`. If exercise and
   answer do not fit comfortably on one page, use `\loesungsseite`: writing space beats
   page count. Every exercise sheet gets the faint 5 mm grid (`raster.tex`).
 - Flashcards: `\karte{ID}{question}{answer}`; attributes only in `flashcards/cards.tsv` and
-  `schedule.tsv` (still with the old `gymnasium` rows, see todo.org). IDs are assigned by `ids.py` from learning-tools,
+  `schedule.tsv` (one `vtc` row per active card: level I–III, L for teachers). IDs are assigned by `ids.py` from learning-tools,
   `--check` checks the tables; cut-out sheets come from its `cut_out.py`, never edit them by
   hand. The card register is independent of the one in aramge/mathe since 23.12.2026; the
   same ID means nothing there.

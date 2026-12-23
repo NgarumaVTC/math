@@ -16,23 +16,24 @@ target names stay, so links keep working.
   otherwise the extra task C goes to page 2 (writing space beats page count).
 - All Kiswahili written in the rewrite is unchecked, like before: it goes to the Kiswahili
   teacher with =basics/glossary/glossary-review.pdf=.
-* TODO Drop the language suffix =.sw= / =.en=
-=praeambel.tex= takes the sheet language from the jobname suffix (=.en=, =.sw=, otherwise
-German). Dropping it needs a per-repository default in learning-tools first; then rename
-the sources (the target names in =www/release.list= stay).
+* DONE Drop the language suffix =.sw=
+CLOSED: [2026-12-23]
+=learning-tools.conf= (=sprache=sw=, =schulart=vtc=) gives =praeambel.tex= and =cut_out.py=
+the default; 59 sources and PDFs renamed, the target names on the website stay. The purely
+English parents guide keeps =.en=.
 * TODO Notes per chapter in English
 The German =notes.de.org= went to aramge/mathe. What matters for Tanzania (adapted written
-methods, money in TZS, workshop examples) goes into a new =notes.md= per folder. First
-=basics/glossary/notes.de.org=, which is still here and German.
-* TODO Workshop version of "We paint the room"
-The German sheet (painting a room) stays in aramge/mathe: the VTC trains no painters. Own
-sheet with the same mathematics (area, subtract window and door in cm, round up to whole
-units, wage, cost in TZS) in a trade of the VTC. Proposal Masonry and Bricklaying,
-"Tunajenga ukuta": measure a real wall at the VTC, bricks per m², cement in 50 kg bags, the
-fundi's day wage; extra: +5 % waste and a price comparison. Later one sheet per trade:
-Carpentry (ceiling boards 1.2 × 2.4 m), Electrical (cable length, 100 m reels), Sewing
-(cloth for school uniforms). Have the figures confirmed by the instructor on site; until
-then mark them as assumed. (Noted 06.12.2026.)
+methods, money in TZS, workshop examples) goes into a new =notes.md= per folder. Done:
+=basics/glossary/notes.md= (23.12.2026). The others need what is learnt on site: write each
+when its chapter is first taught.
+* TODO Workshop sheet "We build a wall": confirm the figures
+Written on 23.12.2026: =basics/area-volume/exercise-build-wall.tex= (Masonry and
+Bricklaying: measure a wall, blocks per m², cement in 50 kg bags, the fundi's day wage,
++5 % breakage, price comparison). The figures are *assumed* and say so on the sheet: 10
+blocks per m², 40 blocks per bag, 60 blocks a day, TZS 30,000 a day, TZS 1,500 a block,
+TZS 18,000 a bag. Have the instructor confirm or correct them, then drop the remark. Later
+one sheet per trade: Carpentry (ceiling boards 1.2 × 2.4 m), Electrical (cable length,
+100 m reels), Sewing (cloth for school uniforms).
 * TODO Long multiplication: which written method?
 Ask which form is taught in Tanzanian schools (each line as a whole partial product with
 trailing zeros, or indented). Put that one first in =basics/long-multiplication/=.
@@ -40,21 +41,21 @@ trailing zeros, or indented). Put that one first in =basics/long-multiplication/
 * TODO Have the Kiswahili checked by a native speaker
 All Kiswahili and the glossary, ideally by someone who teaches mathematics in Tanzania.
 Especially the entries with source "Vorschlag".
-* TODO Rebuild =basics/book/basics-book.pdf=
-The source names the new address since 19.12.2026; the committed PDF still
-math.ngarumavtc.org (redirects, so not urgent).
-* TODO Web server: fetch learning-tools itself
-=scripts/publish.sh= fetches learning-tools into =build/= if it is missing. Cleaner: let
-=ngaruma-math-sync= (NgarumaVTC/nixos, =hosts/mkuu2/web.nix=) fetch it next to the
-repository and call it directly; then the wrapper can go.
-* TODO Flashcard selection for the VTC
-=schedule.tsv= still holds the rows for =gymnasium= (German school years) from before
-23.12.2026: =cut_out.py= picks the learner cards (years G, 5, 6) and the teacher cards
-(level L) from them. Give every card a =vtc= row (level I–III, or L for teachers), teach
-=cut_out.py= to select by =vtc=, then drop the =gymnasium= rows. 49 cards have no =vtc= row yet.
-* TODO Glossary without German
-=glossary.tsv= and =topics.tsv= still carry the column =de=: the learners' term list
-(=\begriffstabelle=, =begriffe.lua=) prints Kiswahili | symbol | English | German, and the
-flashcards name the topic in all three (=kartendaten.lua=). Drop the German column from
-those layouts in learning-tools (only where the glossary has no =de=, so aramge/mathe keeps
-it), then from the tables here.
+* DONE Rebuild the book
+CLOSED: [2026-12-23]
+=basics/book/basics-book.pdf= names www.ngarumavtc.org/math/ and is now titled for
+vocational training centres.
+* TODO Web server: fetch learning-tools itself — deploy mkuu2
+=ngaruma-math-sync= (NgarumaVTC/nixos, =hosts/mkuu2/web.nix=) fetches learning-tools next to
+the repository since 23.12.2026, not yet deployed. After the deploy, drop the wrapper
+=scripts/publish.sh= here.
+* DONE Flashcard selection for the VTC
+CLOSED: [2026-12-23]
+Every active card has a =vtc= row (45 added: level I with module and week still empty,
+teacher cards L); the =gymnasium= rows are gone. =cut_out.py= selects by the school type in
+=learning-tools.conf=; the cards show "Ngazi I". Still open: module and week for the 45 new
+rows, from the 36-week plan.
+* DONE Glossary without German
+CLOSED: [2026-12-23]
+=glossary.tsv= and =topics.tsv= without =de=; learning-tools sets the list with three
+columns then, aramge/mathe keeps its four.

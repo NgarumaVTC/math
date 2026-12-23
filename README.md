@@ -13,11 +13,11 @@ The finished sheets are at **https://www.ngarumavtc.org/math/**.
   Kiswahili, the exams are in English. Exercises come in three levels (a, b, c): at level a
   Kiswahili carries the text, at level c it is only a gloss beside exam English.
 - Until December 2026 the sheets were translations of German originals (now in
-  [aramge/mathe](https://github.com/aramge/mathe), independent since 23 December 2026). The
-  existing `….sw.tex` are being rewritten to English as the source, chapter by chapter.
+  [aramge/mathe](https://github.com/aramge/mathe), independent since 23 December 2026). Since
+  then English is the source and Kiswahili goes alongside; the files carry no language
+  suffix (`learning-tools.conf`: `sprache=sw`, `schulart=vtc`).
 - Every key term is kept once, in the glossary
-  [basics/glossary/glossary.tsv](basics/glossary/glossary.tsv): English, Kiswahili, symbol
-  (and still German, to be dropped).
+  [basics/glossary/glossary.tsv](basics/glossary/glossary.tsv): English, Kiswahili, symbol.
   The sheets take their terms from there (`\begriff{id}`).
 - Kiswahili counts as unchecked until a Kiswahili teacher in Tanzania has checked it.
 

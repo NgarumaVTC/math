@@ -1,0 +1,153 @@
+% Workshop exercise, area: "Tunajenga ukuta" — we build a wall. The workshop version of the
+% German sheet "Wir streichen das Zimmer" (aramge/mathe): the same mathematics in the trade
+% Masonry and Bricklaying. The learners measure a real wall at the VTC (length and height
+% in m, window and door in cm on purpose: 120 cm × 100 cm = 12,000 cm² = 1.20 m², not
+% 120 m²), then work out blocks, cement and the fundi's wage in TZS, rounding up to whole
+% blocks, bags and days.
+%
+% ASSUMED FIGURES, to be confirmed by the instructor on site (todo.org): 10 blocks per m²
+% (6-inch block 450 × 230 mm with joint), one bag of cement (50 kg) lays 40 blocks, the fundi
+% lays 60 blocks a day for TZS 30,000, a block costs TZS 1,500, a bag TZS 18,000. The sheet
+% says so in the task text. Example wall in the answers: 5.00 m × 2.40 m, window
+% 120 × 100 cm, door 90 × 210 cm.
+%
+% Level b/c: English on top, Kiswahili below (\zweisprachig). Exercises left, answers
+% behind the fold, 5 mm grid. Three pages: A, B, and the extra C alone on page 3, so every
+% part keeps room for working (page 3 is left out when there is no time for the extra). No name on the sheet. The Kiswahili is unchecked.
+\documentclass[11pt,a4paper]{article}
+\input{praeambel}
+\usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\input{fusszeile}
+\setlength{\parindent}{0pt}
+
+\definecolor{akzent}{HTML}{1F5F8B}
+\definecolor{kastenton}{HTML}{EEF4F9}
+\definecolor{grauton}{HTML}{999999}
+
+\input{arbeitsblatt}
+\input{begriffe}
+
+% Blank for a measured value.
+\newcommand{\luecke}{\rule[-0.6ex]{16mm}{0.4pt}}
+
+% Space for working below a part.
+\newcommand{\rechenraum}[1]{\par\vspace{#1}}
+
+\begin{document}
+\selectlanguage{british}
+
+\blattkopf{We build a wall}{Measuring, area, blocks, cement and cost\newline
+  \textcolor{swtext}{Tunajenga ukuta --- kupima, eneo, matofali, saruji na gharama}}
+\zeitplan{measure and area/25 min, blocks and fundi/20 min, a closer look/extra}
+
+\merkkasten{%
+  \zweisprachig{\textbf{First everything in the same unit, then calculate.}}{\textbf{Kwanza
+  kila kitu kwa kipimo kimoja, kisha kokotoa.}}\vspace{1mm}
+  $1$ m $= 100$ cm, \enspace but \enspace $1\text{ m}^2 = 100 \times 100\text{ cm}^2 =
+  10{,}000\text{ cm}^2$.\par\vspace{1mm}
+  \zweisprachig{From cm² to m²: the point moves \textbf{4} places to the left.}{Kutoka cm²
+  hadi m²: nukta inahama nafasi \textbf{4} kwenda kushoto.}
+  \wortleiste{area, length, height, width, round-up}}
+
+% Columns 22 + 38 + 38 mm, plus 2 × 2\tabcolsep ≈ 8.4 mm: 106.4 mm, fits the exercise column.
+\aufgabe{A}{\zweisprachig{\textbf{Measure and wall area.} Choose a wall of the workshop with a
+  window and a door. Measure it with the tape, to the whole cm.}{\textbf{Kupima na eneo la
+  ukuta.} Chagua ukuta wa karakana wenye dirisha na mlango. Upime kwa utepe, hadi sentimita
+  nzima.}\par\vspace{1mm}
+  {\renewcommand{\arraystretch}{2.1}%
+  \begin{tabular}{@{}p{22mm}p{38mm}p{38mm}@{}}
+    wall   & length \luecke\ m  & height \luecke\ m \\
+    window & width \luecke\ cm  & height \luecke\ cm \\
+    door   & width \luecke\ cm  & height \luecke\ cm \\
+  \end{tabular}}\par\vspace{2mm}
+  \begin{tikzpicture}[x=1mm,y=1mm,font=\scriptsize]
+    \draw[akzent,fill=akzent!8,line width=0.6pt] (0,0) rectangle (60,26);
+    \draw[akzent,fill=white,line width=0.6pt] (8,0) rectangle (19,22);
+    \node[grauton] at (13.5,11) {door};
+    \draw[akzent,fill=white,line width=0.6pt] (34,10) rectangle (50,22);
+    \node[grauton] at (42,16) {window};
+    \draw[<->,grauton] (0,-2.5) -- (60,-2.5);
+    \node[below] at (30,-2.5) {length};
+    \draw[<->,grauton] (-2.5,0) -- (-2.5,26);
+    \node[left] at (-2.5,13) {height};
+  \end{tikzpicture}\par\vspace{3mm}
+  a) \enspace\zweisprachig{What is the area of the whole wall, with window and door?}{Eneo la
+  ukuta mzima, pamoja na dirisha na mlango, ni kiasi gani?}
+  \rechenraum{12mm}
+  b) \enspace\zweisprachig{What are the areas of the window and the door? First in cm², then
+  in m².}{Maeneo ya dirisha na mlango ni kiasi gani? Kwanza kwa cm², kisha kwa m².}
+  \rechenraum{22mm}
+  c) \enspace\zweisprachig{How many m² must be built with blocks?}{Ni m² ngapi lazima
+  zijengwe kwa matofali?}
+  \rechenraum{12mm}}{0}{\raggedright
+  \textbf{A)} {\color{grauton}An example wall. With your figures it works the same way.}\\[1mm]
+  $5.00$ m $\times$ $2.40$ m; window $120 \times 100$ cm, door $90 \times 210$ cm.\\[2mm]
+  a) $5.00 \times 2.40 = 12.00\text{ m}^2$\\[1mm]
+  b) window: $120 \times 100 = 12{,}000\text{ cm}^2$\\ $= 1.20\text{ m}^2$\\
+  door: $90 \times 210 = 18{,}900\text{ cm}^2$\\ $= 1.89\text{ m}^2$\\
+  {\color{grauton}Not $120\text{ m}^2$: for areas the point moves 4 places.}\\[1mm]
+  c) $12.00 - 1.20 - 1.89$\\ $= 8.91\text{ m}^2$}
+
+\newpage
+
+\aufgabe{B}{\zweisprachig{\textbf{Blocks, cement and the fundi.} Use your area from A\,c). The
+  figures are assumed; your instructor gives the real ones.}{\textbf{Matofali, saruji na
+  fundi.} Tumia eneo lako kutoka A\,c). Takwimu ni za kukisia; mwalimu wako anatoa takwimu
+  halisi.}\par\vspace{2mm}
+  a) \enspace\zweisprachig{One m² of wall takes 10 blocks. How many blocks do you buy?}{Mita
+  ya mraba moja ya ukuta inahitaji matofali 10. Unanunua matofali mangapi?}
+  \rechenraum{16mm}
+  b) \enspace\zweisprachig{One bag of cement (50 kg) lays 40 blocks. How many bags do you
+  buy?}{Mfuko mmoja wa saruji (kg 50) unajenga matofali 40. Unanunua mifuko mingapi?}
+  \rechenraum{16mm}
+  c) \enspace\zweisprachig{A block costs TZS 1,500, a bag of cement TZS 18,000. What does
+  the material cost?}{Tofali moja linagharimu TZS 1,500, mfuko wa saruji TZS 18,000. Vifaa
+  vinagharimu kiasi gani?}
+  \rechenraum{20mm}
+  d) \enspace\zweisprachig{The fundi lays 60 blocks a day and earns TZS 30,000 a day. How
+  many days does he work? What does he earn?}{Fundi anajenga matofali 60 kwa siku na
+  analipwa TZS 30,000 kwa siku. Anafanya kazi siku ngapi? Analipwa kiasi gani?}
+  \rechenraum{20mm}}{0}{\raggedright
+  \textbf{B)} {\color{grauton}With the $8.91\text{ m}^2$ of the example wall.}\\[1mm]
+  a) $8.91 \times 10 = 89.1$\\ buy $90$ blocks\\
+  {\color{grauton}No half blocks: round up.}\\[1mm]
+  b) $90 \div 40 = 2.25$\\ buy $3$ bags\\[1mm]
+  c) $90 \times 1{,}500 = 135{,}000$\\
+  $3 \times 18{,}000 = 54{,}000$\\
+  material: TZS $189{,}000$\\[1mm]
+  d) $90 \div 60 = 1.5$ days\\
+  $1.5 \times 30{,}000 =$ TZS $45{,}000$}
+
+\vspace{2mm}
+\sollbruchstelle
+\newpage
+
+\aufgabe{C}{\textbf{A closer look.} \enspace\textcolor{swtext}{\textbf{Tazama kwa makini.}}\par\vspace{2mm}
+  a) \enspace\zweisprachig{Some blocks break. Add 5\,\% to the blocks from B\,a), before
+  rounding. How many blocks and bags now?}{Matofali mengine yanavunjika. Ongeza 5\,\% kwenye
+  matofali ya B\,a), kabla ya kukadiria juu. Sasa matofali mangapi na mifuko mingapi?}
+  \rechenraum{24mm}
+  b) \enspace\zweisprachig{Shop 1 sells a block for TZS 1,500 and brings them free. Shop 2
+  sells it for TZS 1,350, but transport costs TZS 15,000. Which shop is cheaper for your
+  blocks from a)?}{Duka la 1 linauza tofali kwa TZS 1,500 na kuyaleta bure. Duka la 2
+  linauza kwa TZS 1,350, lakini usafiri ni TZS 15,000. Duka lipi ni rahisi zaidi kwa
+  matofali yako ya a)?}
+  \rechenraum{26mm}
+  c) \enspace\zweisprachig{The fundi counts every started day as a full day. What does he
+  earn for the blocks from a)?}{Fundi anahesabu kila siku aliyoianza kuwa siku nzima.
+  Analipwa kiasi gani kwa matofali ya a)?}
+  \rechenraum{22mm}}{0}{\raggedright
+  \textbf{C)}\\
+  a) $89.1 \times 1.05 = 93.555$\\
+  $94$ blocks\\
+  $94 \div 40 = 2.35$: $3$ bags\\[1mm]
+  b) shop 1: $94 \times 1{,}500$\\ $= 141{,}000$\\
+  shop 2: $94 \times 1{,}350 + 15{,}000$\\ $= 126{,}900 + 15{,}000 = 141{,}900$\\
+  Shop 1, by TZS $900$.\\[1mm]
+  c) $94 \div 60 \approx 1.57$ days\\
+  started: $2$ days\\
+  $2 \times 30{,}000 =$ TZS $60{,}000$}
+
+\end{document}
