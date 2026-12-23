@@ -1,6 +1,7 @@
-% Zoezi, njia ya wahandisi: die richtige 1, umrechnen, Prozent als Zugabe. Stufe 2:
-% einfaches Englisch, Wortleiste im Merkkasten. „The 1 may be disguised“ heißt „The 1 often
-% looks different“ (SMCP). Aufgaben links, Lösungen hinter dem Knick.
+% Exercise, engineering method: the right 1, converting, percent as extra. Level b: simple
+% English on top, Kiswahili below (\zweisprachig), word strip in the fact box. "The 1 may be
+% disguised" is "the 1 often looks different" (SMCP). Exercises left, answers behind the
+% fold. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
@@ -30,18 +31,21 @@
 
 \begin{document}
 \selectlanguage{british}
-\blattkopf{Converting Units: the Engineering Method}{Exercise --- with the disguised 1 \textcolor{grauton}{\textperiodcentered\ Njia ya wahandisi}}
+\blattkopf{Converting Units: the Engineering Method}{Exercise --- with the disguised 1\newline
+  \textcolor{swtext}{Njia ya wahandisi, zoezi --- kwa 1 iliyojificha}}
 \zeitplan{the right 1/10 min, converting/20 min, percent/extra}
 
 \merkkasten{%
-  \textbf{Multiplying by 1 changes nothing.} The 1 often looks different:
-  $\eins{1000\e{g}}{1\e{kg}}$\\[1mm]
-  The \textbf{old} unit goes \textbf{below}, the \textbf{new} one \textbf{on top}. Then
-  the old one drops out.
+  \zweisprachig{\textbf{Multiplying by 1 changes nothing.} The 1 often looks different:
+    $\eins{1000\e{g}}{1\e{kg}}$}{\textbf{Kuzidisha kwa 1 hakubadilishi kitu.} Mara nyingi 1
+    inaonekana tofauti.}\vspace{1mm}
+  \zweisprachig{The \textbf{old} unit goes \textbf{below}, the \textbf{new} one
+    \textbf{on top}. Then the old one drops out.}{Kipimo cha \textbf{zamani} kinakwenda
+    \textbf{chini}, kipya \textbf{juu}. Kisha cha zamani kinaondoka.}
   \wortleiste{unit, cancel, convert}}
 
-\aufgabe{A}{\textbf{Which 1 do you need?} Only write the fraction, do not work it out
-  yet.\par\vspace{3mm}
+\aufgabe{A}{\zweisprachig{\textbf{Which 1 do you need?} Only write the fraction, do not work it
+  out yet.}{\textbf{Unahitaji 1 ipi?} Andika sehemu tu, usikokotoe bado.}\vspace{3mm}
   \paar{a)}{3 kg to g}{b)}{2000 m to km}
   \vspace{6mm}
   \paar{c)}{5 m to cm}{d)}{120 min to h}
@@ -54,8 +58,9 @@
   e) $\dfrac{1000\e{kg}}{1\e{t}}$ \quad f) $\dfrac{1\e{kg}}{1000\e{g}}$}
 
 \vspace{2mm}
-\aufgabe{B}{\textbf{Convert.} Write down the 1 and cross out the old unit on top and
-  below. For e) and f) you need two 1s.\par\vspace{3mm}
+\aufgabe{B}{\zweisprachig{\textbf{Convert.} Write down the 1 and cross out the old unit on top
+  and below. For e) and f) you need two 1s.}{\textbf{Badilisha.} Andika 1 na ufute kipimo
+  cha zamani juu na chini. Kwa e) na f) unahitaji 1 mbili.}\vspace{3mm}
   \paar{a)}{3.5 kg to g}{b)}{450 cm to m}
   \vspace{15mm}
   \paar{c)}{2.4 t to kg}{d)}{150 min to h}
@@ -75,8 +80,8 @@
 \sollbruchstelle
 \vspace{2mm}
 
-\aufgabe{C}{\textbf{With percentages.} $1 = 100\,\%$ is a disguised 1 too.
-  \par\vspace{3mm}
+\aufgabe{C}{\zweisprachig{\textbf{With percentages.} $1 = 100\,\%$ is a disguised 1 too.}
+  {\textbf{Kwa asilimia.} $1 = 100\,\%$ pia ni 1 iliyojificha.}\vspace{3mm}
   \paar{a)}{$\dfrac{1}{2}$ as a percentage}{b)}{$0.35$ as a percentage}
   \vspace{7mm}
   \paar{c)}{$\dfrac{3}{5}$ as a percentage}{d)}{$60\,\%$ as a decimal}

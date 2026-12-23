@@ -1,11 +1,15 @@
-% Karatasi ya maelezo „extra scharf“: kubadilisha vipimo kwa njia ya wahandisi (Merkblatt
-% Ingenieursmethode), Kiswahili mit englischen Fachwörtern. Jede Umrechnung ist ein Mal mit
-% einer verkleideten 1, die alte Einheit fällt heraus. Unterer Teil mit Prozent. „You may
-% always multiply by 1“ heißt „ni sahihi daima“ (es ist immer richtig), SMCP. Zwei
-% Musterbeispiele mit englischer Aufgabe.
+% Fact sheet "extra sharp": converting units by the engineering method (karatasi ya
+% maelezo: kubadilisha vipimo kwa njia ya wahandisi). English is the source; every paragraph
+% in both languages (\zweisprachig), shown Kiswahili first (\swzuersttrue, also set in
+% basics/book). Every conversion is a times with a disguised 1; the old unit drops out.
+% Lower part with percent. "You may always multiply by 1" is "it is always correct" (ni
+% sahihi daima), SMCP. Two worked examples with an English question. The Kiswahili is
+% unchecked.
 \ifdefined\imbuch\else
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
+\swzuersttrue
+\usepackage{needspace}
 \usepackage[top=13mm,bottom=13mm,left=18mm,right=18mm]{geometry}
 \usepackage{tikz}
 \usepackage{enumitem}
@@ -24,9 +28,10 @@
 
 \setlist[enumerate]{leftmargin=5mm,itemsep=0.8mm,topsep=0pt,parsep=0pt}
 
+% \block{heading}{English heading or task}; kept with the next lines.
 \newcommand{\block}[2]{%
-  \vspace{2.5mm}
-  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \Needspace{35mm}\vspace{2.5mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\normalsize\color{swtext} #2}
   \par\vspace{0.5mm}
   {\color{akzent}\hrule height 0.8pt}
   \par\vspace{2mm}}
@@ -34,7 +39,7 @@
 \newcommand{\achtung}[2]{%
   \begin{tikzpicture}
     \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
-          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\par #2};
   \end{tikzpicture}\par}
 
 % Einheit, weggekürzte Einheit, die verkleidete 1 (grün).
@@ -52,46 +57,56 @@
 \extrascharf
 
 {\color{akzent}\LARGE\bfseries Kubadilisha vipimo kwa njia ya wahandisi}\par
-{\large\color{grauton}Converting units: the engineering method}\par\vspace{1mm}
-{\small Tunazidisha kwa 1 tu, na kipimo kinatoka sahihi chenyewe. \textcolor{grauton}{Unahitaji:
-kurahisisha sehemu. Kama bado si imara, kifanyie mazoezi kwanza.}}\par
+{\large\color{swtext}\itshape Converting units: the engineering method}\par\vspace{1mm}
+{\small\zweisprachig{We only multiply by 1, and the unit comes out right by itself.
+\textcolor{grauton}{You need: simplifying fractions. If it is not yet firm, practise it
+first.}}{Tunazidisha kwa 1 tu, na kipimo kinatoka sahihi chenyewe. \textcolor{grauton}{Unahitaji:
+kurahisisha sehemu. Kama bado si imara, kifanyie mazoezi kwanza.}}}
 
 \wortschatz{engineering-method, identity-element, unit, cancel, convert, percentage}
 
-\block{Namba mbili zisizobadilisha kitu}{zinaitwa \neno{identity-element}}
+\block{Namba mbili zisizobadilisha kitu}{\textit{Two numbers that change nothing:} they are called identity elements}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
-  \textbf{1 katika kuzidisha:}\par\vspace{1mm}
+  \zweisprachig{\textbf{1 in multiplying:}}{\textbf{1 katika kuzidisha:}}\vspace{1mm}
   $1 \times 7 = 7$ \qquad $1 \times 2.5 = 2.5$\par\vspace{1mm}
-  {\small 1 ni \textbf{\begriff{identity-element}} cha kuzidisha.}
+  {\small\zweisprachig{1 is the \textbf{identity element} of multiplying.}{1 ni
+  \textbf{\begriff{identity-element}} cha kuzidisha.}}
   &
-  \textbf{0 katika kujumlisha:}\par\vspace{1mm}
+  \zweisprachig{\textbf{0 in adding:}}{\textbf{0 katika kujumlisha:}}\vspace{1mm}
   $0 + 7 = 7$ \qquad $0 + 2.5 = 2.5$\par\vspace{1mm}
-  {\small 0 ni \textbf{kipengele kisichobadilisha} cha kujumlisha.}
+  {\small\zweisprachig{0 is the \textbf{identity element} of adding.}{0 ni
+  \textbf{kipengele kisichobadilisha} cha kujumlisha.}}
 \end{tabular}
 
 \vspace{1mm}
-Kwa hiyo ni sahihi \textbf{daima} kuzidisha kwa 1. Namba inabaki ileile.
+\zweisprachig{So it is \textbf{always} correct to multiply by 1. The number stays the
+same.}{Kwa hiyo ni sahihi \textbf{daima} kuzidisha kwa 1. Namba inabaki ileile.}
 
-\block{1 ina sura nyingi}{kiasi kilekile juu na chini}
+\block{1 ina sura nyingi}{\textit{1 has many faces:} the same amount on top and below}
 
 \[
   1 = \eins{2}{2} = \eins{100}{100} = \eins{1000\e{g}}{1\e{kg}} = \eins{1\e{kg}}{1000\e{g}}
     = \eins{1000\e{kg}}{1\e{t}} = \eins{100\e{cm}}{1\e{m}} = \eins{60\e{min}}{1\e{h}}
 \]
-{\small\color{grauton}1000 g na 1 kg zina uzito sawa kabisa. Sehemu yenye kiasi kilekile
-juu na chini ni 1, kama $\frac{2}{2}$. Ni sahihi pia kuigeuza juu chini.}
+{\small\color{grauton}\zweisprachig{1000 g and 1 kg weigh exactly the same. A fraction with
+the same amount on top and below is 1, like $\frac{2}{2}$. It is also correct to turn it
+upside down.}{1000 g na 1 kg zina uzito sawa kabisa. Sehemu yenye kiasi kilekile juu na
+chini ni 1, kama $\frac{2}{2}$. Ni sahihi pia kuigeuza juu chini.}}
 
-\block{Mapishi}{kwa hatua tatu}
+\block{Mapishi}{\textit{The recipe:} in three steps}
 
 \begin{tabular}{@{}p{78mm}p{82mm}@{}}
   \vspace{0pt}
   \begin{enumerate}
-    \item \textbf{Andika:} namba pamoja na \begriff{unit}.
-    \item \textbf{Zidisha kwa 1 sahihi:} kipimo cha \emph{zamani} kinakwenda \emph{chini},
-      kipya \emph{juu}.
-    \item \textbf{\Begriff{cancel} na kokotoa:} kipimo cha zamani kiko mara moja juu na
-      mara moja chini; kinaondoka.
+    \item \zweisprachig{\textbf{Write:} the number together with the unit.}
+      {\textbf{Andika:} namba pamoja na \begriff{unit}.}
+    \item \zweisprachig{\textbf{Multiply by the right 1:} the \emph{old} unit goes
+      \emph{below}, the new one \emph{on top}.}{\textbf{Zidisha kwa 1 sahihi:} kipimo cha
+      \emph{zamani} kinakwenda \emph{chini}, kipya \emph{juu}.}
+    \item \zweisprachig{\textbf{Cancel and work it out:} the old unit is once on top and
+      once below; it drops out.}{\textbf{\Begriff{cancel} na kokotoa:} kipimo cha zamani
+      kiko mara moja juu na mara moja chini; kinaondoka.}
   \end{enumerate}
   &
   \vspace{0pt}
@@ -100,38 +115,43 @@ juu na chini ni 1, kama $\frac{2}{2}$. Ni sahihi pia kuigeuza juu chini.}
   1000\e{kg} = \mathbf{2500\e{kg}}$
 \end{tabular}
 
-\block{Mifano zaidi}{daima mapishi yaleyale}
+\block{Mifano zaidi}{\textit{More examples:} always the same recipe}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
-  \textbf{Kutoka kidogo hadi kikubwa:}\par\vspace{1mm}
+  \zweisprachig{\textbf{From small to big:}}{\textbf{Kutoka kidogo hadi kikubwa:}}\vspace{1mm}
   $750\weg{g} \times \textcolor{eins}{\dfrac{1\e{kg}}{1000\weg{g}}} =
   \dfrac{750}{1000}\e{kg} = \mathbf{0.75\e{kg}}$
   &
-  \textbf{Muda, bila kuhamisha nukta:}\par\vspace{1mm}
+  \zweisprachig{\textbf{Time, without moving the point:}}{\textbf{Muda, bila kuhamisha
+  nukta:}}\vspace{1mm}
   $90\weg{min} \times \textcolor{eins}{\dfrac{1\e{h}}{60\weg{min}}} =
   \dfrac{90}{60}\e{h} = \mathbf{1.5\e{h}}$
 \end{tabular}
 
 \vspace{2mm}
-\textbf{Hatua kadhaa:} 1 kadhaa tu, moja baada ya nyingine.\par\vspace{1mm}
+\zweisprachig{\textbf{Several steps:} just several 1s, one after the other.}
+{\textbf{Hatua kadhaa:} 1 kadhaa tu, moja baada ya nyingine.}\vspace{1mm}
 $3\weg{km} \times \textcolor{eins}{\dfrac{1000\weg{m}}{1\weg{km}}} \times
 \textcolor{eins}{\dfrac{100\e{cm}}{1\weg{m}}} = 3 \times 1000 \times 100\e{cm} =
 \mathbf{300{,}000\e{cm}}$
 
 \vspace{2.5mm}
-\achtung{Juu chini?}{Kipimo kinakuambia:\enspace
-$750\e{g} \times \dfrac{1000\e{g}}{1\e{kg}}$ \enspace Hapa gramu ziko juu mara mbili,
-hakuna kinachoondoka. Kwa hiyo \textbf{geuza sehemu}.}
+\achtung{Juu chini? {\normalfont\color{swtext}\itshape Upside down?}}{%
+\zweisprachig{The unit tells you:}{Kipimo kinakuambia:}\vspace{0.5mm}
+$750\e{g} \times \dfrac{1000\e{g}}{1\e{kg}}$\par\vspace{0.5mm}
+\zweisprachig{Here the grams are on top twice, nothing drops out. So \textbf{turn the
+fraction over}.}{Hapa gramu ziko juu mara mbili, hakuna kinachoondoka. Kwa hiyo
+\textbf{geuza sehemu}.}}
 
 \vspace{3mm}
 \begin{tikzpicture}
   \draw[prozent,line width=1pt,dashed] (0,0) -- (\linewidth-1pt,0);
   \node[fill=white,text=prozent,font=\bfseries,inner sep=2mm] at (0.5\linewidth-0.5pt,0)
-    {kwa asilimia};
+    {kwa asilimia \textcolor{swtext}{\mdseries\itshape with percent}};
 \end{tikzpicture}
 
 \vspace{-1mm}
-\block{Asilimia pia ni 1 iliyojificha}{asilimia maana yake ``kati ya mia''}
+\block{Asilimia pia ni 1 iliyojificha}{\textit{Percent is a hidden 1 too:} percent means ``out of a hundred''}
 
 \[
   1 = 100\,\% = \eins{100\,\%}{1} = \eins{1}{100\,\%}
@@ -139,11 +159,13 @@ hakuna kinachoondoka. Kwa hiyo \textbf{geuza sehemu}.}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
   \mfano{Write $\frac{3}{4}$ as a percentage.}
-  \textbf{Kuwa asilimia:} zidisha kwa $\textcolor{eins}{100\,\%}$.\par\vspace{1mm}
+  \zweisprachig{\textbf{Into a percentage:} multiply by $\textcolor{eins}{100\,\%}$.}
+  {\textbf{Kuwa asilimia:} zidisha kwa $\textcolor{eins}{100\,\%}$.}\vspace{1mm}
   $\dfrac{3}{4} \times \textcolor{eins}{100\,\%} = \mathbf{75\,\%}$ \qquad
   $0.25 \times \textcolor{eins}{100\,\%} = \mathbf{25\,\%}$
   &
-  \textbf{Kutoka asilimia:} kwa 1 iliyogeuzwa.\par\vspace{1mm}
+  \zweisprachig{\textbf{Out of a percentage:} with the 1 turned over.}{\textbf{Kutoka
+  asilimia:} kwa 1 iliyogeuzwa.}\vspace{1mm}
   $40\,\streich{\%} \times \textcolor{eins}{\dfrac{1}{100\,\streich{\%}}} = \dfrac{40}{100} =
   \mathbf{0.4}$
 \end{tabular}
