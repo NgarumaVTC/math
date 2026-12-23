@@ -1,448 +1,242 @@
 ID	Schulart	Stufe	Modul	Woche
-K0001	gymnasium	10		
-K0002	gymnasium	G		
-K0003	gymnasium	G		
-K0004	gymnasium	10		
-K0005	gymnasium	G		
-K0006	gymnasium	10		
-K0007	gymnasium	7		
-K0008	gymnasium	7		
-K0009	gymnasium	5		
-K0010	gymnasium	5		
 K0010	vtc	I	MATH 01	2
-K0011	gymnasium	5		
 K0011	vtc	I	MATH 01	2
-K0012	gymnasium	6		
-K0013	gymnasium	6		
-K0014	gymnasium	5		
-K0015	gymnasium	9		
-K0016	gymnasium	10		
-K0017	gymnasium	G		
 K0017	vtc	I		
-K0018	gymnasium	G		
 K0018	vtc	I		
-K0019	gymnasium	G		
 K0019	vtc	I		
-K0020	gymnasium	5		
 K0020	vtc	I		
-K0021	gymnasium	5		
 K0021	vtc	I		
-K0022	gymnasium	5		
 K0022	vtc	I		
-K0023	gymnasium	5		
 K0023	vtc	I		
-K0024	gymnasium	5		
 K0024	vtc	I		
-K0025	gymnasium	5		
 K0025	vtc	I		
-K0026	gymnasium	5		
 K0026	vtc	I		
-K0027	gymnasium	5		
 K0027	vtc	I		
-K0028	gymnasium	5		
 K0028	vtc	I		
-K0029	gymnasium	G		
 K0029	vtc	I	MATH 01	1
-K0030	gymnasium	G		
 K0030	vtc	I	MATH 01	1
-K0031	gymnasium	G		
 K0031	vtc	I	MATH 01	1
-K0032	gymnasium	G		
 K0032	vtc	I	MATH 01	1
-K0033	gymnasium	G		
 K0033	vtc	I	MATH 01	1
-K0034	gymnasium	G		
 K0034	vtc	I	MATH 01	1
-K0035	gymnasium	G		
 K0035	vtc	I	MATH 01	1
-K0036	gymnasium	G		
 K0036	vtc	I	MATH 01	1
-K0037	gymnasium	G		
 K0037	vtc	I	MATH 01	1
-K0038	gymnasium	6		
 K0038	vtc	I	MATH 01	1
-K0039	gymnasium	G		
 K0039	vtc	I	MATH 01	1
-K0040	gymnasium	G		
 K0040	vtc	I	MATH 01	1
-K0041	gymnasium	G		
 K0041	vtc	I	MATH 01	1
-K0042	gymnasium	G		
 K0042	vtc	I	MATH 01	1
-K0043	gymnasium	G		
 K0043	vtc	I	MATH 01	1
-K0044	gymnasium	6		
 K0044	vtc	I	MATH 01	1
-K0045	gymnasium	6		
 K0045	vtc	I	MATH 01	1
-K0046	gymnasium	6		
 K0046	vtc	I	MATH 01	1
-K0047	gymnasium	6		
 K0047	vtc	I	MATH 01	1
-K0048	gymnasium	5		
 K0048	vtc	I	MATH 01	1
-K0049	gymnasium	G		
 K0049	vtc	I	MATH 01	1
-K0050	gymnasium	G		
 K0050	vtc	I	MATH 01	1
-K0051	gymnasium	G		
 K0051	vtc	I	MATH 01	1
-K0052	gymnasium	G		
 K0052	vtc	I	MATH 01	1
-K0053	gymnasium	G		
 K0053	vtc	I	MATH 01	1
-K0054	gymnasium	G		
 K0054	vtc	I	MATH 01	1
-K0055	gymnasium	6		
 K0055	vtc	I	MATH 01	1
-K0056	gymnasium	6		
 K0056	vtc	I	MATH 01	1
-K0057	gymnasium	6		
 K0057	vtc	I	MATH 01	1
-K0058	gymnasium	5		
 K0058	vtc	I	MATH 01	1
-K0059	gymnasium	G		
 K0059	vtc	I	MATH 01	1
-K0060	gymnasium	G		
 K0060	vtc	I	MATH 01	2
-K0061	gymnasium	G		
 K0061	vtc	I	MATH 01	2
-K0062	gymnasium	G		
 K0062	vtc	I	MATH 01	2
-K0063	gymnasium	G		
 K0063	vtc	I	MATH 01	2
-K0064	gymnasium	G		
 K0064	vtc	I	MATH 01	2
-K0065	gymnasium	G		
 K0065	vtc	I	MATH 01	2
-K0066	gymnasium	G		
 K0066	vtc	I	MATH 01	2
-K0067	gymnasium	G		
 K0067	vtc	I	MATH 01	2
-K0068	gymnasium	G		
 K0068	vtc	I	MATH 01	2
-K0069	gymnasium	G		
 K0069	vtc	I	MATH 01	2
-K0070	gymnasium	G		
 K0070	vtc	I	MATH 01	2
-K0071	gymnasium	10		
-K0072	gymnasium	10		
-K0073	gymnasium	10		
-K0074	gymnasium	10		
-K0075	gymnasium	10		
-K0076	gymnasium	10		
-K0077	gymnasium	10		
-K0078	gymnasium	6		
+K0071	vtc	I		
+K0072	vtc	I		
+K0073	vtc	I		
+K0074	vtc	I		
+K0075	vtc	I		
+K0076	vtc	I		
+K0077	vtc	I		
 K0078	vtc	I	MATH 01	6
-K0079	gymnasium	6		
 K0079	vtc	I	MATH 01	6
-K0080	gymnasium	6		
 K0080	vtc	I	MATH 01	6
-K0081	gymnasium	6		
 K0081	vtc	I	MATH 01	6
-K0082	gymnasium	6		
 K0082	vtc	I	MATH 01	6
-K0083	gymnasium	6		
 K0083	vtc	I	MATH 01	6
-K0084	gymnasium	6		
 K0084	vtc	I	MATH 01	6
-K0085	gymnasium	6		
 K0085	vtc	I	MATH 01	6
-K0086	gymnasium	5		
 K0086	vtc	I	MATH 01	6
-K0087	gymnasium	6		
 K0087	vtc	I	MATH 01	6
-K0088	gymnasium	6		
 K0088	vtc	I	MATH 01	6
-K0089	gymnasium	6		
 K0089	vtc	I	MATH 01	6
-K0090	gymnasium	6		
 K0090	vtc	I	MATH 01	6
-K0091	gymnasium	6		
 K0091	vtc	I	MATH 01	6
-K0092	gymnasium	6		
 K0092	vtc	I	MATH 01	6
-K0093	gymnasium	6		
 K0093	vtc	I	MATH 01	3
-K0094	gymnasium	6		
 K0094	vtc	I	MATH 01	3
-K0095	gymnasium	G		
 K0095	vtc	I	MATH 01	3
-K0096	gymnasium	G		
 K0096	vtc	I	MATH 01	3
-K0097	gymnasium	G		
 K0097	vtc	I	MATH 01	3
-K0098	gymnasium	6		
 K0098	vtc	I	MATH 01	3
-K0099	gymnasium	6		
 K0099	vtc	I	MATH 01	3
-K0100	gymnasium	6		
 K0100	vtc	I	MATH 01	3
-K0101	gymnasium	6		
 K0101	vtc	I	MATH 01	3
-K0102	gymnasium	6		
 K0102	vtc	I	MATH 01	3
-K0103	gymnasium	6		
 K0103	vtc	I	MATH 01	3
-K0104	gymnasium	6		
 K0104	vtc	I	MATH 01	3
-K0105	gymnasium	6		
 K0105	vtc	I	MATH 01	3
-K0106	gymnasium	6		
 K0106	vtc	I	MATH 01	3
-K0107	gymnasium	6		
 K0107	vtc	I	MATH 01	3
-K0108	gymnasium	6		
 K0108	vtc	I	MATH 01	3
-K0109	gymnasium	6		
 K0109	vtc	I	MATH 01	4-7
-K0110	gymnasium	6		
 K0110	vtc	I	MATH 01	4-7
-K0111	gymnasium	6		
 K0111	vtc	I	MATH 01	4-7
-K0112	gymnasium	6		
 K0112	vtc	I	MATH 01	4-7
-K0113	gymnasium	6		
 K0113	vtc	I	MATH 01	4-7
-K0114	gymnasium	6		
 K0114	vtc	I	MATH 01	4-7
-K0115	gymnasium	6		
 K0115	vtc	I	MATH 01	4-7
-K0116	gymnasium	6		
 K0116	vtc	I	MATH 01	4-7
-K0117	gymnasium	6		
 K0117	vtc	I	MATH 01	4-7
-K0118	gymnasium	6		
 K0118	vtc	I	MATH 01	4-7
-K0119	gymnasium	6		
 K0119	vtc	I	MATH 01	4-7
-K0120	gymnasium	6		
 K0120	vtc	I	MATH 01	4-7
-K0121	gymnasium	6		
 K0121	vtc	I	MATH 01	4-7
-K0122	gymnasium	6		
 K0122	vtc	I	MATH 01	4-7
-K0123	gymnasium	6		
 K0123	vtc	I	MATH 01	4-7
-K0124	gymnasium	6		
 K0124	vtc	I	MATH 01	4-7
-K0125	gymnasium	6		
 K0125	vtc	I	MATH 01	4-7
-K0126	gymnasium	6		
 K0126	vtc	I	MATH 01	4-7
-K0127	gymnasium	6		
 K0127	vtc	I	MATH 01	4-7
-K0128	gymnasium	6		
 K0128	vtc	I	MATH 01	4-7
-K0129	gymnasium	6		
 K0129	vtc	I	MATH 01	4-7
-K0130	gymnasium	6		
 K0130	vtc	I	MATH 01	4-7
-K0131	gymnasium	6		
 K0131	vtc	I	MATH 01	4-7
-K0132	gymnasium	6		
 K0132	vtc	I	MATH 01	4-7
-K0133	gymnasium	6		
 K0133	vtc	I	MATH 01	4-7
-K0134	gymnasium	6		
 K0134	vtc	I	MATH 01	4-7
-K0135	gymnasium	6		
 K0135	vtc	I	MATH 01	4-7
-K0136	gymnasium	G		
 K0136	vtc	I	MATH 01	4-7
-K0137	gymnasium	6		
 K0137	vtc	I	MATH 01	4-7
-K0138	gymnasium	G		
 K0138	vtc	I	MATH 01	4-7
-K0139	gymnasium	6		
 K0139	vtc	I	MATH 01	4-7
-K0140	gymnasium	6		
 K0140	vtc	I	MATH 01	4-7
-K0141	gymnasium	6		
 K0141	vtc	I	MATH 01	4-7
-K0142	gymnasium	6*		
 K0142	vtc	I		
-K0143	gymnasium	6*		
 K0143	vtc	I		
-K0144	gymnasium	6*		
 K0144	vtc	I		
-K0145	gymnasium	6*		
 K0145	vtc	I		
-K0146	gymnasium	6*		
 K0146	vtc	I		
-K0147	gymnasium	6*		
 K0147	vtc	I		
-K0148	gymnasium	6*		
 K0148	vtc	I		
-K0149	gymnasium	6*		
 K0149	vtc	I		
-K0150	gymnasium	6*		
 K0150	vtc	I		
-K0151	gymnasium	6*		
 K0151	vtc	I		
-K0152	gymnasium	6*		
 K0152	vtc	I		
-K0153	gymnasium	6*		
 K0153	vtc	I		
-K0154	gymnasium	6*		
 K0154	vtc	I		
-K0155	gymnasium	6*		
 K0155	vtc	I		
-K0156	gymnasium	G		
 K0156	vtc	I	MATH 04	23-31
-K0157	gymnasium	5		
 K0157	vtc	I	MATH 04	23-31
-K0158	gymnasium	5		
 K0158	vtc	I	MATH 04	23-31
-K0159	gymnasium	5		
 K0159	vtc	I	MATH 04	23-31
-K0160	gymnasium	5		
 K0160	vtc	I	MATH 04	23-31
-K0161	gymnasium	5		
 K0161	vtc	I	MATH 04	23-31
-K0162	gymnasium	5		
 K0162	vtc	I	MATH 04	23-31
-K0163	gymnasium	5		
 K0163	vtc	I	MATH 04	23-31
-K0164	gymnasium	5		
 K0164	vtc	I	MATH 04	23-31
-K0165	gymnasium	5		
 K0165	vtc	I	MATH 04	23-31
-K0166	gymnasium	5		
 K0166	vtc	I	MATH 04	23-31
-K0167	gymnasium	5		
 K0167	vtc	I	MATH 04	23-31
-K0168	gymnasium	5		
 K0168	vtc	I	MATH 04	23-31
-K0169	gymnasium	5		
 K0169	vtc	I	MATH 04	23-31
-K0170	gymnasium	G		
-K0171	gymnasium	G		
-K0172	gymnasium	G		
-K0173	gymnasium	G		
-K0174	gymnasium	G		
-K0175	gymnasium	G		
-K0176	gymnasium	G		
-K0177	gymnasium	G		
-K0178	gymnasium	G		
-K0179	gymnasium	G		
-K0180	gymnasium	G		
-K0181	gymnasium	G		
-K0182	gymnasium	G		
-K0183	gymnasium	G		
-K0184	gymnasium	G		
-K0185	gymnasium	G		
-K0186	gymnasium	G		
-K0187	gymnasium	6		
-K0188	gymnasium	6		
-K0189	gymnasium	6		
-K0190	gymnasium	6		
-K0191	gymnasium	6		
+K0170	vtc	I		
+K0171	vtc	I		
+K0172	vtc	I		
+K0173	vtc	I		
+K0174	vtc	I		
+K0175	vtc	I		
+K0176	vtc	I		
+K0177	vtc	I		
+K0178	vtc	I		
+K0179	vtc	I		
+K0180	vtc	I		
+K0181	vtc	I		
+K0182	vtc	I		
+K0183	vtc	I		
+K0184	vtc	I		
+K0185	vtc	I		
+K0186	vtc	I		
+K0187	vtc	I		
+K0188	vtc	I		
+K0189	vtc	I		
+K0190	vtc	I		
 K0191	vtc	I	MATH 01	8
-K0192	gymnasium	6		
 K0192	vtc	I	MATH 01	8
-K0193	gymnasium	6		
 K0193	vtc	I	MATH 01	8
-K0194	gymnasium	6		
 K0194	vtc	I	MATH 01	8
-K0195	gymnasium	6		
 K0195	vtc	I	MATH 01	8
-K0196	gymnasium	6		
 K0196	vtc	I	MATH 01	8
-K0197	gymnasium	6		
 K0197	vtc	I	MATH 01	8
-K0198	gymnasium	6		
 K0198	vtc	I	MATH 01	8
-K0199	gymnasium	6		
 K0199	vtc	I	MATH 01	8
-K0200	gymnasium	6		
 K0200	vtc	I	MATH 01	8
-K0201	gymnasium	6		
 K0201	vtc	I	MATH 01	8
-K0202	gymnasium	6		
 K0202	vtc	I	MATH 01	8
-K0203	gymnasium	6		
 K0203	vtc	I	MATH 01	8
-K0204	gymnasium	6		
 K0204	vtc	I	MATH 01	9-10
-K0205	gymnasium	6		
 K0205	vtc	I	MATH 01	9-10
-K0206	gymnasium	6		
 K0206	vtc	I	MATH 01	9-10
-K0207	gymnasium	6		
 K0207	vtc	I	MATH 01	9-10
-K0208	gymnasium	6		
 K0208	vtc	I	MATH 01	9-10
-K0209	gymnasium	6		
 K0209	vtc	I	MATH 01	9-10
-K0210	gymnasium	6		
 K0210	vtc	I	MATH 01	9-10
-K0211	gymnasium	6		
 K0211	vtc	I	MATH 01	9-10
-K0212	gymnasium	5		
 K0212	vtc	I	MATH 01	9-10
-K0213	gymnasium	5		
 K0213	vtc	I	MATH 01	9-10
-K0214	gymnasium	5		
 K0214	vtc	I	MATH 01	9-10
-K0215	gymnasium	5		
 K0215	vtc	I	MATH 01	9-10
-K0216	gymnasium	5*		
-K0217	gymnasium	5*		
-K0218	gymnasium	5*		
-K0219	gymnasium	5*		
-K0220	gymnasium	5*		
-K0221	gymnasium	5*		
-K0222	gymnasium	5*		
-K0223	gymnasium	5*		
-K0224	gymnasium	5*		
-K0225	gymnasium	5*		
-K0226	gymnasium	5*		
-K0227	gymnasium	5*		
-K0228	gymnasium	5*		
-K0229	gymnasium	5*		
-K0230	gymnasium	L		
-K0231	gymnasium	L		
-K0232	gymnasium	L		
-K0233	gymnasium	L		
-K0234	gymnasium	L		
-K0235	gymnasium	L		
-K0236	gymnasium	L		
-K0237	gymnasium	G		
+K0216	vtc	I		
+K0217	vtc	I		
+K0218	vtc	I		
+K0219	vtc	I		
+K0220	vtc	I		
+K0221	vtc	I		
+K0222	vtc	I		
+K0223	vtc	I		
+K0224	vtc	I		
+K0225	vtc	I		
+K0226	vtc	I		
+K0227	vtc	I		
+K0228	vtc	I		
+K0229	vtc	I		
+K0230	vtc	L		
+K0231	vtc	L		
+K0232	vtc	L		
+K0233	vtc	L		
+K0234	vtc	L		
+K0235	vtc	L		
+K0236	vtc	L		
 K0237	vtc	I	MATH 01	2
-K0238	gymnasium	G		
 K0238	vtc	I	MATH 01	2
-K0239	gymnasium	G		
 K0239	vtc	I	MATH 01	2
-K0240	gymnasium	G		
 K0240	vtc	I	MATH 01	2
-K0241	gymnasium	G		
 K0241	vtc	I	MATH 01	2
-K0242	gymnasium	G		
 K0242	vtc	I	MATH 01	2
-K0243	gymnasium	G		
 K0243	vtc	I	MATH 01	2
-K0244	gymnasium	G		
 K0244	vtc	I	MATH 01	2
-K0245	gymnasium	G		
 K0245	vtc	I	MATH 01	2
-K0246	gymnasium	G		
 K0246	vtc	I	MATH 01	2
-K0247	gymnasium	G		
 K0247	vtc	I	MATH 01	2
-K0248	gymnasium	5		
 K0248	vtc	I		
-K0249	gymnasium	5		
 K0249	vtc	I		
-K0250	gymnasium	5		
 K0250	vtc	I		
-K0251	gymnasium	5		
 K0251	vtc	I		
-K0252	gymnasium	5		
 K0252	vtc	I		
-K0253	gymnasium	5		
 K0253	vtc	I		
-K0254	gymnasium	5		
 K0254	vtc	I		
-K0255	gymnasium	5		
 K0255	vtc	I		

@@ -4,9 +4,10 @@
 \documentclass[11pt]{article}
 \input{praeambel}
 \input{karteikarten}
+\kartenschulart{vtc}
 \usepackage{longtable}
 \input{begriffe}
-% aus basics/units-engineering-method/flashcards-engineering-method.sw.tex
+% aus basics/units-engineering-method/flashcards-engineering-method.tex
 \definecolor{warnung}{HTML}{B45309}
 \definecolor{eins}{HTML}{2E7D32}
 % Einheit, weggekürzte Einheit (Strich mit TikZ, das Paket cancel zieht line10 herein).
@@ -18,14 +19,14 @@
 
 \begin{document}
 
-% ---- basics/order-of-operations/flashcards-terms.sw.tex
+% ---- basics/order-of-operations/flashcards-terms.tex
 \merkblatt{Mpangilio wa kufanya hesabu}
 \karte{K0010}{What are the numbers called in $\times$, $+$ and $-$?}{%
   factor $\times$ factor $=$ \textbf{product}\newline addend $+$ addend $=$ \textbf{sum}\newline minuend $-$ subtrahend $=$ \textbf{difference}\par{\color{swtext}\small kigawo $\times$ kigawo $=$ \textbf{\neno{product}}\newline kinachojumlishwa $+$ kinachojumlishwa $=$ \textbf{\neno{sum}}\newline kinachotolewa kutoka $-$ kinachotolewa $=$ \textbf{\neno{difference}}}\sema{Factor times factor is the product.}}
 \karte{K0011}{Zero in division: $0 \div 5$ and $5 \div 0$?}{%
   $0 \div 5 = \mathbf{0}$\zweisprachig{$5 \div 0 = $ \textbf{no answer}; never divide by 0}{$5 \div 0 = $ \textbf{haina jibu}; usigawanye kamwe kwa 0}\sema{Never divide by zero.}}
 
-% ---- basics/flashcards-basics/flashcards-basics.sw.tex
+% ---- basics/flashcards-basics/flashcards-basics.tex
 \merkblatt{Kubadilisha vipimo}
 \karte{K0017}{Units of length from big to small --- with the conversion numbers?}{%
   km \;$\xrightarrow{1000}$\; m \;$\xrightarrow{10}$\; dm \;$\xrightarrow{10}$\; cm \;$\xrightarrow{10}$\; mm\sema{One metre is one hundred centimetres.}\zusatz{1 m $=$ 100 cm $=$ 1000 mm.}}
@@ -117,7 +118,7 @@
 \karte{K0059}{How do I check a long division?}{%
   \zweisprachig{Answer \textbf{times} divisor $=$ the first number.}{Jibu \textbf{mara} kigawanyo $=$ namba ya kwanza.}$456 \times 6 = 2736$ \qquad $1.75 \times 4 = 7$\sema{Answer times divisor gives the first number.}}
 
-% ---- basics/order-of-operations/flashcards-order-of-operations.sw.tex
+% ---- basics/order-of-operations/flashcards-order-of-operations.tex
 \merkblatt{Mpangilio wa kufanya hesabu}
 \karte{K0060}{Why is there a fixed order of operations?}{%
   \zweisprachig{It is an \textbf{agreement}, so that everyone gets the same answer.}{Ni \textbf{makubaliano}, ili kila mtu apate jibu lilelile.}\sema{It is an agreement.}\zusatz{\zweisprachig{Without it, $3 + 4 \times 5$ would have two answers: 23 and 35.}{Bila hayo, $3 + 4 \times 5$ ingekuwa na majibu mawili: 23 na 35.}}}
@@ -141,8 +142,22 @@
   \zweisprachig{Yes. The minus separates them; they do not disturb each other:}{Ndiyo. Alama ya kutoa inazitenganisha; hazisumbuani:}$20 - 4 = 16$\sema{Yes, the minus separates them.}}
 \karte{K0070}{How do I write down a calculation with several steps?}{%
   \zweisprachig{\textbf{One step per line}; every line starts with $=$.\newline Underline what comes next; copy everything else unchanged.}{\textbf{Hatua moja kwa kila mstari}; kila mstari unaanza na $=$.\newline Pigia mstari kinachofuata; nakili kila kitu kingine bila kubadilisha.}\sema{One step per line.}\zusatz{\zweisprachig{Then a mistake is exactly in the line where it happened, and it is found.}{Hapo kosa liko hasa kwenye mstari lilipotokea, na linapatikana.}}}
+\karte{K0071}{Order of operations, with powers?}{%
+  \zweisprachig{\textbf{BODMAS: brackets, orders, division and multiplication, addition and subtraction.}}{\textbf{BODMAS: mabano, vipeo, kugawanya na kuzidisha, kujumlisha na kutoa.}}\sema{Brackets, orders, division, multiplication, addition, subtraction.}\zusatz{\zweisprachig{Powers come before $\times$, because a power itself is repeated multiplying.}{Vipeo vinakuja kabla ya $\times$, kwa sababu kipeo chenyewe ni kuzidisha kunakorudiwa.}}}
+\karte{K0072}{What does $2^3$ mean? What are the parts called?}{%
+  $2^3 = 2 \times 2 \times 2 = 8$\zweisprachig{2 is the \textbf{base}, 3 is the \textbf{index}, 8 is the \textbf{power}.}{2 ni \textbf{msingi} (base), 3 ni \textbf{kipeo} (index), 8 ni \textbf{thamani ya kipeo}.}\sema{Two cubed is eight.}\zusatz{\zweisprachig{$2^3$ is not $2 \times 3 = 6$.}{$2^3$ si $2 \times 3 = 6$.}}}
+\karte{K0073}{$2 + 3^2 \times 4 = \;?$}{%
+  $2 + 9 \times 4 = 2 + 36 = \mathbf{38}$\sema{First the power, then times, then plus.}}
+\karte{K0074}{$3 \times 2^2 = \;?$}{%
+  $3 \times 4 = \mathbf{12}$ \quad not \textcolor{swtext}{(si)} $6^2 = 36$\zweisprachig{The index belongs only to what is \textbf{directly below} it.}{Kipeo ni cha kile kilicho \textbf{chini yake moja kwa moja} tu.}\sema{The index belongs only to the two.}\zusatz{\zweisprachig{If it is for both, you need brackets: $(3 \times 2)^2 = 36$.}{Kikiwa cha zote mbili, unahitaji mabano: $(3 \times 2)^2 = 36$.}}}
+\karte{K0075}{$(4 + 2)^2 = \;?$}{%
+  $6^2 = \mathbf{36}$ \quad not \textcolor{swtext}{(si)} $4^2 + 2^2 = 20$\zweisprachig{First the brackets, then the power.}{Kwanza mabano, kisha kipeo.}\sema{First the brackets, then the power.}\zusatz{\zweisprachig{This mistake comes back later with letters: $(a + b)^2$ is \emph{not} $a^2 + b^2$.}{Kosa hili linarudi baadaye kwa herufi: $(a + b)^2$ \emph{si} $a^2 + b^2$.}}}
+\karte{K0076}{$-3^2$ and $(-3)^2$ --- what is the difference?}{%
+  $-3^2 = -(3 \times 3) = \mathbf{-9}$\newline $(-3)^2 = (-3) \times (-3) = \mathbf{9}$\zweisprachig{Without brackets the minus is not below the index.}{Bila mabano, alama ya kutoa haiko chini ya kipeo.}\sema{Minus three squared is minus nine.}}
+\karte{K0077}{Order of operations: is there an exception to ``equal rank from left to right''?}{%
+  \zweisprachig{Yes, the \textbf{power tower}: from the top down.}{Ndiyo, \textbf{mnara wa vipeo}: kutoka juu kwenda chini.}$2^{3^2} = 2^9 = \mathbf{512}$ \quad not \textcolor{swtext}{(si)} $8^2 = 64$\sema{A power tower goes from the top down.}\zusatz{\zweisprachig{It is rare. Otherwise equal rank from left to right always works.}{Ni nadra. Vinginevyo daraja sawa kutoka kushoto kwenda kulia inafanya kazi daima.}}}
 
-% ---- basics/place-value-decimals/flashcards-place-value.sw.tex
+% ---- basics/place-value-decimals/flashcards-place-value.tex
 \merkblatt{Thamani ya tarakimu na desimali}
 \karte{K0078}{Decimals: what are the places around the point called, from left to right?}{%
   \zweisprachig{Th, H, T, O, \textbf{point}, t, h, th:\newline thousands, hundreds, tens, ones, tenths, hundredths, thousandths}{Th, H, T, O, \textbf{nukta}, t, h, th:\newline maelfu, mamia, makumi, mamoja, sehemu za kumi, za mia, za elfu}\sema{Thousands, hundreds, tens, ones, point, tenths, hundredths, thousandths.}}
@@ -175,7 +190,7 @@
 \karte{K0092}{Where is the point in a whole number?}{%
   \zweisprachig{It is not visible; it is after the last digit: $42 = 42.0$.}{Haionekani; iko nyuma ya tarakimu ya mwisho: $42 = 42.0$.}\sema{In a whole number the point is after the last digit.}}
 
-% ---- basics/divisibility/flashcards-divisibility.sw.tex
+% ---- basics/divisibility/flashcards-divisibility.tex
 \merkblatt{Kugawanyika, KKS na KDS}
 \karte{K0093}{What is a \textbf{factor} of a number?}{%
   \zweisprachig{A number that divides it \textbf{without a remainder}.\newline Factors of 12: 1, 2, 3, 4, 6, 12}{Namba inayoigawanya \textbf{bila baki}.\newline Vigawo vya 12: 1, 2, 3, 4, 6, 12}\sema{A factor divides the number without a remainder.}}
@@ -210,7 +225,7 @@
 \karte{K0108}{How do I find the LCM of 12 and 18?}{%
   \zweisprachig{Go through the multiples of the \textbf{bigger} number until the smaller one divides it:\newline 18 no, \textbf{36} yes.}{Pitia vigawe vya namba \textbf{kubwa zaidi} mpaka namba ndogo iigawanye:\newline 18 hapana, \textbf{36} ndiyo.}\sema{The LCM of twelve and eighteen is thirty-six.}}
 
-% ---- basics/fractions/flashcards-fractions.sw.tex
+% ---- basics/fractions/flashcards-fractions.tex
 \merkblatt{Sehemu}
 \karte{K0109}{Fraction: what do the numerator and the denominator say?}{%
   \zweisprachig{\textbf{Denominator}: into how many equal parts the whole is cut.\newline \textbf{Numerator}: how many parts I take.}{\textbf{\Neno{denominator}}: \neno{whole} kimekatwa vipande vingapi vilivyo sawa.\newline \textbf{\Neno{numerator}}: ninachukua vipande vingapi.}\sema{The denominator is the number of equal parts.}\zusatz{\zweisprachig{Numerator on top, denominator below.}{Kiasi juu, asili chini.}}}
@@ -253,7 +268,7 @@
 \karte{K0128}{Fractions: for which operations do I need a common denominator?}{%
   \zweisprachig{Only for \textbf{adding and subtracting}. Not for multiplying and dividing.}{Kwa \textbf{kujumlisha na kutoa} tu. Si kwa kuzidisha na kugawanya.}\sema{You need a common denominator only for adding and subtracting.}}
 
-% ---- basics/fraction-decimal/flashcards-fraction-decimal.sw.tex
+% ---- basics/fraction-decimal/flashcards-fraction-decimal.tex
 \merkblatt{Sehemu na desimali}
 \karte{K0129}{Decimal to fraction: where does the denominator come from?}{%
   \zweisprachig{From the number of \textbf{places after the point}:\newline 1 place: 10, \ 2 places: 100, \ 3 places: 1000.}{Kutoka idadi ya \textbf{nafasi baada ya nukta}:\newline nafasi 1: 10, \ nafasi 2: 100, \ nafasi 3: 1000.}\sema{Two decimal places give the denominator one hundred.}}
@@ -282,7 +297,7 @@
 \karte{K0141}{How do I compare a fraction with a decimal?}{%
   \zweisprachig{Write both \textbf{the same way}, most easily as decimals.}{Andika zote \textbf{kwa njia moja}, kwa urahisi kama desimali.}$\dfrac{3}{5} = 0.60 > 0.58$\sema{Write both as decimals, then compare.}}
 
-% ---- basics/units-engineering-method/flashcards-engineering-method.sw.tex
+% ---- basics/units-engineering-method/flashcards-engineering-method.tex
 \merkblatt{Kubadilisha vipimo kwa njia ya wahandisi}
 \karte{K0142}{What is 1 called with respect to multiplication?}{%
   \zweisprachig{The \textbf{identity element} of multiplying: it changes nothing in multiplying.}{\textbf{Kipengele kisichobadilisha} cha kuzidisha: hakibadilishi kitu katika kuzidisha.}$1 \times 7 = 7$\sema{One is the identity element of multiplication.}}
@@ -313,7 +328,7 @@
 \karte{K0155}{Engineering method: 40\,\% as a decimal?}{%
   $40\,\streich{\%} \times \dfrac{1}{100\,\streich{\%}} = \mathbf{0.4}$\sema{Forty percent is zero point four.}}
 
-% ---- basics/area-volume/flashcards-area-volume.sw.tex
+% ---- basics/area-volume/flashcards-area-volume.tex
 \merkblatt{Eneo na ujazo}
 \karte{K0156}{What is the \textbf{perimeter} of a shape?}{%
   \zweisprachig{The length of \textbf{the way once round the shape on the outside}.}{Urefu wa \textbf{njia ya kuzunguka umbo mara moja kwa nje}.}\sema{The perimeter is the way round the shape.}}
@@ -344,7 +359,7 @@
 \karte{K0169}{Volume: how much is 1 litre in dm³?}{%
   $1\text{ l} = \mathbf{1\text{ dm}^3}$\sema{One litre is one cubic decimetre.}\zusatz{\zweisprachig{$1\text{ ml} = 1\text{ cm}^3$, \ $1\text{ m}^3 = 1000$ l.}{$1\text{ ml} = 1\text{ cm}^3$, \ $1\text{ m}^3 = 1000$ l.}}}
 
-% ---- basics/word-problems/flashcards-word-problems.sw.tex
+% ---- basics/word-problems/flashcards-word-problems.tex
 \merkblatt{Maswali ya hadithi}
 \karte{K0170}{Word problem: which five steps do I go through?}{%
   \zweisprachig{1.\ find the question \ 2.\ write down the facts \ 3.\ plan the calculation \ 4.\ work it out and check \ 5.\ answer sentence}{1.\ tafuta swali \ 2.\ andika taarifa \ 3.\ panga hesabu \ 4.\ kokotoa na hakiki \ 5.\ sentensi ya jibu}\sema{Question, facts, calculation, check, answer sentence.}}
@@ -371,7 +386,7 @@
 \karte{K0181}{Word problem with clock times: 7:45 plus 1 h 25 min?}{%
   \textbf{9:10}\sema{It arrives at ten past nine.}\zusatz{\zweisprachig{First up to the full hour: 7:45 plus 15 min is 8:00, then 1 h 10 min more.}{Kwanza hadi saa kamili: 7:45 jumlisha dakika 15 ni 8:00, kisha saa 1 dakika 10 zaidi.}}}
 
-% ---- basics/charts-mean/flashcards-charts.sw.tex
+% ---- basics/charts-mean/flashcards-charts.tex
 \merkblatt{Grafu na wastani}
 \karte{K0182}{Chart: what do I look at first?}{%
   \zweisprachig{\textbf{Title, axes, scale}: what is it about, what is on the axes, what is one box worth?}{\textbf{Kichwa, mihimili, skeli}: inahusu nini, nini kiko kwenye mihimili, kisanduku kimoja kina thamani gani?}\sema{First the title, the axes and the scale.}}
@@ -392,7 +407,7 @@
 \karte{K0190}{Mean of 12, 8, 15, 10, 5?}{%
   $50 \div 5 = \mathbf{10}$\sema{The mean is ten.}}
 
-% ---- basics/percent-basics/flashcards-percent-basics.sw.tex
+% ---- basics/percent-basics/flashcards-percent-basics.tex
 \merkblatt{Asilimia rahisi}
 \karte{K0191}{What does \textbf{percent} mean?}{%
   \zweisprachig{\textbf{``Out of a hundred''.}}{\textbf{``Kati ya mia''.}}$1\,\% = \dfrac{1}{100} = 0.01$\sema{Percent means out of a hundred.}}
@@ -421,7 +436,7 @@
 \karte{K0203}{Percent: is 25\,\% always the same amount?}{%
   \zweisprachig{\textbf{No.} 25\,\% of TZS 800 is TZS 200, of TZS 8,000 it is TZS 2,000.}{\textbf{Hapana.} 25\,\% ya TZS 800 ni TZS 200, ya TZS 8,000 ni TZS 2,000.}\sema{Always ask: percent of what?}\zusatz{\zweisprachig{Always look what the percentage is of.}{Daima tazama asilimia ni ya nini.}}}
 
-% ---- basics/ratios/flashcards-ratios.sw.tex
+% ---- basics/ratios/flashcards-ratios.tex
 \merkblatt{Uwiano na skeli}
 \karte{K0204}{What does the \textbf{ratio} $2 : 3$ mean?}{%
   \zweisprachig{For \textbf{2 parts} of one thing there are \textbf{3 parts} of the other.}{Kwa \textbf{vipande 2} vya kitu kimoja kuna \textbf{vipande 3} vya kitu kingine.}\sema{Two to three.}\zusatz{\zweisprachig{Read: ``two to three''.}{Soma: ``mbili kwa tatu''.}}}
@@ -448,7 +463,7 @@
 \karte{K0215}{Scale $1 : 50{,}000$: 4 cm on the map. How far in reality?}{%
   $200{,}000\text{ cm} = 2000\text{ m} = \mathbf{2\text{ km}}$\sema{Two kilometres.}}
 
-% ---- basics/learning/flashcards-learning.sw.tex
+% ---- basics/learning/flashcards-learning.tex
 \merkblatt{Jinsi kujifunza kunavyofanya kazi}
 \karte{K0216}{Learning: what helps more --- \textbf{reading} it again or \textbf{testing} myself?}{%
   \zweisprachig{\textbf{Testing myself.} Reading again feels good, because everything looks familiar --- but only a little stays.}{\textbf{Kujipima.} Kusoma tena kunapendeza, kwa sababu kila kitu kinaonekana kinajulikana --- lakini kidogo tu kinabaki.}\sema{Testing yourself helps more than reading again.}}
@@ -479,7 +494,7 @@
 \karte{K0229}{Learning feels \textbf{hard}. Am I doing something wrong?}{%
   \zweisprachig{Usually the opposite: what comes \textbf{easily} is forgotten quickly. Effort is a sign that learning is happening.}{Kwa kawaida ni kinyume chake: kinachokuja \textbf{kwa urahisi} kinasahaulika haraka. Juhudi ni dalili kwamba kujifunza kunatokea.}\sema{Hard learning is good learning.}}
 
-% ---- basics/order-of-operations/flashcards-laws.sw.tex
+% ---- basics/order-of-operations/flashcards-laws.tex
 \merkblatt{Mpangilio wa kufanya hesabu}
 \karte{K0237}{The laws of arithmetic and the order of operations (BODMAS): which of them is an agreement?}{%
   \zweisprachig{Only the \textbf{order} is an agreement.\newline The laws of arithmetic are \textbf{always} true --- nobody agrees on anything else.}{\textbf{Mpangilio} tu ni makubaliano.\newline Sheria za hesabu ni kweli \textbf{daima} --- hakuna anayekubaliana kitu kingine.}\sema{Only the order is an agreement.}}
@@ -504,7 +519,7 @@
 \karte{K0247}{Distributive law: is $12 \div (2 + 4) = 12 \div 2 + 12 \div 4$?}{%
   \zweisprachig{\textbf{No.} \ $12 \div (2 + 4) = 12 \div 6 = \mathbf{2}$, \ not $6 + 3 = 9$.\newline Share out only where the sum comes \textbf{before} the dividing.}{\textbf{Hapana.} \ $12 \div (2 + 4) = 12 \div 6 = \mathbf{2}$, \ si $6 + 3 = 9$.\newline Sambaza tu pale jumla iko \textbf{kabla} ya kugawanya.}\sema{Share out only when the sum comes first.}}
 
-% ---- basics/benchmarks/flashcards-benchmarks.sw.tex
+% ---- basics/benchmarks/flashcards-benchmarks.tex
 \merkblatt{Urefu gani? Uzani gani?}
 \karte{K0248}{Benchmark: what is about \textbf{1~cm} long?}{%
   \zweisprachig{\textbf{The width of one finger}; on squared paper, \textbf{two squares}.}{\textbf{Upana wa kidole} kimoja; kwenye daftari la miraba, \textbf{miraba miwili}.}\sema{One centimetre is about one finger width.}}

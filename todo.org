@@ -15,7 +15,7 @@ target names stay, so links keep working.
 - Most fact sheets grew from one to two pages. Exercises stay at one page where it fits;
   otherwise the extra task C goes to page 2 (writing space beats page count).
 - All Kiswahili written in the rewrite is unchecked, like before: it goes to the Kiswahili
-  teacher with =basics/glossary/glossary-review.sw.pdf=.
+  teacher with =basics/glossary/glossary-review.pdf=.
 * TODO Drop the language suffix =.sw= / =.en=
 =praeambel.tex= takes the sheet language from the jobname suffix (=.en=, =.sw=, otherwise
 German). Dropping it needs a per-repository default in learning-tools first; then rename
@@ -40,7 +40,7 @@ trailing zeros, or indented). Put that one first in =basics/long-multiplication/
 * TODO Have the Kiswahili checked by a native speaker
 All Kiswahili and the glossary, ideally by someone who teaches mathematics in Tanzania.
 Especially the entries with source "Vorschlag".
-* TODO Rebuild =basics/book/basics-book.sw.pdf=
+* TODO Rebuild =basics/book/basics-book.pdf=
 The source names the new address since 19.12.2026; the committed PDF still
 math.ngarumavtc.org (redirects, so not urgent).
 * TODO Web server: fetch learning-tools itself
