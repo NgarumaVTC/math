@@ -1,13 +1,17 @@
-% Karatasi ya maelezo: thamani ya tarakimu na desimali (Merkblatt Stellenwerte und
-% Dezimalzahlen), Kiswahili mit englischen Fachwörtern. Stellenwerttafel, vergleichen,
-% runden, mal und geteilt durch 10, 100, 1000. Dezimalpunkt wie in Tanzania. Zahlen werden
-% auf Englisch und auf Kiswahili vorgelesen. Musterbeispiele (Mfano) mit englischer Aufgabe.
+% Fact sheet: place value and decimals (karatasi ya maelezo: thamani ya tarakimu na
+% desimali). English is the source; every paragraph in both languages (\zweisprachig),
+% shown Kiswahili first (\swzuersttrue, also set in basics/book). Place value table,
+% comparing, rounding off, times and divided by 10, 100, 1000. Decimal point as in
+% Tanzania. Numbers are read aloud in English and in Kiswahili. Worked examples (Mfano)
+% with the question in English, as in the exam. The Kiswahili is unchecked.
 \ifdefined\imbuch\else
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
+\swzuersttrue
 \usepackage[top=14mm,bottom=14mm,left=18mm,right=18mm]{geometry}
 \usepackage{tikz}
 \usepackage{enumitem}
+\usepackage{needspace}
 \pagestyle{empty}
 \input{fusszeile}
 \setlength{\parindent}{0pt}
@@ -22,9 +26,11 @@
 
 \setlist[itemize]{leftmargin=5mm,itemsep=1mm,topsep=0pt,parsep=0pt}
 
+% \block{kiswahili}{english}: heading of a section.
+% Needs room for the heading and a few lines, else it goes to the next page.
 \newcommand{\block}[2]{%
-  \vspace{2.5mm}
-  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  \Needspace{35mm}\vspace{2.5mm}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\normalsize\color{swtext}\itshape #2}
   \par\vspace{0.5mm}
   {\color{akzent}\hrule height 0.8pt}
   \par\vspace{1.5mm}}
@@ -32,22 +38,26 @@
 \newcommand{\achtung}[2]{%
   \begin{tikzpicture}
     \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
-          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\par #2};
   \end{tikzpicture}\par}
 
-% Musterbeispiel: die Aufgabe auf Englisch, wie in der Prüfung.
+% Worked example: the question in English, as in the exam.
 \newcommand{\mfano}[1]{{\color{akzent}\small\bfseries Mfano}\enspace\textit{#1}\par\vspace{1mm}}
 
 \ifdefined\imbuch\else\begin{document}\fi
 
 {\color{akzent}\LARGE\bfseries Thamani ya tarakimu na desimali}\par
-{\large\color{grauton}Place value and decimals}\par\vspace{1mm}
-{\small Kila tarakimu ina nafasi yake, na nafasi inaamua thamani yake.}\par
+{\large\color{swtext}\itshape Place value and decimals}\par\vspace{1mm}
+{\small\zweisprachig{Every digit has its place, and the place decides its value.}
+  {Kila tarakimu ina nafasi yake, na nafasi inaamua thamani yake.}}
 
 \wortschatz{digit, place-value, thousands, hundreds, tens, ones, decimal, decimal-point,
   tenths, hundredths, thousandths, round-off, approximately, compare}
 
-\block{Jedwali la thamani ya tarakimu}{nukta ya desimali iko kati ya mamoja na sehemu za kumi}
+\block{Jedwali la thamani ya tarakimu}{Place value table}
+
+\zweisprachig{The decimal point is between the ones and the tenths.}
+  {Nukta ya desimali iko kati ya mamoja na sehemu za kumi.}
 
 \begin{center}
 \renewcommand{\arraystretch}{1.3}
@@ -66,68 +76,90 @@
 \end{tabular}
 \end{center}
 \vspace{1mm}
-$4073.205$ maana yake: maelfu 4, mamia 0, makumi 7, mamoja 3, sehemu za kumi 2, sehemu za
-mia 0, sehemu za elfu 5. Hii ni \textbf{\begriff{place-value}}. Baada ya
-\begriff{decimal-point} tunasoma \textbf{tarakimu moja moja}:\par
-\hspace*{5mm}\textit{“four thousand and seventy-three point two zero five”}\par
-\hspace*{5mm}\textit{“elfu nne, sabini na tatu, nukta mbili sifuri tano”}\par\vspace{1.5mm}
-Nafasi moja kushoto ina thamani \textbf{mara 10 zaidi}; nafasi moja kulia ina
-\textbf{sehemu ya kumi} ya thamani hiyo. Sifuri inashika nafasi: $3.05$ si $3.5$.
+\zweisprachig{$4073.205$ means: 4 thousands, 0 hundreds, 7 tens, 3 ones, 2 tenths,
+  0 hundredths, 5 thousandths. This is \textbf{place value}. After the decimal point we
+  read \textbf{digit by digit}:}
+  {$4073.205$ maana yake: maelfu 4, mamia 0, makumi 7, mamoja 3, sehemu za kumi 2, sehemu
+  za mia 0, sehemu za elfu 5. Hii ni \textbf{\begriff{place-value}}. Baada ya
+  \begriff{decimal-point} tunasoma \textbf{tarakimu moja moja}:}
+\hspace*{5mm}\textit{“elfu nne, sabini na tatu, nukta mbili sifuri tano”}\par
+\hspace*{5mm}\textit{“four thousand and seventy-three point two zero five”}\par\vspace{1.5mm}
+\zweisprachig{One place to the left is worth \textbf{10 times as much}; one place to the
+  right is worth \textbf{a tenth} of it. A zero keeps a place: $3.05$ is not $3.5$.}
+  {Nafasi moja kushoto ina thamani \textbf{mara 10 zaidi}; nafasi moja kulia ina
+  \textbf{sehemu ya kumi} ya thamani hiyo. Sifuri inashika nafasi: $3.05$ si $3.5$.}
 
-\block{Kulinganisha desimali}{nukta chini ya nukta}
+\block{Kulinganisha desimali}{Comparing decimals}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
   \begin{itemize}
-    \item Andika namba \textbf{nukta chini ya nukta}.
-    \item \textbf{Ongeza sifuri} mwishoni mpaka namba zote ziwe na urefu sawa.
-    \item Linganisha nafasi kwa nafasi \textbf{kuanzia kushoto}. Tarakimu ya kwanza
-      iliyo tofauti inaamua.
+    \item \zweisprachig{Write the numbers \textbf{point under point}.}
+      {Andika namba \textbf{nukta chini ya nukta}.}
+    \item \zweisprachig{\textbf{Add zeros} at the end until all numbers are the same
+      length.}
+      {\textbf{Ongeza sifuri} mwishoni mpaka namba zote ziwe na urefu sawa.}
+    \item \zweisprachig{Compare place by place, \textbf{starting from the left}. The first
+      digit that is different decides.}
+      {Linganisha nafasi kwa nafasi \textbf{kuanzia kushoto}. Tarakimu ya kwanza iliyo
+      tofauti inaamua.}
   \end{itemize}
   &
   \mfano{Which is bigger, $3.7$ or $3.65$?}
   \begin{minipage}[t]{13mm}\vspace{0pt}$3.70$\\$3.65$\end{minipage}%
-  \begin{minipage}[t]{65mm}\vspace{0pt}Mamoja sawa; sehemu za kumi: $7 > 6$,\\
-  kwa hiyo $3.7 > 3.65$.\end{minipage}\par\vspace{1.5mm}
-  {\small\color{grauton} Si „65 ni zaidi ya 7“. Baada ya nukta, tarakimu nyingi zaidi
-  si thamani kubwa zaidi.}
+  \begin{minipage}[t]{65mm}\vspace{0pt}\zweisprachig{Ones are equal; tenths: $7 > 6$,
+  so $3.7 > 3.65$.}{Mamoja sawa; sehemu za kumi: $7 > 6$, kwa hiyo $3.7 >
+  3.65$.}\end{minipage}\par\vspace{1.5mm}
+  {\small\color{grauton}\zweisprachig{Not “65 is more than 7”. After the point, more
+  digits are not a bigger value.}{Si “65 ni zaidi ya 7”. Baada ya nukta, tarakimu nyingi
+  zaidi si thamani kubwa zaidi.}}
 \end{tabular}
 
-\block{\Neno{round-off}}{hadi nafasi iliyotolewa}
+\block{\Neno{round-off}}{Rounding off}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
   \begin{itemize}
-    \item Weka alama kwenye \textbf{nafasi ya kukadiria}.
-    \item Tazama tarakimu iliyo \textbf{kulia kwake moja kwa moja}.
-    \item \textbf{0 hadi 4}: kadiria kwenda chini; nafasi inabaki ilivyo.\newline
-      \textbf{5 hadi 9}: kadiria kwenda juu; nafasi inaongezeka kwa 1.
-    \item Tarakimu zote zilizo nyuma yake zinaondoka.
+    \item \zweisprachig{Mark the \textbf{rounding place}.}
+      {Weka alama kwenye \textbf{nafasi ya kukadiria}.}
+    \item \zweisprachig{Look at the digit \textbf{directly to its right}.}
+      {Tazama tarakimu iliyo \textbf{kulia kwake moja kwa moja}.}
+    \item \zweisprachig{\textbf{0 to 4}: round down; the place stays as it is.\newline
+      \textbf{5 to 9}: round up; the place goes up by 1.}
+      {\textbf{0 hadi 4}: kadiria kwenda chini; nafasi inabaki ilivyo.\newline
+      \textbf{5 hadi 9}: kadiria kwenda juu; nafasi inaongezeka kwa 1.}
+    \item \zweisprachig{All digits after it go.}
+      {Tarakimu zote zilizo nyuma yake zinaondoka.}
   \end{itemize}
   &
   \mfano{Round off $3.746$ to the nearest hundredth.}
   $3.7\underline{4}6 \approx 3.75$\par\vspace{1mm}
-  Hadi sehemu za kumi: \ $8.\underline{0}4 \approx 8.0$\par\vspace{1mm}
-  Hadi sehemu za kumi: \ $2.\underline{9}6 \approx 3.0$\par\vspace{1mm}
-  {\small\color{grauton} Sifuri ya mwisho inabaki. Inaonyesha nafasi uliyokadiria.}
+  Hadi sehemu za kumi {\small\color{swtext}(to tenths)}: \ $8.\underline{0}4 \approx 8.0$\par\vspace{1mm}
+  Hadi sehemu za kumi {\small\color{swtext}(to tenths)}: \ $2.\underline{9}6 \approx 3.0$\par\vspace{1mm}
+  {\small\color{grauton}\zweisprachig{The last zero stays. It shows the place you rounded
+  to.}{Sifuri ya mwisho inabaki. Inaonyesha nafasi uliyokadiria.}}
 \end{tabular}
 
-\block{Mara na kugawanya kwa 10, 100, 1000}{nukta ya desimali inahama}
+\block{Mara na kugawanya kwa 10, 100, 1000}{Times and divided by 10, 100, 1000}
 
 \begin{tabular}{@{}p{80mm}p{80mm}@{}}
-  \textbf{Mara:} hamisha nukta \textbf{kulia}, nafasi nyingi kama sifuri za namba
-  hiyo.\par\vspace{1mm}
+  \zweisprachig{\textbf{Times:} move the point \textbf{to the right}, as many places as the
+  number has zeros.}{\textbf{Mara:} hamisha nukta \textbf{kulia}, nafasi nyingi kama sifuri
+  za namba hiyo.}\vspace{1mm}
   $3.75 \times 10 = 37.5$\par
   $3.75 \times 100 = 375$\par
   $0.6 \times 1000 = 600$
   &
-  \textbf{Kugawanya:} hamisha nukta \textbf{kushoto}, nafasi nyingi kama sifuri za
-  namba hiyo.\par\vspace{1mm}
+  \zweisprachig{\textbf{Divided by:} move the point \textbf{to the left}, as many places as
+  the number has zeros.}{\textbf{Kugawanya:} hamisha nukta \textbf{kushoto}, nafasi nyingi
+  kama sifuri za namba hiyo.}\vspace{1mm}
   $3.75 \div 10 = 0.375$\par
   $42 \div 100 = 0.42$\par
   $5 \div 1000 = 0.005$
 \end{tabular}
 
 \vspace{3mm}
-\achtung{Nafasi inakosekana?}{Ijaze kwa sifuri. Katika namba nzima nukta haionekani; iko
-nyuma ya tarakimu ya mwisho: $42 = 42.0$.}
+\achtung{Nafasi inakosekana? {\normalfont\color{swtext}\itshape A place is missing?}}{%
+  \zweisprachig{Fill it with a zero. In a whole number the point is not visible; it is
+  after the last digit: $42 = 42.0$.}{Ijaze kwa sifuri. Katika namba nzima nukta
+  haionekani; iko nyuma ya tarakimu ya mwisho: $42 = 42.0$.}}
 
 \ifdefined\imbuch\else\end{document}\fi

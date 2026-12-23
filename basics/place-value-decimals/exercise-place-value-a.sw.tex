@@ -1,8 +1,10 @@
-% Zoezi a, thamani ya tarakimu na desimali: Stellenwert ablesen, vergleichen, ordnen.
-% Stufe 1: Aufträge auf Kiswahili, Fachwörter mit Englisch. Aufgaben links, Lösungen
-% hinter dem Knick, 5-mm-Raster. Kein Name.
+% Exercise a, place value and decimals: reading place value, comparing, ordering.
+% Level a: English is the source, every instruction in both languages (\zweisprachig),
+% shown Kiswahili first (\swzuersttrue). Exercises left, answers behind the fold,
+% 5 mm grid. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
+\swzuersttrue
 \usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
 \usepackage{tikz}
 \pagestyle{empty}
@@ -20,20 +22,29 @@
   \makebox[52mm][l]{\textbf{\color{akzent}#1}\enspace $#2$}%
   \makebox[52mm][l]{\textbf{\color{akzent}#3}\enspace $#4$}\par\vspace{3mm}}
 
-% Kästchen für das Vergleichszeichen.
+% English name beside a Kiswahili answer.
+\newcommand{\en}[1]{{\color{swtext}\itshape(#1)}}
+
+% Box for the comparison sign.
 \newcommand{\luecke}{\tikz[baseline=0pt]\draw[line width=0.5pt] (0,-0.8mm) rectangle (3.8mm,3mm);}
 
 \begin{document}
-\blattkopf{Thamani ya tarakimu na desimali}{Zoezi a --- kusoma na kulinganisha}
+\blattkopf{Thamani ya tarakimu na desimali}{Zoezi a --- kusoma na kulinganisha\newline
+  \textcolor{swtext}{Place value and decimals, exercise a --- reading and comparing}}
 \zeitplan{thamani ya tarakimu/10 min, kulinganisha/10 min, kupanga/ziada}
 
 \merkkasten{%
-  \textbf{Th H T O . t h th} --- kila \begriff{digit} ina nafasi yake.\\[1mm]
-  \textbf{\Begriff{compare}:} nukta chini ya nukta, ongeza sifuri mwishoni, kisha
-  kuanzia kushoto nafasi kwa nafasi.}
+  \textbf{Th H T O . t h th} ---
+  \zweisprachig{every digit has its place.}{kila \begriff{digit} ina nafasi yake.}\vspace{1mm}
+  \zweisprachig{\textbf{Compare:} point under point, add zeros at the end, then place by
+    place from the left.}
+    {\textbf{\Begriff{compare}:} nukta chini ya nukta, ongeza sifuri mwishoni, kisha
+    kuanzia kushoto nafasi kwa nafasi.}}
 
-\aufgabe{A}{\textbf{Tarakimu iliyopigiwa mstari ina thamani gani?} Andika jina na namba, kwa
-  mfano: makumi 7 $= 70$ \textcolor{grauton}{\small(7 tens)}.\par\vspace{3mm}
+\aufgabe{A}{\zweisprachig{\textbf{What is the value of the underlined digit?} Write the name
+  and the number, for example: 7 tens $= 70$.}
+  {\textbf{Tarakimu iliyopigiwa mstari ina thamani gani?} Andika jina na namba, kwa
+  mfano: makumi 7 $= 70$.}\vspace{3mm}
   \paar{a)}{4\underline{7}3.2}{b)}{5.\underline{3}8}
   \vspace{5mm}
   \paar{c)}{12.0\underline{6}}{d)}{\underline{2}084.5}
@@ -41,22 +52,26 @@
   \paar{e)}{0.10\underline{9}}{f)}{30\underline{5}.1}
   \vspace{5mm}}{0}{\raggedright
   \textbf{A)}\\
-  a) makumi 7 $= 70$\\
-  b) sehemu za kumi 3 $= 0.3$\\
+  a) makumi 7 $= 70$ \en{7 tens}\\
+  b) sehemu za kumi 3 $= 0.3$ \en{3 tenths}\\
   c) sehemu za mia 6 $= 0.06$\\
-  d) maelfu 2 $= 2000$\\
+  \hspace*{3mm}\en{6 hundredths}\\
+  d) maelfu 2 $= 2000$ \en{2 thousands}\\
   e) sehemu za elfu 9 $= 0.009$\\
-  f) mamoja 5 $= 5$}
+  \hspace*{3mm}\en{9 thousandths}\\
+  f) mamoja 5 $= 5$ \en{5 ones}}
 
 \vspace{2mm}
-\aufgabe{B}{\textbf{Weka $<$, $>$ au $=$.} Ukiwa na shaka, andika namba moja chini ya
-  nyingine.\par\vspace{3mm}
+\aufgabe{B}{\zweisprachig{\textbf{Write $<$, $>$ or $=$.} If you are not sure, write one number
+  under the other.}
+  {\textbf{Weka $<$, $>$ au $=$.} Ukiwa na shaka, andika namba moja chini ya
+  nyingine.}\vspace{3mm}
   \paar{a)}{3.7 \ \luecke\  3.65}{b)}{0.5 \ \luecke\  0.50}
-  \vspace{14mm}
+  \vspace{10mm}
   \paar{c)}{2.09 \ \luecke\  2.1}{d)}{4.125 \ \luecke\  4.13}
-  \vspace{14mm}
+  \vspace{10mm}
   \paar{e)}{7.08 \ \luecke\  7.008}{f)}{0.9 \ \luecke\  0.89}
-  \vspace{14mm}}{0}{\raggedright
+  \vspace{10mm}}{0}{\raggedright
   \textbf{B)}\\
   a) $3.70 > 3.65$\\
   b) $0.50 = 0.50$\\
@@ -64,18 +79,20 @@
   d) $4.125 < 4.130$\\
   e) $7.080 > 7.008$\\
   f) $0.90 > 0.89$\\[1mm]
-  {\color{grauton}a), d): tarakimu nyingi zaidi si thamani kubwa zaidi.}}
+  {\zweisprachig{a), d): more digits are not a bigger value.}
+  {a), d): tarakimu nyingi zaidi si thamani kubwa zaidi.}}}
 
 \sollbruchstelle
 \vspace{2mm}
 
-\aufgabe{C}{\textbf{Kupanga.} Andika namba kuanzia ndogo kabisa hadi kubwa kabisa.
-  \par\vspace{3mm}
+\aufgabe{C}{\zweisprachig{\textbf{Ordering.} Write the numbers from the smallest to the biggest.}
+  {\textbf{Kupanga.} Andika namba kuanzia ndogo kabisa hadi kubwa kabisa.}\vspace{3mm}
   $0.7 \qquad 0.07 \qquad 0.75 \qquad 0.705 \qquad 0.077$
-  \par\vspace{24mm}}{0}{\raggedright
+  \par\vspace{14mm}}{0}{\raggedright
   \textbf{C)}\\
   $0.07 < 0.077 < 0.7$\\
   $< 0.705 < 0.75$\\[1mm]
-  {\color{grauton}Jaza zote hadi nafasi tatu: 700, 070, 750, 705, 077.}}
+  {\zweisprachig{Fill all to three places: 700, 070, 750, 705, 077.}
+  {Jaza zote hadi nafasi tatu: 700, 070, 750, 705, 077.}}}
 
 \end{document}

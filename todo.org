@@ -9,6 +9,10 @@ Since 23.12.2026. Rewrite every =….sw.tex= chapter by chapter; adjust =www/rel
 - Done: =teaching/parents-learning/parents-learning.en.tex= (23.12.2026): English
   paragraph and Kiswahili paragraph (=\zweisprachig= from learning-tools), shown
   Kiswahili first (=\swzuersttrue=): its readers read Kiswahili.
+- Done: chapter 1 =basics/place-value-decimals= (23.12.2026). Layout for learner sheets:
+  fact sheet and exercise a Kiswahili first; exercise b and c English first; flashcards
+  question English, answer English with Kiswahili below, then =\sema=. The book sets
+  =\swzuersttrue=.
 - The language suffix stays for now: =praeambel.tex= takes the sheet language from it
   (=.en=, =.sw=, otherwise German). Dropping it needs a per-repository default first.
 * TODO Notes per chapter in English
