@@ -11,7 +11,7 @@
 #   make www-stage                die Website zur Ansicht in build/www/ bereitstellen
 #
 # Veröffentlicht wird nicht von hier: der Webserver holt das Repo alle 15 min und baut
-# https://www.ngarumavtc.org/math/ selbst (scripts/publish.sh site).
+# https://www.ngarumavtc.org/math/ selbst (publish.sh site aus learning-tools, das er daneben holt).
 #
 # make entscheidet nicht selbst, ob ein PDF veraltet ist: jedes Ziel ruft latexmk,
 # und latexmk baut nur, was sich geändert hat. Es kennt alle Eingaben eines Blattes

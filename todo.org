@@ -45,10 +45,11 @@ Especially the entries with source "Vorschlag".
 CLOSED: [2026-12-23]
 =basics/book/basics-book.pdf= names www.ngarumavtc.org/math/ and is now titled for
 vocational training centres.
-* TODO Web server: fetch learning-tools itself — deploy mkuu2
+* DONE Web server: fetch learning-tools itself
+CLOSED: [2026-12-23]
 =ngaruma-math-sync= (NgarumaVTC/nixos, =hosts/mkuu2/web.nix=) fetches learning-tools next to
-the repository since 23.12.2026, not yet deployed. After the deploy, drop the wrapper
-=scripts/publish.sh= here.
+the repository and rebuilds when either changes; mkuu2 deployed, the wrapper
+=scripts/publish.sh= is gone.
 * DONE Flashcard selection for the VTC
 CLOSED: [2026-12-23]
 Every active card has a =vtc= row (45 added: level I with module and week still empty,

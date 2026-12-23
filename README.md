@@ -49,7 +49,8 @@ The built PDFs are committed, so every sheet can be printed without building fir
 
 ## Website
 
-The web server fetches this repository every 15 minutes and runs `scripts/publish.sh site`:
+The web server fetches this repository and learning-tools every 15 minutes and runs
+`publish.sh site` from learning-tools:
 it builds nothing, it copies the committed PDFs listed in `www/release.list` and generates
 the index page from `www/site.conf`.
 
