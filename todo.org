@@ -4,9 +4,12 @@
 What is still to be done in this repository.
 
 * TODO English as the source, Kiswahili alongside
-Since 23.12.2026. Rewrite every =….sw.tex= chapter by chapter; drop the suffix afterwards
-and adjust =www/release.list= (target names stay, so links keep working). Start:
-=teaching/parents-learning/parents-learning.en.tex= — the English is there, add Kiswahili.
+Since 23.12.2026. Rewrite every =….sw.tex= chapter by chapter; adjust =www/release.list=
+(target names stay, so links keep working).
+- Done: =teaching/parents-learning/parents-learning.en.tex= (23.12.2026): English
+  paragraph, Kiswahili paragraph below it (=\swabsatz= from learning-tools).
+- The language suffix stays for now: =praeambel.tex= takes the sheet language from it
+  (=.en=, =.sw=, otherwise German). Dropping it needs a per-repository default first.
 * TODO Notes per chapter in English
 The German =notes.de.org= went to aramge/mathe. What matters for Tanzania (adapted written
 methods, money in TZS, workshop examples) goes into a new =notes.md= per folder. First
