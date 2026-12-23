@@ -1,7 +1,7 @@
-% Zoezi, kugawanya kwa njia ndefu: schriftlich dividieren in tansanischer Schreibweise
-% (Divisor, Klammer, Strich über dem Dividenden). A ohne Punkt, B mit Punkt, C als Zugabe.
-% Stufe 2: einfaches Englisch, Wortleiste mit Kiswahili. Aufgaben links, Lösungen hinter dem
-% Knick.
+% Exercise, long division in the Tanzanian layout (divisor, bracket, line over the
+% dividend). A without a point, B with a point, C as extra. Level b: simple English on top,
+% Kiswahili below (\zweisprachig), and the word strip. Exercises left, answers behind the
+% fold. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=13mm,bottom=11mm,left=14mm,right=12mm]{geometry}
@@ -110,19 +110,27 @@
 
 \begin{document}
 \selectlanguage{british}
-\blattkopf{Long Division}{Exercise --- first the table, then divide \textcolor{grauton}{\textperiodcentered\ Kugawanya kwa njia ndefu}}
+\blattkopf{Long Division}{Exercise --- first the table, then divide\newline
+  \textcolor{swtext}{Kugawanya kwa njia ndefu, zoezi --- kwanza jedwali, kisha gawanya}}
 \zeitplan{without a point/15 min, with a point/15 min, point in the divisor and two digits/extra}
 
 \merkkasten{%
-  \textbf{divide --- multiply --- subtract --- bring down,} and again from the start.\\[1mm]
-  \textbf{First the times table} of the divisor up to $10 \times$, by adding. Check: the
-  last row is the divisor with a 0.\\[1mm]
-  Every digit you bring down puts one digit in the answer, \textbf{a 0 if need be}, right
-  above it. Going past the point: \textbf{first the point} in the answer.}
+  \zweisprachig{\textbf{divide --- multiply --- subtract --- bring down,} and again from
+    the start.}{\textbf{gawanya --- zidisha --- toa --- shusha,} na tena kuanzia
+    mwanzo.}\vspace{1mm}
+  \zweisprachig{\textbf{First the times table} of the divisor up to $10 \times$, by
+    adding. Check: the last row is the divisor with a 0.}{\textbf{Kwanza jedwali} la
+    kigawanyo hadi $10 \times$, kwa kujumlisha. Hakiki: mstari wa mwisho ni kigawanyo na
+    0.}\vspace{1mm}
+  \zweisprachig{Every digit you bring down puts one digit in the answer, \textbf{a 0 if
+    need be}, right above it. Going past the point: \textbf{first the point} in the
+    answer.}{Kila tarakimu unayoshusha inaweka tarakimu moja katika jibu, \textbf{0
+    ikihitajika}, juu yake. Ukipita nukta: \textbf{kwanza nukta} katika jibu.}}
 \wortleiste{divisor, dividend, remainder, bring-down, times-tables, check, decimal-point}
 
-\aufgabe{A}{\textbf{Without a point.} First fill in the 7 times table. Then work out both
-  divisions and look things up in the table.\par\vspace{2mm}
+\aufgabe{A}{\zweisprachig{\textbf{Without a point.} First fill in the 7 times table. Then
+  work out both divisions and look things up in the table.}{\textbf{Bila nukta.} Kwanza
+  jaza jedwali la 7. Kisha kokotoa migawanyo yote miwili na tafuta kwenye jedwali.}\vspace{2mm}
   \imraster{20}{16}{%
     \marke{1}{a)}\teilung{1}{0}{7}{2989}
     \marke{9}{b)}\teilung{1}{8}{7}{5642}
@@ -133,11 +141,15 @@
   {\color{grauton}$28 = 4 \times 7$, \ $14 = 2 \times 7$, \ $49 = 7 \times 7$.\newline
   Check: $427 \times 7 = 2989$.}\\[1mm]
   b) $5642 \div 7 = 806$\\
-  {\color{grauton}$56 = 8 \times 7$; the 4: 7 does not go, so 0 in the answer, above the
-  4; $42 = 6 \times 7$.\newline Check: $806 \times 7 = 5642$.}}
+  \zweisprachig{$56 = 8 \times 7$; the 4 is smaller than 7, so 0 in the answer, above
+  the 4; $42 = 6 \times 7$.}{$56 = 8 \times 7$; 4 ni ndogo kuliko 7, kwa hiyo 0 katika
+  jibu, juu ya 4; $42 = 6 \times 7$.}
+  {\color{grauton}Check: $806 \times 7 = 5642$.}}
 
-\aufgabe{B}{\textbf{With a point.} Fill in the 8 times table. In b) you add zeros ---
-  the squares for them are left free under the bar.\par\vspace{2mm}
+\aufgabe{B}{\zweisprachig{\textbf{With a point.} Fill in the 8 times table. In b) you add
+  zeros --- the squares for them are left free under the bar.}{\textbf{Kwa nukta.} Jaza
+  jedwali la 8. Katika b) unaongeza sifuri --- visanduku vyake viko wazi chini ya
+  mstari.}\vspace{2mm}
   \imraster{20}{16}{%
     \marke{1}{a)}\teilung{1}{0}{8}{9.36}
     \marke{9}{b)}\teilung{1}{8}{8}{6}[3]
@@ -145,21 +157,25 @@
   \textbf{B)}\\
   8 times table: $8, 16, 24, 32, 40,$\\ $48, 56, 64, 72, 80$.\\[1mm]
   a) $9.36 \div 8 = 1.17$\\
-  {\color{grauton}$8 = 1 \times 8$; the 3 stands after the point, so the point goes in
-  the answer; $8 = 1 \times 8$, \ $56 = 7 \times 8$.\newline
-  Check: $1.17 \times 8 = 9.36$.}\\[1mm]
+  \zweisprachig{$8 = 1 \times 8$; the 3 stands after the point, so the point goes in the
+  answer; $8 = 1 \times 8$, \ $56 = 7 \times 8$.}{$8 = 1 \times 8$; 3 iko baada ya
+  nukta, kwa hiyo nukta inaingia katika jibu; $8 = 1 \times 8$, \ $56 = 7 \times 8$.}
+  {\color{grauton}Check: $1.17 \times 8 = 9.36$.}\vspace{1mm}
   b) $6.00 \div 8 = 0.75$\\
-  {\color{grauton}8 goes into 6 zero times, so $0$; add zeros, the point in the answer;
-  $56 = 7 \times 8$, \ $40 = 5 \times 8$.\newline
-  Check: $0.75 \times 8 = 6$.}}
+  \zweisprachig{6 is smaller than 8, so $0$; add zeros, the point in the answer;
+  $56 = 7 \times 8$, \ $40 = 5 \times 8$.}{6 ni ndogo kuliko 8, kwa hiyo $0$; ongeza
+  sifuri, nukta katika jibu; $56 = 7 \times 8$, \ $40 = 5 \times 8$.}
+  {\color{grauton}Check: $0.75 \times 8 = 6$.}}
 
 \newpage
 \sollbruchstelle
 \vspace{2mm}
 
-\aufgabe{C}{\textbf{Extra.} In a) and b) first move both points until the divisor has
-  none, and write the new division in the row below. In c) the 24 times table helps.
-  \par\vspace{2mm}
+\aufgabe{C}{\zweisprachig{\textbf{Extra.} In a) and b) first move both points until the
+  divisor has none, and write the new division in the row below. In c) the 24 times table
+  helps.}{\textbf{Ziada.} Katika a) na b) kwanza hamisha nukta zote mbili mpaka
+  kigawanyo kisiwe na nukta, na andika mgawanyo mpya kwenye mstari wa chini. Katika c)
+  jedwali la 24 linasaidia.}\vspace{2mm}
   \imraster{20}{10}{%
     \marke{0}{a)}\kette{1}{0}{6.3÷0.9}
     \marke{4}{b)}\kette{1}{4}{2.8÷0.04}}\par\vspace{2mm}
@@ -168,13 +184,15 @@
     \reihe{11}{1}{24}{3}}}{0}{\raggedright
   \textbf{C)}\\
   a) $6.3 \div 0.9 = 63 \div 9 = 7$\\
-  {\color{grauton}Both points one place to the right.}\\[1mm]
+  \zweisprachig{Both points one place to the right.}{Nukta zote mbili nafasi moja
+  kulia.}\vspace{1mm}
   b) $2.8 \div 0.04 = 280 \div 4 = 70$\\
-  {\color{grauton}Two places to the right; $2.8$ is one short, so add a 0. The 0 in the
-  answer: $0 \div 4 = 0$.}\\[1mm]
+  \zweisprachig{Two places to the right; $2.8$ is one short, so add a 0. The 0 in the
+  answer: $0 \div 4 = 0$.}{Nafasi mbili kulia; $2.8$ inakosa moja, kwa hiyo ongeza 0.
+  0 katika jibu: $0 \div 4 = 0$.}\vspace{1mm}
   24 times table: $24, 48, 72, 96, 120,$\\ $144, 168, 192, 216, 240$.\\[1mm]
   c) $552 \div 24 = 23$\\
-  {\color{grauton}$48 = 2 \times 24$, remainder 7; $72 = 3 \times 24$.\newline
+  {\color{grauton}$48 = 2 \times 24$, remainder \textcolor{swtext}{(baki)} 7; $72 = 3 \times 24$.\newline
   Check: $23 \times 24 = 552$.}}
 
 \end{document}

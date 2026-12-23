@@ -1,11 +1,13 @@
-% Karatasi ya maelezo: kugawanya kwa njia ndefu (Merkblatt schriftliches Dividieren),
-% Kiswahili mit englischen Fachwörtern. Angepasst wie die englische Fassung: tansanische
-% Schreibweise (Divisor vor der Klammer, Strich über dem Dividenden). Vier Schritte gawanya,
-% zidisha, toa, shusha; Nebenrechnung mit der Reihe des Divisors. Sechs Musterbeispiele mit
-% englischer Aufgabe. Ohne -weza: „6 geht nicht in 2“ heißt „2 ist kleiner als 6“.
+% Fact sheet: long division (karatasi ya maelezo: kugawanya kwa njia ndefu). English is
+% the source; every paragraph in both languages (\zweisprachig), shown Kiswahili first
+% (\swzuersttrue, also set in basics/book). Tanzanian layout (divisor in front of the
+% bracket, line over the dividend). Four steps divide, multiply, subtract, bring down; side
+% work with the table of the divisor. Six worked examples with the question in English. No
+% -weza: "6 does not go into 2" is "2 is smaller than 6". The Kiswahili is unchecked.
 \ifdefined\imbuch\else
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
+\swzuersttrue
 \usepackage[top=14mm,bottom=12mm,left=18mm,right=18mm]{geometry}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -32,7 +34,7 @@
 
 \newcommand{\block}[2]{%
   \vspace{4mm}
-  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\footnotesize\color{grauton} #2}
+  {\color{akzent}\large\bfseries #1}\hspace{2mm}{\normalsize\color{swtext} #2}
   \par\vspace{0.5mm}
   {\color{akzent}\hrule height 0.8pt}
   \par\vspace{2.5mm}}
@@ -42,7 +44,7 @@
 \newcommand{\achtung}[2]{%
   \begin{tikzpicture}
     \node[draw=warnung,line width=0.7pt,rounded corners=1.2mm,inner sep=2.5mm,
-          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\quad #2};
+          text width=\linewidth-6mm,align=left] {{\color{warnung}\bfseries #1}\par #2};
   \end{tikzpicture}\par}
 
 % The bold box: for the one thing that never works. Thick border, tinted ground, large
@@ -142,7 +144,7 @@
       \node[anchor=west,font=\scriptsize,text=akzent,align=left,inner~sep=0pt]
         at ({\int_use:N \l__nr_w_int+0.4},0.5) {hakiki:\\#1~na~0};
       \node[above,font=\scriptsize,text=grauton,inner~sep=1.2mm]
-        at ({\int_use:N \l__nr_w_int / 2},10) {kazi~ya~pembeni:~jedwali~la~#1};
+        at ({\int_use:N \l__nr_w_int / 2},10) {kazi~ya~pembeni:~jedwali~la~#1~\textcolor{swtext}{(side~work:~table~of~#1)}};
     \end{tikzpicture}
   }
 \ExplSyntaxOff
@@ -161,9 +163,10 @@
 
 % ====================================================================================
 {\color{akzent}\LARGE\bfseries Kugawanya kwa njia ndefu}\par
-{\large\color{grauton}Long division}\par\vspace{1mm}
-{\small bila nukta na kwa nukta ya desimali ---
-\textbf{tarakimu moja, nukta au alama moja katika kila kisanduku}}\par
+{\large\color{swtext}\itshape Long division}\par\vspace{1mm}
+{\small\zweisprachig{without and with a decimal point --- \textbf{one digit, point or
+sign in each square}}{bila nukta na kwa nukta ya desimali --- \textbf{tarakimu moja,
+nukta au alama moja katika kila kisanduku}}}
 
 \wortschatz{long-division, dividend, divisor, quotient, remainder, bring-down, side-work,
   times-tables, check, estimate, division-by-zero, undefined}
@@ -173,30 +176,39 @@
 \begin{tikzpicture}[schritt/.style={draw=akzent,line width=0.7pt,rounded corners=1.5mm,
     fill=akzent!8,minimum height=8mm,minimum width=24mm,font=\bfseries},
     pfeil/.style={-{Stealth[length=1.8mm]},akzent,line width=0.7pt}]
-  \node[schritt] (t) at (0,0)  {1 \enspace gawanya};
-  \node[schritt] (m) at (34mm,0) {2 \enspace zidisha};
-  \node[schritt] (s) at (68mm,0) {3 \enspace toa};
-  \node[schritt] (r) at (102mm,0) {4 \enspace shusha};
+  \node[schritt,align=center] (t) at (0,0) {1 \enspace gawanya\\[-0.5mm]{\footnotesize\mdseries\color{swtext}divide}};
+  \node[schritt,align=center] (m) at (34mm,0) {2 \enspace zidisha\\[-0.5mm]{\footnotesize\mdseries\color{swtext}multiply}};
+  \node[schritt,align=center] (s) at (68mm,0) {3 \enspace toa\\[-0.5mm]{\footnotesize\mdseries\color{swtext}subtract}};
+  \node[schritt,align=center] (r) at (102mm,0) {4 \enspace shusha\\[-0.5mm]{\footnotesize\mdseries\color{swtext}bring down}};
   \draw[pfeil] (t) -- (m); \draw[pfeil] (m) -- (s); \draw[pfeil] (s) -- (r);
   \draw[pfeil] (r.south) -- ++(0,-4mm) -| node[pos=0.25,below,font=\footnotesize,text=grauton]
-    {na tena kuanzia mwanzo, mpaka hakuna tarakimu iliyobaki} (t.south);
+    {na tena kuanzia mwanzo, mpaka hakuna tarakimu iliyobaki
+     \textcolor{swtext}{\itshape (and again from the start, until no digit is left)}} (t.south);
 \end{tikzpicture}
 \end{center}
 
-\block{Kwanza \neno{side-work}}{tafuta kwenye jedwali badala ya kubahatisha}
+\block{Kwanza \neno{side-work}}{\textit{First the side work:} look it up in the table
+instead of guessing}
 
-Kabla ya kuanza, andika pembeni \textbf{\begriff{times-tables} ya \begriff{divisor}}:
-$1 \times 6$ hadi $10 \times 6$. Njia salama kabisa ni kujumlisha, kila mara $+\,6$:
-\enspace $6,\ 12,\ 18,\ 24,\ \ldots$ \enspace Mstari wa mwisho ni \textbf{\neno{check}}:
-$10 \times 6$ lazima iwe $60$, yaani 6 na 0. Ukikosea njiani, haitalingana --- kwa sababu
-katika kujumlisha, kosa linaingia kwenye kila mstari unaofuata. Hivyo wakati wa kugawanya
-hubahatishi kichwani; unatafuta tu: \emph{Namba ipi kwenye jedwali ni kubwa kabisa
-isiyozidi?} Mstari wake unakupa tarakimu ya jibu na zao kwa pamoja. Usichohitaji kinabaki
-kijivu.
+\zweisprachig{Before you start, write in the margin \textbf{the times table of the
+divisor}: $1 \times 6$ to $10 \times 6$. The safest way is adding, always $+\,6$:
+\enspace $6,\ 12,\ 18,\ 24,\ \ldots$ \enspace The last row is the \textbf{check}:
+$10 \times 6$ must be $60$, that is 6 with a 0. If you made a mistake on the way, it will
+not match --- because in adding, a mistake goes into every following row. So while
+dividing you do not guess in your head; you only look up: \emph{Which number in the table
+is the biggest that is not too big?} Its row gives you the answer digit and the product
+together. What you do not need stays grey.}{Kabla ya kuanza, andika pembeni
+\textbf{\begriff{times-tables} ya \begriff{divisor}}: $1 \times 6$ hadi $10 \times 6$.
+Njia salama kabisa ni kujumlisha, kila mara $+\,6$: \enspace $6,\ 12,\ 18,\ 24,\
+\ldots$ \enspace Mstari wa mwisho ni \textbf{\neno{check}}: $10 \times 6$ lazima iwe
+$60$, yaani 6 na 0. Ukikosea njiani, haitalingana --- kwa sababu katika kujumlisha, kosa
+linaingia kwenye kila mstari unaofuata. Hivyo wakati wa kugawanya hubahatishi kichwani;
+unatafuta tu: \emph{Namba ipi kwenye jedwali ni kubwa kabisa isiyozidi?} Mstari wake
+unakupa tarakimu ya jibu na zao kwa pamoja. Usichohitaji kinabaki kijivu.}
 
 % ------------------------------------------------------------------------------------
 \Needspace{95mm}
-\block{1 \enspace Hali ya msingi}{\textit{Work out} \rechnung{$2736 \div 6$}}
+\block{1 \enspace Hali ya msingi}{\textit{The basic case.} \textit{Work out} \rechnung{$2736 \div 6$}}
 
 \rechnungmitreihe{%
   \begin{tikzpicture}[x=7mm,y=7mm,baseline=(current bounding box.north)]
@@ -215,45 +227,66 @@ kijivu.
   \nebenrechnung{6}{2}{4=erste,5=zweite,6=dritte}}
 
 \begin{enumerate}
-  \item \textbf{Gawanya:} 2 ni ndogo kuliko 6, kwa hiyo chukua 27. Kwenye jedwali: namba
+  \item \zweisprachig{\textbf{Divide:} 2 is smaller than 6, so take 27. In the table: the
+    biggest number not more than 27 is \textcolor{erste}{24} $= \textcolor{erste}{4}
+    \times 6$. Write \textcolor{erste}{4} \emph{above the 7}, the last digit you used.}
+    {\textbf{Gawanya:} 2 ni ndogo kuliko 6, kwa hiyo chukua 27. Kwenye jedwali: namba
     kubwa kabisa isiyozidi 27 ni \textcolor{erste}{24} $= \textcolor{erste}{4} \times 6$.
-    Andika \textcolor{erste}{4} \emph{juu ya 7}, tarakimu ya mwisho uliyotumia.
-  \item \textbf{Zidisha:} zao liko tayari kwenye jedwali: andika \textcolor{erste}{24}
-    chini ya 27.
-  \item \textbf{Toa:} $27 - 24 = 3$. \Begriff{remainder} lazima iwe ndogo kuliko 6.
-  \item \textbf{\Begriff{bring-down}} tarakimu inayofuata, yaani 3. Inakuwa 33.
+    Andika \textcolor{erste}{4} \emph{juu ya 7}, tarakimu ya mwisho uliyotumia.}
+  \item \zweisprachig{\textbf{Multiply:} the product is already in the table: write
+    \textcolor{erste}{24} under 27.}{\textbf{Zidisha:} zao liko tayari kwenye jedwali:
+    andika \textcolor{erste}{24} chini ya 27.}
+  \item \zweisprachig{\textbf{Subtract:} $27 - 24 = 3$. The remainder must be smaller
+    than 6.}{\textbf{Toa:} $27 - 24 = 3$. \Begriff{remainder} lazima iwe ndogo kuliko 6.}
+  \item \zweisprachig{\textbf{Bring down} the next digit, the 3. It becomes 33.}
+    {\textbf{\Begriff{bring-down}} tarakimu inayofuata, yaani 3. Inakuwa 33.}
 \end{enumerate}
 \vspace{1mm}
-Tena kuanzia mwanzo: isiyozidi 33 ni \textcolor{zweite}{30} $= \textcolor{zweite}{5}
-\times 6$, baki 3, shusha 6. Isiyozidi 36 ni \textcolor{dritte}{36} $=
-\textcolor{dritte}{6} \times 6$, baki 0. Hakuna tarakimu iliyobaki: imekwisha, \enspace
-${2736 \div 6 = 456}$.\par
+\zweisprachig{Again from the start: not more than 33 is \textcolor{zweite}{30} $=
+\textcolor{zweite}{5} \times 6$, remainder 3, bring down 6. Not more than 36 is
+\textcolor{dritte}{36} $= \textcolor{dritte}{6} \times 6$, remainder 0. No digit left:
+done, \enspace ${2736 \div 6 = 456}$.}{Tena kuanzia mwanzo: isiyozidi 33 ni
+\textcolor{zweite}{30} $= \textcolor{zweite}{5} \times 6$, baki 3, shusha 6. Isiyozidi
+36 ni \textcolor{dritte}{36} $= \textcolor{dritte}{6} \times 6$, baki 0. Hakuna tarakimu
+iliyobaki: imekwisha, \enspace ${2736 \div 6 = 456}$.}
 \vspace{1mm}
-{\small\color{grauton} Kila tarakimu ya jibu, zao lake na mstari wake kwenye jedwali
-zina rangi moja. Huandiki alama ya kutoa; mstari unatosha.}
+{\small\color{grauton}\zweisprachig{Every answer digit, its product and its row in the
+table have one colour. You do not write the minus sign; the line is enough.}{Kila
+tarakimu ya jibu, zao lake na mstari wake kwenye jedwali zina rangi moja. Huandiki alama
+ya kutoa; mstari unatosha.}}
 
 % ------------------------------------------------------------------------------------
 \Needspace{55mm}
-\block{Kuhakiki}{kila hatua na mwishoni}
+\block{Kuhakiki}{\textit{Checking:} every step and at the end}
 
 \begin{tabular}{@{}p{84mm}p{84mm}@{}}
   \vspace{0pt}
   \begin{itemize}
-    \item \textbf{Baki daima ni ndogo kuliko kigawanyo.} Ikiwa ni kubwa zaidi, tarakimu
-      ya jibu ilikuwa ndogo mno --- tazama mstari mmoja chini zaidi kwenye jedwali.
-    \item \textbf{Baki si hasi kamwe.} Ikiwa zao ni kubwa kuliko namba ya juu,
-      tarakimu ilikuwa kubwa mno: mstari mmoja juu.
-    \item \textbf{Tengeneza jedwali kwa kujumlisha,} si kwa kukumbuka, na daima hadi
-      $10 \times$. Ikiwa mstari wa mwisho si kigawanyo na 0, kuna kosa mahali fulani:
-      jumlisha tena kuanzia juu.
+    \item \zweisprachig{\textbf{The remainder is always smaller than the divisor.} If it
+      is bigger, the answer digit was too small --- look one row further down in the
+      table.}{\textbf{Baki daima ni ndogo kuliko kigawanyo.} Ikiwa ni kubwa zaidi,
+      tarakimu ya jibu ilikuwa ndogo mno --- tazama mstari mmoja chini zaidi kwenye
+      jedwali.}
+    \item \zweisprachig{\textbf{The remainder is never negative.} If the product is
+      bigger than the number above, the digit was too big: one row up.}{\textbf{Baki si
+      hasi kamwe.} Ikiwa zao ni kubwa kuliko namba ya juu, tarakimu ilikuwa kubwa mno:
+      mstari mmoja juu.}
+    \item \zweisprachig{\textbf{Make the table by adding,} not from memory, and always
+      up to $10 \times$. If the last row is not the divisor with a 0, there is a mistake
+      somewhere: add again from the top.}{\textbf{Tengeneza jedwali kwa kujumlisha,} si
+      kwa kukumbuka, na daima hadi $10 \times$. Ikiwa mstari wa mwisho si kigawanyo na 0,
+      kuna kosa mahali fulani: jumlisha tena kuanzia juu.}
   \end{itemize}
   &
   \vspace{0pt}
   \begin{itemize}
-    \item \textbf{\Begriff{estimate} kwanza:} $3000 \div 6 = 500$, jibu $456$ liko
-      karibu. $4200 \div 6 = 700$ inakamata 0 iliyosahaulika.
-    \item \textbf{Hakiki kwa kuzidisha:} jibu mara kigawanyo linatoa namba ya kwanza.
-      \newline
+    \item \zweisprachig{\textbf{Estimate first:} $3000 \div 6 = 500$, the answer $456$
+      is close. $4200 \div 6 = 700$ catches a forgotten 0.}{\textbf{\Begriff{estimate}
+      kwanza:} $3000 \div 6 = 500$, jibu $456$ liko karibu. $4200 \div 6 = 700$ inakamata
+      0 iliyosahaulika.}
+    \item \zweisprachig{\textbf{Check by multiplying:} answer times divisor gives the
+      first number.}{\textbf{Hakiki kwa kuzidisha:} jibu mara kigawanyo linatoa namba ya
+      kwanza.}
       $456 \times 6 = 2736$, \enspace $706 \times 6 = 4236$,\newline
       $1.75 \times 4 = 7$, \enspace $2.45 \times 3 = 7.35$,\newline
       $60 \times 0.07 = 4.2$, \enspace $14 \times 27 = 378$.
@@ -262,7 +295,7 @@ zina rangi moja. Huandiki alama ya kutoa; mstari unatosha.}
 
 % ====================================================================================
 \Needspace{150mm}
-\block{2 \enspace Sifuri katika jibu}{\textit{Work out} \rechnung{$4236 \div 6$}}
+\block{2 \enspace Sifuri katika jibu}{\textit{A zero in the answer.} \textit{Work out} \rechnung{$4236 \div 6$}}
 
 \rechnungmitreihe{%
   \begin{tikzpicture}[x=7mm,y=7mm,baseline=(current bounding box.north)]
@@ -281,26 +314,36 @@ zina rangi moja. Huandiki alama ya kutoa; mstari unatosha.}
   \nebenrechnung{6}{2}{7=erste,6=dritte}}
 
 \begin{enumerate}
-  \item Isiyozidi 42 ni \textcolor{erste}{42} $= \textcolor{erste}{7} \times 6$, baki 0.
-    Shusha 3.
-  \item \textbf{3 ni ndogo kuliko 6.} Hii pia ni hatua: andika
+  \item \zweisprachig{Not more than 42 is \textcolor{erste}{42} $= \textcolor{erste}{7}
+    \times 6$, remainder 0. Bring down 3.}{Isiyozidi 42 ni \textcolor{erste}{42} $=
+    \textcolor{erste}{7} \times 6$, baki 0. Shusha 3.}
+  \item \zweisprachig{\textbf{3 is smaller than 6.} This is a step too: write
+    \textcolor{zweite}{\textbf{0}} in the answer, above the 3, and under it
+    $\textcolor{zweite}{0} \times 6 = \textcolor{zweite}{0}$, remainder 3. The table has
+    no row for it.}{\textbf{3 ni ndogo kuliko 6.} Hii pia ni hatua: andika
     \textcolor{zweite}{\textbf{0}} katika jibu, juu ya 3, na chini yake
     $\textcolor{zweite}{0} \times 6 = \textcolor{zweite}{0}$, baki 3. Jedwali halina
-    mstari wake.
-  \item Sasa tu shusha 6: isiyozidi 36 ni \textcolor{dritte}{36} $=
-    \textcolor{dritte}{6} \times 6$, baki 0. Kwa hiyo ${4236 \div 6 = 706}$.
+    mstari wake.}
+  \item \zweisprachig{Only now bring down 6: not more than 36 is \textcolor{dritte}{36}
+    $= \textcolor{dritte}{6} \times 6$, remainder 0. So ${4236 \div 6 = 706}$.}{Sasa
+    tu shusha 6: isiyozidi 36 ni \textcolor{dritte}{36} $= \textcolor{dritte}{6} \times
+    6$, baki 0. Kwa hiyo ${4236 \div 6 = 706}$.}
 \end{enumerate}
 
 \vspace{2mm}
-\achtung{Usisahau 0.}{Ukichukua tarakimu inayofuata mara moja namba ikiwa ndogo mno,
-unaandika $76$ badala ya $706$. Kanuni: \textbf{kila tarakimu unayoshusha inaweka tarakimu
-moja hasa katika jibu} --- 0 ikihitajika. Katika mpangilio huu unaona mara moja: kila
-tarakimu chini ya mstari ina tarakimu juu yake. Makadirio yanakamata pia:
-$4200 \div 6 = 700$, si $70$.}
+\achtung{Usisahau 0. {\normalfont\color{swtext}\itshape Do not forget the 0.}}{%
+\zweisprachig{If you take the next digit at once when the number is too small, you write
+$76$ instead of $706$. Rule: \textbf{every digit you bring down puts exactly one digit in
+the answer} --- a 0 if needed. In this layout you see it at once: every digit under the
+line has a digit above it. The estimate catches it too: $4200 \div 6 = 700$, not $70$.}
+{Ukichukua tarakimu inayofuata mara moja namba ikiwa ndogo mno, unaandika $76$ badala ya
+$706$. Kanuni: \textbf{kila tarakimu unayoshusha inaweka tarakimu moja hasa katika jibu}
+--- 0 ikihitajika. Katika mpangilio huu unaona mara moja: kila tarakimu chini ya mstari
+ina tarakimu juu yake. Makadirio yanakamata pia: $4200 \div 6 = 700$, si $70$.}}
 
 % ------------------------------------------------------------------------------------
 \Needspace{105mm}
-\block{3 \enspace Baki inabaki}{\textit{Work out} \rechnung{$7 \div 4$} --- ongeza sifuri}
+\block{3 \enspace Baki inabaki}{\textit{A remainder is left.} \textit{Work out} \rechnung{$7 \div 4$} --- \textit{add zeros}}
 
 \rechnungmitreihe{%
   \begin{tikzpicture}[x=7mm,y=7mm,baseline=(current bounding box.north)]
@@ -321,35 +364,50 @@ $4200 \div 6 = 700$, si $70$.}
   \nebenrechnung{4}{2}{1=erste,7=zweite,5=dritte}}
 
 \begin{enumerate}
-  \item $7 \div 4$: isiyozidi 7 ni \textcolor{erste}{4} $= \textcolor{erste}{1} \times 4$,
-    baki 3. Lakini hakuna tarakimu iliyobaki.
-  \item \textbf{Ongeza sifuri:} $7 = 7.\nn\nn$. Thamani inabaki ileile, lakini sasa kuna
-    kitu cha kushusha.
-  \item Sifuri ya kwanza iko baada ya nukta: \emph{kwanza} weka nukta katika jibu, juu
-    kabisa ya nukta ya chini. Kisha isiyozidi 30: \textcolor{zweite}{28} $=
-    \textcolor{zweite}{7} \times 4$, baki 2. Shusha 0 inayofuata: isiyozidi 20 ni
-    \textcolor{dritte}{20} $= \textcolor{dritte}{5} \times 4$, baki 0. Kwa hiyo
-    ${7 \div 4 = 1.75}$.
+  \item \zweisprachig{$7 \div 4$: not more than 7 is \textcolor{erste}{4} $=
+    \textcolor{erste}{1} \times 4$, remainder 3. But there is no digit left.}{$7 \div 4$:
+    isiyozidi 7 ni \textcolor{erste}{4} $= \textcolor{erste}{1} \times 4$, baki 3. Lakini
+    hakuna tarakimu iliyobaki.}
+  \item \zweisprachig{\textbf{Add zeros:} $7 = 7.\nn\nn$. The value stays the same, but
+    now there is something to bring down.}{\textbf{Ongeza sifuri:} $7 = 7.\nn\nn$.
+    Thamani inabaki ileile, lakini sasa kuna kitu cha kushusha.}
+  \item \zweisprachig{The first zero is after the point: \emph{first} put the point in
+    the answer, straight above the point below. Then not more than 30:
+    \textcolor{zweite}{28} $= \textcolor{zweite}{7} \times 4$, remainder 2. Bring down the
+    next 0: not more than 20 is \textcolor{dritte}{20} $= \textcolor{dritte}{5} \times 4$,
+    remainder 0. So ${7 \div 4 = 1.75}$.}{Sifuri ya kwanza iko baada ya nukta:
+    \emph{kwanza} weka nukta katika jibu, juu kabisa ya nukta ya chini. Kisha isiyozidi
+    30: \textcolor{zweite}{28} $= \textcolor{zweite}{7} \times 4$, baki 2. Shusha 0
+    inayofuata: isiyozidi 20 ni \textcolor{dritte}{20} $= \textcolor{dritte}{5} \times 4$,
+    baki 0. Kwa hiyo ${7 \div 4 = 1.75}$.}
 \end{enumerate}
 \vspace{1mm}
-{\small\color{grauton} Sifuri ngapi? Kadiri unavyohitaji mpaka baki iwe 0. Isipokwisha
-kamwe, kama $1 \div 3 = 0.333\ldots$, kadiria baada ya nafasi mbili au tatu.}
+{\small\color{grauton}\zweisprachig{How many zeros? As many as you need until the
+remainder is 0. If it never ends, like $1 \div 3 = 0.333\ldots$, round off after two or
+three places.}{Sifuri ngapi? Kadiri unavyohitaji mpaka baki iwe 0. Isipokwisha kamwe,
+kama $1 \div 3 = 0.333\ldots$, kadiria baada ya nafasi mbili au tatu.}}
 
 % ====================================================================================
 \Needspace{55mm}
-\block{\Neno{division-by-zero}}{hali moja ambayo jedwali halisaidii}
+\block{\Neno{division-by-zero}}{\textit{Division by zero:} the one case where the table does not help}
 
-\verbot{$5 \div 0$ \enspace \Begriff{undefined}. Ni marufuku!}{%
-Kugawanya kunauliza: \emph{Namba ipi mara 0 inatoa 5?} Hakuna --- kila namba mara 0 ni
-0. Jedwali la 0 linaonyesha: $0, 0, 0, \ldots, 0$, mstari wa kumi ni 0 pia, na hakuna hata
-mmoja unaofika 5. Kwa $0 \div 0$ ni kinyume chake: \emph{kila} namba inafaa, kwa hiyo
-hakuna jibu moja. Ndiyo sababu kugawanya kwa 0 \textbf{hakuna jibu} --- si 0, si 1, si
-``infinity''.\par\vspace{1.5mm}
-Kinyume chake ni sawa: \enspace $0 \div 5 = 0$, kwa sababu $0 \times 5 = 0$.}
+\verbot{$5 \div 0$ \enspace \Begriff{undefined}. Ni marufuku!
+{\normalsize\color{swtext}\itshape Forbidden!}}{%
+\zweisprachig{Dividing asks: \emph{Which number times 0 gives 5?} None --- every number
+times 0 is 0. The table of 0 shows: $0, 0, 0, \ldots, 0$, the tenth row is 0 too, and not
+one reaches 5. For $0 \div 0$ it is the other way round: \emph{every} number fits, so
+there is no single answer. That is why dividing by 0 \textbf{has no answer} --- not 0,
+not 1, not ``infinity''.}{Kugawanya kunauliza: \emph{Namba ipi mara 0 inatoa 5?} Hakuna
+--- kila namba mara 0 ni 0. Jedwali la 0 linaonyesha: $0, 0, 0, \ldots, 0$, mstari wa
+kumi ni 0 pia, na hakuna hata mmoja unaofika 5. Kwa $0 \div 0$ ni kinyume chake:
+\emph{kila} namba inafaa, kwa hiyo hakuna jibu moja. Ndiyo sababu kugawanya kwa 0
+\textbf{hakuna jibu} --- si 0, si 1, si ``infinity''.}\vspace{1.5mm}
+\zweisprachig{The other way round is fine: \enspace $0 \div 5 = 0$, because $0 \times 5
+= 0$.}{Kinyume chake ni sawa: \enspace $0 \div 5 = 0$, kwa sababu $0 \times 5 = 0$.}}
 
 % ====================================================================================
 \Needspace{100mm}
-\block{4 \enspace Nukta katika namba ya kwanza}{\textit{Work out} \rechnung{$7.35 \div 3$}}
+\block{4 \enspace Nukta katika namba ya kwanza}{\textit{A point in the first number.} \textit{Work out} \rechnung{$7.35 \div 3$}}
 
 \rechnungmitreihe{%
   \begin{tikzpicture}[x=7mm,y=7mm,baseline=(current bounding box.north)]
@@ -370,25 +428,37 @@ Kinyume chake ni sawa: \enspace $0 \div 5 = 0$, kwa sababu $0 \times 5 = 0$.}
   \nebenrechnung{3}{2}{2=erste,4=zweite,5=dritte}}
 
 \begin{enumerate}
-  \item Isiyozidi 7 ni \textcolor{erste}{6} $= \textcolor{erste}{2} \times 3$, baki 1.
-  \item \textbf{Shusha 3 --- iko baada ya nukta.} Kwa hiyo \emph{kwanza} weka nukta
-    katika jibu, juu kabisa ya nukta, katika kisanduku chake.
-  \item Endelea kama bila nukta: isiyozidi 13 ni \textcolor{zweite}{12} $=
-    \textcolor{zweite}{4} \times 3$, baki 1; isiyozidi 15 ni \textcolor{dritte}{15} $=
-    \textcolor{dritte}{5} \times 3$, baki 0. Kwa hiyo ${7.35 \div 3 = 2.45}$.
+  \item \zweisprachig{Not more than 7 is \textcolor{erste}{6} $= \textcolor{erste}{2}
+    \times 3$, remainder 1.}{Isiyozidi 7 ni \textcolor{erste}{6} $= \textcolor{erste}{2}
+    \times 3$, baki 1.}
+  \item \zweisprachig{\textbf{Bring down 3 --- it is after the point.} So \emph{first}
+    put the point in the answer, straight above the point, in its own square.}
+    {\textbf{Shusha 3 --- iko baada ya nukta.} Kwa hiyo \emph{kwanza} weka nukta katika
+    jibu, juu kabisa ya nukta, katika kisanduku chake.}
+  \item \zweisprachig{Go on as without a point: not more than 13 is \textcolor{zweite}{12}
+    $= \textcolor{zweite}{4} \times 3$, remainder 1; not more than 15 is
+    \textcolor{dritte}{15} $= \textcolor{dritte}{5} \times 3$, remainder 0. So
+    ${7.35 \div 3 = 2.45}$.}{Endelea kama bila nukta: isiyozidi 13 ni
+    \textcolor{zweite}{12} $= \textcolor{zweite}{4} \times 3$, baki 1; isiyozidi 15 ni
+    \textcolor{dritte}{15} $= \textcolor{dritte}{5} \times 3$, baki 0. Kwa hiyo
+    ${7.35 \div 3 = 2.45}$.}
 \end{enumerate}
 \vspace{1mm}
-{\small\color{grauton} Safu ya nukta inabaki tupu katika mistari ya chini: vinginevyo
-alama ya pili ingesimama kando ya tarakimu.}
+{\small\color{grauton}\zweisprachig{The point column stays empty in the lower rows:
+otherwise a second sign would stand next to a digit.}{Safu ya nukta inabaki tupu katika
+mistari ya chini: vinginevyo alama ya pili ingesimama kando ya tarakimu.}}
 
 % ------------------------------------------------------------------------------------
 \Needspace{95mm}
-\block{5 \enspace Nukta katika namba ya pili}{\textit{Work out} \rechnung{$4.8 \div 0.6$}
+\block{5 \enspace Nukta katika namba ya pili}{\textit{A point in the second number.} \textit{Work out} \rechnung{$4.8 \div 0.6$}
 \enspace na \enspace \rechnung{$4.2 \div 0.07$}}
 
-Usigawanye kwa desimali. Kwa hiyo hamisha nukta \textbf{katika namba zote mbili kwa idadi
-ileile ya nafasi kwenda kulia}, mpaka kigawanyo kisiwe na nukta. Jibu halibadiliki ---
-namba zote mbili zinazidishwa kwa 10 idadi ileile ya mara.\par\vspace{3mm}
+\zweisprachig{Do not divide by a decimal. So move the point \textbf{in both numbers the
+same number of places to the right}, until the divisor has no point. The answer does not
+change --- both numbers are multiplied by 10 the same number of times.}{Usigawanye kwa
+desimali. Kwa hiyo hamisha nukta \textbf{katika namba zote mbili kwa idadi ileile ya
+nafasi kwenda kulia}, mpaka kigawanyo kisiwe na nukta. Jibu halibadiliki --- namba zote
+mbili zinazidishwa kwa 10 idadi ileile ya mara.}\vspace{3mm}
 
 \noindent
 \begin{tikzpicture}[x=7mm,y=7mm,baseline=(current bounding box.north)]
@@ -398,7 +468,7 @@ namba zote mbili zinazidishwa kwa 10 idadi ileile ya mara.\par\vspace{3mm}
   \ziffer{4}{1}{\textcolor{grauton}{0}}\ziffer{5}{1}{\kk}\ziffer{6}{1}{6}
   \zahl{0}{0}{black}{4,8,$\div$,6,=}\ziffer{5}{0}{\textcolor{erste}{\bfseries 8}}
   \node[font=\scriptsize,text=akzent,anchor=south] at (3.5,2.05)
-    {nukta zote mbili nafasi 1 kulia};
+    {\shortstack{nukta zote mbili nafasi 1 kulia\\\textcolor{swtext}{both points 1 place right}}};
 \end{tikzpicture}
 \hspace{14mm}
 \begin{tikzpicture}[x=7mm,y=7mm,baseline=(current bounding box.north)]
@@ -409,27 +479,33 @@ namba zote mbili zinazidishwa kwa 10 idadi ileile ya mara.\par\vspace{3mm}
   \zahl{0}{0}{black}{4,2}\ziffer{2}{0}{\nn}\zahl{3}{0}{black}{$\div$,7,=}
   \ziffer{6}{0}{\textcolor{erste}{6}}\ziffer{7}{0}{\textcolor{zweite}{0}}
   \node[font=\scriptsize,text=akzent,anchor=south] at (4,2.05)
-    {nukta zote mbili nafasi 2 kulia};
+    {\shortstack{nukta zote mbili nafasi 2 kulia\\\textcolor{swtext}{both points 2 places right}}};
 \end{tikzpicture}
 \par\vspace{3mm}
 
 \begin{itemize}
-  \item $4.8 \div 0.6$: \enspace $0.6$ ina nafasi moja baada ya nukta, kwa hiyo hamisha
-    nukta zote mbili nafasi \textbf{moja} kulia: \enspace ${48 \div 6 = 8}$. Hiyo ni
-    jedwali la kuzidisha.
-  \item $4.2 \div 0.07$: \enspace $0.07$ ina nafasi mbili, kwa hiyo \textbf{mbili}
-    kulia. $4.2$ inakosa nafasi moja --- ongeza \nn: \enspace ${420 \div 7 = 60}$.
-    \enspace 0 ya mwisho katika jibu ni tena kama ya mfano 2: $0 \div 7 = 0$.
+  \item \zweisprachig{$4.8 \div 0.6$: \enspace $0.6$ has one place after the point, so
+    move both points \textbf{one} place to the right: \enspace ${48 \div 6 = 8}$. That is
+    the times table.}{$4.8 \div 0.6$: \enspace $0.6$ ina nafasi moja baada ya nukta, kwa
+    hiyo hamisha nukta zote mbili nafasi \textbf{moja} kulia: \enspace ${48 \div 6 =
+    8}$. Hiyo ni jedwali la kuzidisha.}
+  \item \zweisprachig{$4.2 \div 0.07$: \enspace $0.07$ has two places, so \textbf{two}
+    to the right. $4.2$ is one place short --- add \nn: \enspace ${420 \div 7 = 60}$.
+    \enspace The last 0 in the answer is again as in example 2: $0 \div 7 = 0$.}
+    {$4.2 \div 0.07$: \enspace $0.07$ ina nafasi mbili, kwa hiyo \textbf{mbili} kulia.
+    $4.2$ inakosa nafasi moja --- ongeza \nn: \enspace ${420 \div 7 = 60}$. \enspace 0 ya
+    mwisho katika jibu ni tena kama ya mfano 2: $0 \div 7 = 0$.}
 \end{itemize}
 
 % ====================================================================================
 \Needspace{95mm}
-\block{6 \enspace Kigawanyo cha tarakimu mbili}{\textit{Work out} \rechnung{$378 \div 27$}}
+\block{6 \enspace Kigawanyo cha tarakimu mbili}{\textit{A two-digit divisor.} \textit{Work out} \rechnung{$378 \div 27$}}
 
-Hapa jedwali linasaidia zaidi: hakuna anayejua $27, 54, 81, \ldots$ kwa moyo. Kwa
-kujumlisha linakamilika haraka --- kila mara $+\,27$. Bila jedwali, kwenye 108 ni rahisi
-kubahatisha 3 au 5.
-\par\vspace{3mm}
+\zweisprachig{Here the table helps even more: nobody knows $27, 54, 81, \ldots$ by heart.
+By adding it is quickly done --- always $+\,27$. Without the table, at 108 it is easy to
+guess 3 or 5.}{Hapa jedwali linasaidia zaidi: hakuna anayejua $27, 54, 81, \ldots$ kwa
+moyo. Kwa kujumlisha linakamilika haraka --- kila mara $+\,27$. Bila jedwali, kwenye 108
+ni rahisi kubahatisha 3 au 5.}\vspace{3mm}
 
 \rechnungmitreihe{%
   \begin{tikzpicture}[x=7mm,y=7mm,baseline=(current bounding box.north)]
@@ -445,11 +521,15 @@ kubahatisha 3 au 5.
   \nebenrechnung{27}{3}{1=erste,4=zweite}}
 
 \begin{enumerate}
-  \item 3 ni ndogo kuliko 27, kwa hiyo chukua 37. Kwenye jedwali: isiyozidi 37 ni
-    \textcolor{erste}{27} $= \textcolor{erste}{1} \times 27$, baki 10. Andika
-    \textcolor{erste}{1} juu ya 7.
-  \item Shusha 8: 108. Jedwali lina \textcolor{zweite}{108} $=
-    \textcolor{zweite}{4} \times 27$ hasa. Baki 0, kwa hiyo ${378 \div 27 = 14}$.
+  \item \zweisprachig{3 is smaller than 27, so take 37. In the table: not more than 37 is
+    \textcolor{erste}{27} $= \textcolor{erste}{1} \times 27$, remainder 10. Write
+    \textcolor{erste}{1} above the 7.}{3 ni ndogo kuliko 27, kwa hiyo chukua 37. Kwenye
+    jedwali: isiyozidi 37 ni \textcolor{erste}{27} $= \textcolor{erste}{1} \times 27$,
+    baki 10. Andika \textcolor{erste}{1} juu ya 7.}
+  \item \zweisprachig{Bring down 8: 108. The table has exactly \textcolor{zweite}{108} $=
+    \textcolor{zweite}{4} \times 27$. Remainder 0, so ${378 \div 27 = 14}$.}{Shusha 8:
+    108. Jedwali lina \textcolor{zweite}{108} $= \textcolor{zweite}{4} \times 27$ hasa.
+    Baki 0, kwa hiyo ${378 \div 27 = 14}$.}
 \end{enumerate}
 
 \ifdefined\imbuch\else\end{document}\fi
