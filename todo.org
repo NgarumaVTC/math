@@ -30,9 +30,6 @@ Especially the entries with source "Vorschlag".
 * TODO Rebuild =basics/book/basics-book.sw.pdf=
 The source names the new address since 19.12.2026; the committed PDF still
 math.ngarumavtc.org (redirects, so not urgent).
-* TODO Dice deck back on the web page
-=dice-deck.en.html= is in learning-tools since 23.12.2026; the release list here only takes
-files of this repository. Copy it here as a release file or link to it.
 * TODO Web server: fetch learning-tools itself
 =scripts/publish.sh= fetches learning-tools into =build/= if it is missing. Cleaner: let
 =ngaruma-math-sync= (NgarumaVTC/nixos, =hosts/mkuu2/web.nix=) fetch it next to the
