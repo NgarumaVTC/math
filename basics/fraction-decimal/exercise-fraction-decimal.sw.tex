@@ -1,5 +1,6 @@
-% Zoezi, sehemu na desimali: hin und zurück, ordnen als Zugabe. Stufe 2: einfaches Englisch,
-% Wortleiste im Merkkasten. Aufgaben links, Lösungen hinter dem Knick.
+% Exercise, fractions and decimals: there and back, ordering as extra. Level b: simple
+% English on top, Kiswahili below (\zweisprachig), word strip in the fact box. Exercises
+% left, answers behind the fold. The Kiswahili is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=13mm,bottom=13mm,left=14mm,right=12mm]{geometry}
@@ -24,17 +25,21 @@
 
 \begin{document}
 \selectlanguage{british}
-\blattkopf{Fractions and Decimals}{Exercise --- there and back \textcolor{grauton}{\textperiodcentered\ Sehemu na desimali}}
+\blattkopf{Fractions and Decimals}{Exercise --- there and back\newline
+  \textcolor{swtext}{Sehemu na desimali, zoezi --- kwenda na kurudi}}
 \zeitplan{to a fraction/10 min, to a decimal/15 min, ordering/extra}
 
 \merkkasten{%
-  \textbf{Decimal to fraction:} count the places, denominator 10, 100, 1000, then
-  simplify.\\[1mm]
-  \textbf{Fraction to decimal:} make the denominator 10, 100, 1000, or numerator divided
-  by denominator.
+  \zweisprachig{\textbf{Decimal to fraction:} count the places, denominator 10, 100,
+    1000, then simplify.}{\textbf{Desimali iwe sehemu:} hesabu nafasi, asili 10, 100,
+    1000, kisha rahisisha.}\vspace{1mm}
+  \zweisprachig{\textbf{Fraction to decimal:} make the denominator 10, 100, 1000, or
+    numerator divided by denominator.}{\textbf{Sehemu iwe desimali:} fanya asili iwe 10,
+    100, 1000, au kiasi kugawanya kwa asili.}
   \wortleiste{fraction, decimal, numerator, denominator, simplify, write}}
 
-\aufgabe{A}{\textbf{Write as a fraction and simplify.}\par\vspace{3mm}
+\aufgabe{A}{\zweisprachig{\textbf{Write as a fraction and simplify.}}{\textbf{Andika kama sehemu na
+  rahisisha.}}\vspace{3mm}
   \paar{a)}{0.3 =}{b)}{0.25 =}
   \vspace{7mm}
   \paar{c)}{0.6 =}{d)}{0.45 =}
@@ -48,7 +53,8 @@
   f) $1\dfrac{5}{10} = 1\dfrac{1}{2}$}
 
 \vspace{2mm}
-\aufgabe{B}{\textbf{Write as a decimal.} Choose the right way.\par\vspace{3mm}
+\aufgabe{B}{\zweisprachig{\textbf{Write as a decimal.} Choose the right way.}{\textbf{Andika kama
+  desimali.} Chagua njia inayofaa.}\vspace{3mm}
   \paar{a)}{\dfrac{1}{2} =}{b)}{\dfrac{3}{5} =}
   \vspace{9mm}
   \paar{c)}{\dfrac{7}{20} =}{d)}{\dfrac{3}{4} =}
@@ -61,17 +67,18 @@
   d) $\dfrac{75}{100} = 0.75$\\[1mm]
   e) $5 \div 8 = 0.625$\\
   f) $2 \div 3 = 0.\overline{6}$\\[1mm]
-  {\color{grauton}f): the division does not stop.}}
+  \zweisprachig{f): the division does not stop.}{f): kugawanya hakukomi.}}
 
 \sollbruchstelle
 \vspace{2mm}
 
-\aufgabe{C}{\textbf{Ordering.} Write the numbers from the smallest to the biggest.
-  \par\vspace{3mm}
+\aufgabe{C}{\zweisprachig{\textbf{Ordering.} Write the numbers from the smallest to the
+  biggest.}{\textbf{Kupanga.} Andika namba kuanzia ndogo kabisa hadi kubwa kabisa.}\vspace{3mm}
   $\dfrac{3}{5} \qquad 0.58 \qquad \dfrac{1}{2} \qquad 0.65 \qquad \dfrac{5}{8}$
   \par\vspace{20mm}}{0}{\raggedright
   \textbf{C)}\\
   $\dfrac{1}{2} < 0.58 < \dfrac{3}{5} < \dfrac{5}{8} < 0.65$\\[1mm]
-  {\color{grauton}As decimals: 0.500; 0.580; 0.600; 0.625; 0.650.}}
+  \zweisprachig{As decimals: 0.500; 0.580; 0.600; 0.625; 0.650.}{Kama desimali: 0.500;
+  0.580; 0.600; 0.625; 0.650.}}
 
 \end{document}
