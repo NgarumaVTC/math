@@ -1,71 +1,50 @@
-#+title: Offene Punkte
+#+title: Open points
 #+author: Axel Ramge
 
-Was in diesem Repo noch zu tun ist. Die Lücken im Stoff stehen hier, soweit sie keinem
-Fehler F1–F10 zugeordnet sind; die übrigen in der Spalte „Material“ von
-=teaching/error-catalogue/error-catalogue.de.org=.
+What is still to be done in this repository.
 
-* Ausrichtung Tanzania
-Das Material folgt vorerst dem Gymnasium in Schleswig-Holstein. Abgleich, Befund und
-Vorbehalte: [[file:curricula/tanzania/notes.de.org][curricula/tanzania/notes.de.org]]. Die vier
-offenen Punkte stehen dort unter „Offen“.
-
-** TODO Werkstatt-Fassung von „Wir streichen das Zimmer“
-=basics/area-volume/exercise-paint-room.de.tex= nicht übersetzen: Das VTC bildet keine
-Maler aus. Stattdessen eigene Bearbeitung als =….sw.tex= mit derselben Mathematik
-(Fläche, Fenster und Tür in cm abziehen, aufrunden auf ganze Einheiten, Lohn, Kosten in
-TZS) in einem Beruf des VTC. Vorschlag Masonry and Bricklaying, „Tunajenga ukuta“: echte
-Wand im VTC ausmessen, Steine je m², Zement in 50-kg-Säcken, Tageslohn des Fundi;
-Zugabe Verschnitt +5 % und Preisvergleich. Später je Gewerk ein Blatt: Carpentry
-(Deckenplatten 1,2 × 2,4 m), Electrical (Kabellänge, Rollen zu 100 m), Sewing (Stoff für
-Schuluniformen). Zahlen (Steinformat, Steine je m², Zementpreis, Tageslohn) vom
-Ausbilder vor Ort bestätigen lassen; bis dahin als angesetzt markieren. Gehört zum Punkt
-„Werkstatt-Beispiele prüfen“ in =curricula/tanzania/notes.de.org=. (Notiert 06.12.2026.)
-
-** TODO Kasten „mit angehängten Nullen“ in die Swahili-Fassung
-=basics/long-multiplication/long-multiplication.de.tex= hat seit 07.12.2026 auf Seite 2 einen
-Kasten mit der zweiten Schreibweise (jede Zeile als ganzes Teilprodukt, $486 \cdot 30 =
-14580$, rechts bündig), dazu den Tipp zur Nullzeile „nur beim Einrücken“. In
-=long-multiplication.sw.tex= fehlt beides. Erst nachziehen, wenn aus Tanzania
-zurückgemeldet ist, welche Schreibweise dort in der Schule gilt: Ist es die mit Nullen,
-gehört sie in der Swahili-Fassung vielleicht nach vorn statt in den Kasten. (Notiert 07.12.2026.)
-
-* Englische Fassung
-** DONE Grundlagen übersetzt (29.11.2026)
-Merkblätter, Buch, Übungsblätter und Lernkarten in =basics/= als =….en.tex=, mit Swahili
-inline (=\sw{…}=, Glossar in =basics/glossary/=). Schriftliche Verfahren, Geld und Alltag
-an Tanzania angepasst; was abweicht, steht je Ordner in =notes.de.org= unter „Englische
-Fassung“. =ids.py= prüft, dass englische Karten die deutschen IDs tragen.
-** TODO Swahili von einer Muttersprachlerin oder einem Muttersprachler prüfen lassen
-Alle =\sw{…}= und das Glossar, am besten jemand, der in Tanzania Mathematik unterrichtet.
-Besonders die Einträge mit Quelle „Vorschlag“.
-** TODO Englisch gegenlesen
-Die englischen Titel und Texte stammen von mir (Claude), britisches Englisch.
-** TODO =make check-translations=
-Meldet jede =….en.tex=, deren =translation-of=-Commit älter ist als der letzte Commit der
-deutschen Vorlage. Bewusst abweichende Fassungen (siehe =notes.de.org=) brauchen eine
-Ausnahme oder einen Vermerk im Kopf.
-** DONE Eltern-Merkblatt als Bearbeitung, nicht als Übersetzung
-=teaching/parents-learning/=: Englisch für „Eltern“ durchgehend „parents and guardians“
-(Swahili „wazazi na walezi“), weil viele Lernende in Ngaruma Waisen sind und bei
-Verwandten oder Betreuern leben. Für VTC-Auszubildende im Text auch „anyone who supports a
-learner at home“ (Sponsor, Mentor). Die deutsche Fassung bleibt bei „Eltern“. Im
-=translation-of=-Kopf und in =notes.de.org= vermerken, dass die Fassung bewusst abweicht.
-(Entschieden 29.11.2026.)
-
-* Umzug vom 29.11.2026
-** DONE GitHub-Repo und Pages
-Seit 29.11.2026 öffentlich, Pages über GitHub Actions unter https://math.ngarumavtc.org/
-(HTTPS erzwungen, Domain in der Organisation verifiziert). DNS-Zone ngarumavtc.org bei
-Hetzner (Cloud-API): TXT =_github-pages-challenge-ngarumavtc=, CNAME =math → ngarumavtc.github.io.=
-** DONE Umzug nach https://www.ngarumavtc.org/math/ (19.12.2026)
-Webserver mkuu2 (NgarumaVTC/nixos, =hosts/mkuu2/web.nix=) holt das Repo alle 15 min und
-baut mit =scripts/publish.sh site=. math.ngarumavtc.org leitet 1:1 auf =/math/<pfad>= um;
-GitHub Pages und =.github/workflows/pages.yml= sind weg. Impressum und Datenschutz liegen
-jetzt auf www.ngarumavtc.org.
-** TODO =basics/book/basics-book.sw.pdf= neu bauen
-Die Quelle nennt seit 19.12.2026 die neue Adresse; das committete PDF noch
-math.ngarumavtc.org (leitet um, also nicht dringend).
-** TODO =curricula/primary/notes.de.tex= auf =lib/praeambel.tex= umstellen
-Org-Export ohne Präambel: Computer Modern und fehlende Zeichen („, —, €). Schon im alten
-Repo so.
+* TODO English as the source, Kiswahili alongside
+Since 23.12.2026. Rewrite every =….sw.tex= chapter by chapter; drop the suffix afterwards
+and adjust =www/release.list= (target names stay, so links keep working). Start:
+=teaching/parents-learning/parents-learning.en.tex= — the English is there, add Kiswahili.
+* TODO Notes per chapter in English
+The German =notes.de.org= went to aramge/mathe. What matters for Tanzania (adapted written
+methods, money in TZS, workshop examples) goes into a new =notes.md= per folder. First
+=basics/glossary/notes.de.org=, which is still here and German.
+* TODO Workshop version of "We paint the room"
+The German sheet (painting a room) stays in aramge/mathe: the VTC trains no painters. Own
+sheet with the same mathematics (area, subtract window and door in cm, round up to whole
+units, wage, cost in TZS) in a trade of the VTC. Proposal Masonry and Bricklaying,
+"Tunajenga ukuta": measure a real wall at the VTC, bricks per m², cement in 50 kg bags, the
+fundi's day wage; extra: +5 % waste and a price comparison. Later one sheet per trade:
+Carpentry (ceiling boards 1.2 × 2.4 m), Electrical (cable length, 100 m reels), Sewing
+(cloth for school uniforms). Have the figures confirmed by the instructor on site; until
+then mark them as assumed. (Noted 06.12.2026.)
+* TODO Long multiplication: which written method?
+Ask which form is taught in Tanzanian schools (each line as a whole partial product with
+trailing zeros, or indented). Put that one first in =basics/long-multiplication/=.
+(Noted 07.12.2026.)
+* TODO Have the Kiswahili checked by a native speaker
+All Kiswahili and the glossary, ideally by someone who teaches mathematics in Tanzania.
+Especially the entries with source "Vorschlag".
+* TODO Rebuild =basics/book/basics-book.sw.pdf=
+The source names the new address since 19.12.2026; the committed PDF still
+math.ngarumavtc.org (redirects, so not urgent).
+* TODO Dice deck back on the web page
+=dice-deck.en.html= is in learning-tools since 23.12.2026; the release list here only takes
+files of this repository. Copy it here as a release file or link to it.
+* TODO Web server: fetch learning-tools itself
+=scripts/publish.sh= fetches learning-tools into =build/= if it is missing. Cleaner: let
+=ngaruma-math-sync= (NgarumaVTC/nixos, =hosts/mkuu2/web.nix=) fetch it next to the
+repository and call it directly; then the wrapper can go.
+* TODO Flashcard selection for the VTC
+=schedule.tsv= still holds the rows for =gymnasium= (German school years) from before
+23.12.2026: =cut_out.py= picks the learner cards (years G, 5, 6) and the teacher cards
+(level L) from them. Give every card a =vtc= row (level I–III, or L for teachers), teach
+=cut_out.py= to select by =vtc=, then drop the =gymnasium= rows. 49 cards have no =vtc= row yet.
+* TODO Glossary without German
+=glossary.tsv= and =topics.tsv= still carry the column =de=: the learners' term list
+(=\begriffstabelle=, =begriffe.lua=) prints Kiswahili | symbol | English | German, and the
+flashcards name the topic in all three (=kartendaten.lua=). Drop the German column from
+those layouts in learning-tools (only where the glossary has no =de=, so aramge/mathe keeps
+it), then from the tables here.

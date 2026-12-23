@@ -1,127 +1,88 @@
-# Hinweise für Claude
+# Notes for Claude
 
-Überblick, Ordner und Bauanleitung stehen in [README.md](README.md). Diese Datei hält fest,
-was dort nicht steht oder sich leicht übersehen lässt. Dieses Verzeichnis ist das Repo; der
-Elternordner `NgarumaVTC/` ist **keins**.
+Overview and building in [README.md](README.md). This file holds what is easy to miss.
 
-## Öffentlich
+## Since 23 December 2026
 
-Das Repo ist öffentlich. Es entstand am 29.11.2026 aus dem freien Teil eines privaten
-Nachhilfe-Repos, ohne dessen Historie. Dort bleiben die
-Schülerinnen, ihre Schule, ihr Verein, Eltern, Termine, Abrechnung und fremdes Material.
+- This repository serves **only Tanzania**. The German material moved, with history, to
+  `aramge/mathe`; tools (`lib/` → `tex/`, scripts, flashcard tools, aids without words) to
+  `aramge/learning-tools`, found via `TOOLS` (default `../../learning-tools`). Nothing is
+  translated from German any more. Plan: `plans/mathe-umzug.org` in the private umbrella
+  repository.
+- Internal material (curricula, exam results, mails, names) lives in the private
+  `NgarumaVTC/internal`; its `blocklist.txt` feeds the privacy check here.
 
-- Keine Namen von Schülerinnen, Eltern, Lehrkräften oder Verwandten, keinen Schulnamen, keinen
-  Wohnort. Im Text heißt es „eine Schülerin der 6. Klasse“, „die Mutter“, „die Lehrerin“.
-- Bezugsgröße ist „Gymnasium Schleswig-Holstein, Fachanforderungen 2024“ bzw. „das
-  schulinterne Fachcurriculum“, ohne die Schule zu nennen.
-- Keine Links ins private Repo und keine lokalen Pfade. Was dort liegt, wird als
-  „(nicht öffentlich)“ erwähnt, nicht verlinkt.
-- `scripts/check_private.py` prüft das; die Sperrliste kommt aus dem privaten Repo. Vor jedem
-  Commit läuft es als Hook (`git config core.hooksPath .githooks`). Meldet es etwas, wird
-  umformuliert, nicht die Sperrliste gekürzt.
-- Fremdes Material (Lehrpläne, Schulbücher, Abituraufgaben) kommt nicht hierher, nur Verweise.
+## Public
 
-## Sprache
+The repository is public.
 
-- **Deutsch** (`….de.tex`) ist maßgeblich: Quelle, Erprobung mit den deutschen Schülerinnen.
-- Für Tanzania gibt es **kein reines Englisch** mehr (Entscheidung vom 06.12.2026; die
-  Schüler sprechen kaum Englisch). Die Fassung für die Schüler ist `….sw.tex`: Kiswahili trägt,
-  Fachwörter paarweise über `\begriff{id}`. Im Einzelnen:
-  - Merkblatt: Erklärung auf Kiswahili; Aufgabentext im Musterbeispiel englisch, Kommentar
-    zum Lösungsweg auf Kiswahili. Oben ein Kasten mit dem Wortschatz des Kapitels.
-  - Übungen in drei Stufen (Blatt a, b, c): Kiswahili mit englischen Fachwörtern → einfaches
-    Englisch mit Swahili-Glosse der Signalwörter → Englisch auf Prüfungsniveau. Ein Kapitel
-    mit nur einem Übungsblatt bekommt Stufe 2. Stufe 2 und 3 stehen nach `\begin{document}`
-    auf `\selectlanguage{british}` (babel kennt für Swahili keine Trennmuster). Die
-    `\wortleiste` darf in den `\merkkasten`; ist das Blatt auch dann zu voll, `\swneno{id}`
-    hinter dem englischen Wort.
-  - Lernkarten: Frage englisch, Antwort Kiswahili plus ein englischer Satz zum Laut-Sagen;
-    dazu Vokabelkarten Kiswahili → English.
-  - Die englischen Fassungen der Grundlagen sind am 06.12.2026 gelöscht (Git-Historie).
-    `www/release.list` veröffentlicht unter dem „English file“ die `….sw.pdf`, wo es eine
-    gibt (`scripts/publish.sh`), sonst die `….en.pdf`; Englisch gibt es nur noch für
-    `teaching/parents-learning/` und `aids/dice-deck/`.
-- **Begriffsliste** `basics/glossary/glossary.tsv` ist die einzige Quelle aller Fachwörter
-  (Kiswahili, Englisch, Deutsch, Zeichen). Nie ein Fachwort von Hand ein zweites Mal
-  schreiben; fehlt eins, dort ergänzen. Erklärung in `basics/glossary/notes.de.org`.
-- Eine Swahili-Datei beginnt mit `% translation-of: <datei>.de.tex @ <commit>`, ebenso eine
-  noch vorhandene englische.
-- **Prüfung:** Kiswahili prüft vollständig eine Swahili-Lehrkraft vor Ort (im Repo ohne
-  Namen). Den Inhalt prüft Axel über eine wörtliche deutsche **Rückübersetzung**, die ich zu
-  jeder Swahili-Fassung liefere (nicht ins Repo). Bis zur Prüfung ist Swahili ungeprüft und
-  wird nie als geprüft dargestellt; die Spalte `checked` der Begriffsliste trägt das Datum.
-- Hinweise an die Lehrkräfte vor Ort: gemischt wie die Schülerblätter oder bewusst einfaches
-  Englisch (kurze Sätze, ein Gedanke je Satz, die Wörter der Begriffsliste).
-- **Eindeutig wie die SMCP** (IMO Standard Marine Communication Phrases), in Kiswahili und
-  Englisch: keine Modalverben, die zwischen Können und Dürfen schwanken (can, may, might,
-  could, should; Swahili *-weza*). Stattdessen Befehl oder Verbot („Cancel only a factor.“,
-  „usiondoe 2“), „is it correct …?“, „must“ / *lazima* für Pflicht, und den Grund dazu
-  („si kigawo“). Auch nicht „as far as you can“, sondern „simplify fully“.
-- **Englisch** sind Pfade, Datei- und Ordnernamen, Skript-Schalter und Make-Ziele.
-  **Deutsch** bleiben vorerst Prosa, `notes.de.org`, LaTeX-Makros (`\blattkopf`, `\aufgabe`,
-  `\knickkante`), Farbnamen und die Dateinamen in `lib/`. Im deutschen Text deutsche
-  Anführungszeichen „…“ und das Komma als Dezimaltrennung (`$3{,}58$`).
-- Das Land heißt in allen Texten „Tanzania“, mit z.
+- No names of learners, teachers, staff, parents or donors; no place that identifies a
+  person. No links into private repositories and no local paths.
+- `check_private.py` from learning-tools checks this before every commit and push
+  (`git config core.hooksPath .githooks`; blocklists in `.check-private`). If it reports
+  something, rephrase; never shorten the blocklist.
+- No material of others (syllabi, textbooks, exam papers) — only references.
 
-## Schrift
+## Language
 
-Ausschließlich Latin Modern, gesetzt mit `lualatex` über `lib/praeambel.tex`. `make test`
-darf nur `lmroman*`, `latinmodern-math`, `lmmono*` und bei `pdflatex` `lm*.pfb` melden.
-Taucht etwas anderes auf, ist eine fremde Schrift hereingerutscht: melden, nicht
-stillschweigend ersetzen. (Bekannt: `curricula/primary/notes.de.tex` ist ein Org-Export ohne
-Präambel und fällt auf Computer Modern zurück.)
+- **English is the source.** Kiswahili always goes with it (decided 23.12.2026; replaces
+  the decision of 06.12.2026 that Kiswahili carries the text). The existing `….sw.tex` are
+  rewritten chapter by chapter; the language suffix then goes.
+- Learner sheets keep three levels: a — Kiswahili carries, English terms beside it;
+  b — simple English with Kiswahili glosses of the signal words; c — exam English,
+  Kiswahili only as gloss. Levels b and c use `\selectlanguage{british}` after
+  `\begin{document}` (babel has no Swahili hyphenation).
+- Fact sheets: a box with the chapter's vocabulary at the top.
+- Flashcards: question English, answer English with Kiswahili; vocabulary cards
+  Kiswahili → English.
+- **Glossary** `basics/glossary/glossary.tsv` (en, sw, symbol) is the only source of key
+  terms (still with a German column, see todo.org). Never write a term by hand a second
+  time; if one is missing, add it there.
+- **Checking:** a Kiswahili teacher on site checks all Kiswahili (named nowhere in this
+  repository). Axel checks the content by reading the English. Until checked, Kiswahili is
+  unchecked and never shown as checked; the column `checked` of the glossary carries the date.
+- **Unambiguous like the SMCP** (IMO Standard Marine Communication Phrases), in Kiswahili and
+  English: no modal verbs that waver between ability and permission (can, may, might,
+  could, should; Kiswahili *-weza*). Use an order or a prohibition instead ("Cancel only a
+  factor.", "usiondoe 2"), "is it correct …?", "must" / *lazima* for duty, and give the
+  reason ("si kigawo"). Not "as far as you can" but "simplify fully".
+- Paths, file and folder names, script switches and make targets are English. The country
+  is spelt "Tanzania".
 
-## `lib/`
+## Typesetting
 
-`praeambel.tex` lädt jedes Dokument. `arbeitsblatt.tex` (Aufgaben links, Lösungen rechts,
-senkrechte Knickkante) und `loesung-unten.tex` (Lösung unter `\knickkante` oder mit
-`\loesungsseite` auf der Rückseite) **schließen sich aus**. Dazu `fusszeile.tex`,
-`raster.tex`, `lernkarten.tex`, `karteikarten.tex`, `chili.tex`.
-`begriffe.tex` mit `begriffe.lua` liest die Begriffsliste (`\begriff`, `\begriffstabelle`,
-`\prueftabelle`; nur `lualatex`). Linien in deren `longtable` nur als `\arrayrulecolor` +
-`\hline`: ein `\noalign{\color…\hrule}` nahm der Prüfliste jeden Seitenumbruch.
-`kartendaten.tex` mit `kartendaten.lua` liest die Attribute der Lernkarten aus
-`flashcards/cards.tsv` und `schedule.tsv` (`\kartenstufe`, `\kartenfach`; nur `lualatex`);
-`lernkarten.tex` und `karteikarten.tex` laden es.
+Latin Modern only, with `lualatex` via `praeambel.tex` from learning-tools (`tex/`).
+`make test` may report only `lmroman*`, `latinmodern-math`, `lmmono*` (with `pdflatex`
+`lm*.pfb`). Anything else is a foreign font: report it, never replace silently. A change
+in learning-tools affects `aramge/mathe` too: build both.
 
-Gefunden werden sie über `TEXINPUTS` aus dem `Makefile`: `\input{praeambel}`, keine relativen
-Pfade. Kein Blatt darf so heißen wie eine Datei in `lib/`.
+## Two traps when typesetting
 
-## Blätter
+`\checkmark` exists only in Latin Modern Math: in text mode it silently disappears (log:
+`Missing character`). Write it out in running text.
 
-- Ein Ordner je Blatt, darin `.tex`, `.pdf` und `notes.de.org`. `make` findet jedes `.tex`
-  außerhalb `lib/` von allein.
-- Jede `notes.de.org` beginnt mit `#+title:` und `#+author:`, hat eine Lede vor der ersten
-  Überschrift und endet mit `* Herkunft` (woher, mit Datum). Gebaute Blätter haben
-  `* Erprobt` — nur, was in der Stunde tatsächlich passiert ist.
-- Höchstens drei Aufgaben je Stundenblatt, sonst `…-a` und `…-b`. Passen Aufgabe und Lösung
-  nicht bequem auf eine Seite, `\loesungsseite` statt quetschen: Schreibraum geht vor
-  Blattzahl. Mehr Stoff bekommt `\zeitplan` und `\sollbruchstelle`.
-- Jeder Aufgabenzettel bekommt das schwache 5-mm-Raster (`lib/raster.tex`).
-- Die Merkblätter in `basics/` sind zugleich Kapitel von `basics/book/basics-book.de.tex`:
-  Weiche `\ifdefined\imbuch\else … \fi`, eine Zeile `\kapitel` im Buch, Pakete auch in dessen
-  Präambel.
-- Lernkarten: `\karte{ID}{Frage}{Antwort}` im Faltblatt, die Attribute (Fach, Leitidee,
-  Thema; Klasse, Modul, Woche je Schulart) nur in `flashcards/cards.tsv` und
-  `schedule.tsv`, nie in der Quelle. IDs (auch Nachträge `K0109.1`) vergibt
-  `flashcards/ids.py`, `--check` prüft auch die Tabellen; die Ausschneidebögen erzeugt
-  `flashcards/cut_out.py`, nicht von Hand ändern.
-- Die zehn Fehler aus `teaching/error-catalogue/` heißen **F1 bis F10**, nie nach ihrem Rang.
+A `tabular` in `\merkkasten` or `\aufgabe` must allow `2\tabcolsep` ≈ 4.2 mm between
+every two columns. Exercise column 114 mm, fact box 104 mm.
 
-## Zwei Fallen beim Setzen
+## Sheets
 
-`\checkmark` gibt es nur in Latin Modern Math: im Textmodus fällt es still weg (Log:
-`Missing character`). Im Fließtext ausschreiben.
+- One folder per topic: `.tex`, `.pdf`. Notes per chapter (`notes.md`, English) are to be
+  written; the German notes went to aramge/mathe.
+- At most three exercises per lesson sheet, otherwise `…-a` and `…-b`. If exercise and
+  answer do not fit comfortably on one page, use `\loesungsseite`: writing space beats
+  page count. Every exercise sheet gets the faint 5 mm grid (`raster.tex`).
+- Flashcards: `\karte{ID}{question}{answer}`; attributes only in `flashcards/cards.tsv` and
+  `schedule.tsv` (still with the old `gymnasium` rows, see todo.org). IDs are assigned by `ids.py` from learning-tools,
+  `--check` checks the tables; cut-out sheets come from its `cut_out.py`, never edit them by
+  hand. The card register is independent of the one in aramge/mathe since 23.12.2026; the
+  same ID means nothing there.
 
-Eine `tabular` in `\merkkasten` oder `\aufgabe` muss `2\tabcolsep` ≈ 4,2 mm zwischen je zwei
-Spalten mitrechnen. Aufgabenspalte 114 mm, Merkkasten 104 mm.
+## PDFs in git
 
-## PDFs im Git
+Built PDFs are committed. `make` rebuilds everything, but byte-identical for committed
+sources thanks to `SOURCE_DATE_EPOCH`. Commit the source first, then build and commit the
+PDF separately, otherwise the footer carries the hash with "+".
 
-Gebaute PDFs werden committet. `make` ohne Ziel baut alles, aber dank `SOURCE_DATE_EPOCH`
-für committete Quellen byte-gleich. Erst die Quelle committen, dann bauen und das PDF
-getrennt committen, sonst trägt die Fußzeile den Hash mit „+“.
+## Tools
 
-## Werkzeuge
-
-NixOS: Was nicht im Pfad liegt, gibt es meist über `nix shell nixpkgs#poppler-utils -c …`.
+NixOS: what is not on the PATH is usually available via `nix shell nixpkgs#poppler-utils -c …`.

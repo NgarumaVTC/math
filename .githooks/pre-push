@@ -1,3 +1,4 @@
 #!/bin/sh
-# Check the whole working tree once more before anything leaves this machine.
-exec "$(git rev-parse --show-toplevel)/scripts/check_private.py"
+# Nothing private (names, school, local paths). The check comes from learning-tools.
+top=$(git rev-parse --show-toplevel)
+exec "${TOOLS:-$top/../../learning-tools}/scripts/check_private.py"

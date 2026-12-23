@@ -1,0 +1,7 @@
+# Blocklists for check_private.py from learning-tools (format: see there). Paths relative
+# to this repository. Material here once came from the German tutoring notes, so both
+# private repositories count.
+words ../internal/blocklist.txt
+folders ../../mathe-nachhilfe except common www build
+words ../../mathe-nachhilfe/www/sperrwoerter.txt
+word mathe-nachhilfe

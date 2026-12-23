@@ -1,74 +1,58 @@
-# Freigabeliste für https://www.ngarumavtc.org/math/ (englische Seite) und /de/ (deutsch)
+# Release list for https://www.ngarumavtc.org/math/
 #
-# Nur was hier steht, geht hinaus — jede Datei einzeln, keine Platzhalter. Freigegeben
-# von Axel Ramge am 26.11.2026. Bedienung: Makefile, Abschnitt
-# „Veröffentlichen“.
+# Only what is listed here goes out, each file by name, no wildcards. Line format: see
+# publish.sh in learning-tools. The web server builds the page itself from this repository
+# every 15 minutes (scripts/publish.sh site).
 #
-# Aufbau:
-#   [Rubrik|Rubric] Beschreibung<TAB>Description   beginnt eine Rubrik der Übersichtsseite
-#   Quelle<TAB>Zielname<TAB>Titel<TAB>English title[<TAB>English file]
-#
-# English file: optional. Then the version for Tanzania next to the source is published
-# under this name, and the English index links to it instead of the German one: ….sw.pdf
-# (Kiswahili with English terms) if there is one, otherwise ….en.pdf. The name stays the
-# same when a sheet moves from English to Kiswahili, so links keep working.
-#
-# Quelle: gebautes PDF in diesem Repo mit gleichnamiger .tex daneben, oder eine
-# eigenständige, committete HTML-Seite (….de.html, englisch ….en.html). HTML darf nichts
-# von fremden Servern laden und muss eine Content-Security-Policy mit default-src 'none'
-# tragen. scripts/publish.sh lehnt alles andere ab.
-# Zielname: Kleinbuchstaben, Ziffern, Bindestriche, Umlaute umschrieben, endet wie die
-# Quelle auf .pdf oder .html.
-# Er ist der öffentliche Link und bleibt deshalb stabil, auch wenn die Quelle umzieht.
+#   [Rubric] Description
+#   Source<TAB>Target name<TAB>Title[<TAB>Language]
 
-[Buch|Book] Alle Merkblätter der Grundlagen in einem Band, nach Lehrplan geordnet.	All fact sheets of the basics in one volume, in curriculum order.
-basics/book/basics-book.de.pdf	mathe-grundlagen.pdf	Mathe-Grundlagen – Merkblätter für die Klassen 5 und 6	Basic mathematics – fact sheets for years 5 and 6	basic-mathematics.pdf
 
-[Übungsblätter|Worksheets] Aufgaben links, Lösungen rechts hinter der Knickkante: erst umknicken, dann rechnen.	Exercises on the left, answers on the right behind the fold: fold first, then calculate.
-basics/place-value-decimals/exercise-place-value-a.de.pdf	uebung-stellenwerte-a.pdf	Stellenwerte und Dezimalzahlen (a)	Place value and decimals (a)	exercise-place-value-a.pdf
-basics/place-value-decimals/exercise-place-value-b.de.pdf	uebung-stellenwerte-b.pdf	Stellenwerte und Dezimalzahlen (b)	Place value and decimals (b)	exercise-place-value-b.pdf
-basics/column-addition-subtraction/exercise-addition-subtraction.de.pdf	uebung-schriftlich-plus-minus.pdf	Schriftlich plus und minus	Column addition and subtraction	exercise-addition-subtraction.pdf
-basics/long-multiplication/exercise-multiplication.de.pdf	uebung-schriftlich-mal.pdf	Schriftlich multiplizieren	Long multiplication	exercise-multiplication.pdf
-basics/long-division/exercise-division.de.pdf	uebung-schriftlich-teilen.pdf	Schriftlich teilen	Long division	exercise-division.pdf
-basics/estimation/estimation.de.pdf	uebung-ueberschlagen.pdf	Überschlagen	Estimating	estimation.pdf
-basics/order-of-operations/exercise-order-of-operations-a.de.pdf	uebung-rechenreihenfolge-a.pdf	Reihenfolge beim Rechnen (a)	Order of operations (a)	exercise-order-of-operations-a.pdf
-basics/order-of-operations/exercise-order-of-operations-b.de.pdf	uebung-rechenreihenfolge-b.pdf	Reihenfolge beim Rechnen (b)	Order of operations (b)	exercise-order-of-operations-b.pdf
-basics/divisibility/exercise-divisibility-a.de.pdf	uebung-teilbarkeit-a.pdf	Teilbarkeit (a)	Divisibility (a)	exercise-divisibility-a.pdf
-basics/divisibility/exercise-divisibility-b.de.pdf	uebung-teilbarkeit-b.pdf	Teilbarkeit: Primfaktoren, ggT und kgV (b)	Divisibility: prime factors, HCF and LCM (b)	exercise-divisibility-b.pdf
-basics/gcd-lcm/gcd-lcm.de.pdf	uebung-ggt-kgv.pdf	ggT und kgV	HCF and LCM	gcd-lcm.pdf
-basics/fractions/exercise-fractions-a.de.pdf	uebung-brueche-a.pdf	Brüche (a)	Fractions (a)	exercise-fractions-a.pdf
-basics/fractions/exercise-fractions-b.de.pdf	uebung-brueche-b.pdf	Brüche (b)	Fractions (b)	exercise-fractions-b.pdf
-basics/fractions/exercise-fractions-c.de.pdf	uebung-brueche-c.pdf	Brüche (c)	Fractions (c)	exercise-fractions-c.pdf
-basics/fraction-decimal/exercise-fraction-decimal.de.pdf	uebung-bruch-dezimalzahl.pdf	Bruch und Dezimalzahl	Fractions and decimals	exercise-fraction-decimal.pdf
-basics/percent-basics/exercise-percent-basics.de.pdf	uebung-prozente-einfach.pdf	Einfache Prozente	Simple percentages	exercise-percent-basics.pdf
-basics/ratios/exercise-ratios.de.pdf	uebung-verhaeltnisse.pdf	Verhältnisse und Maßstab	Ratio and scale	exercise-ratios.pdf
-basics/unit-conversion/exercise-unit-conversion.de.pdf	uebung-einheiten-umwandeln.pdf	Einheiten umwandeln	Converting units	exercise-unit-conversion.pdf
-basics/units-engineering-method/exercise-engineering-method.de.pdf	uebung-ingenieurmethode.pdf	Einheiten umwandeln: Ingenieurmethode	Converting units: the engineering method	exercise-engineering-method.pdf
-basics/area-volume/exercise-area-a.de.pdf	uebung-flaeche-volumen-a.pdf	Fläche und Volumen (a)	Area and volume (a)	exercise-area-a.pdf
-basics/area-volume/exercise-area-b.de.pdf	uebung-flaeche-volumen-b.pdf	Fläche und Volumen (b)	Area and volume (b)	exercise-area-b.pdf
-basics/charts-mean/exercise-charts.de.pdf	uebung-diagramme-mittelwert.pdf	Diagramme und Mittelwert	Charts and the mean	exercise-charts.pdf
-basics/word-problems/exercise-word-problems.de.pdf	uebung-sachaufgaben.pdf	Sachaufgaben	Word problems	exercise-word-problems.pdf
+[Book] All fact sheets of the basics in one volume, in curriculum order.
+basics/book/basics-book.sw.pdf	basic-mathematics.pdf	Basic mathematics – fact sheets for years 5 and 6	Kiswahili and English
 
-[Lernkarten|Flashcards] Fragen vorn, Antworten hinten. Die Bögen zum Ausschneiden beidseitig drucken (lange Kante); die Faltblätter fassen die Karten eines Themas auf einer Seite zusammen.	Questions on the front, answers on the back. Print the cut-out sheets double-sided (long edge); the folding sheets put all cards of one topic on one page.
-flashcards/cut-out/flashcards-cut-out.de.pdf	lernkarten-zum-ausschneiden.pdf	Alle Lernkarten zum Ausschneiden, DIN A7	All flashcards to cut out, A7	flashcards-cut-out.pdf
-basics/flashcards-basics/flashcards-basics.de.pdf	lernkarten-grundlagen.pdf	Grundlagen: Einheiten und schriftliches Rechnen	Basics: units and written arithmetic	flashcards-basics.pdf
-basics/place-value-decimals/flashcards-place-value.de.pdf	lernkarten-stellenwerte.pdf	Stellenwerte und Dezimalzahlen	Place value and decimals	flashcards-place-value.pdf
-basics/order-of-operations/flashcards-order-of-operations.de.pdf	lernkarten-rechenreihenfolge.pdf	Reihenfolge beim Rechnen	Order of operations	flashcards-order-of-operations.pdf
-basics/order-of-operations/flashcards-terms.de.pdf	lernkarten-begriffe.pdf	Begriffe und die Null	Terms and zero	flashcards-terms.pdf
-basics/order-of-operations/flashcards-laws.de.pdf	lernkarten-rechengesetze.pdf	Rechengesetze	Laws of arithmetic	flashcards-laws.pdf
-basics/divisibility/flashcards-divisibility.de.pdf	lernkarten-teilbarkeit.pdf	Teilbarkeit, ggT und kgV	Divisibility, HCF and LCM	flashcards-divisibility.pdf
-basics/fractions/flashcards-fractions.de.pdf	lernkarten-brueche.pdf	Brüche	Fractions	flashcards-fractions.pdf
-basics/fraction-decimal/flashcards-fraction-decimal.de.pdf	lernkarten-bruch-dezimalzahl.pdf	Bruch und Dezimalzahl	Fractions and decimals	flashcards-fraction-decimal.pdf
-basics/percent-basics/flashcards-percent-basics.de.pdf	lernkarten-prozente-einfach.pdf	Einfache Prozente	Simple percentages	flashcards-percent-basics.pdf
-basics/ratios/flashcards-ratios.de.pdf	lernkarten-verhaeltnisse.pdf	Verhältnisse und Maßstab	Ratio and scale	flashcards-ratios.pdf
-basics/units-engineering-method/flashcards-engineering-method.de.pdf	lernkarten-ingenieurmethode.pdf	Einheiten umwandeln: Ingenieurmethode	Converting units: the engineering method	flashcards-engineering-method.pdf
-basics/area-volume/flashcards-area-volume.de.pdf	lernkarten-flaeche-volumen.pdf	Fläche und Volumen	Area and volume	flashcards-area-volume.pdf
-basics/charts-mean/flashcards-charts.de.pdf	lernkarten-diagramme-mittelwert.pdf	Diagramme und Mittelwert	Charts and the mean	flashcards-charts.pdf
-basics/word-problems/flashcards-word-problems.de.pdf	lernkarten-sachaufgaben.pdf	Sachaufgaben	Word problems	flashcards-word-problems.pdf
-basics/learning/flashcards-learning.de.pdf	lernkarten-wie-lernen-funktioniert.pdf	Wie Lernen funktioniert (nach Make It Stick), mit Lehrerkarten	How learning works (after Make It Stick), with teacher cards	flashcards-learning.pdf
+[Worksheets] Exercises on the left, answers on the right behind the fold: fold first, then calculate.
+basics/place-value-decimals/exercise-place-value-a.sw.pdf	exercise-place-value-a.pdf	Place value and decimals (a)	Kiswahili and English
+basics/place-value-decimals/exercise-place-value-b.sw.pdf	exercise-place-value-b.pdf	Place value and decimals (b)	Kiswahili and English
+basics/column-addition-subtraction/exercise-addition-subtraction.sw.pdf	exercise-addition-subtraction.pdf	Column addition and subtraction	Kiswahili and English
+basics/long-multiplication/exercise-multiplication.sw.pdf	exercise-multiplication.pdf	Long multiplication	Kiswahili and English
+basics/long-division/exercise-division.sw.pdf	exercise-division.pdf	Long division	Kiswahili and English
+basics/estimation/estimation.sw.pdf	estimation.pdf	Estimating	Kiswahili and English
+basics/order-of-operations/exercise-order-of-operations-a.sw.pdf	exercise-order-of-operations-a.pdf	Order of operations (a)	Kiswahili and English
+basics/order-of-operations/exercise-order-of-operations-b.sw.pdf	exercise-order-of-operations-b.pdf	Order of operations (b)	Kiswahili and English
+basics/divisibility/exercise-divisibility-a.sw.pdf	exercise-divisibility-a.pdf	Divisibility (a)	Kiswahili and English
+basics/divisibility/exercise-divisibility-b.sw.pdf	exercise-divisibility-b.pdf	Divisibility: prime factors, HCF and LCM (b)	Kiswahili and English
+basics/gcd-lcm/gcd-lcm.sw.pdf	gcd-lcm.pdf	HCF and LCM	Kiswahili and English
+basics/fractions/exercise-fractions-a.sw.pdf	exercise-fractions-a.pdf	Fractions (a)	Kiswahili and English
+basics/fractions/exercise-fractions-b.sw.pdf	exercise-fractions-b.pdf	Fractions (b)	Kiswahili and English
+basics/fractions/exercise-fractions-c.sw.pdf	exercise-fractions-c.pdf	Fractions (c)	Kiswahili and English
+basics/fraction-decimal/exercise-fraction-decimal.sw.pdf	exercise-fraction-decimal.pdf	Fractions and decimals	Kiswahili and English
+basics/percent-basics/exercise-percent-basics.sw.pdf	exercise-percent-basics.pdf	Simple percentages	Kiswahili and English
+basics/ratios/exercise-ratios.sw.pdf	exercise-ratios.pdf	Ratio and scale	Kiswahili and English
+basics/unit-conversion/exercise-unit-conversion.sw.pdf	exercise-unit-conversion.pdf	Converting units	Kiswahili and English
+basics/units-engineering-method/exercise-engineering-method.sw.pdf	exercise-engineering-method.pdf	Converting units: the engineering method	Kiswahili and English
+basics/area-volume/exercise-area-a.sw.pdf	exercise-area-a.pdf	Area and volume (a)	Kiswahili and English
+basics/area-volume/exercise-area-b.sw.pdf	exercise-area-b.pdf	Area and volume (b)	Kiswahili and English
+basics/charts-mean/exercise-charts.sw.pdf	exercise-charts.pdf	Charts and the mean	Kiswahili and English
+basics/word-problems/exercise-word-problems.sw.pdf	exercise-word-problems.pdf	Word problems	Kiswahili and English
 
-[Für Eltern|For parents and guardians] Wie Kinder lernen und wie Eltern zu Hause helfen können.	How learners learn, and how parents and guardians can help at home.
-teaching/parents-learning/parents-learning.de.pdf	merkblatt-eltern-wie-kinder-lernen.pdf	Wie Kinder am besten lernen – Merkblatt für Eltern	How learners learn best – a guide for parents and guardians	how-learners-learn-parents-guardians.pdf
+[Flashcards] Questions on the front, answers on the back. Print the cut-out sheets double-sided (long edge); the folding sheets put all cards of one topic on one page.
+flashcards/cut-out/flashcards-cut-out.sw.pdf	flashcards-cut-out.pdf	All flashcards to cut out, A7	Kiswahili and English
+basics/flashcards-basics/flashcards-basics.sw.pdf	flashcards-basics.pdf	Basics: units and written arithmetic	Kiswahili and English
+basics/place-value-decimals/flashcards-place-value.sw.pdf	flashcards-place-value.pdf	Place value and decimals	Kiswahili and English
+basics/order-of-operations/flashcards-order-of-operations.sw.pdf	flashcards-order-of-operations.pdf	Order of operations	Kiswahili and English
+basics/order-of-operations/flashcards-terms.sw.pdf	flashcards-terms.pdf	Terms and zero	Kiswahili and English
+basics/order-of-operations/flashcards-laws.sw.pdf	flashcards-laws.pdf	Laws of arithmetic	Kiswahili and English
+basics/divisibility/flashcards-divisibility.sw.pdf	flashcards-divisibility.pdf	Divisibility, HCF and LCM	Kiswahili and English
+basics/fractions/flashcards-fractions.sw.pdf	flashcards-fractions.pdf	Fractions	Kiswahili and English
+basics/fraction-decimal/flashcards-fraction-decimal.sw.pdf	flashcards-fraction-decimal.pdf	Fractions and decimals	Kiswahili and English
+basics/percent-basics/flashcards-percent-basics.sw.pdf	flashcards-percent-basics.pdf	Simple percentages	Kiswahili and English
+basics/ratios/flashcards-ratios.sw.pdf	flashcards-ratios.pdf	Ratio and scale	Kiswahili and English
+basics/units-engineering-method/flashcards-engineering-method.sw.pdf	flashcards-engineering-method.pdf	Converting units: the engineering method	Kiswahili and English
+basics/area-volume/flashcards-area-volume.sw.pdf	flashcards-area-volume.pdf	Area and volume	Kiswahili and English
+basics/charts-mean/flashcards-charts.sw.pdf	flashcards-charts.pdf	Charts and the mean	Kiswahili and English
+basics/word-problems/flashcards-word-problems.sw.pdf	flashcards-word-problems.pdf	Word problems	Kiswahili and English
+basics/learning/flashcards-learning.sw.pdf	flashcards-learning.pdf	How learning works (after Make It Stick), with teacher cards	Kiswahili and English
 
-[Hilfsmittel|Aids] Zum Öffnen im Browser, auf dem Handy oder am Rechner.	To open in a browser, on a phone or a computer.
-aids/dice-deck/dice-deck.de.html	wuerfeldeck.html	Würfeldeck – 15 Würfel zum Anklicken	Dice deck – 15 dice to click	dice-deck.html
+[For parents and guardians] How learners learn, and how parents and guardians can help at home.
+teaching/parents-learning/parents-learning.en.pdf	how-learners-learn-parents-guardians.pdf	How learners learn best – a guide for parents and guardians	English

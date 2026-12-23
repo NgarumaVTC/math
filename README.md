@@ -1,91 +1,70 @@
-# Mathematics — basics for school and vocational training
+# Mathematics — basics for vocational training
 
-Fact sheets, worksheets and flashcards for basic mathematics: whole numbers, written
+Fact sheets, worksheets and flashcards for basic mathematics (*hisabati ya msingi*) at
+Ngaruma Vocational Training Centre, Kilimanjaro Region, Tanzania: whole numbers, written
 arithmetic, fractions, decimals, percentages, ratios, units, area and volume. Everything is
 typeset in LaTeX for A4 and meant to be printed.
 
-The material was written in German for one-to-one tutoring at a German grammar school
-(Gymnasium, Schleswig-Holstein, years 5–7), and that is the order it follows for now. It is
-meant for Ngaruma Vocational Training Centre (Kilimanjaro Region, Tanzania) as well: the
-basics are the same, only the timing differs. How the topics map onto VETA Level I, the
-primary school and the O-level syllabus is set out in
-[curricula/tanzania/notes.de.org](curricula/tanzania/notes.de.org).
+The finished sheets are at **https://www.ngarumavtc.org/math/**.
 
 ## Languages
 
-- **German** (`….de.tex`) is the original and the authoritative version.
-- **Kiswahili with English terms** (`….sw.tex`) is the version for Tanzania, under
-  construction since December 2026. Explanations are in Kiswahili, which the learners
-  understand; every key term also appears in English, the language of the exams. Exercises
-  move step by step towards exam English.
+- The source is **English**, and **Kiswahili always goes with it**: the learners understand
+  Kiswahili, the exams are in English. Exercises come in three levels (a, b, c): at level a
+  Kiswahili carries the text, at level c it is only a gloss beside exam English.
+- Until December 2026 the sheets were translations of German originals (now in
+  [aramge/mathe](https://github.com/aramge/mathe), independent since 23 December 2026). The
+  existing `….sw.tex` are being rewritten to English as the source, chapter by chapter.
 - Every key term is kept once, in the glossary
-  [basics/glossary/glossary.tsv](basics/glossary/glossary.tsv): Kiswahili, English, German
-  and the symbol. The sheets take their terms from there.
+  [basics/glossary/glossary.tsv](basics/glossary/glossary.tsv): English, Kiswahili, symbol
+  (and still German, to be dropped).
+  The sheets take their terms from there (`\begriff{id}`).
 - Kiswahili counts as unchecked until a Kiswahili teacher in Tanzania has checked it.
-
-The English versions of `basics/` (….en.tex) were deleted on 6 December 2026; the Kiswahili versions replace them, and the website links to these. The written methods, money (TZS) and everyday examples are adapted to Tanzania; each folder's `notes.de.org` says where. The notes themselves are German.
 
 ## Folders
 
 | Folder | Contents |
 |---|---|
-| `basics/` | fact sheets, worksheets and flashcards, years 5–7; `basics/book/` binds all fact sheets into one book |
-| `algebra/`, `calculus/`, `probability/` | notes and material beyond the basics |
-| `teaching/` | method notes: error catalogue (F1–F10), pace, learning methods |
-| `aids/` | teaching aids: memory game, letter tiles, Leitner box, calculator |
-| `flashcards/` | card register (fixed IDs K0001 …) and cut-out sheets generated from the fact sheets |
-| `curricula/` | summaries of curricula, German and Tanzanian |
-| `lib/` | shared LaTeX preamble and layouts |
-| `scripts/` | privacy check and publishing |
-| `www/` | list of PDFs released on the website |
-
-One folder per sheet: the `.tex` source, the built `.pdf`, and `notes.de.org` with origin
-and what happened when the sheet was used.
+| `basics/` | fact sheets, worksheets and flashcards; `basics/book/` binds all fact sheets into one book |
+| `teaching/` | guide for parents and guardians |
+| `flashcards/` | card register (fixed IDs K0001 …), schedule, generated cut-out sheets |
+| `www/` | release list and texts of the web page |
+| `scripts/` | `publish.sh`, a wrapper for the web server (see there) |
 
 ## Building
 
-Requires TeX Live with `lualatex` and `latexmk`.
+Requires TeX Live with `lualatex` and `latexmk`, and
+[learning-tools](https://github.com/aramge/learning-tools) (preamble, layouts, scripts),
+by default next to the folder `NgarumaVTC/`; elsewhere `make TOOLS=…`.
 
 ```sh
 make                 # build every sheet
 make basics          # only the sheets under basics/
-make basics/fractions/fractions.de.pdf
 make test            # list embedded fonts — Latin Modern only
 make check-private   # nothing private in the working tree
+make www-stage       # the web page for viewing, in build/www/
 ```
 
 The built PDFs are committed, so every sheet can be printed without building first.
 
 ## Website
 
-The PDFs listed in `www/release.list` are published at
-**https://www.ngarumavtc.org/math/** (until December 2026 GitHub Pages under math.ngarumavtc.org,
-which now redirects there). The index page is English by default, with a German version under
-`/de/`; titles for both come from `www/release.list`. The web server fetches this repository every
-15 minutes and runs `scripts/publish.sh site`: it builds nothing, it copies the committed PDFs and
-generates the index page. Locally, `scripts/publish.sh check` runs the same
-selection through the full privacy check.
+The web server fetches this repository every 15 minutes and runs `scripts/publish.sh site`:
+it builds nothing, it copies the committed PDFs listed in `www/release.list` and generates
+the index page from `www/site.conf`.
 
 ## Privacy
 
-This repository grew out of private tutoring notes. Names of pupils, their school and
-anything else that identifies them stay in a separate private repository.
-`scripts/check_private.py` refuses names, links into that repository and local paths. It
-runs as a pre-commit and pre-push hook; enable it once per clone with
-
-```sh
-git config core.hooksPath .githooks
-```
-
-The list of blocked words is not part of this repository. Without access to it the check
-fails instead of passing.
+Names of learners, teachers and anyone else who could be identified stay in the private
+repository `NgarumaVTC/internal`. `check_private.py` from learning-tools refuses them, using
+the blocklists named in `.check-private`. It runs as a pre-commit and pre-push hook; enable
+it once per clone with `git config core.hooksPath .githooks`.
 
 ## Kwa Kiswahili
 
 Karatasi za maelezo, mazoezi na kadi za kujifunzia hisabati ya msingi: namba nzima,
-sehemu, desimali, asilimia, uwiano, vipimo, eneo na ujazo. Toleo la Kijerumani ndilo la
-asili. Toleo la Kiingereza litakuwa na maneno muhimu kwa Kiswahili ndani ya maandishi.
-*(Tafsiri hii bado haijakaguliwa na mzungumzaji wa Kiswahili.)*
+sehemu, desimali, asilimia, uwiano, vipimo, eneo na ujazo. Kila karatasi ina Kiingereza na
+Kiswahili pamoja. *(Tafsiri hii bado haijakaguliwa na mzungumzaji wa Kiswahili.)*
 
 ## Licence
 

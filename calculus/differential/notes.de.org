@@ -1,9 +1,0 @@
-#+title: Differentialrechnung
-#+author: Axel Ramge
-
-Noch leer. Hierher gehören Änderungsrate, Ableitung und Ableitungsregeln, Extrema —
-laut [[file:../../curricula/overview-grade1-abitur/notes.de.org][Curriculum]] Stoff
-des 11. Jahrgangs, also das, was bei der Schülerin als Nächstes ansteht.
-
-Die Abgrenzung Tangente gegen Asymptote liegt schon in
-[[file:../asymptote-tangent/notes.de.org][calculus/asymptote-tangent]].
