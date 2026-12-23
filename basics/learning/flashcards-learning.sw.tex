@@ -1,9 +1,9 @@
-% Kadi za kujifunzia: jinsi kujifunza kunavyofanya kazi (Lernkarten Lernen), nach Brown,
-% Roediger, McDaniel: Make It Stick (2014). Schülerkarten: Frage englisch, Antwort Kiswahili
-% mit \sema. Lehrerkarten (L): Frage englisch, Antwort Kiswahili mit den englischen
-% Fachbegriffen in Klammern, ohne \sema; Seitenzahlen (uk. = ukurasa) aus der englischen
-% Ausgabe. „Can I do it now?“ heißt „Am I able to do it now?“, „why should I try“ heißt
-% „why is it good to try“ (SMCP). Dieselben IDs wie die deutschen Karten.
+% Flashcards: how learning works (jinsi kujifunza kunavyofanya kazi), after Brown, Roediger,
+% McDaniel: Make It Stick (2014). Learner cards: question in English, answer in English with
+% the Kiswahili below (\zweisprachig), then \sema. Teacher cards: the same without \sema;
+% page numbers (p., uk. = ukurasa) from the English edition. "Can I do it now?" is "Am I
+% able to do it now?", "why should I try" is "why is it good to try" (SMCP). The Kiswahili
+% is unchecked.
 \documentclass[11pt,a4paper]{article}
 \input{praeambel}
 \usepackage[top=14mm,bottom=14mm,left=14mm,right=12mm]{geometry}
@@ -11,86 +11,88 @@
 \input{begriffe}
 
 \begin{document}
-{\color{akzent}\LARGE\bfseries Kadi za kujifunzia: Jinsi kujifunza kunavyofanya kazi}\par
-{\large\color{grauton}Flashcards: How learning works}\par\vspace{1mm}
-{\small Kutoka Brown, Roediger, McDaniel: \textit{Make It Stick} (2014). Kiolezo cha kunakili:
-swali upande wa mbele, jibu upande wa nyuma; namba ya kadi (ID) na darasa kwa herufi ndogo
-pembeni. Kadi za wanafunzi ni zako; kadi za walimu zinaonyesha jinsi masomo yanavyojengwa
-juu yake --- zisome ukitaka. Baada ya \textbf{\color{akzent}Sema} kuna sentensi ya
-Kiingereza: isome kwa sauti.}\par\vspace{3mm}
+{\color{akzent}\LARGE\bfseries Flashcards: How learning works}\par
+{\large\color{swtext}\itshape Kadi za kujifunzia: Jinsi kujifunza kunavyofanya kazi}\par\vspace{1mm}
+{\small\zweisprachig{Template to copy: question on the front, answer on the back; card
+number (ID) and year in small letters at the edge of the front. \textbf{\color{akzent}Note}:
+write it on the card if you want. After \textbf{\color{akzent}Say} comes an English
+sentence: read it aloud.}{Kiolezo cha kunakili: swali upande wa mbele, jibu upande wa
+nyuma; namba ya kadi (ID) na darasa kwa herufi ndogo pembeni mwa upande wa mbele.
+\textbf{\color{akzent}Kumbuka}: andika kwenye kadi ukitaka. Baada ya
+\textbf{\color{akzent}Sema} kuna sentensi ya Kiingereza: isome kwa sauti.}}\vspace{3mm}
 
 \begin{karten}
 
-\thema{Kadi za wanafunzi}
+\thema{Learner cards \quad{\normalsize\color{swtext}\itshape Kadi za wanafunzi}}
 
 \karte{K0216}{Learning: what helps more --- \textbf{reading} it again or \textbf{testing} myself?}{%
-  \textbf{Kujipima.} Kusoma tena kunapendeza, kwa sababu kila kitu kinaonekana kinajulikana --- lakini kidogo tu kinabaki.\sema{Testing yourself helps more than reading again.}}
+  \zweisprachig{\textbf{Testing myself.} Reading again feels good, because everything looks familiar --- but only a little stays.}{\textbf{Kujipima.} Kusoma tena kunapendeza, kwa sababu kila kitu kinaonekana kinajulikana --- lakini kidogo tu kinabaki.}\sema{Testing yourself helps more than reading again.}}
 
 \karte{K0217}{Worksheets: why is the answer \textbf{behind the fold}?}{%
-  Ili \textbf{ujaribu kwanza mwenyewe} kisha uangalie. Kukumbuka ndiko kujifunza halisi.\sema{First try yourself, then look.}}
+  \zweisprachig{So that you \textbf{try yourself first} and then look. Remembering is the real learning.}{Ili \textbf{ujaribu kwanza mwenyewe} kisha uangalie. Kukumbuka ndiko kujifunza halisi.}\sema{First try yourself, then look.}}
 
 \karte{K0218}{Flashcards: I did not know a card. Is that bad?}{%
-  \textbf{Hapana} --- ukiangalia jibu baadaye. Kutafuta kwa bidii kichwani ndiko kunakofanya maarifa yabaki.\sema{Searching hard in your head makes it stick.}}
+  \zweisprachig{\textbf{No} --- if you look at the answer afterwards. Searching hard in your head is what makes knowledge stay.}{\textbf{Hapana} --- ukiangalia jibu baadaye. Kutafuta kwa bidii kichwani ndiko kunakofanya maarifa yabaki.}\sema{Searching hard in your head makes it stick.}}
 
 \karte{K0219}{Test: cramming \textbf{everything at once} the evening before --- good?}{%
-  Inasaidia kwa siku inayofuata, kisha imepotea. Bora \textbf{kidogo na mara nyingi}, kwa siku nyingi.\sema{Short and often is better.}}
+  \zweisprachig{It helps for the next day, then it is gone. Better \textbf{a little and often}, over many days.}{Inasaidia kwa siku inayofuata, kisha imepotea. Bora \textbf{kidogo na mara nyingi}, kwa siku nyingi.}\sema{Short and often is better.}}
 
 \karte{K0220}{Learning: \textbf{when} do I revise something new?}{%
-  Kwa \textbf{vipindi vinavyoongezeka}: kesho, baada ya siku chache, baada ya wiki, baada ya mwezi.\sema{Revise at growing intervals.}\zusatz{Kusahau kidogo ni vizuri: kukipata tena kunakiimarisha.}}
+  \zweisprachig{At \textbf{growing intervals}: tomorrow, after a few days, after a week, after a month.}{Kwa \textbf{vipindi vinavyoongezeka}: kesho, baada ya siku chache, baada ya wiki, baada ya mwezi.}\sema{Revise at growing intervals.}\zusatz{\zweisprachig{Forgetting a little is good: finding it again makes it stronger.}{Kusahau kidogo ni vizuri: kukipata tena kunakiimarisha.}}}
 
 \karte{K0221}{Flashcards: I knew a card twice. Throw it away?}{%
-  \textbf{Usiitupe}; ipime mara chache zaidi tu --- chumba kimoja mbele katika sanduku la Leitner.\sema{Do not throw it away.}}
+  \zweisprachig{\textbf{Do not throw it away}; just test it less often --- one room further on in the Leitner box.}{\textbf{Usiitupe}; ipime mara chache zaidi tu --- chumba kimoja mbele katika sanduku la Leitner.}\sema{Do not throw it away.}}
 
 \karte{K0222}{Worksheets: why are the exercises \textbf{mixed}?}{%
-  Katika mtihani lazima \textbf{utambue} swali ni la aina gani. Unafanya mazoezi ya hilo tu yakichanganywa, si kumi ya aina moja mfululizo.\sema{In the test the problems are mixed too.}}
+  \zweisprachig{In the exam you must \textbf{recognise} what kind of problem it is. You practise that only when they are mixed, not ten of one kind in a row.}{Katika mtihani lazima \textbf{utambue} swali ni la aina gani. Unafanya mazoezi ya hilo tu yakichanganywa, si kumi ya aina moja mfululizo.}\sema{In the test the problems are mixed too.}}
 
 \karte{K0223}{Learning: I have read the answer and understood it. Am I \textbf{able} to do it now?}{%
-  \textbf{Labda bado.} Kuelewa si kuweza kufanya. Jipime: kokotoa swali mwenyewe bila mfano.\sema{Understanding is not doing. Test yourself.}}
+  \zweisprachig{\textbf{Maybe not yet.} Understanding is not doing. Test yourself: work out a problem yourself without an example.}{\textbf{Labda bado.} Kuelewa si kufanya. Jipime: kokotoa swali mwenyewe bila mfano.}\sema{Understanding is not doing. Test yourself.}}
 
 \karte{K0224}{New material: why is it good to \textbf{try} before it is explained?}{%
-  Ukiwa umefikiri juu yake kwanza, unaelewa na \textbf{kukumbuka} maelezo vizuri zaidi --- hata kama jaribio lako lilikuwa si sahihi.\sema{Trying first helps you keep the explanation.}}
+  \zweisprachig{If you have thought about it first, you understand and \textbf{remember} the explanation better --- even if your attempt was wrong.}{Ukiwa umefikiri juu yake kwanza, unaelewa na \textbf{kukumbuka} maelezo vizuri zaidi --- hata kama jaribio lako lilikuwa si sahihi.}\sema{Trying first helps you keep the explanation.}}
 
 \karte{K0225}{Learning: how do I remember new things \textbf{better}?}{%
-  Kiunganishe na kitu ninachojua tayari; kieleze \textbf{kwa maneno yangu mwenyewe}; tafuta picha au mfano wake.\sema{Explain it in your own words.}}
+  \zweisprachig{Connect it with something I already know; explain it \textbf{in my own words}; find a picture or an example of it.}{Kiunganishe na kitu ninachojua tayari; kieleze \textbf{kwa maneno yangu mwenyewe}; tafuta picha au mfano wake.}\sema{Explain it in your own words.}}
 
 \karte{K0226}{After the lesson: which \textbf{three questions} do I ask myself?}{%
-  Nini kilienda vizuri? Nini hakikwenda? Nifanye mazoezi ya nini baadaye?\sema{What went well? What did not? What next?}}
+  \zweisprachig{What went well? What did not? What do I practise next?}{Nini kilienda vizuri? Nini hakikwenda? Nifanye mazoezi ya nini baadaye?}\sema{What went well? What did not? What next?}}
 
 \karte{K0227}{Learning: am I a ``visual'' or an ``auditory'' \textbf{learner}?}{%
-  Mitindo ya kujifunza \textbf{haina ushahidi}. Njia bora ya kujifunza kitu inategemea \textbf{somo}, si wewe: jiometri inachorwa, maneno yanasemwa.\sema{The best way depends on the material.}}
+  \zweisprachig{Learning styles \textbf{have no evidence}. The best way to learn something depends on the \textbf{subject}, not on you: geometry is drawn, words are spoken.}{Mitindo ya kujifunza \textbf{haina ushahidi}. Njia bora ya kujifunza kitu inategemea \textbf{somo}, si wewe: jiometri inachorwa, maneno yanasemwa.}\sema{The best way depends on the material.}}
 
 \karte{K0228}{Maths: are you \textbf{gifted} for it --- or not?}{%
-  Uwezo \textbf{haujarekebishwa milele}. Juhudi katika kujifunza zinabadilisha ubongo. Makosa yanaonyesha njia ya kuendelea.\sema{Effort changes the brain.}}
+  \zweisprachig{Ability is \textbf{not fixed for ever}. Effort in learning changes the brain. Mistakes show the way on.}{Uwezo \textbf{haujarekebishwa milele}. Juhudi katika kujifunza zinabadilisha ubongo. Makosa yanaonyesha njia ya kuendelea.}\sema{Effort changes the brain.}}
 
 \karte{K0229}{Learning feels \textbf{hard}. Am I doing something wrong?}{%
-  Kwa kawaida ni kinyume chake: kinachokuja \textbf{kwa urahisi} kinasahaulika haraka. Juhudi ni dalili kwamba kujifunza kunatokea.\sema{Hard learning is good learning.}}
+  \zweisprachig{Usually the opposite: what comes \textbf{easily} is forgotten quickly. Effort is a sign that learning is happening.}{Kwa kawaida ni kinyume chake: kinachokuja \textbf{kwa urahisi} kinasahaulika haraka. Juhudi ni dalili kwamba kujifunza kunatokea.}\sema{Hard learning is good learning.}}
 
 \end{karten}
 
 \begin{karten}
 
-\thema{Kadi za walimu}
+\thema{Teacher cards \quad{\normalsize\color{swtext}\itshape Kadi za walimu}}
 
 \karte{K0230}{Make It Stick: the \textbf{three basic strategies} --- and what they have in common?}{%
-  \textbf{Kukumbuka} (retrieval) badala ya kusoma tena, \textbf{kwa vipindi} (spaced) badala ya kwa mkupuo, \textbf{kuchanganya} (interleaved) badala ya kwa mafungu. Zote tatu zinaonekana mbaya kuliko zinavyofanya kazi.\zusatz{uk.~201--207.}}
+  \zweisprachig{\textbf{Retrieval} instead of reading again, \textbf{spaced} instead of massed, \textbf{interleaved} instead of blocked. All three feel worse than they work.}{\textbf{Kukumbuka} (retrieval) badala ya kusoma tena, \textbf{kwa vipindi} (spaced) badala ya kwa mkupuo, \textbf{kuchanganya} (interleaved) badala ya kwa mafungu. Zote tatu zinaonekana mbaya kuliko zinavyofanya kazi.}\zusatz{p.~201--207 \textcolor{swtext}{(uk.~201--207)}.}}
 
 \karte{K0231}{Desirable difficulty: when does it become \textbf{undesirable}?}{%
-  Mwanafunzi akikosa \textbf{maarifa ya msingi} ya kuishinda (Bjork).\zusatz{uk.~98 f. Hapa: kwanza ziba pengo la chini, kisha changanya.}}
+  \zweisprachig{When the learner lacks the \textbf{basic knowledge} to overcome it (Bjork).}{Mwanafunzi akikosa \textbf{maarifa ya msingi} ya kuishinda (Bjork).}\zusatz{\zweisprachig{p.~98 f. Here: first close the gap below, then mix.}{uk.~98 f. Hapa: kwanza ziba pengo la chini, kisha changanya.}}}
 
 \karte{K0232}{Massed practice: why do learners think it is \textbf{better}?}{%
-  Utendaji unapanda wazi wakati wa mazoezi. Kwamba faida inatoka kwenye \textbf{kumbukumbu ya muda mfupi} na inafifia haraka, hawaoni.\zusatz{uk.~204.}}
+  \zweisprachig{Performance rises visibly during practice. That the gain comes from \textbf{short-term memory} and fades quickly, they do not see.}{Utendaji unapanda wazi wakati wa mazoezi. Kwamba faida inatoka kwenye \textbf{kumbukumbu ya muda mfupi} na inafifia haraka, hawaoni.}\zusatz{p.~204 \textcolor{swtext}{(uk.~204)}.}}
 
 \karte{K0233}{Feedback: \textbf{at once} or \textbf{later}?}{%
-  \textbf{Baadaye kidogo} ni bora kwa kukumbuka. Kusahihisha mara moja ni kama magurudumu ya mazoezi kwenye baiskeli: unayategemea.\zusatz{uk.~39 f.}}
+  \zweisprachig{\textbf{A little later} is better for remembering. Correcting at once is like training wheels on a bicycle: you come to rely on them.}{\textbf{Baadaye kidogo} ni bora kwa kukumbuka. Kusahihisha mara moja ni kama magurudumu ya mazoezi kwenye baiskeli: unayategemea.}\zusatz{p.~39 f. \textcolor{swtext}{(uk.~39 f.)}}}
 
 \karte{K0234}{Quizzes: what do \textbf{good} ones look like?}{%
-  \textbf{Mara nyingi}, yanatabirika, bila uzito mkubwa --- na yanarudi kwenye \textbf{masomo ya zamani}.\zusatz{uk.~227 f.}}
+  \zweisprachig{\textbf{Often}, predictable, low stakes --- and they come back to \textbf{earlier lessons}.}{\textbf{Mara nyingi}, yanatabirika, bila uzito mkubwa --- na yanarudi kwenye \textbf{masomo ya zamani}.}\zusatz{p.~227 f. \textcolor{swtext}{(uk.~227 f.)}}}
 
 \karte{K0235}{Presentation: what does it follow, if \textbf{not the learning style}?}{%
-  \textbf{Somo}: jiometri kwa picha, istilahi kwa maneno. Maelezo yakilingana na somo, kila mtu anajifunza vizuri zaidi.\zusatz{uk.~145 f.}}
+  \zweisprachig{The \textbf{subject}: geometry with pictures, terms with words. When the explanation fits the subject, everyone learns better.}{\textbf{Somo}: jiometri kwa picha, istilahi kwa maneno. Maelezo yakilingana na somo, kila mtu anajifunza vizuri zaidi.}\zusatz{p.~145 f. \textcolor{swtext}{(uk.~145 f.)}}}
 
 \karte{K0236}{Transparency: what must I \textbf{tell} the learners about learning?}{%
-  \textbf{Kwa nini} kujifunza kunapaswa kuwa kugumu, na kwamba kuvumilia kunalipa. Kadi za wanafunzi ni kwa ajili ya hilo.\zusatz{uk.~225 na 228.}}
+  \zweisprachig{\textbf{Why} learning is hard, and that sticking with it pays off. The learner cards are for that.}{\textbf{Kwa nini} kujifunza ni kugumu, na kwamba kuvumilia kunalipa. Kadi za wanafunzi ni kwa ajili ya hilo.}\zusatz{p.~225 and 228 \textcolor{swtext}{(uk.~225 na 228)}.}}
 
 \end{karten}
 
