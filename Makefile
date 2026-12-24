@@ -135,7 +135,7 @@ www-stage: check-public
 
 # Der Server baut aus GitHub, nicht aus diesem Arbeitsbaum: darum erst prüfen, dass hier
 # und in learning-tools alles committet und gepusht ist. Dann den Dienst auf dem Server
-# starten (er läuft durch, bevor ssh zurückkehrt) und seine letzte Zeile zeigen.
+# starten (er läuft durch, bevor ssh zurückkehrt) und zeigen, welchen Stand er bereitstellt.
 WWW_HOST ?= mkuu2
 WWW_DIENST := ngaruma-math-sync
 
@@ -147,4 +147,5 @@ publish: check-public
 	    || { echo "$$r: HEAD ist nicht origin/main - erst pushen"; exit 1; }; \
 	done
 	@ssh $(WWW_HOST) sudo systemctl start $(WWW_DIENST)
-	@ssh $(WWW_HOST) journalctl -u $(WWW_DIENST) -n 1 -o cat --no-pager
+	@ssh $(WWW_HOST) readlink /var/lib/ngaruma-math/current \
+	  | sed 's|^|veröffentlicht: https://www.ngarumavtc.org/math/ (|; s|$$|)|'
