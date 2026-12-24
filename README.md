@@ -43,15 +43,17 @@ make basics          # only the sheets under basics/
 make test            # list embedded fonts — Latin Modern only
 make check-private   # nothing private in the working tree
 make www-stage       # the web page for viewing, in build/www/
+make publish         # rebuild https://www.ngarumavtc.org/math/ now
 ```
 
 The built PDFs are committed, so every sheet can be printed without building first.
 
 ## Website
 
-The web server fetches this repository and learning-tools every 15 minutes and runs
-`publish.sh site` from learning-tools:
-it builds nothing, it copies the committed PDFs listed in `www/release.list` and generates
+The web server fetches this repository and learning-tools from GitHub and runs
+`publish.sh site` from learning-tools. `make publish` starts this at once, after checking
+that both are committed and pushed; otherwise the server does it every 15 minutes.
+`publish.sh site` builds nothing: it copies the committed PDFs listed in `www/release.list` and generates
 the index page from `www/site.conf`.
 
 ## Privacy

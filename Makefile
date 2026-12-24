@@ -9,9 +9,11 @@
 #   make clean                    Nebenprodukte entfernen, PDFs behalten
 #   make check-public             freigegebene PDFs bauen und auf Privates prüfen
 #   make www-stage                die Website zur Ansicht in build/www/ bereitstellen
+#   make publish                  https://www.ngarumavtc.org/math/ jetzt neu bauen lassen
 #
-# Veröffentlicht wird nicht von hier: der Webserver holt das Repo alle 15 min und baut
-# https://www.ngarumavtc.org/math/ selbst (publish.sh site aus learning-tools, das er daneben holt).
+# Der Webserver baut /math/ selbst aus dem Stand auf GitHub (publish.sh site aus
+# learning-tools, das er daneben holt). make publish stößt das sofort an; sonst holt er
+# beides alle 15 min.
 #
 # make entscheidet nicht selbst, ob ein PDF veraltet ist: jedes Ziel ruft latexmk,
 # und latexmk baut nur, was sich geändert hat. Es kennt alle Eingaben eines Blattes
@@ -44,7 +46,7 @@ PDFS := $(QUELLEN:.tex=.pdf)
 
 LATEXMK := latexmk -lualatex -interaction=nonstopmode -halt-on-error
 
-.PHONY: all test clean FORCE $(ORDNER) check-private check-public www-stage
+.PHONY: all test clean FORCE $(ORDNER) check-private check-public www-stage publish
 
 all: $(PDFS)
 
@@ -130,3 +132,19 @@ check-public:
 
 www-stage: check-public
 	@$(WWW) stage build/www
+
+# Der Server baut aus GitHub, nicht aus diesem Arbeitsbaum: darum erst prüfen, dass hier
+# und in learning-tools alles committet und gepusht ist. Dann den Dienst auf dem Server
+# starten (er läuft durch, bevor ssh zurückkehrt) und seine letzte Zeile zeigen.
+WWW_HOST ?= mkuu2
+WWW_DIENST := ngaruma-math-sync
+
+publish: check-public
+	@for r in . $(TOOLS); do \
+	  git -C "$$r" diff --quiet HEAD || { echo "$$r: nicht committet"; exit 1; }; \
+	  git -C "$$r" fetch --quiet origin main; \
+	  [ "$$(git -C "$$r" rev-parse HEAD)" = "$$(git -C "$$r" rev-parse FETCH_HEAD)" ] \
+	    || { echo "$$r: HEAD ist nicht origin/main - erst pushen"; exit 1; }; \
+	done
+	@ssh $(WWW_HOST) sudo systemctl start $(WWW_DIENST)
+	@ssh $(WWW_HOST) journalctl -u $(WWW_DIENST) -n 1 -o cat --no-pager
